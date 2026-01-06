@@ -1,0 +1,62 @@
+bill_id: s1383-119
+congress: 119
+bill_type: s
+bill_number: 1383
+display_number: S. 1383
+title: Veterans Accessibility Advisory Committee Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-09'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 276.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1383
+  gpo: https://api.congress.gov/v3/bill/119/s/1383/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1383/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-12-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 276.
+  type: Calendars
+  chamber: senate
+- date: '2025-12-02'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-12-02'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-30'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-05-21'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-04-09'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

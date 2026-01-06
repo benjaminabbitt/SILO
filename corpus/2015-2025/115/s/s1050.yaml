@@ -1,0 +1,143 @@
+bill_id: s1050-115
+congress: 115
+bill_type: s
+bill_number: 1050
+display_number: S. 1050
+title: Chinese-American World War II Veteran Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: became_law
+latest_action: 'Became Public Law No: 115-337.'
+last_action_date: '2018-12-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 68
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1050
+  gpo: https://api.congress.gov/v3/bill/115/s/1050/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1050/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2018-12-20'
+  text: 'Became Public Law No: 115-337.'
+  type: President
+  chamber: null
+- date: '2018-12-20'
+  text: 'Became Public Law No: 115-337.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-12-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'On passage Passed without objection. (text: CR H10156-10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H10156-10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Considered by unanimous consent. (consideration: CR H10156-10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on Financial Services discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on Financial Services discharged.
+  type: Committee
+  chamber: null
+- date: '2018-12-12'
+  text: Mr. Barr asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2018-09-17'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-17'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-09-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-12'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-09-12'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2018-09-12'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6152-6153)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-12'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-09-12'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-05-04'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

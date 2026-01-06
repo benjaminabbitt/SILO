@@ -1,0 +1,42 @@
+bill_id: sres94-116
+congress: 116
+bill_type: sres
+bill_number: 94
+display_number: S.Res. 94
+title: A resolution expressing the sense of the Senate that the Department of Justice
+  should protect individuals with pre-existing medical conditions by defending the
+  Patient Protection and Affordable Care Act (Public Law 111-148; 124 Stat. 119) in
+  Texas v. United States, No. 4:18-cv-00167-O (N.D. Tex.), in which the plaintiffs
+  seek to invalidate protections for individuals with pre-existing medical conditions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-05'
+status: died_in_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2019-03-05'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 46
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/94
+  gpo: https://api.congress.gov/v3/bill/116/sres/94/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/94/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2019-03-05'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

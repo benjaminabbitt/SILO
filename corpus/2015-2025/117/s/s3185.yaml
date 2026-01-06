@@ -1,0 +1,67 @@
+bill_id: s3185-117
+congress: 117
+bill_type: s
+bill_number: 3185
+display_number: S. 3185
+title: A bill to amend the Delaware Water Gap National Recreation Area Improvement
+  Act to extend the exception to the closure of certain roads within the Recreation
+  Area for local businesses, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-11-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 535.
+last_action_date: '2022-10-18'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3185
+  gpo: https://api.congress.gov/v3/bill/117/s/3185/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3185/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 535.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 without amendment. With written
+    report No. 117-184.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 without amendment. With written
+    report No. 117-184.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-11'
+  text: Committee on Energy and Natural Resources Subcommittee on National Parks.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-11-04'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-11-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

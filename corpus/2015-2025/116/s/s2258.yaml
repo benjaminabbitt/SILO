@@ -1,0 +1,116 @@
+bill_id: s2258-116
+congress: 116
+bill_type: s
+bill_number: 2258
+display_number: S. 2258
+title: Criminal Antitrust Anti-Retaliation Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-24'
+status: became_law
+latest_action: 'Became Public Law No: 116-257.'
+last_action_date: '2020-12-23'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2258
+  gpo: https://api.congress.gov/v3/bill/116/s/2258/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2258/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2020-12-23'
+  text: 'Became Public Law No: 116-257.'
+  type: President
+  chamber: null
+- date: '2020-12-23'
+  text: 'Became Public Law No: 116-257.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-11'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-11'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7007-7008)'
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2258.
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: 'Considered under suspension of the rules. (consideration: CR H7007-7009)'
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: Mr. Neguse moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2019-10-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2019-10-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-10-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-10-17'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5904-5905; text: CR S5904-5905)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S5904-5905; text: CR S5904-5905)'
+  type: Floor
+  chamber: null
+- date: '2019-07-25'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 163.
+  type: Calendars
+  chamber: senate
+- date: '2019-07-24'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2019-07-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

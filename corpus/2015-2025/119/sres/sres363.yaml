@@ -1,0 +1,48 @@
+bill_id: sres363-119
+congress: 119
+bill_type: sres
+bill_number: 363
+display_number: S.Res. 363
+title: A resolution solemnly marking the one-year anniversary of the attempted assassination
+  of President Donald J. Trump, condemning the multiple attempts against the President's
+  life, condemning those who incite violence against political officials, and honoring
+  the victims of the shooting.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-01'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5181; text: CR S5211)'
+last_action_date: '2025-08-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/363
+  gpo: https://api.congress.gov/v3/bill/119/sres/363/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/363/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-08-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5181; text: CR S5211)'
+  type: Floor
+  chamber: senate
+- date: '2025-08-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

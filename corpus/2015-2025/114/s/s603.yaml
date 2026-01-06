@@ -1,0 +1,49 @@
+bill_id: s603-114
+congress: 114
+bill_type: s
+bill_number: 603
+display_number: S. 603
+title: Rural Veterans Travel Enhancement Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-707.'
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/603
+  gpo: https://api.congress.gov/v3/bill/114/s/603/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/603/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-03'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-201.'
+  type: Committee
+  chamber: senate
+- date: '2015-02-26'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

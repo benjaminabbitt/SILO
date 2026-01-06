@@ -1,0 +1,43 @@
+bill_id: sres292-119
+congress: 119
+bill_type: sres
+bill_number: 292
+display_number: S.Res. 292
+title: A resolution expressing support for the designation of June 19, 2025, as "World
+  Sickle Cell Awareness Day" in order to increase public awareness across the United
+  States and global community about sickle cell disease and the continued need for
+  empirical research, early detection screenings, novel effective treatments leading
+  to a cure, and preventative care programs with respect to complications from sickle
+  cell anemia and conditions relating to sickle cell disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-18'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3476)'
+last_action_date: '2025-06-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/292
+  gpo: https://api.congress.gov/v3/bill/119/sres/292/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2025-06-18'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3476)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

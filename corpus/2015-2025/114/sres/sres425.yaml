@@ -1,0 +1,40 @@
+bill_id: sres425-114
+congress: 114
+bill_type: sres
+bill_number: 425
+display_number: S.Res. 425
+title: A resolution supporting the goals and ideals of National Public Health Week.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S2101)'
+last_action_date: '2016-04-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/425
+  gpo: https://api.congress.gov/v3/bill/114/sres/425/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2016-04-14'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S2101)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

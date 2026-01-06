@@ -1,0 +1,38 @@
+bill_id: s2145-114
+congress: 114
+bill_type: s
+bill_number: 2145
+display_number: S. 2145
+title: Middle East Refugee Emergency Supplemental Appropriations Act, 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Appropriations.
+last_action_date: '2015-10-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2145
+  gpo: https://api.congress.gov/v3/bill/114/s/2145/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2145/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2015-10-06'
+  text: Read twice and referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

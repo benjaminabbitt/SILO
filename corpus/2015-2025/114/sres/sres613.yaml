@@ -1,0 +1,41 @@
+bill_id: sres613-114
+congress: 114
+bill_type: sres
+bill_number: 613
+display_number: S.Res. 613
+title: A resolution recognizing the 50th anniversary of North Mississippi Rural Legal
+  Services in Oxford, Mississippi.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S6281)'
+last_action_date: '2016-09-29'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/613
+  gpo: https://api.congress.gov/v3/bill/114/sres/613/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-09-29'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S6281)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

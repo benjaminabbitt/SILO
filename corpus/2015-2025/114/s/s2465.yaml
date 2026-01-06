@@ -1,0 +1,81 @@
+bill_id: s2465-114
+congress: 114
+bill_type: s
+bill_number: 2465
+display_number: S. 2465
+title: A bill to designate the facility of the United States Postal Service located
+  at 15 Rochester Street in Bergen, New York, as the Barry G. Miller Post Office.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-27'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2016-05-27'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2465
+  gpo: https://api.congress.gov/v3/bill/114/s/2465/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2465/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2016-05-27'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-05-27'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-05-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3377; text as passed Senate: CR S3377)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3377; text as passed Senate: CR S3377)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 486.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-01-27'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-01-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

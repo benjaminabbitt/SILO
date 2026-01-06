@@ -1,0 +1,70 @@
+bill_id: sres184-116
+congress: 116
+bill_type: sres
+bill_number: 184
+display_number: S.Res. 184
+title: A resolution condemning the Easter Sunday terrorist attacks in Sri Lanka, offering
+  sincere condolences to the victims, to their families and friends, and to the people
+  and nation of Sri Lanka, and expressing solidarity and support for Sri Lanka.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-02'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S3296-3297; text: CR S3296-3297)'
+last_action_date: '2019-06-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/184
+  gpo: https://api.congress.gov/v3/bill/116/sres/184/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/184/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2019-06-10'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S3296-3297; text: CR S3296-3297)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-10'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S3296-3297; text:
+    CR S3296-3297)'
+  type: Floor
+  chamber: null
+- date: '2019-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 105.
+  type: Calendars
+  chamber: senate
+- date: '2019-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-05-22'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2620)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

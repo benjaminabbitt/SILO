@@ -1,0 +1,146 @@
+bill_id: s3051-116
+congress: 116
+bill_type: s
+bill_number: 3051
+display_number: S. 3051
+title: America's Conservation Enhancement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-12'
+status: became_law
+latest_action: 'Became Public Law No: 116-188.'
+last_action_date: '2020-10-30'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3051
+  gpo: https://api.congress.gov/v3/bill/116/s/3051/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3051/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2020-10-30'
+  text: 'Became Public Law No: 116-188.'
+  type: President
+  chamber: null
+- date: '2020-10-30'
+  text: 'Became Public Law No: 116-188.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-10-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-10-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5163-5173)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3051.
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Considered under suspension of the rules. (consideration: CR H5163-5176)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: Mrs. Dingell moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-09-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-09-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-09-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-09-16'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2020-09-16'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2020-09-16'
+  text: The committee substitute withdrawn by Unanimous Consent. (CR S5676)
+  type: Floor
+  chamber: senate
+- date: '2020-09-16'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5666-5676;
+    text: CR S5666-5676)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-01'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 116-239.
+  type: Floor
+  chamber: senate
+- date: '2020-07-01'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 116-239.
+  type: Committee
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 378.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-17'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-12-12'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

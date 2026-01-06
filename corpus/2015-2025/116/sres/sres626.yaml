@@ -1,0 +1,39 @@
+bill_id: sres626-116
+congress: 116
+bill_type: sres
+bill_number: 626
+display_number: S.Res. 626
+title: A resolution upholding the civil liberties and civil rights of Iranian Americans
+  and condemning bigotry, violence, and discrimination.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3066)'
+last_action_date: '2020-06-17'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/626
+  gpo: https://api.congress.gov/v3/bill/116/sres/626/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/626/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-06-17'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3066)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

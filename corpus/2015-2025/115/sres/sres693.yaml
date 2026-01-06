@@ -1,0 +1,50 @@
+bill_id: sres693-115
+congress: 115
+bill_type: sres
+bill_number: 693
+display_number: S.Res. 693
+title: A resolution celebrating October 25, 2018, as the 30th anniversary of the passage
+  of the Women's Business Ownership Act of 1988, while commending the unique entrepreneurial
+  spirit shared by women small business owners of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+  S7056-7057)'
+last_action_date: '2018-11-15'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/693
+  gpo: https://api.congress.gov/v3/bill/115/sres/693/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/693/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2018-11-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+    S7056-7057)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7062-7063; text: CR S7056-7057)'
+  type: Floor
+  chamber: null
+- date: '2018-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

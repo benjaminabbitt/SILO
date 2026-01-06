@@ -1,0 +1,39 @@
+bill_id: sres377-117
+congress: 117
+bill_type: sres
+bill_number: 377
+display_number: S.Res. 377
+title: A resolution urging the European Union to designate Hizballah in its entirety
+  as a terrorist organization.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6627-6628)'
+last_action_date: '2021-09-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/377
+  gpo: https://api.congress.gov/v3/bill/117/sres/377/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/377/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2021-09-22'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6627-6628)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

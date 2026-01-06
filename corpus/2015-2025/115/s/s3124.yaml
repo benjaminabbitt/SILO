@@ -1,0 +1,40 @@
+bill_id: s3124-115
+congress: 115
+bill_type: s
+bill_number: 3124
+display_number: S. 3124
+title: Help Encourage a Lifetime of Public Service Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2018-06-25'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3124
+  gpo: https://api.congress.gov/v3/bill/115/s/3124/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3124/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2018-06-25'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

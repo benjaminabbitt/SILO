@@ -1,0 +1,46 @@
+bill_id: sres293-119
+congress: 119
+bill_type: sres
+bill_number: 293
+display_number: S.Res. 293
+title: A resolution commending the Minnesota Frost for winning the 2025 Professional
+  Women's Hockey League Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-18'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3478; text: CR S3476-3477)'
+last_action_date: '2025-06-18'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/293
+  gpo: https://api.congress.gov/v3/bill/119/sres/293/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/293/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-06-18'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3478; text: CR S3476-3477)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-18'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

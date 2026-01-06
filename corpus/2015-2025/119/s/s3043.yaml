@@ -1,0 +1,38 @@
+bill_id: s3043-119
+congress: 119
+bill_type: s
+bill_number: 3043
+display_number: S. 3043
+title: Military and Federal Employee Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-23'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Appropriations.
+last_action_date: '2025-10-23'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 40
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3043
+  gpo: https://api.congress.gov/v3/bill/119/s/3043/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3043/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2025-10-23'
+  text: Read twice and referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

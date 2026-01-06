@@ -1,0 +1,44 @@
+bill_id: s2803-115
+congress: 115
+bill_type: s
+bill_number: 2803
+display_number: S. 2803
+title: Fossil Energy Utilization, Enhancement, and Leadership Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-08'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on Energy.
+  Hearings held. With printed Hearing: S.Hrg. 115-534.'
+last_action_date: '2018-11-29'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2803
+  gpo: https://api.congress.gov/v3/bill/115/s/2803/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2803/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2018-11-29'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Energy. Hearings
+    held. With printed Hearing: S.Hrg. 115-534.'
+  type: Committee
+  chamber: senate
+- date: '2018-05-08'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

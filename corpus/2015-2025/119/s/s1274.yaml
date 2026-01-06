@@ -1,0 +1,39 @@
+bill_id: s1274-119
+congress: 119
+bill_type: s
+bill_number: 1274
+display_number: S. 1274
+title: Protecting American Households From Rising Energy Costs Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-04-03'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1274
+  gpo: https://api.congress.gov/v3/bill/119/s/1274/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1274/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-04-03'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

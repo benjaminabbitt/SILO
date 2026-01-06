@@ -1,0 +1,41 @@
+bill_id: sres341-119
+congress: 119
+bill_type: sres
+bill_number: 341
+display_number: S.Res. 341
+title: A resolution reaffirming that immigration officers under the direction of the
+  Department of Homeland Security are not authorized to arrest, detain, interrogate,
+  or deport United States citizens and must implement stronger measures to prevent
+  future wrongful enforcement actions against such citizens.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-29'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S4829)'
+last_action_date: '2025-07-29'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/341
+  gpo: https://api.congress.gov/v3/bill/119/sres/341/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/341/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gallego, Ruben [D-AZ]
+  party: D
+  state: AZ
+  district: null
+  bioguide_id: G000574
+actions:
+- date: '2025-07-29'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S4829)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

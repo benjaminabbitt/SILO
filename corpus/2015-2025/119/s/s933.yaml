@@ -1,0 +1,39 @@
+bill_id: s933-119
+congress: 119
+bill_type: s
+bill_number: 933
+display_number: S. 933
+title: NASA Transition Authorization Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-11'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-03-11'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/933
+  gpo: https://api.congress.gov/v3/bill/119/s/933/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/933/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-03-11'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

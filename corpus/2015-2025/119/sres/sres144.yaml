@@ -1,0 +1,39 @@
+bill_id: sres144-119
+congress: 119
+bill_type: sres
+bill_number: 144
+display_number: S.Res. 144
+title: A resolution recognizing the heritage, culture, and contributions of Latinas
+  in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-27'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1912)'
+last_action_date: '2025-03-27'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/144
+  gpo: https://api.congress.gov/v3/bill/119/sres/144/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/144/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2025-03-27'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1912)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

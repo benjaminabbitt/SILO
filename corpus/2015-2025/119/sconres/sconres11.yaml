@@ -1,0 +1,40 @@
+bill_id: sconres11-119
+congress: 119
+bill_type: sconres
+bill_number: 11
+display_number: S.Con.Res. 11
+title: A concurrent resolution supporting the goals and ideals of International Transgender
+  Day of Visibility.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-31'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S1931)'
+last_action_date: '2025-03-31'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/11
+  gpo: https://api.congress.gov/v3/bill/119/sconres/11/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sconres/11/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2025-03-31'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S1931)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

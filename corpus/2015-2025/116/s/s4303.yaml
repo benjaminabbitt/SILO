@@ -1,0 +1,40 @@
+bill_id: s4303-116
+congress: 116
+bill_type: s
+bill_number: 4303
+display_number: S. 4303
+title: Workforce Retention Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-23'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S4474-4475)'
+last_action_date: '2020-07-23'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4303
+  gpo: https://api.congress.gov/v3/bill/116/s/4303/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4303/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2020-07-23'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S4474-4475)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

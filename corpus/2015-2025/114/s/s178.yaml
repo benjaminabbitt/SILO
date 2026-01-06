@@ -1,0 +1,290 @@
+bill_id: s178-114
+congress: 114
+bill_type: s
+bill_number: 178
+display_number: S. 178
+title: Justice for Victims of Trafficking Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-13'
+status: became_law
+latest_action: 'Became Public Law No: 114-22.'
+last_action_date: '2015-05-29'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 34
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/178
+  gpo: https://api.congress.gov/v3/bill/114/s/178/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/178/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2015-05-29'
+  text: 'Became Public Law No: 114-22.'
+  type: President
+  chamber: null
+- date: '2015-05-29'
+  text: 'Became Public Law No: 114-22.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-29'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-05-29'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-05-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-05-20'
+  text: Pursuant to the provisions of H. Con. Res. 47, enrollment corrections on S.
+    178 have been made.
+  type: Floor
+  chamber: null
+- date: '2015-05-19'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-05-19'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 420 - 3 (Roll no. 244). (text: CR 5/18/2015 H3266-3277)'
+  type: Floor
+  chamber: null
+- date: '2015-05-19'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 420 - 3 (Roll no. 244).(text:
+    CR 5/18/2015 H3266-3277)'
+  type: Floor
+  chamber: null
+- date: '2015-05-19'
+  text: 'Considered as unfinished business. (consideration: CR H3329-3330)'
+  type: Floor
+  chamber: null
+- date: '2015-05-18'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2015-05-18'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 178.
+  type: Floor
+  chamber: null
+- date: '2015-05-18'
+  text: 'Considered under suspension of the rules. (consideration: CR H3266-3284)'
+  type: Floor
+  chamber: null
+- date: '2015-05-18'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-04-23'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-04-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-04-23'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-04-22'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 99 - 0. Record Vote Number:
+    163. (text: CR S2338-2348)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    99 - 0. Record Vote Number: 163.(text: CR S2338-2348)'
+  type: Floor
+  chamber: null
+- date: '2015-04-22'
+  text: 'The committee substitute as amended agreed to by Unanimous Consent. (consideration:
+    CR S2337)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Considered by Senate. (consideration: CR S2312-2318, S2319-2348)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-21'
+  text: 'Considered by Senate. (consideration: CR S2286-2288, S2288-2295)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-20'
+  text: 'Considered by Senate. (consideration: CR S2260)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-16'
+  text: 'Considered by Senate. (consideration: CR S2229-2234, S2234-2239)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Considered by Senate. (consideration: CR S2161-2163)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-19'
+  text: Motion by Senator McConnell to reconsider the vote by which the second cloture
+    motion was not invoked on S. 178 (Roll Call Vote No. 76) entered in Senate.
+  type: Floor
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Second cloture on the measure not invoked in Senate by Yea-Nay Vote. 56 -
+    42. Record Vote Number: 76. (consideration: CR S1642)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Motion by Senator McConnell to reconsider the vote by which the second cloture
+    motion was not invoked on the committee reported substitute amendment (Roll Call
+    Vote No. 75) entered in Senate. (consideration: CR S1641-1642)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Second cloture on the committee reported substitute amendment not invoked
+    in Senate by Yea-Nay Vote. 56 - 42. Record Vote Number: 75. (consideration: CR
+    S1641; text: CR S1641)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Considered by Senate. (consideration: CR S1638-1657)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-18'
+  text: 'Upon reconsideration, cloture on the committee reported substitute amendment
+    not invoked in Senate by Yea-Nay Vote. 57 - 41. Record Vote Number: 74. (consideration:
+    CR S1614; text: CR S1614)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-18'
+  text: Motion by Senator McConnell to reconsider the vote by which the motion to
+    invoke cloture on the committee reported substitute amendment was not invoked
+    (Record Vote No. 72) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2015-03-18'
+  text: Motion to proceed to consideration of the motion to reconsider the vote by
+    which cloture was not invoked on the committee reported substitute amendment (Record
+    Vote No. 72) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2015-03-18'
+  text: 'Considered by Senate. (consideration: CR S1596-1625)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: 'Second cloture motion on the measure presented in Senate. (consideration:
+    CR S1575; text: CR S1575)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: 'Second cloture motion on the committee reported substitute amendment presented
+    in Senate. (consideration: CR S1575; text: CR S1575)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the measure (Record Vote No. 73) entered in Senate.
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: 'Cloture on the measure not invoked in Senate by Yea-Nay Vote. 55 - 43. Record
+    Vote Number: 73. (consideration: CR S1564; text: CR S1564)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the committee reported substitute amendment (Record Vote No. 72) entered
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: 'Cloture on the committee reported substitute amendment not invoked in Senate
+    by Yea-Nay Vote. 55 - 43. Record Vote Number: 72. (consideration: CR S1563-1564;
+    text: CR S1563-1564)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-17'
+  text: 'Considered by Senate. (consideration: CR S1561-1565, S1565-1575)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-16'
+  text: 'Considered by Senate. (consideration: CR S1517-1522)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-12'
+  text: 'Cloture motion on the measure presented in Senate. (consideration: CR S1475;
+    text: CR S1475)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-12'
+  text: 'Cloture motion on the committee reported substitute amendment presented in
+    Senate. (consideration: CR S1474-1475; text: CR S1475)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-12'
+  text: 'Considered by Senate. (consideration: CR S1456-1470, S1474-1475)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-11'
+  text: 'Considered by Senate. (consideration: CR S1403-1423, S1423-1430)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1349-1361,
+    H1366-1377; text of measure as reported in Senate: CR S1349-1356)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 26.
+  type: Calendars
+  chamber: senate
+- date: '2015-03-02'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-03-02'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-02-26'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-02-24'
+  text: 'Committee on the Judiciary. Hearings held. Hearings printed: S.Hrg. 114-883.'
+  type: Committee
+  chamber: senate
+- date: '2015-01-13'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S205-209)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-01-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

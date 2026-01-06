@@ -1,0 +1,40 @@
+bill_id: sres184-114
+congress: 114
+bill_type: sres
+bill_number: 184
+display_number: S.Res. 184
+title: Stop Harming Our Kids Resolution of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S3245-3246)'
+last_action_date: '2015-05-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/184
+  gpo: https://api.congress.gov/v3/bill/114/sres/184/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/184/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2015-05-21'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S3245-3246)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

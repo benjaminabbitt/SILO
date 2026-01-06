@@ -1,0 +1,41 @@
+bill_id: sconres40-114
+congress: 114
+bill_type: sconres
+bill_number: 40
+display_number: S.Con.Res. 40
+title: A concurrent resolution expressing the sense of Congress that the Federal excise
+  tax on heavy-duty trucks should not be increased.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Finance. (text of measure as introduced:
+  CR S3103-3104)'
+last_action_date: '2016-05-24'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/40
+  gpo: https://api.congress.gov/v3/bill/114/sconres/40/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/40/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2016-05-24'
+  text: 'Referred to the Committee on Finance. (text of measure as introduced: CR
+    S3103-3104)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

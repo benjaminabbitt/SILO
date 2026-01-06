@@ -1,0 +1,59 @@
+bill_id: s842-115
+congress: 115
+bill_type: s
+bill_number: 842
+display_number: S. 842
+title: Fair Chance Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-05'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 228.
+last_action_date: '2017-09-25'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/842
+  gpo: https://api.congress.gov/v3/bill/115/s/842/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/842/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2017-09-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 228.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-162.
+  type: Committee
+  chamber: senate
+- date: '2017-09-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-162.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-04-05'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (Sponsor introductory remarks on measure: CR S2366-2367)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

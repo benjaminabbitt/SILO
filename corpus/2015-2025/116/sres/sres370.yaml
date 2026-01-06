@@ -1,0 +1,39 @@
+bill_id: sres370-116
+congress: 116
+bill_type: sres
+bill_number: 370
+display_number: S.Res. 370
+title: A resolution designating October 2019 as "National Bullying Prevention Month"
+  and October 23, 2019, as "Unity Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S5975)'
+last_action_date: '2019-10-22'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/370
+  gpo: https://api.congress.gov/v3/bill/116/sres/370/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/370/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2019-10-22'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S5975)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

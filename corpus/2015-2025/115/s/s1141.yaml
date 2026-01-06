@@ -1,0 +1,128 @@
+bill_id: s1141-115
+congress: 115
+bill_type: s
+bill_number: 1141
+display_number: S. 1141
+title: Women, Peace, and Security Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-16'
+status: became_law
+latest_action: 'Became Public Law No: 115-68.'
+last_action_date: '2017-10-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1141
+  gpo: https://api.congress.gov/v3/bill/115/s/1141/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1141/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2017-10-06'
+  text: 'Became Public Law No: 115-68.'
+  type: President
+  chamber: null
+- date: '2017-10-06'
+  text: 'Became Public Law No: 115-68.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-10-06'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-10-06'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-09-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-09-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-09-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-09-25'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7447-7448)'
+  type: Floor
+  chamber: null
+- date: '2017-09-25'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H7447-7448)'
+  type: Floor
+  chamber: null
+- date: '2017-09-25'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1141.
+  type: Floor
+  chamber: null
+- date: '2017-09-25'
+  text: 'Considered under suspension of the rules. (consideration: CR H7446-7450)'
+  type: Floor
+  chamber: null
+- date: '2017-09-25'
+  text: Mr. Royce (CA) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S4889-4891;
+    text: CR S4889-4891)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S4889-4891; text: CR S4889-4891)'
+  type: Floor
+  chamber: null
+- date: '2017-06-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 123.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    With written report No. 115-93.
+  type: Committee
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    With written report No. 115-93.
+  type: Committee
+  chamber: null
+- date: '2017-05-25'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-05-16'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

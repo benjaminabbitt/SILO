@@ -1,0 +1,39 @@
+bill_id: sres91-119
+congress: 119
+bill_type: sres
+bill_number: 91
+display_number: S.Res. 91
+title: A resolution acknowledging the third anniversary of Russia's further invasion
+  of Ukraine and expressing support for the people of Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-24'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1314)'
+last_action_date: '2025-02-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/91
+  gpo: https://api.congress.gov/v3/bill/119/sres/91/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/91/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2025-02-24'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1314)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

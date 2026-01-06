@@ -1,0 +1,45 @@
+bill_id: sres527-119
+congress: 119
+bill_type: sres
+bill_number: 527
+display_number: S.Res. 527
+title: A resolution supporting the goals and ideals of a National Move Over Law Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8487; text: CR S8486)'
+last_action_date: '2025-12-03'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/527
+  gpo: https://api.congress.gov/v3/bill/119/sres/527/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-12-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8487; text: CR S8486)'
+  type: Floor
+  chamber: senate
+- date: '2025-12-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

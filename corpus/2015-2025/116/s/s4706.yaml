@@ -1,0 +1,43 @@
+bill_id: s4706-116
+congress: 116
+bill_type: s
+bill_number: 4706
+display_number: S. 4706
+title: A bill to amend the Intermodal Surface Transportation Efficiency Act of 1991
+  with respect to the Louie B. Nunn (Cumberland) Parkway, to amend title 23, United
+  States Code, to modify a provision relating to the operation of vehicles on that
+  highway, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-24'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (text: CR S5869)'
+last_action_date: '2020-09-24'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4706
+  gpo: https://api.congress.gov/v3/bill/116/s/4706/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4706/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2020-09-24'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text: CR S5869)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

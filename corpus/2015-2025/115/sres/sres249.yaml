@@ -1,0 +1,52 @@
+bill_id: sres249-115
+congress: 115
+bill_type: sres
+bill_number: 249
+display_number: S.Res. 249
+title: A resolution designating September 2017 as "National Child Awareness Month"
+  to promote awareness of charities that benefit children and youth-serving organizations
+  throughout the United States and recognizing the efforts made by those charities
+  and organizations on behalf of children and youth as critical contributions to the
+  future of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-08-03'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4882-4883, S4894;
+  text: CR S4882-4883)'
+last_action_date: '2017-08-03'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/249
+  gpo: https://api.congress.gov/v3/bill/115/sres/249/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/249/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2017-08-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4882-4883, S4894; text:
+    CR S4882-4883)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4882-4883, S4894; text: CR S4882-4883)'
+  type: Floor
+  chamber: null
+- date: '2017-08-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

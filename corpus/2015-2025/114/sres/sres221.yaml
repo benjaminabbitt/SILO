@@ -1,0 +1,48 @@
+bill_id: sres221-114
+congress: 114
+bill_type: sres
+bill_number: 221
+display_number: S.Res. 221
+title: A resolution recognizing the 100th anniversary of Rocky Mountain National Park.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-09'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4984; text as passed
+  Senate: CR S4962-4963)'
+last_action_date: '2015-07-09'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/221
+  gpo: https://api.congress.gov/v3/bill/114/sres/221/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/221/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2015-07-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4984; text as passed
+    Senate: CR S4962-4963)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4984; text as passed Senate: CR S4962-4963)'
+  type: Floor
+  chamber: null
+- date: '2015-07-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

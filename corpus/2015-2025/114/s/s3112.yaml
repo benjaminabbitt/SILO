@@ -1,0 +1,69 @@
+bill_id: s3112-114
+congress: 114
+bill_type: s
+bill_number: 3112
+display_number: S. 3112
+title: Department of Veterans Affairs Bonus Transparency Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-29'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2016-12-12'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3112
+  gpo: https://api.congress.gov/v3/bill/114/s/3112/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3112/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2016-12-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-12-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S7108)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S7108)'
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S7108)'
+  type: Discharge
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S7108)'
+  type: Committee
+  chamber: null
+- date: '2016-06-29'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

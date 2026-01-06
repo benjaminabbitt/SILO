@@ -1,0 +1,60 @@
+bill_id: sconres43-117
+congress: 117
+bill_type: sconres
+bill_number: 43
+display_number: S.Con.Res. 43
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2023 and setting forth the appropriate budgetary
+  levels for fiscal years 2024 through 2032.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-19'
+status: died_in_committee
+latest_action: 'Motion to proceed to consideration of measure rejected in Senate by
+  Yea-Nay Vote. 34 - 63. Record Vote Number: 265.'
+last_action_date: '2022-07-20'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/43
+  gpo: https://api.congress.gov/v3/bill/117/sconres/43/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/43/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-07-20'
+  text: 'Motion to proceed to consideration of measure rejected in Senate by Yea-Nay
+    Vote. 34 - 63. Record Vote Number: 265.'
+  type: Floor
+  chamber: senate
+- date: '2022-07-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 448.
+  type: Calendars
+  chamber: senate
+- date: '2022-07-19'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Discharge
+  chamber: senate
+- date: '2022-07-19'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Committee
+  chamber: null
+- date: '2022-07-19'
+  text: 'Referred to the Committee on the Budget. (text: CR S3380-3387)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

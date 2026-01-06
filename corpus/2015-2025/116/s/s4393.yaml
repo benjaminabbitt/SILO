@@ -1,0 +1,58 @@
+bill_id: s4393-116
+congress: 116
+bill_type: s
+bill_number: 4393
+display_number: S. 4393
+title: TEAM Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-30'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 602.
+last_action_date: '2020-12-08'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4393
+  gpo: https://api.congress.gov/v3/bill/116/s/4393/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4393/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2020-12-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 602.
+  type: Calendars
+  chamber: senate
+- date: '2020-12-08'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-12-08'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-09-23'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-07-30'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

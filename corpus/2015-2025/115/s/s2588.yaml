@@ -1,0 +1,43 @@
+bill_id: s2588-115
+congress: 115
+bill_type: s
+bill_number: 2588
+display_number: S. 2588
+title: A bill to amend title 54, United States Code, to establish a program to allow
+  States to assume certain Federal responsibilities under that title with respect
+  to agency actions applicable to highway projects within the States, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (text of measure as introduced: CR S1878-1879)'
+last_action_date: '2018-03-21'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2588
+  gpo: https://api.congress.gov/v3/bill/115/s/2588/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2588/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-03-21'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text of measure as introduced: CR S1878-1879)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

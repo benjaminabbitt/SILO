@@ -1,0 +1,40 @@
+bill_id: s287-114
+congress: 114
+bill_type: s
+bill_number: 287
+display_number: S. 287
+title: Safe Food Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-28'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry. (text of measure as introduced: CR S591-600)'
+last_action_date: '2015-01-28'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/287
+  gpo: https://api.congress.gov/v3/bill/114/s/287/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/287/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2015-01-28'
+  text: 'Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+    (text of measure as introduced: CR S591-600)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

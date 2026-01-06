@@ -1,0 +1,48 @@
+bill_id: sres202-114
+congress: 114
+bill_type: sres
+bill_number: 202
+display_number: S.Res. 202
+title: A resolution designating June 15, 2015, as "World Elder Abuse Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-15'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4168; text as passed
+  Senate: CR S4140-4141)'
+last_action_date: '2015-06-15'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/202
+  gpo: https://api.congress.gov/v3/bill/114/sres/202/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/202/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2015-06-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4168; text as passed
+    Senate: CR S4140-4141)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4168; text as passed Senate: CR S4140-4141)'
+  type: Floor
+  chamber: null
+- date: '2015-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

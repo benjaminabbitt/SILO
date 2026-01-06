@@ -1,0 +1,67 @@
+bill_id: s2561-117
+congress: 117
+bill_type: s
+bill_number: 2561
+display_number: S. 2561
+title: A bill to amend the Forest and Rangeland Renewable Resources Planning Act of
+  1974 and the Federal Land Policy and Management Act of 1976 to provide that a land
+  resource management plan or land use plan approved, amended, or revised under those
+  Acts shall not be considered to be a continuing Federal agency action or constitute
+  a discretionary Federal involvement or control for a distinct Federal purpose, and
+  for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-29'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 549.
+last_action_date: '2022-11-15'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2561
+  gpo: https://api.congress.gov/v3/bill/117/s/2561/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2561/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2022-11-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 549.
+  type: Calendars
+  chamber: senate
+- date: '2022-11-15'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    amendments and an amendment to the title. With written report No. 117-198.
+  type: Committee
+  chamber: senate
+- date: '2022-11-15'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    amendments and an amendment to the title. With written report No. 117-198.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with amendments
+    favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-21'
+  text: Committee on Energy and Natural Resources. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-07-29'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

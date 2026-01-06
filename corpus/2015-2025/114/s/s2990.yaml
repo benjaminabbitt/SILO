@@ -1,0 +1,42 @@
+bill_id: s2990-114
+congress: 114
+bill_type: s
+bill_number: 2990
+display_number: S. 2990
+title: A bill to prohibit the President from preventing foreign air carriers traveling
+  to or from Cuba from making transit stops in the United States for refueling and
+  other technical services based on the Cuban Assets Control Regulations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-25'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (Sponsor introductory remarks on measure: CR S3174-3175)'
+last_action_date: '2016-05-25'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2990
+  gpo: https://api.congress.gov/v3/bill/114/s/2990/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2990/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2016-05-25'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (Sponsor introductory remarks on measure: CR S3174-3175)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

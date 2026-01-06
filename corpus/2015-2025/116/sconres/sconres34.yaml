@@ -1,0 +1,41 @@
+bill_id: sconres34-116
+congress: 116
+bill_type: sconres
+bill_number: 34
+display_number: S.Con.Res. 34
+title: A concurrent resolution affirming the importance of religious freedom as a
+  fundamental human right that is essential to a free society and protected for all
+  people of the United States under the Constitution of the United States, and recognizing
+  the 234th anniversary of the enactment of the Virginia Statute for Religious Freedom.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S249-250)'
+last_action_date: '2020-01-15'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/116/sconres/34/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-01-15'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S249-250)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

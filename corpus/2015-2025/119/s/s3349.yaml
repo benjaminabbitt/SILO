@@ -1,0 +1,46 @@
+bill_id: s3349-119
+congress: 119
+bill_type: s
+bill_number: 3349
+display_number: S. 3349
+title: A bill to clarify the requirement to disclose direct and indirect compensation
+  from entities providing pharmacy benefit management services or third party administration
+  services.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3349
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2025-12-04'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

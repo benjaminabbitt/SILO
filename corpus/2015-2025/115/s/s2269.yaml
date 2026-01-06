@@ -1,0 +1,124 @@
+bill_id: s2269-115
+congress: 115
+bill_type: s
+bill_number: 2269
+display_number: S. 2269
+title: Global Food Security Reauthorization Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-21'
+status: became_law
+latest_action: 'Became Public Law No: 115-266.'
+last_action_date: '2018-10-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2269
+  gpo: https://api.congress.gov/v3/bill/115/s/2269/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2269/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2018-10-11'
+  text: 'Became Public Law No: 115-266.'
+  type: President
+  chamber: null
+- date: '2018-10-11'
+  text: 'Became Public Law No: 115-266.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-11'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-11'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-02'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-10-02'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-09-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: 'On passage Passed without objection. (text: CR H9369)'
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H9369)'
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: 'Considered by unanimous consent. (consideration: CR H9369)'
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Mr. Royce (CA) asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2018-06-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-06-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-06-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-06-19'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S4248-4249;
+    text: CR S4249)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-19'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S4248-4249; text: CR S4249)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 427.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-22'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-05-22'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-05-22'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-12-21'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

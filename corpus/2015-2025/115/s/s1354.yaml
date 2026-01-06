@@ -1,0 +1,40 @@
+bill_id: s1354-115
+congress: 115
+bill_type: s
+bill_number: 1354
+display_number: S. 1354
+title: Individual Health Insurance Marketplace Improvement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2017-06-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1354
+  gpo: https://api.congress.gov/v3/bill/115/s/1354/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1354/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2017-06-14'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,87 @@
+bill_id: sconres14-115
+congress: 115
+bill_type: sconres
+bill_number: 14
+display_number: S.Con.Res. 14
+title: A concurrent resolution authorizing the use of Emancipation Hall in the Capitol
+  Visitor Center for an event to celebrate the birthday of King Kamehameha I.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-27'
+status: passed_senate
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2017-05-24'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/115/sconres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-05-24'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: 'On agreeing to the resolution Agreed to without objection. (text: CR H4553)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.(text: CR H4553)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: 'Considered by unanimous consent. (consideration: CR H4553)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2017-05-24'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2017-05-24'
+  text: Mr. Harper asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2017-04-28'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2017-04-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-04-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-04-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S2630; text as passed Senate: CR S2629)'
+  type: Floor
+  chamber: senate
+- date: '2017-04-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S2630; text as passed
+    Senate: CR S2629)'
+  type: Floor
+  chamber: null
+- date: '2017-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

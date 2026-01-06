@@ -1,0 +1,46 @@
+bill_id: sres314-116
+congress: 116
+bill_type: sres
+bill_number: 314
+display_number: S.Res. 314
+title: A resolution honoring the centennial of the Aerospace Industries Association.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-17'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5512; text: CR S5542)'
+last_action_date: '2019-09-17'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/314
+  gpo: https://api.congress.gov/v3/bill/116/sres/314/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/314/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2019-09-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5512; text: CR S5542)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5512; text: CR S5542)'
+  type: Floor
+  chamber: null
+- date: '2019-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,70 @@
+bill_id: sres501-115
+congress: 115
+bill_type: sres
+bill_number: 501
+display_number: S.Res. 501
+title: A resolution recognizing threats to freedom of the press and expression around
+  the world and reaffirming freedom of the press as a priority in efforts of the Government
+  of the United States to promote democracy and good governance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-07'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S7194)'
+last_action_date: '2018-11-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/501
+  gpo: https://api.congress.gov/v3/bill/115/sres/501/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/501/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2018-11-28'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S7194)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S7194)'
+  type: Floor
+  chamber: null
+- date: '2018-07-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 545.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-07-26'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-05-07'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2527)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

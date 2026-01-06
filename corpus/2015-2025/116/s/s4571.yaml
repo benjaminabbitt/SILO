@@ -1,0 +1,40 @@
+bill_id: s4571-116
+congress: 116
+bill_type: s
+bill_number: 4571
+display_number: S. 4571
+title: 2020 Census Deadline Extensions Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4571
+  gpo: https://api.congress.gov/v3/bill/116/s/4571/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4571/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2020-09-15'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

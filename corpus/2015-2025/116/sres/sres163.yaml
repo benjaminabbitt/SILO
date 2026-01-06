@@ -1,0 +1,48 @@
+bill_id: sres163-116
+congress: 116
+bill_type: sres
+bill_number: 163
+display_number: S.Res. 163
+title: A resolution commending and congratulating the Lady Bears of Baylor University
+  on winning the 2019 National Collegiate Athletic Association Division I women's
+  basketball championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-11'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S2455; text: CR S2441)'
+last_action_date: '2019-04-11'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/163
+  gpo: https://api.congress.gov/v3/bill/116/sres/163/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/163/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2019-04-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S2455; text: CR S2441)'
+  type: Floor
+  chamber: senate
+- date: '2019-04-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S2455;
+    text: CR S2441)'
+  type: Floor
+  chamber: null
+- date: '2019-04-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

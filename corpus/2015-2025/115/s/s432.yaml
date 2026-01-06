@@ -1,0 +1,83 @@
+bill_id: s432-115
+congress: 115
+bill_type: s
+bill_number: 432
+display_number: S. 432
+title: Cerros del Norte Conservation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-16'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Federal Lands.
+last_action_date: '2018-01-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/432
+  gpo: https://api.congress.gov/v3/bill/115/s/432/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2018-01-02'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2017-12-22'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S8267-8269;
+    text: CR S8269)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S8267-8269; text: CR S8269)'
+  type: Floor
+  chamber: null
+- date: '2017-05-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 54.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-40.
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-40.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-16'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

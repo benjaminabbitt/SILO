@@ -1,0 +1,45 @@
+bill_id: s3757-117
+congress: 117
+bill_type: s
+bill_number: 3757
+display_number: S. 3757
+title: Ban Russian Energy Imports Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-03'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 302.
+last_action_date: '2022-03-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3757
+  gpo: https://api.congress.gov/v3/bill/117/s/3757/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3757/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2022-03-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 302.
+  type: Calendars
+  chamber: senate
+- date: '2022-03-03'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

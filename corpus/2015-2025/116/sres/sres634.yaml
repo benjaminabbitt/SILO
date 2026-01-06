@@ -1,0 +1,60 @@
+bill_id: sres634-116
+congress: 116
+bill_type: sres
+bill_number: 634
+display_number: S.Res. 634
+title: A resolution designating July 30, 2020, as "National Whistleblower Appreciation
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-22'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 06/22/20 CR S3128-3129)'
+last_action_date: '2020-07-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/634
+  gpo: https://api.congress.gov/v3/bill/116/sres/634/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/634/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2020-07-01'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 06/22/20 CR S3128-3129)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 06/22/20 CR S3128-3129)'
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4163)'
+  type: Discharge
+  chamber: senate
+- date: '2020-07-01'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4163)'
+  type: Committee
+  chamber: null
+- date: '2020-06-22'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,70 @@
+bill_id: s2283-114
+congress: 114
+bill_type: s
+bill_number: 2283
+display_number: S. 2283
+title: Small Business Broadband Deployment Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-16'
+status: died_on_floor
+latest_action: By Senator Thune from Committee on Commerce, Science, and Transportation
+  filed written report. Report No. 114-401. Additional views filed.
+last_action_date: '2016-12-09'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2283
+  gpo: https://api.congress.gov/v3/bill/114/s/2283/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2283/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2016-12-09'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 114-401. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2016-12-09'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 114-401. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2016-12-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 698.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-06-15'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-11-16'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S7969; text of measure as introduced:
+    CR S7969-7970)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

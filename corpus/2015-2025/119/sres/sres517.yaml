@@ -1,0 +1,38 @@
+bill_id: sres517-119
+congress: 119
+bill_type: sres
+bill_number: 517
+display_number: S.Res. 517
+title: A resolution expressing opposition to congressional spending on earmarks.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Referred to the Committee on Appropriations.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/517
+  gpo: https://api.congress.gov/v3/bill/119/sres/517/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/517/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-11-20'
+  text: Referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

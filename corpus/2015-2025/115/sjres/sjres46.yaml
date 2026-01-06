@@ -1,0 +1,42 @@
+bill_id: sjres46-115
+congress: 115
+bill_type: sjres
+bill_number: 46
+display_number: S.J.Res. 46
+title: A joint resolution proposing an amendment to the Constitution of the United
+  States authorizing the Congress to prohibit the physical desecration of the flag
+  of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S3491)'
+last_action_date: '2017-06-14'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/46
+  gpo: https://api.congress.gov/v3/bill/115/sjres/46/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/46/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2017-06-14'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S3491)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

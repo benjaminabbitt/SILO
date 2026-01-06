@@ -1,0 +1,47 @@
+bill_id: s882-115
+congress: 115
+bill_type: s
+bill_number: 882
+display_number: S. 882
+title: A bill to amend title 38, United States Code, to provide for the entitlement
+  to educational assistance under the Post-9/11 Educational Assistance Program of
+  the Department of Veterans Affairs for members of the Armed Forces awarded the Purple
+  Heart, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-06'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 115-215.'
+last_action_date: '2017-06-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/882
+  gpo: https://api.congress.gov/v3/bill/115/s/882/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/882/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2017-06-15'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    115-215.'
+  type: Committee
+  chamber: senate
+- date: '2017-04-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

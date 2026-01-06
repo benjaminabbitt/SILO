@@ -1,0 +1,49 @@
+bill_id: s4884-117
+congress: 117
+bill_type: s
+bill_number: 4884
+display_number: S. 4884
+title: Natural Infrastructure Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-19'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 117-477.'
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4884
+  gpo: https://api.congress.gov/v3/bill/117/s/4884/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4884/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2022-09-29'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 117-477.'
+  type: Committee
+  chamber: senate
+- date: '2022-09-19'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S4823-4824)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2022-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

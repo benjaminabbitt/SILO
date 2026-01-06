@@ -1,0 +1,40 @@
+bill_id: s3307-119
+congress: 119
+bill_type: s
+bill_number: 3307
+display_number: S. 3307
+title: A bill to amend title 5, United States Code, relative to the powers of the
+  Inspector General of the Department of Justice.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-02'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S8451)'
+last_action_date: '2025-12-02'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3307
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-12-02'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S8451)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

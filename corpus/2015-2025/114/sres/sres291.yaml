@@ -1,0 +1,48 @@
+bill_id: sres291-114
+congress: 114
+bill_type: sres
+bill_number: 291
+display_number: S.Res. 291
+title: A resolution honoring the lives of the 33 crew members aboard the El Faro.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-21'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7425; text as passed
+  Senate: CR S7414-7415)'
+last_action_date: '2015-10-21'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/291
+  gpo: https://api.congress.gov/v3/bill/114/sres/291/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/291/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2015-10-21'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7425; text as passed
+    Senate: CR S7414-7415)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-21'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7425; text as passed Senate: CR S7414-7415)'
+  type: Floor
+  chamber: null
+- date: '2015-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

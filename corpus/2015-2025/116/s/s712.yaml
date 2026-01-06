@@ -1,0 +1,81 @@
+bill_id: s712-116
+congress: 116
+bill_type: s
+bill_number: 712
+display_number: S. 712
+title: Robert Levinson Hostage Recovery and Hostage-Taking Accountability Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-07'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-06-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/712
+  gpo: https://api.congress.gov/v3/bill/116/s/712/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/712/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2020-06-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-06-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-06-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-15'
+  text: 'Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent. (consideration: CR S2977-2979; text of amendment in the nature of a substitute:
+    CR S2977-2979)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-15'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.(consideration: CR S2977-2979; text of amendment
+    in the nature of a substitute: CR S2977-2979)'
+  type: Floor
+  chamber: null
+- date: '2020-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 462.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-07'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

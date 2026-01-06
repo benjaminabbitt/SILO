@@ -1,0 +1,67 @@
+bill_id: s4008-117
+congress: 117
+bill_type: s
+bill_number: 4008
+display_number: S. 4008
+title: Small Business COVID Relief Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-05'
+status: died_in_committee
+latest_action: 'Cloture on the motion to proceed not invoked in Senate by Yea-Nay
+  Vote. 52 - 43. Record Vote Number: 192. (CR S2614)'
+last_action_date: '2022-05-19'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4008
+  gpo: https://api.congress.gov/v3/bill/117/s/4008/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4008/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2022-05-19'
+  text: 'Cloture on the motion to proceed not invoked in Senate by Yea-Nay Vote. 52
+    - 43. Record Vote Number: 192. (CR S2614)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-19'
+  text: Motion to proceed to measure considered in Senate. (CR S2607, S2611-2616)
+  type: Floor
+  chamber: senate
+- date: '2022-05-17'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S2534)
+  type: Floor
+  chamber: senate
+- date: '2022-05-17'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S2534)
+  type: Floor
+  chamber: senate
+- date: '2022-04-27'
+  text: Committee on Small Business and Entrepreneurship. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-04-06'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 344.
+  type: Calendars
+  chamber: senate
+- date: '2022-04-05'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

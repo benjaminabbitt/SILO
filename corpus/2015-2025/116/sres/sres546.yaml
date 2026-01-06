@@ -1,0 +1,42 @@
+bill_id: sres546-116
+congress: 116
+bill_type: sres
+bill_number: 546
+display_number: S.Res. 546
+title: A resolution recognizing the week of March 15 through March 21, 2020, as "National
+  Poison Prevention Week" and encouraging communities across the United States to
+  raise awareness of the dangers of poisoning and promote poisoning prevention.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S1806-1807)'
+last_action_date: '2020-03-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/546
+  gpo: https://api.congress.gov/v3/bill/116/sres/546/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/546/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2020-03-18'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S1806-1807)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

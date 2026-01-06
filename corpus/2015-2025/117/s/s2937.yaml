@@ -1,0 +1,40 @@
+bill_id: s2937-117
+congress: 117
+bill_type: s
+bill_number: 2937
+display_number: S. 2937
+title: BURMA Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-05'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor
+  introductory remarks on measure: CR S6920-6921)'
+last_action_date: '2021-10-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2937
+  gpo: https://api.congress.gov/v3/bill/117/s/2937/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2937/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2021-10-05'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S6920-6921)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

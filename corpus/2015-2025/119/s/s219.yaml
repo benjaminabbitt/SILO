@@ -1,0 +1,42 @@
+bill_id: s219-119
+congress: 119
+bill_type: s
+bill_number: 219
+display_number: S. 219
+title: Veterans Health Care Freedom Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: referred_to_committee
+latest_action: Committee on Veterans' Affairs. Hearings held.
+last_action_date: '2025-05-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/219
+  gpo: https://api.congress.gov/v3/bill/119/s/219/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/219/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-05-21'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-01-23'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

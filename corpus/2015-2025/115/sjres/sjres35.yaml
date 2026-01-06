@@ -1,0 +1,123 @@
+bill_id: sjres35-115
+congress: 115
+bill_type: sjres
+bill_number: 35
+display_number: S.J.Res. 35
+title: A joint resolution providing for the appointment of Michael Govan as a citizen
+  regent of the Board of Regents of the Smithsonian Institution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-08'
+status: became_law
+latest_action: 'Became Public Law No: 115-28.'
+last_action_date: '2017-04-19'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/35
+  gpo: https://api.congress.gov/v3/bill/115/sjres/35/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/35/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2017-04-19'
+  text: 'Became Public Law No: 115-28.'
+  type: President
+  chamber: null
+- date: '2017-04-19'
+  text: 'Became Public Law No: 115-28.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-04-19'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-04-19'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-04-07'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-04-07'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-04-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-04-06'
+  text: 'On passage Passed without objection. (text: CR H2767)'
+  type: Floor
+  chamber: null
+- date: '2017-04-06'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H2767)'
+  type: Floor
+  chamber: null
+- date: '2017-04-06'
+  text: 'Considered by unanimous consent. (consideration: CR H2767)'
+  type: Floor
+  chamber: null
+- date: '2017-04-06'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2017-04-06'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2017-04-06'
+  text: Mr. Harper asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2017-03-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-03-27'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S2004)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-27'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S2004)'
+  type: Floor
+  chamber: null
+- date: '2017-03-27'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.
+    (consideration: CR S2003-2004)'
+  type: Discharge
+  chamber: senate
+- date: '2017-03-27'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.(consideration:
+    CR S2003-2004)'
+  type: Committee
+  chamber: null
+- date: '2017-03-08'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

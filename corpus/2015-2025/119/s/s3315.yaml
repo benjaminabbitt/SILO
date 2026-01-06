@@ -1,0 +1,42 @@
+bill_id: s3315-119
+congress: 119
+bill_type: s
+bill_number: 3315
+display_number: S. 3315
+title: A bill to require the Secretary of Health and Human Services and the Director
+  of the Cybersecurity and Infrastructure Security Agency to coordinate to improve
+  cybersecurity in the health care and public health sectors, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-02'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3315
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-12-02'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

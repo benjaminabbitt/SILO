@@ -1,0 +1,59 @@
+bill_id: s4592-117
+congress: 117
+bill_type: s
+bill_number: 4592
+display_number: S. 4592
+title: Quantum Computing Cybersecurity Preparedness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 635.
+last_action_date: '2022-12-13'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4592
+  gpo: https://api.congress.gov/v3/bill/117/s/4592/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4592/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2022-12-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 635.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment. With written report No. 117-251.
+  type: Committee
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment. With written report No. 117-251.
+  type: Committee
+  chamber: null
+- date: '2022-08-03'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-07-21'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

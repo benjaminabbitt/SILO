@@ -1,0 +1,41 @@
+bill_id: sres143-114
+congress: 114
+bill_type: sres
+bill_number: 143
+display_number: S.Res. 143
+title: A resolution supporting efforts to ensure that students have access to debt-free
+  higher education.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S2306)'
+last_action_date: '2015-04-21'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/143
+  gpo: https://api.congress.gov/v3/bill/114/sres/143/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/143/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2015-04-21'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S2306)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

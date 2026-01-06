@@ -1,0 +1,58 @@
+bill_id: s620-118
+congress: 118
+bill_type: s
+bill_number: 620
+display_number: S. 620
+title: Alaska Offshore Parity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-03-02'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 578.
+last_action_date: '2024-11-21'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/620
+  gpo: https://api.congress.gov/v3/bill/118/s/620/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/620/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2024-11-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 578.
+  type: Calendars
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2023-03-02'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

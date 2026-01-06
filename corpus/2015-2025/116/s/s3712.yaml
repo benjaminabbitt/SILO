@@ -1,0 +1,44 @@
+bill_id: s3712-116
+congress: 116
+bill_type: s
+bill_number: 3712
+display_number: S. 3712
+title: Cyber Leap Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-13'
+status: died_on_floor
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  with an amendment favorably.
+last_action_date: '2020-05-20'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3712
+  gpo: https://api.congress.gov/v3/bill/116/s/3712/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3712/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-05-20'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-05-13'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

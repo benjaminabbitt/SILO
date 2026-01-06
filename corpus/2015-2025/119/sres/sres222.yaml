@@ -1,0 +1,46 @@
+bill_id: sres222-119
+congress: 119
+bill_type: sres
+bill_number: 222
+display_number: S.Res. 222
+title: A resolution expressing support for the designation of May 2025 as "Motorcycle
+  Safety Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-13'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2901; text: CR S2900)'
+last_action_date: '2025-05-13'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/222
+  gpo: https://api.congress.gov/v3/bill/119/sres/222/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/222/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-05-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2901; text: CR S2900)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

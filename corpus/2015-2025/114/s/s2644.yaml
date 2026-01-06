@@ -1,0 +1,58 @@
+bill_id: s2644-114
+congress: 114
+bill_type: s
+bill_number: 2644
+display_number: S. 2644
+title: FCC Reauthorization Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-07'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 637.
+last_action_date: '2016-09-20'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2644
+  gpo: https://api.congress.gov/v3/bill/114/s/2644/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2644/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-09-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 637.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-20'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-355.
+  type: Committee
+  chamber: senate
+- date: '2016-09-20'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-355.
+  type: Committee
+  chamber: null
+- date: '2016-04-27'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-07'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

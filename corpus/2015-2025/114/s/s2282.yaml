@@ -1,0 +1,40 @@
+bill_id: s2282-114
+congress: 114
+bill_type: s
+bill_number: 2282
+display_number: S. 2282
+title: Stem Cell Therapeutic and Research Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S7968-7969)'
+last_action_date: '2015-11-16'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2282
+  gpo: https://api.congress.gov/v3/bill/114/s/2282/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2282/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2015-11-16'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S7968-7969)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

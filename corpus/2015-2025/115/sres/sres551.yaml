@@ -1,0 +1,60 @@
+bill_id: sres551-115
+congress: 115
+bill_type: sres
+bill_number: 551
+display_number: S.Res. 551
+title: A resolution expressing support for the designation of the week of June 18
+  through June 22, 2018, as National GI Bill Commemoration Week.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-19'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 6/19/2018 CR S4037)'
+last_action_date: '2018-06-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/551
+  gpo: https://api.congress.gov/v3/bill/115/sres/551/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/551/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2018-06-21'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 6/19/2018 CR S4037)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 6/19/2018 CR S4037)'
+  type: Floor
+  chamber: null
+- date: '2018-06-21'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S4351)'
+  type: Discharge
+  chamber: senate
+- date: '2018-06-21'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S4351)'
+  type: Committee
+  chamber: null
+- date: '2018-06-19'
+  text: Referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,74 @@
+bill_id: s924-116
+congress: 116
+bill_type: s
+bill_number: 924
+display_number: S. 924
+title: Jenna Quinn Law
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-09-22'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/924
+  gpo: https://api.congress.gov/v3/bill/116/s/924/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/924/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2020-09-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-09-17'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2020-09-17'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-09-17'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5716)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-17'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-09-17'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2019-03-28'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

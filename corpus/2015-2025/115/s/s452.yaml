@@ -1,0 +1,44 @@
+bill_id: s452-115
+congress: 115
+bill_type: s
+bill_number: 452
+display_number: S. 452
+title: ORDEAL Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-27'
+status: died_in_committee
+latest_action: 'Committee on Environment and Public Works Subcommittee on Clean Air
+  and Nuclear Safety. Hearings held. With printed Hearing: S.Hrg. 115-103.'
+last_action_date: '2017-05-23'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/452
+  gpo: https://api.congress.gov/v3/bill/115/s/452/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/452/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2017-05-23'
+  text: 'Committee on Environment and Public Works Subcommittee on Clean Air and Nuclear
+    Safety. Hearings held. With printed Hearing: S.Hrg. 115-103.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-27'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

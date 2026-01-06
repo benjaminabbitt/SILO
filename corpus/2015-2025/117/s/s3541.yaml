@@ -1,0 +1,74 @@
+bill_id: s3541-117
+congress: 117
+bill_type: s
+bill_number: 3541
+display_number: S. 3541
+title: Health Care for Burn Pit Veterans Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-01'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-02-18'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 35
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3541
+  gpo: https://api.congress.gov/v3/bill/117/s/3541/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3541/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2022-02-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-02-16'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S733-735;
+    text: CR S734-735)'
+  type: Floor
+  chamber: senate
+- date: '2022-02-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S733-735; text: CR S734-735)'
+  type: Floor
+  chamber: null
+- date: '2022-02-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 263.
+  type: Calendars
+  chamber: senate
+- date: '2022-02-08'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-02-08'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-02-01'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

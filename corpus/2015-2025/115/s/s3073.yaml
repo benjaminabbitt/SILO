@@ -1,0 +1,50 @@
+bill_id: s3073-115
+congress: 115
+bill_type: s
+bill_number: 3073
+display_number: S. 3073
+title: Department of the Interior, Environment, and Related Agencies Appropriations
+  Act, 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 452.
+last_action_date: '2018-06-14'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3073
+  gpo: https://api.congress.gov/v3/bill/115/s/3073/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3073/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2018-06-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 452.
+  type: Calendars
+  chamber: senate
+- date: '2018-06-14'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Murkowski. With written report No. 115-276.
+  type: Committee
+  chamber: senate
+- date: '2018-06-14'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Murkowski. With written report No. 115-276.
+  type: Committee
+  chamber: null
+- date: '2018-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

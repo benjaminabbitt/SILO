@@ -1,0 +1,51 @@
+bill_id: sres166-114
+congress: 114
+bill_type: sres
+bill_number: 166
+display_number: S.Res. 166
+title: A resolution expressing the sense of the Senate that domestically grown flowers
+  support the farmers, small businesses, jobs, and economy of the United States, enhance
+  the ability of the people of  the United States to honor their mothers on Mother's
+  Day, and that the White House should strive to showcase domestically grown flowers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-04'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2608-2609; text as
+  passed Senate: CR S2602)'
+last_action_date: '2015-05-04'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/166
+  gpo: https://api.congress.gov/v3/bill/114/sres/166/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/166/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-05-04'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2608-2609; text as passed
+    Senate: CR S2602)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-04'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2608-2609; text as passed Senate: CR S2602)'
+  type: Floor
+  chamber: null
+- date: '2015-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

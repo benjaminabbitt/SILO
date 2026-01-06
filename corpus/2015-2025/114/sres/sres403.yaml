@@ -1,0 +1,62 @@
+bill_id: sres403-114
+congress: 114
+bill_type: sres
+bill_number: 403
+display_number: S.Res. 403
+title: A resolution designating the week beginning April 24, 2016 as "National Industrial
+  Assessment Center Week" in celebration of the 40th anniversary of Industrial Assessment
+  Centers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-17'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-05-16'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/403
+  gpo: https://api.congress.gov/v3/bill/114/sres/403/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/403/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2016-05-16'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-05-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2832)'
+  type: Discharge
+  chamber: senate
+- date: '2016-05-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2832)'
+  type: Committee
+  chamber: null
+- date: '2016-03-17'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1600)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

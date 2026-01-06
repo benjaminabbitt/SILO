@@ -1,0 +1,39 @@
+bill_id: s783-119
+congress: 119
+bill_type: s
+bill_number: 783
+display_number: S. 783
+title: Assistance for Rural Water Systems Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/783
+  gpo: https://api.congress.gov/v3/bill/119/s/783/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/783/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2025-02-27'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres530-115
+congress: 115
+bill_type: sres
+bill_number: 530
+display_number: S.Res. 530
+title: A resolution recognizing the significance of Asian/Pacific American Heritage
+  Month as an important time to celebrate the significant contributions of Asian Americans
+  and Pacific Islanders to the history of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S2940-2941)'
+last_action_date: '2018-05-24'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/530
+  gpo: https://api.congress.gov/v3/bill/115/sres/530/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/530/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2018-05-24'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2940-2941)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

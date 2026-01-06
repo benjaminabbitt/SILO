@@ -1,0 +1,46 @@
+bill_id: sres34-119
+congress: 119
+bill_type: sres
+bill_number: 34
+display_number: S.Res. 34
+title: A resolution congratulating the Washington University in St. Louis Bears women's
+  soccer team for winning the 2024 NCAA Division III Women's Soccer Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S329; text: CR S341)'
+last_action_date: '2025-01-23'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/119/sres/34/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-01-23'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S329; text: CR S341)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-23'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

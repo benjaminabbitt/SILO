@@ -1,0 +1,49 @@
+bill_id: sres107-115
+congress: 115
+bill_type: sres
+bill_number: 107
+display_number: S.Res. 107
+title: A resolution congratulating the rifle team of West Virginia University on winning
+  the 2017 National Collegiate Athletic Association Rifle Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-30'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2157; text as passed
+  Senate: CR S2157)'
+last_action_date: '2017-03-30'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/107
+  gpo: https://api.congress.gov/v3/bill/115/sres/107/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/107/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2017-03-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2157; text as passed
+    Senate: CR S2157)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2157; text as passed Senate: CR S2157)'
+  type: Floor
+  chamber: null
+- date: '2017-03-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

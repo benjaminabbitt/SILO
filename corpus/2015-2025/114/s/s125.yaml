@@ -1,0 +1,160 @@
+bill_id: s125-114
+congress: 114
+bill_type: s
+bill_number: 125
+display_number: S. 125
+title: Bulletproof Vest Partnership Grant Program Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-08'
+status: became_law
+latest_action: 'Became Public Law No: 114-155.'
+last_action_date: '2016-05-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/125
+  gpo: https://api.congress.gov/v3/bill/114/s/125/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/125/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2016-05-16'
+  text: 'Became Public Law No: 114-155.'
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: 'Became Public Law No: 114-155.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-13'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-05-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text:  CR H2184-2185)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text:  CR H2184-2185)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 125.
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'Considered under suspension of the rules. (consideration: CR H2184-2186)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: Placed on the Union Calendar, Calendar No. 420.
+  type: Calendars
+  chamber: null
+- date: '2016-05-10'
+  text: Reported by the Committee on Judiciary. H. Rept. 114-544.
+  type: Committee
+  chamber: null
+- date: '2016-05-10'
+  text: Reported by the Committee on Judiciary. H. Rept. 114-544.
+  type: Committee
+  chamber: null
+- date: '2016-04-20'
+  text: Ordered to be Reported by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2016-04-20'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2016-04-08'
+  text: Subcommittee on Crime, Terrorism, Homeland Security, and Investigations Discharged.
+  type: Committee
+  chamber: null
+- date: '2015-05-15'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2015-05-08'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-06'
+  text: 'Passed Senate with an amendment by Voice Vote. (text: CR S2671-2672)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(text:
+    CR S2671-2672)'
+  type: Floor
+  chamber: null
+- date: '2015-05-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2670-2672)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 32.
+  type: Calendars
+  chamber: senate
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-01-08'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S101)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

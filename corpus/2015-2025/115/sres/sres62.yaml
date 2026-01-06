@@ -1,0 +1,62 @@
+bill_id: sres62-115
+congress: 115
+bill_type: sres
+bill_number: 62
+display_number: S.Res. 62
+title: An original resolution authorizing expenditures by committees of the Senate
+  for the periods March 1, 2017 through September 30, 2017, October 1, 2017 through
+  September 30, 2018, and October 1, 2018 through February 28, 2019.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-16'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment by Unanimous Consent.
+  (consideration: CR S1506)'
+last_action_date: '2017-02-28'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/62
+  gpo: https://api.congress.gov/v3/bill/115/sres/62/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/62/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shelby, Richard C. [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: S000320
+actions:
+- date: '2017-02-28'
+  text: 'Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration:
+    CR S1506)'
+  type: Floor
+  chamber: senate
+- date: '2017-02-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Unanimous Consent.(consideration: CR S1506)'
+  type: Floor
+  chamber: null
+- date: '2017-02-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 8.
+  type: Calendars
+  chamber: senate
+- date: '2017-02-16'
+  text: 'Committee on Rules and Administration. Original measure reported to Senate
+    by Senator Shelby. Without written report. (text of measure as introduced: CR
+    H1307-1312)'
+  type: Committee
+  chamber: senate
+- date: '2017-02-16'
+  text: 'Committee on Rules and Administration. Original measure reported to Senate
+    by Senator Shelby. Without written report.(text of measure as introduced: CR H1307-1312)'
+  type: Committee
+  chamber: null
+- date: '2017-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

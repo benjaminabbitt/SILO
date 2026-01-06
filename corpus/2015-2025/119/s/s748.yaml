@@ -1,0 +1,58 @@
+bill_id: s748-119
+congress: 119
+bill_type: s
+bill_number: 748
+display_number: S. 748
+title: A bill to reaffirm the applicability of the Indian Reorganization Act to the
+  Lytton Rancheria of California, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-26'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 188.
+last_action_date: '2025-10-14'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/748
+  gpo: https://api.congress.gov/v3/bill/119/s/748/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/748/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-10-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 188.
+  type: Calendars
+  chamber: senate
+- date: '2025-10-14'
+  text: Committee on Indian Affairs. Reported by Senator Murkowski without amendment.
+    With written report No. 119-79.
+  type: Committee
+  chamber: senate
+- date: '2025-10-14'
+  text: Committee on Indian Affairs. Reported by Senator Murkowski without amendment.
+    With written report No. 119-79.
+  type: Committee
+  chamber: null
+- date: '2025-03-05'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-02-26'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

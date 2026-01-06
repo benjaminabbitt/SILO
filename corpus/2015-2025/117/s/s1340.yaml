@@ -1,0 +1,136 @@
+bill_id: s1340-117
+congress: 117
+bill_type: s
+bill_number: 1340
+display_number: S. 1340
+title: A bill to amend title 28, United States Code, to redefine the eastern and middle
+  judicial districts of North Carolina.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-22'
+status: became_law
+latest_action: 'Became Public Law No: 117-26.'
+last_action_date: '2021-07-06'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1340
+  gpo: https://api.congress.gov/v3/bill/117/s/1340/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1340/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2021-07-06'
+  text: 'Became Public Law No: 117-26.'
+  type: President
+  chamber: null
+- date: '2021-07-06'
+  text: 'Became Public Law No: 117-26.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-07-06'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-07-06'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-06-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-06-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-06-23'
+  text: 'Pursuant to section 11 of H. Res. 486, and the motion offered by Mr. McGovern,
+    the following bills passed under suspension of the rules: H.R. 482; H.R. 704;
+    H.R. 961, as amended; H.R. 1314; H.R. 2571, as amended; H.R. 2679, as amended;
+    H.R. 2694; H.R. 2922, as amended; H.R. 3182; H.R. 3239; H.R. 3241, as amended;
+    H.R. 3723; H.R. 3752; H.R. 3841; S. 409; and S. 1340. (consideration: CR H3026-3052;
+    text: CR H3051)'
+  type: Floor
+  chamber: null
+- date: '2021-06-23'
+  text: 'Passed/agreed to in House: Pursuant to section 11 of H. Res. 486, and the
+    motion offered by Mr. McGovern, the following bills passed under suspension of
+    the rules: H.R. 482; H.R. 704; H.R. 961, as amended; H.R. 1314; H.R. 2571, as
+    amended; H.R. 2679, as amended; H.R. 2694; H.R. 2922, as amended; H.R. 3182; H.R.
+    3239; H.R. 3241, as amended; H.R. 3723; H.R. 3752; H.R. 3841; S. 409; and S. 1340.(consideration:
+    CR H3026-3052; text: CR H3051)'
+  type: Floor
+  chamber: null
+- date: '2021-06-23'
+  text: Pursuant to the provisions of H. Res. 486, proceedings on S. 1340 are considered
+    vacated.
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1340.
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: 'Considered under suspension of the rules. (consideration: CR H2983-2984;
+    text: CR H2983)'
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: Ms. Jackson Lee moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-06-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-17'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S4618)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S4618)'
+  type: Floor
+  chamber: null
+- date: '2021-06-17'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4618)'
+  type: Discharge
+  chamber: senate
+- date: '2021-06-17'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4618)'
+  type: Committee
+  chamber: null
+- date: '2021-04-22'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

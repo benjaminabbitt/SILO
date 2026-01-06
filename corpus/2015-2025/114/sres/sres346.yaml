@@ -1,0 +1,42 @@
+bill_id: sres346-114
+congress: 114
+bill_type: sres
+bill_number: 346
+display_number: S.Res. 346
+title: A resolution expressing opposition to the European Commission interpretive
+  notice regarding labeling Israeli products and goods manufactured in the West Bank
+  and other areas, as such actions undermine the Israeli-Palestinian peace process.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S134)'
+last_action_date: '2016-01-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/346
+  gpo: https://api.congress.gov/v3/bill/114/sres/346/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/346/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2016-01-20'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S134)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

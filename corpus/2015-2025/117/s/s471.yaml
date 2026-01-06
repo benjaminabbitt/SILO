@@ -1,0 +1,62 @@
+bill_id: s471-117
+congress: 117
+bill_type: s
+bill_number: 471
+display_number: S. 471
+title: Members of Congress Pension Opt Out Clarification Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-25'
+status: died_on_floor
+latest_action: Star Print ordered on the reported bill.
+last_action_date: '2022-11-17'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/471
+  gpo: https://api.congress.gov/v3/bill/117/s/471/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/471/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-11-17'
+  text: Star Print ordered on the reported bill.
+  type: Floor
+  chamber: senate
+- date: '2022-09-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 481.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-12'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Carper for Senator Peters with amendments. With written report No. 117-143.
+  type: Committee
+  chamber: senate
+- date: '2022-09-12'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Carper for Senator Peters with amendments. With written report No. 117-143.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-25'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,60 @@
+bill_id: s2782-116
+congress: 116
+bill_type: s
+bill_number: 2782
+display_number: S. 2782
+title: A bill to improve provisions of law relating to sexual harassment and assault
+  prevention at the National Oceanic and Atmospheric Administration, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-05'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 520.
+last_action_date: '2020-08-13'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2782
+  gpo: https://api.congress.gov/v3/bill/116/s/2782/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2782/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2020-08-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 520.
+  type: Calendars
+  chamber: senate
+- date: '2020-08-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-259.
+  type: Committee
+  chamber: senate
+- date: '2020-08-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-259.
+  type: Committee
+  chamber: null
+- date: '2019-11-13'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-11-05'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

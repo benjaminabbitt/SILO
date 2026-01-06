@@ -1,0 +1,40 @@
+bill_id: s2068-114
+congress: 114
+bill_type: s
+bill_number: 2068
+display_number: S. 2068
+title: Fire Sprinkler Incentive Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-22'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S6896-6897)'
+last_action_date: '2015-09-22'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2068
+  gpo: https://api.congress.gov/v3/bill/114/s/2068/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2068/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2015-09-22'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S6896-6897)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres462-116
+congress: 116
+bill_type: sres
+bill_number: 462
+display_number: S.Res. 462
+title: A resolution designating January 2020 as "National One Health Awareness Month"
+  to promote awareness of organizations focused on public health, animal health, and
+  environmental health collaboration throughout the United States and to recognize
+  the critical contributions of those organizations to the future of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S7236; text: CR S7215)'
+last_action_date: '2019-12-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/462
+  gpo: https://api.congress.gov/v3/bill/116/sres/462/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/462/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2019-12-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S7236; text: CR S7215)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S7236;
+    text: CR S7215)'
+  type: Floor
+  chamber: null
+- date: '2019-12-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

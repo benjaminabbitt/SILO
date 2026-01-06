@@ -1,0 +1,41 @@
+bill_id: sres204-115
+congress: 115
+bill_type: sres
+bill_number: 204
+display_number: S.Res. 204
+title: A resolution honoring the 100th anniversary of Selfridge Air National Guard
+  Base in Harrison Township, Michigan.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S3833)'
+last_action_date: '2017-06-28'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/204
+  gpo: https://api.congress.gov/v3/bill/115/sres/204/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/204/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2017-06-28'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S3833)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

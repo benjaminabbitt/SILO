@@ -1,0 +1,61 @@
+bill_id: sres253-114
+congress: 114
+bill_type: sres
+bill_number: 253
+display_number: S.Res. 253
+title: A resolution welcoming King Felipe VI and Queen Letizia of Spain on their official
+  visit to the United States, including visits to Miami and St. Augustine, Florida.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-09-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/253
+  gpo: https://api.congress.gov/v3/bill/114/sres/253/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/253/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2015-09-17'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-09-17'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-09-17'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S6818)'
+  type: Discharge
+  chamber: senate
+- date: '2015-09-17'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S6818)'
+  type: Committee
+  chamber: null
+- date: '2015-09-15'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6656-6657)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

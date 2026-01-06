@@ -1,0 +1,66 @@
+bill_id: s1305-114
+congress: 114
+bill_type: s
+bill_number: 1305
+display_number: S. 1305
+title: A bill to amend the Colorado River Storage Project Act to authorize the use
+  of the active capacity of the Fontenelle Reservoir.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-12'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 215.
+last_action_date: '2015-09-09'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1305
+  gpo: https://api.congress.gov/v3/bill/114/s/1305/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1305/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2015-09-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 215.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 114-135.
+  type: Committee
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 114-135.
+  type: Committee
+  chamber: null
+- date: '2015-07-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-18'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on Water and
+    Power. Hearings held. With printed Hearing: S.Hrg. 114-399.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-12'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

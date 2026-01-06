@@ -1,0 +1,51 @@
+bill_id: sres47-114
+congress: 114
+bill_type: sres
+bill_number: 47
+display_number: S.Res. 47
+title: An original resolution authorizing expenditures by the Committee on Foreign
+  Relations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-28'
+status: died_on_floor
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S605)'
+last_action_date: '2015-01-28'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/47
+  gpo: https://api.congress.gov/v3/bill/114/sres/47/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/47/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2015-01-28'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S605)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-28'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-01-28'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

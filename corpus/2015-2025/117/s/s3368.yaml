@@ -1,0 +1,40 @@
+bill_id: s3368-117
+congress: 117
+bill_type: s
+bill_number: 3368
+display_number: S. 3368
+title: VITAL Assessment Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-09'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Veterans'' Affairs. (text:
+  CR S9096-9097)'
+last_action_date: '2021-12-09'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3368
+  gpo: https://api.congress.gov/v3/bill/117/s/3368/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3368/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2021-12-09'
+  text: 'Read twice and referred to the Committee on Veterans'' Affairs. (text: CR
+    S9096-9097)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

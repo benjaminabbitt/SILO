@@ -1,0 +1,42 @@
+bill_id: sconres10-115
+congress: 115
+bill_type: sconres
+bill_number: 10
+display_number: S.Con.Res. 10
+title: A concurrent resolution expressing the sense of Congress that the Secretary
+  of the Navy should name the next nuclear powered submarine of the United States
+  Navy the "USS Los Alamos".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S1896)'
+last_action_date: '2017-03-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/10
+  gpo: https://api.congress.gov/v3/bill/115/sconres/10/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/10/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2017-03-21'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S1896)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

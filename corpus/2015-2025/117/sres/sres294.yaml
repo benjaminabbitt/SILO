@@ -1,0 +1,42 @@
+bill_id: sres294-117
+congress: 117
+bill_type: sres
+bill_number: 294
+display_number: S.Res. 294
+title: A resolution recognizing the month of June as "Immigrant Heritage Month", a
+  celebration of the accomplishments and contributions immigrants and their children
+  have made in making the United States a healthier, safer, more diverse, prosperous
+  country, and acknowledging the importance of immigrants and their children to the
+  future successes of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S4786-4787)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/294
+  gpo: https://api.congress.gov/v3/bill/117/sres/294/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/294/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-06-24'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S4786-4787)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

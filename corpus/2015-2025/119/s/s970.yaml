@@ -1,0 +1,40 @@
+bill_id: s970-119
+congress: 119
+bill_type: s
+bill_number: 970
+display_number: S. 970
+title: Helping More Families Save Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-11'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (Sponsor introductory remarks on measure: CR S1666-1667)'
+last_action_date: '2025-03-11'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/970
+  gpo: https://api.congress.gov/v3/bill/119/s/970/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/970/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2025-03-11'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (Sponsor introductory remarks on measure: CR S1666-1667)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

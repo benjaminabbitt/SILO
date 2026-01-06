@@ -1,0 +1,62 @@
+bill_id: sres516-119
+congress: 119
+bill_type: sres
+bill_number: 516
+display_number: S.Res. 516
+title: A resolution ensuring that the adoption and foster care system in the United
+  States is child-centered and compassionate and that young people aging out of foster
+  care are provided with adequate support and resources to transition successfully
+  to independent adulthood.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S8487)'
+last_action_date: '2025-12-03'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/516
+  gpo: https://api.congress.gov/v3/bill/119/sres/516/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/516/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Husted, Jon [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: H001104
+actions:
+- date: '2025-12-03'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S8487)'
+  type: Floor
+  chamber: senate
+- date: '2025-12-03'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-12-03'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-12-03'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2025-11-20'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s3979-117
+congress: 117
+bill_type: s
+bill_number: 3979
+display_number: S. 3979
+title: Support Kids Not Red Tape Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-31'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry. (Sponsor introductory remarks on measure: CR S1912-1913)'
+last_action_date: '2022-03-31'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 51
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3979
+  gpo: https://api.congress.gov/v3/bill/117/s/3979/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3979/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2022-03-31'
+  text: 'Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+    (Sponsor introductory remarks on measure: CR S1912-1913)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

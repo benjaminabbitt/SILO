@@ -1,0 +1,41 @@
+bill_id: sres232-115
+congress: 115
+bill_type: sres
+bill_number: 232
+display_number: S.Res. 232
+title: A resolution supporting the inclusion and meaningful engagement of Latinos
+  in environmental protection and conservation efforts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-26'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced: CR S4310)'
+last_action_date: '2017-07-26'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/232
+  gpo: https://api.congress.gov/v3/bill/115/sres/232/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/232/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Bennet, Michael F. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: B001267
+actions:
+- date: '2017-07-26'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced: CR S4310)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

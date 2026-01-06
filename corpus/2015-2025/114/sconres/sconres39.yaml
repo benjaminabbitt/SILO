@@ -1,0 +1,81 @@
+bill_id: sconres39-114
+congress: 114
+bill_type: sconres
+bill_number: 39
+display_number: S.Con.Res. 39
+title: A concurrent resolution honoring the members of the United States Air Force
+  who were casualties of the June 25, 1996, terrorist bombing of the United States
+  Sector Khobar Towers military housing complex on Dhahran Air Base.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-19'
+status: died_in_committee
+latest_action: Referred to the Subcommittee on Military Personnel.
+last_action_date: '2016-07-11'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/39
+  gpo: https://api.congress.gov/v3/bill/114/sconres/39/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/39/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-07-11'
+  text: Referred to the Subcommittee on Military Personnel.
+  type: Committee
+  chamber: null
+- date: '2016-06-28'
+  text: Referred to the House Committee on Armed Services.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-06-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-23'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S4561-4562)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-23'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S4561-4562)'
+  type: Floor
+  chamber: null
+- date: '2016-06-23'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S4561-4562)'
+  type: Discharge
+  chamber: senate
+- date: '2016-06-23'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S4561-4562)'
+  type: Committee
+  chamber: null
+- date: '2016-06-23'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2016-05-19'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S3034)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

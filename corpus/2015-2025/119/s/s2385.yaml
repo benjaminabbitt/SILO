@@ -1,0 +1,38 @@
+bill_id: s2385-119
+congress: 119
+bill_type: s
+bill_number: 2385
+display_number: S. 2385
+title: Restoring Truth and Sanity to American History Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-07-22'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2385
+  gpo: https://api.congress.gov/v3/bill/119/s/2385/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2385/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Banks, Jim [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001299
+actions:
+- date: '2025-07-22'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

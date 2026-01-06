@@ -1,0 +1,45 @@
+bill_id: s1008-119
+congress: 119
+bill_type: s
+bill_number: 1008
+display_number: S. 1008
+title: Cape Fox Land Entitlement Finalization Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-12'
+status: introduced
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 28.
+last_action_date: '2025-03-13'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1008
+  gpo: https://api.congress.gov/v3/bill/119/s/1008/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1008/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2025-03-13'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 28.
+  type: Calendars
+  chamber: senate
+- date: '2025-03-12'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2025-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

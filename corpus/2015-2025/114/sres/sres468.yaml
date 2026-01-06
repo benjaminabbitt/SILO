@@ -1,0 +1,49 @@
+bill_id: sres468-114
+congress: 114
+bill_type: sres
+bill_number: 468
+display_number: S.Res. 468
+title: A resolution designating the week of May 15 through May 21, 2016, as "National
+  Police Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-17'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2910-2911; text as
+  passed Senate: CR S2880-2881)'
+last_action_date: '2016-05-17'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 56
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/468
+  gpo: https://api.congress.gov/v3/bill/114/sres/468/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/468/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2016-05-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2910-2911; text as passed
+    Senate: CR S2880-2881)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2910-2911; text as passed Senate: CR S2880-2881)'
+  type: Floor
+  chamber: null
+- date: '2016-05-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

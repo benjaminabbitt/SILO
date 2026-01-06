@@ -1,0 +1,49 @@
+bill_id: sres39-119
+congress: 119
+bill_type: sres
+bill_number: 39
+display_number: S.Res. 39
+title: A resolution supporting the observation of National Trafficking and Modern
+  Slavery Prevention Month during the period beginning on January 1, 2025, and ending
+  on February 1, 2025, to raise awareness of, and opposition to, human trafficking
+  and modern slavery.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-27'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S387-388; text: CR
+  S397-398)'
+last_action_date: '2025-01-27'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/39
+  gpo: https://api.congress.gov/v3/bill/119/sres/39/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/39/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-01-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S387-388; text: CR S397-398)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

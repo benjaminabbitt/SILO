@@ -1,0 +1,48 @@
+bill_id: sres250-119
+congress: 119
+bill_type: sres
+bill_number: 250
+display_number: S.Res. 250
+title: A resolution recognizing National Foster Care Month as an opportunity to raise
+  awareness about the challenges of children in the foster care system, and encouraging
+  Congress to implement policies to improve the lives of children in the foster care
+  system.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3141; text: CR S3122-3123)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/250
+  gpo: https://api.congress.gov/v3/bill/119/sres/250/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/250/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-05-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3141; text: CR S3122-3123)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

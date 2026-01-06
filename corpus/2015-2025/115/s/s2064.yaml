@@ -1,0 +1,39 @@
+bill_id: s2064-115
+congress: 115
+bill_type: s
+bill_number: 2064
+display_number: S. 2064
+title: Fruit and Vegetable Access for Children Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2017-11-02'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2064
+  gpo: https://api.congress.gov/v3/bill/115/s/2064/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2064/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2017-11-02'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

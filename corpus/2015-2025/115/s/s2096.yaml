@@ -1,0 +1,39 @@
+bill_id: s2096-115
+congress: 115
+bill_type: s
+bill_number: 2096
+display_number: S. 2096
+title: Harvest Price Subsidy Prohibition Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-08'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2017-11-08'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2096
+  gpo: https://api.congress.gov/v3/bill/115/s/2096/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2096/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2017-11-08'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

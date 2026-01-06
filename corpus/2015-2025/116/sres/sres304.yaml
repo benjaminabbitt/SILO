@@ -1,0 +1,47 @@
+bill_id: sres304-116
+congress: 116
+bill_type: sres
+bill_number: 304
+display_number: S.Res. 304
+title: A resolution designating September 2019 as "National Workforce Development
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-08-01'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5318; text: CR S5316-5317)'
+last_action_date: '2019-08-01'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/304
+  gpo: https://api.congress.gov/v3/bill/116/sres/304/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/304/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2019-08-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5318; text: CR S5316-5317)'
+  type: Floor
+  chamber: senate
+- date: '2019-08-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5318;
+    text: CR S5316-5317)'
+  type: Floor
+  chamber: null
+- date: '2019-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

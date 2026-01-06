@@ -1,0 +1,80 @@
+bill_id: sconres16-117
+congress: 117
+bill_type: sconres
+bill_number: 16
+display_number: S.Con.Res. 16
+title: A concurrent resolution commemorating the 30th anniversary of Operation Provide
+  Comfort.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-25'
+status: died_on_floor
+latest_action: Held at the desk.
+last_action_date: '2022-12-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/16
+  gpo: https://api.congress.gov/v3/bill/117/sconres/16/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/16/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2022-12-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-15'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S7266-7267; text: CR S7266)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S7266-7267; text:
+    CR S7266)'
+  type: Floor
+  chamber: null
+- date: '2022-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 612.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-25'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7341)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

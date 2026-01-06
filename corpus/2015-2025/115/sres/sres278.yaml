@@ -1,0 +1,44 @@
+bill_id: sres278-115
+congress: 115
+bill_type: sres
+bill_number: 278
+display_number: S.Res. 278
+title: A resolution expressing condolences to the victims of Hurricane Harvey, Hurricane
+  Irma, and Hurricane Maria, commending the resiliency of the people of Texas, Louisiana,
+  Florida, Puerto Rico, and the United States Virgin Islands, and expressing gratitude
+  to other neighboring States willing to stand by the people of the affected areas
+  during the relief and recovery efforts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-02'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S6261-6262)'
+last_action_date: '2017-10-02'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/278
+  gpo: https://api.congress.gov/v3/bill/115/sres/278/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/278/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2017-10-02'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S6261-6262)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

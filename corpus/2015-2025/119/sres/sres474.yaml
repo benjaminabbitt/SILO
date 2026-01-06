@@ -1,0 +1,47 @@
+bill_id: sres474-119
+congress: 119
+bill_type: sres
+bill_number: 474
+display_number: S.Res. 474
+title: A resolution designating October 2025 as "National Country Music Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-29'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7830-7831; text: CR
+  S7829-7830)'
+last_action_date: '2025-10-29'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/474
+  gpo: https://api.congress.gov/v3/bill/119/sres/474/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/474/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-10-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7830-7831; text: CR
+    S7829-7830)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

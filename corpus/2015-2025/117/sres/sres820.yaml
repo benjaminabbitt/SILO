@@ -1,0 +1,59 @@
+bill_id: sres820-117
+congress: 117
+bill_type: sres
+bill_number: 820
+display_number: S.Res. 820
+title: A resolution honoring the 100th anniversary of the Reserve Officers Association,
+  now known as the Reserve Organization of America.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-29'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S6747; text: 9/29/2022 CR S5559)'
+last_action_date: '2022-11-16'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/820
+  gpo: https://api.congress.gov/v3/bill/117/sres/820/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/820/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2022-11-16'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S6747; text: 9/29/2022 CR S5559)'
+  type: Floor
+  chamber: senate
+- date: '2022-11-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S6747; text: 9/29/2022
+    CR S5559)'
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-11-16'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-09-29'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres611-117
+congress: 117
+bill_type: sres
+bill_number: 611
+display_number: S.Res. 611
+title: A resolution expressing the sense of Congress that the Treaty on the Non-Proliferation
+  of Nuclear Weapons (NPT) continues to make an invaluable contribution to the United
+  States and international security, and recognizing that the United States will seek
+  a successful Ninth Review Conference of the Parties to the Treaty on the Non-Proliferation
+  of Nuclear Weapons.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S2280-2281)'
+last_action_date: '2022-05-03'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/611
+  gpo: https://api.congress.gov/v3/bill/117/sres/611/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/611/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-05-03'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2280-2281)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

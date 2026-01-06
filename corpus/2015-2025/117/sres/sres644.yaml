@@ -1,0 +1,39 @@
+bill_id: sres644-117
+congress: 117
+bill_type: sres
+bill_number: 644
+display_number: S.Res. 644
+title: A resolution establishing a Women's Bill of Rights to reaffirm legal protections
+  afforded to women under Federal law.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2624)'
+last_action_date: '2022-05-19'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/644
+  gpo: https://api.congress.gov/v3/bill/117/sres/644/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/644/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hyde-Smith, Cindy [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: H001079
+actions:
+- date: '2022-05-19'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2624)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

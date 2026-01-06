@@ -1,0 +1,49 @@
+bill_id: sres565-114
+congress: 114
+bill_type: sres
+bill_number: 565
+display_number: S.Res. 565
+title: A resolution designating the week beginning September 12, 2016, as "National
+  Hispanic-Serving Institutions Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-15'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5868; text as passed Senate:
+  CR S5850)'
+last_action_date: '2016-09-15'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/565
+  gpo: https://api.congress.gov/v3/bill/114/sres/565/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/565/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2016-09-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5868; text as passed Senate:
+    CR S5850)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5868;
+    text as passed Senate: CR S5850)'
+  type: Floor
+  chamber: null
+- date: '2016-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

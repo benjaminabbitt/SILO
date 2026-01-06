@@ -1,0 +1,43 @@
+bill_id: s3168-115
+congress: 115
+bill_type: s
+bill_number: 3168
+display_number: S. 3168
+title: Indian Water Rights Settlement Extension Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-28'
+status: died_in_committee
+latest_action: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg.
+  115-343.'
+last_action_date: '2018-07-18'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3168
+  gpo: https://api.congress.gov/v3/bill/115/s/3168/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3168/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2018-07-18'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 115-343.'
+  type: Committee
+  chamber: senate
+- date: '2018-06-28'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

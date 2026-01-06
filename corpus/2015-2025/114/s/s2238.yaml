@@ -1,0 +1,40 @@
+bill_id: s2238-114
+congress: 114
+bill_type: s
+bill_number: 2238
+display_number: S. 2238
+title: Keep It in the Ground Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-04'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Energy and Natural Resources.
+  (Sponsor introductory remarks on measure: CR S7772-7773)'
+last_action_date: '2015-11-04'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2238
+  gpo: https://api.congress.gov/v3/bill/114/s/2238/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2238/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2015-11-04'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S7772-7773)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

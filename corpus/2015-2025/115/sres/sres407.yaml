@@ -1,0 +1,41 @@
+bill_id: sres407-115
+congress: 115
+bill_type: sres
+bill_number: 407
+display_number: S.Res. 407
+title: A resolution recognizing the critical work of human rights defenders in promoting
+  human rights, the rule of law, democracy, and good governance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S1166-1167)'
+last_action_date: '2018-02-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/407
+  gpo: https://api.congress.gov/v3/bill/115/sres/407/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/407/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2018-02-15'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1166-1167)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

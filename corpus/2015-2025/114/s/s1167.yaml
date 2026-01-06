@@ -1,0 +1,63 @@
+bill_id: s1167-114
+congress: 114
+bill_type: s
+bill_number: 1167
+display_number: S. 1167
+title: Owyhee Wilderness Areas Boundary Modifications Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 588.
+last_action_date: '2016-09-06'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1167
+  gpo: https://api.congress.gov/v3/bill/114/s/1167/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1167/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2016-09-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 588.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-06'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-315.
+  type: Committee
+  chamber: senate
+- date: '2016-09-06'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-315.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-21'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on Public Lands,
+    Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 114-500.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

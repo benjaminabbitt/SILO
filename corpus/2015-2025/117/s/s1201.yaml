@@ -1,0 +1,46 @@
+bill_id: s1201-117
+congress: 117
+bill_type: s
+bill_number: 1201
+display_number: S. 1201
+title: United States Climate Leadership in International Mitigation, Adaptation, and
+  Technology Enhancement Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-19'
+status: died_on_floor
+latest_action: Committee on Homeland Security and Governmental Affairs. Ordered to
+  be reported favorably.
+last_action_date: '2021-12-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1201
+  gpo: https://api.congress.gov/v3/bill/117/s/1201/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1201/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-12-15'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-19'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S2013-2014; text: CR S2014-2036)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

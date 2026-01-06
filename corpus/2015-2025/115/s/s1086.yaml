@@ -1,0 +1,41 @@
+bill_id: s1086-115
+congress: 115
+bill_type: s
+bill_number: 1086
+display_number: S. 1086
+title: A bill to amend title 10, United States Code, to remove the prohibition on
+  eligibility for TRICARE Reserve Select of members of the reserve components of the
+  Armed Forces who are eligible to enroll in a health benefits plan under chapter
+  89 of title 5, United States Code.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-05-10'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1086
+  gpo: https://api.congress.gov/v3/bill/115/s/1086/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1086/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2017-05-10'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

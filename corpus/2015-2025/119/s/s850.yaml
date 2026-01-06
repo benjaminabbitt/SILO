@@ -1,0 +1,59 @@
+bill_id: s850-119
+congress: 119
+bill_type: s
+bill_number: 850
+display_number: S. 850
+title: Northern Border Security Enhancement and Review Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-05'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 256.
+last_action_date: '2025-11-03'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/850
+  gpo: https://api.congress.gov/v3/bill/119/s/850/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/850/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2025-11-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 256.
+  type: Calendars
+  chamber: senate
+- date: '2025-11-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Paul without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-11-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Paul without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-30'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

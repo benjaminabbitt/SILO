@@ -1,0 +1,83 @@
+bill_id: s4000-118
+congress: 118
+bill_type: s
+bill_number: 4000
+display_number: S. 4000
+title: A bill to reaffirm the applicability of the Indian Reorganization Act to the
+  Lytton Rancheria of California, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-03-20'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2024-12-16'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4000
+  gpo: https://api.congress.gov/v3/bill/118/s/4000/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4000/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2024-12-16'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-12'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S6985;
+    text: CR S6985)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-12'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2024-09-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 510.
+  type: Calendars
+  chamber: senate
+- date: '2024-09-12'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 118-223.
+  type: Committee
+  chamber: senate
+- date: '2024-09-12'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 118-223.
+  type: Committee
+  chamber: null
+- date: '2024-07-25'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-06-12'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 118-418.'
+  type: Committee
+  chamber: senate
+- date: '2024-03-20'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory
+    remarks on measure: CR S2472)'
+  type: IntroReferral
+  chamber: senate
+- date: '2024-03-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

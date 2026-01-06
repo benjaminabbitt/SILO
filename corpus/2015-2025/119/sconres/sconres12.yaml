@@ -1,0 +1,79 @@
+bill_id: sconres12-119
+congress: 119
+bill_type: sconres
+bill_number: 12
+display_number: S.Con.Res. 12
+title: A concurrent resolution authorizing the use of Emancipation Hall in the Capitol
+  Visitor Center for a ceremony to present the Congressional Gold Medal, collectively,
+  to the United States Army Rangers Veterans of World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-05'
+status: introduced
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2025-05-08'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/12
+  gpo: https://api.congress.gov/v3/bill/119/sconres/12/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sconres/12/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2025-05-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-05-08'
+  text: 'On agreeing to the resolution Agreed to without objection. (text: CR H1922)'
+  type: Floor
+  chamber: null
+- date: '2025-05-08'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection. (text: CR H1922)'
+  type: Floor
+  chamber: null
+- date: '2025-05-08'
+  text: 'Considered by unanimous consent. (consideration: CR H1921-1922)'
+  type: Floor
+  chamber: null
+- date: '2025-05-08'
+  text: Mr. Steil asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2025-05-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-05-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-05-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S2753; text: CR S2760)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

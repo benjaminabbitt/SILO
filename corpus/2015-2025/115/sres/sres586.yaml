@@ -1,0 +1,41 @@
+bill_id: sres586-115
+congress: 115
+bill_type: sres
+bill_number: 586
+display_number: S.Res. 586
+title: A resolution honoring the 170th anniversary of the first women's rights convention
+  held in the United States in Seneca Falls, New York.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S5111)'
+last_action_date: '2018-07-19'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/586
+  gpo: https://api.congress.gov/v3/bill/115/sres/586/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/586/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2018-07-19'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S5111)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

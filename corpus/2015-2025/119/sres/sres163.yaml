@@ -1,0 +1,39 @@
+bill_id: sres163-119
+congress: 119
+bill_type: sres
+bill_number: 163
+display_number: S.Res. 163
+title: A resolution recognizing the contributions of Clela Rorex, a pioneering county
+  clerk who, in 1975, advanced civil rights for all couples seeking to be married.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-09'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2528)'
+last_action_date: '2025-04-09'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/163
+  gpo: https://api.congress.gov/v3/bill/119/sres/163/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/163/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Bennet, Michael F. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: B001267
+actions:
+- date: '2025-04-09'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2528)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

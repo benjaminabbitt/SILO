@@ -1,0 +1,52 @@
+bill_id: sres477-114
+congress: 114
+bill_type: sres
+bill_number: 477
+display_number: S.Res. 477
+title: A resolution promoting minority health awareness and supporting the goals and
+  ideals of National Minority Health Month in April 2016, which include bringing attention
+  to the health disparities faced by minority populations of the United States such
+  as American Indians, Alaskan Natives, Asian Americans, African Americans, Latino
+  Americans, and Native Hawaiians or other Pacific Islanders.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3227-3228; text as
+  passed Senate: CR S3176)'
+last_action_date: '2016-05-25'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/477
+  gpo: https://api.congress.gov/v3/bill/114/sres/477/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/477/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2016-05-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3227-3228; text as passed
+    Senate: CR S3176)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3227-3228; text as passed Senate: CR S3176)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

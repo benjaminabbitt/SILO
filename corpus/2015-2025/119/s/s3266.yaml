@@ -1,0 +1,40 @@
+bill_id: s3266-119
+congress: 119
+bill_type: s
+bill_number: 3266
+display_number: S. 3266
+title: A bill to support the athletic programs of the United States Merchant Marine
+  Academy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3266
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s2997-119
+congress: 119
+bill_type: s
+bill_number: 2997
+display_number: S. 2997
+title: Right to Override Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-09'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-10-09'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2997
+  gpo: https://api.congress.gov/v3/bill/119/s/2997/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2997/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-10-09'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

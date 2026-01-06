@@ -1,0 +1,40 @@
+bill_id: s3645-117
+congress: 117
+bill_type: s
+bill_number: 3645
+display_number: S. 3645
+title: PIPES Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2022-02-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3645
+  gpo: https://api.congress.gov/v3/bill/117/s/3645/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3645/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2022-02-14'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

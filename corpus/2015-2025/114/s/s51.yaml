@@ -1,0 +1,38 @@
+bill_id: s51-114
+congress: 114
+bill_type: s
+bill_number: 51
+display_number: S. 51
+title: Title X Abortion Provider Prohibition Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-07'
+status: died_in_committee
+latest_action: Referred to the Committee on Health, Education, Labor, and Pensions.
+last_action_date: '2015-01-07'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/51
+  gpo: https://api.congress.gov/v3/bill/114/s/51/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/51/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2015-01-07'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

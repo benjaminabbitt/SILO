@@ -1,0 +1,38 @@
+bill_id: s1547-115
+congress: 115
+bill_type: s
+bill_number: 1547
+display_number: S. 1547
+title: Anti-Voter Suppression Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2017-07-12'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 32
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1547
+  gpo: https://api.congress.gov/v3/bill/115/s/1547/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1547/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2017-07-12'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

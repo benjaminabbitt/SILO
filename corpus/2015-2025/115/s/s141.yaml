@@ -1,0 +1,173 @@
+bill_id: s141-115
+congress: 115
+bill_type: s
+bill_number: 141
+display_number: S. 141
+title: Space Weather Research and Forecasting Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: passed_senate
+latest_action: Placed on the Union Calendar, Calendar No. 896.
+last_action_date: '2019-01-03'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/141
+  gpo: https://api.congress.gov/v3/bill/115/s/141/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/141/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2019-01-03'
+  text: Placed on the Union Calendar, Calendar No. 896.
+  type: Calendars
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Intelligence (Permanent) discharged.
+  type: Discharge
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Intelligence (Permanent) discharged.
+  type: Committee
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Foreign Affairs discharged.
+  type: Discharge
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Foreign Affairs discharged.
+  type: Committee
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Transportation discharged.
+  type: Discharge
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Transportation discharged.
+  type: Committee
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Armed Services discharged.
+  type: Discharge
+  chamber: null
+- date: '2019-01-03'
+  text: Committee on Armed Services discharged.
+  type: Committee
+  chamber: null
+- date: '2019-01-03'
+  text: Reported (Amended) by the Committee on Science, Space, and Technology. H.
+    Rept. 115-1129, Part I.
+  type: Committee
+  chamber: null
+- date: '2019-01-03'
+  text: Reported (Amended) by the Committee on Science, Space, and Technology. H.
+    Rept. 115-1129, Part I.
+  type: Committee
+  chamber: null
+- date: '2018-07-24'
+  text: Ordered to be Reported (Amended) by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2018-07-24'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2017-05-23'
+  text: Referred to the Subcommittee on Strategic Forces.
+  type: Committee
+  chamber: null
+- date: '2017-05-03'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committees on Armed Services, Transportation and Infrastructure, Foreign
+    Affairs, and Intelligence (Permanent Select), for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-03'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committees on Armed Services, Transportation and Infrastructure, Foreign
+    Affairs, and Intelligence (Permanent Select), for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-03'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committees on Armed Services, Transportation and Infrastructure, Foreign
+    Affairs, and Intelligence (Permanent Select), for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-03'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committees on Armed Services, Transportation and Infrastructure, Foreign
+    Affairs, and Intelligence (Permanent Select), for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-03'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committees on Armed Services, Transportation and Infrastructure, Foreign
+    Affairs, and Intelligence (Permanent Select), for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-02'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S2672-2674; text: S2672-2674)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-02'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S2672-2674; text: S2672-2674)'
+  type: Floor
+  chamber: null
+- date: '2017-03-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 29.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-21.
+  type: Committee
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-21.
+  type: Committee
+  chamber: null
+- date: '2017-01-24'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

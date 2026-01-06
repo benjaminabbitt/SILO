@@ -1,0 +1,39 @@
+bill_id: s1756-117
+congress: 117
+bill_type: s
+bill_number: 1756
+display_number: S. 1756
+title: Advancing Human Spaceflight Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2021-05-20'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1756
+  gpo: https://api.congress.gov/v3/bill/117/s/1756/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1756/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2021-05-20'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

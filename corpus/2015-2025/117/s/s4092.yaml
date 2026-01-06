@@ -1,0 +1,42 @@
+bill_id: s4092-117
+congress: 117
+bill_type: s
+bill_number: 4092
+display_number: S. 4092
+title: A bill to amend the Fair Labor Standards Act of 1938 to exempt certain employees
+  engaged in outdoor recreational outfitting or guiding services from maximum hours
+  requirements.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2022-04-27'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4092
+  gpo: https://api.congress.gov/v3/bill/117/s/4092/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4092/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2022-04-27'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

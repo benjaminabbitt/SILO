@@ -1,0 +1,146 @@
+# SILO Framework Data Sources Configuration
+# This file configures data sources for fetching regulation analysis data
+
+# OpenSecrets API for lobbying data
+# Get your API key at: https://www.opensecrets.org/api/
+opensecrets:
+  base_url: https://www.opensecrets.org/api/
+  api_key: ${OPENSECRETS_API_KEY}  # Set via environment variable
+  timeout: 30
+  rate_limit: 1.0  # requests per second
+
+# Census Bureau API for demographic/business data
+# API key recommended: https://api.census.gov/data/key_signup.html
+census:
+  base_url: https://api.census.gov/data/
+  api_key: ${CENSUS_API_KEY}  # Set via environment variable
+  timeout: 60
+
+# Static/pre-researched regulation data
+static_data:
+  data:
+    regulations:
+      # Paradigm Case from SILO Framework document
+      Sugar Program:
+        description: "U.S. Sugar price supports and import quotas"
+        total_annual_cost: 3000000000  # $3 billion (GAO 2024)
+        num_beneficiaries: 4500  # ~4,500 sugar farms (USDA)
+        num_cost_bearers: 330000000  # 330M Americans
+        leverage:
+          lobby: 6  # ASA ~$2M/year
+          size: 10  # Very small group, highly coordinated
+          revolving_door: 8  # 78% of sugar lobbyists have prior govt employment
+          geographic_concentration: 8  # Concentrated in FL and LA delegations
+        opposition:
+          organization: 1  # No dedicated anti-sugar-program organization
+          lobby: 1  # No measurable consumer lobbying on sugar prices
+          salience: 1.5  # Below public attention threshold
+          preexisting_infrastructure: 1  # No pre-existing infrastructure
+
+      Jones Act:
+        description: "Merchant Marine Act of 1920 - cabotage restrictions"
+        total_annual_cost: 1900000000  # ~$1.9 billion annual cost
+        num_beneficiaries: 5000  # US-flagged vessel operators and crews
+        num_cost_bearers: 330000000  # All US consumers
+        leverage:
+          lobby: 7  # Maritime unions and shipbuilders
+          size: 7  # ~5,000 direct beneficiaries
+          revolving_door: 7  # Moderate revolving door
+          geographic_concentration: 7  # Shipyards in specific states
+        opposition:
+          organization: 2  # Some academic/policy opposition
+          lobby: 2  # Limited consumer interest lobbying
+          salience: 3  # Occasionally in news during disasters
+          preexisting_infrastructure: 2  # Limited
+
+      Copyright Term Extension (CTEA):
+        description: "Sonny Bono Copyright Term Extension Act of 1998"
+        total_annual_cost: 500000000  # Estimated annual transfer
+        num_beneficiaries: 50  # Major media companies
+        num_cost_bearers: 330000000  # All Americans
+        leverage:
+          lobby: 9  # RIAA/MPAA extensive lobbying
+          size: 10  # Very few beneficiaries
+          revolving_door: 8  # High revolving door
+          geographic_concentration: 6  # Hollywood/Nashville concentration
+        opposition:
+          organization: 5  # EFF, Public Knowledge, etc.
+          lobby: 5  # Some public interest lobbying
+          salience: 5  # Moderate awareness
+          preexisting_infrastructure: 6  # Tech community organized
+
+      Certificate of Need Laws:
+        description: "State-level hospital entry restrictions"
+        total_annual_cost: 2000000000  # Estimated annual cost
+        num_beneficiaries: 3000  # Existing hospitals
+        num_cost_bearers: 200000000  # Patients in CON states
+        leverage:
+          lobby: 7  # Hospital associations
+          size: 8  # Relatively small number of hospitals
+          revolving_door: 6  # Some revolving door
+          geographic_concentration: 5  # State-by-state
+        opposition:
+          organization: 3  # Some policy groups
+          lobby: 3  # Limited
+          salience: 2  # Low public awareness
+          preexisting_infrastructure: 3  # FTC, some states reforming
+
+      Taxi Medallions:
+        description: "Municipal taxi licensing restrictions"
+        total_annual_cost: 500000000  # Estimated across major cities
+        num_beneficiaries: 10000  # Medallion owners
+        num_cost_bearers: 50000000  # Urban residents
+        leverage:
+          lobby: 5  # Local taxi associations
+          size: 6  # ~10,000 medallion owners
+          revolving_door: 5  # Moderate
+          geographic_concentration: 7  # City-specific concentration
+        opposition:
+          organization: 1  # No organized opposition (pre-Uber)
+          lobby: 1  # No consumer lobbying
+          salience: 2  # Low awareness
+          preexisting_infrastructure: 1  # None
+
+      Parking Minimums:
+        description: "Municipal minimum parking requirements"
+        total_annual_cost: 100000000  # Housing cost increase
+        num_beneficiaries: 1000000  # Current car owners/residents
+        num_cost_bearers: 100000  # Housing seekers, future residents
+        leverage:
+          lobby: 5  # Local NIMBYs, auto industry
+          size: 1  # Very large beneficiary group
+          revolving_door: 3  # Low revolving door
+          geographic_concentration: 5  # Local
+        opposition:
+          organization: 3  # YIMBY groups emerging
+          lobby: 2  # Some urbanist lobbying
+          salience: 4  # Growing awareness
+          preexisting_infrastructure: 3  # YIMBY organizations
+
+      Mortgage Interest Deduction:
+        description: "Federal income tax deduction for mortgage interest"
+        total_annual_cost: 30000000000  # ~$30B annual tax expenditure
+        num_beneficiaries: 30000000  # Homeowners with mortgages
+        num_cost_bearers: 330000000  # All taxpayers
+        leverage:
+          lobby: 7  # NAR, homebuilders
+          size: 2  # Large beneficiary group
+          revolving_door: 6  # Moderate
+          geographic_concentration: 3  # Nationwide
+        opposition:
+          organization: 4  # Think tanks, policy groups
+          lobby: 4  # Some opposition lobbying
+          salience: 3  # Moderate awareness
+          preexisting_infrastructure: 4  # Policy community
+
+# Regulation sources (for dynamic data fetching)
+regulations:
+  - name: sugar_program
+    type: static
+    config:
+      key: "Sugar Program"
+
+  - name: jones_act
+    type: static
+    config:
+      key: "Jones Act"

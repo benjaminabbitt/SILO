@@ -1,0 +1,49 @@
+bill_id: s3435-117
+congress: 117
+bill_type: s
+bill_number: 3435
+display_number: S. 3435
+title: National Heritage Area Authority Extension Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 230.
+last_action_date: '2021-12-17'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3435
+  gpo: https://api.congress.gov/v3/bill/117/s/3435/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3435/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2021-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 230.
+  type: Calendars
+  chamber: senate
+- date: '2021-12-17'
+  text: Committee on Energy and Natural Resources. Original measure reported to Senate
+    by Senator Manchin. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-12-17'
+  text: Committee on Energy and Natural Resources. Original measure reported to Senate
+    by Senator Manchin. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-12-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

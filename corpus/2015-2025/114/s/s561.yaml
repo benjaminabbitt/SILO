@@ -1,0 +1,39 @@
+bill_id: s561-114
+congress: 114
+bill_type: s
+bill_number: 561
+display_number: S. 561
+title: Polar Bear Conservation and Fairness Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2015-02-25'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/561
+  gpo: https://api.congress.gov/v3/bill/114/s/561/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/561/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2015-02-25'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

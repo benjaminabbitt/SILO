@@ -1,0 +1,38 @@
+bill_id: s3770-117
+congress: 117
+bill_type: s
+bill_number: 3770
+display_number: S. 3770
+title: PRICE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Budget.
+last_action_date: '2022-03-07'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3770
+  gpo: https://api.congress.gov/v3/bill/117/s/3770/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3770/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2022-03-07'
+  text: Read twice and referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

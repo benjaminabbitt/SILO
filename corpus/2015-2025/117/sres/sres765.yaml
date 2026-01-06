@@ -1,0 +1,59 @@
+bill_id: sres765-117
+congress: 117
+bill_type: sres
+bill_number: 765
+display_number: S.Res. 765
+title: A resolution designating October 8, 2022, as "National Hydrogen and Fuel Cell
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-15'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 09/15/2022 CR S4642)'
+last_action_date: '2022-09-28'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/765
+  gpo: https://api.congress.gov/v3/bill/117/sres/765/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/765/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2022-09-28'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 09/15/2022 CR S4642)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 09/15/2022 CR S4642)'
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S5164)'
+  type: Discharge
+  chamber: senate
+- date: '2022-09-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-09-15'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S4642)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

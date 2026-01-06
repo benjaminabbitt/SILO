@@ -1,0 +1,60 @@
+bill_id: s1405-115
+congress: 115
+bill_type: s
+bill_number: 1405
+display_number: S. 1405
+title: Federal Aviation Administration Reauthorization Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 407.
+last_action_date: '2018-05-09'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1405
+  gpo: https://api.congress.gov/v3/bill/115/s/1405/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1405/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-05-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 407.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-09'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-243.
+    Supplemental views filed.
+  type: Committee
+  chamber: senate
+- date: '2018-05-09'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-243.
+    Supplemental views filed.
+  type: Committee
+  chamber: null
+- date: '2017-06-29'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-22'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sres265-115
+congress: 115
+bill_type: sres
+bill_number: 265
+display_number: S.Res. 265
+title: A resolution designating September 22, 2017, as "National Falls Prevention
+  Awareness Day" to raise awareness and encourage the prevention of falls among older
+  adults.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5867-5868; text: CR
+  S5866-5867)'
+last_action_date: '2017-09-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/265
+  gpo: https://api.congress.gov/v3/bill/115/sres/265/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/265/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2017-09-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5867-5868; text: CR
+    S5866-5867)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5867-5868; text: CR S5866-5867)'
+  type: Floor
+  chamber: null
+- date: '2017-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

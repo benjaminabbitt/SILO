@@ -1,0 +1,39 @@
+bill_id: s4389-116
+congress: 116
+bill_type: s
+bill_number: 4389
+display_number: S. 4389
+title: A bill to make certain irrigation districts eligible for Pick-Sloan Missouri
+  Basin Program pumping power, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2020-07-30'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4389
+  gpo: https://api.congress.gov/v3/bill/116/s/4389/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4389/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cramer, Kevin [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: C001096
+actions:
+- date: '2020-07-30'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

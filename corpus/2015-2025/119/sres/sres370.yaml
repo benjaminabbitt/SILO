@@ -1,0 +1,46 @@
+bill_id: sres370-119
+congress: 119
+bill_type: sres
+bill_number: 370
+display_number: S.Res. 370
+title: A resolution commending the Superdome on the occasion of its golden jubilee
+  and its years of service to the State of Louisiana and the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-02'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5520; text: CR S5516)'
+last_action_date: '2025-08-02'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/370
+  gpo: https://api.congress.gov/v3/bill/119/sres/370/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/370/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2025-08-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5520; text: CR S5516)'
+  type: Floor
+  chamber: senate
+- date: '2025-08-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-08-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

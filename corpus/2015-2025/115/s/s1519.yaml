@@ -1,0 +1,85 @@
+bill_id: s1519-115
+congress: 115
+bill_type: s
+bill_number: 1519
+display_number: S. 1519
+title: National Defense Authorization Act for Fiscal Year 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-10'
+status: died_on_floor
+latest_action: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+  CR S1886-1892, S1892-1931)'
+last_action_date: '2018-03-22'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1519
+  gpo: https://api.congress.gov/v3/bill/115/s/1519/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1519/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2018-03-22'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S1886-1892, S1892-1931)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-18'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S270)
+  type: Floor
+  chamber: senate
+- date: '2017-12-19'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S8073)
+  type: Floor
+  chamber: senate
+- date: '2017-11-29'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S7367-7393)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-28'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S7351-7355)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-27'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S6159-6175)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-26'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S6097-6121;
+    S6122-6127)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-25'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S5881)
+  type: Floor
+  chamber: senate
+- date: '2017-07-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 165.
+  type: Calendars
+  chamber: senate
+- date: '2017-07-10'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    McCain. With written report No. 115-125. Additional views filed.
+  type: Committee
+  chamber: senate
+- date: '2017-07-10'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    McCain. With written report No. 115-125. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2017-07-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

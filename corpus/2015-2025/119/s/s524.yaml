@@ -1,0 +1,70 @@
+bill_id: s524-119
+congress: 119
+bill_type: s
+bill_number: 524
+display_number: S. 524
+title: Coast Guard Authorization Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-11'
+status: passed_senate
+latest_action: Held at the Desk
+last_action_date: '2025-03-10'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/524
+  gpo: https://api.congress.gov/v3/bill/119/s/524/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/524/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-03-10'
+  text: Held at the Desk
+  type: Floor
+  chamber: null
+- date: '2025-03-10'
+  text: Received in the House
+  type: Floor
+  chamber: null
+- date: '2025-03-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-03-05'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S1521-1568; text: CR S1522-1568)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-05'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-03-05'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-03-05'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2025-02-11'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

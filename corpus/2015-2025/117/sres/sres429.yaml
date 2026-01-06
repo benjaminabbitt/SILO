@@ -1,0 +1,48 @@
+bill_id: sres429-117
+congress: 117
+bill_type: sres
+bill_number: 429
+display_number: S.Res. 429
+title: A resolution designating October 26, 2021, as the "Day of the Deployed".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-27'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7432-7433; text: CR
+  S7418-7419)'
+last_action_date: '2021-10-27'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/429
+  gpo: https://api.congress.gov/v3/bill/117/sres/429/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/429/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2021-10-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7432-7433; text: CR
+    S7418-7419)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7432-7433; text: CR S7418-7419)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

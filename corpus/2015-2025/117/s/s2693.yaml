@@ -1,0 +1,66 @@
+bill_id: s2693-117
+congress: 117
+bill_type: s
+bill_number: 2693
+display_number: S. 2693
+title: Salton Sea Projects Improvements Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-10'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 533.
+last_action_date: '2022-10-18'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2693
+  gpo: https://api.congress.gov/v3/bill/117/s/2693/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2693/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 533.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 with an amendment. With written
+    report No. 117-182.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 with an amendment. With written
+    report No. 117-182.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with amendments
+    favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-08-10'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S6282-6283)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

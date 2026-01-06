@@ -1,0 +1,40 @@
+bill_id: s3289-119
+congress: 119
+bill_type: s
+bill_number: 3289
+display_number: S. 3289
+title: A bill to amend section 923 of title 18, United States Code, to require an
+  electronic, searchable database of the importation, production, shipment, receipt,
+  sale, or other disposition of firearms.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-12-01'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3289
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2025-12-01'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

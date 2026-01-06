@@ -1,0 +1,42 @@
+bill_id: s4817-117
+congress: 117
+bill_type: s
+bill_number: 4817
+display_number: S. 4817
+title: A bill to prevent the use of additional Internal Revenue Service funds from
+  being used for audits of taxpayers with taxable incomes below $400,000 in order
+  to protect low- and middle-income earning American taxpayers from an onslaught of
+  audits from an army of new Internal Revenue Service auditors funded by an unprecedented,
+  nearly $80,000,000,000, infusion of new funds.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-09-12'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4817
+  gpo: https://api.congress.gov/v3/bill/117/s/4817/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4817/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2022-09-12'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

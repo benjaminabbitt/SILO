@@ -1,0 +1,140 @@
+bill_id: s1596-114
+congress: 114
+bill_type: s
+bill_number: 1596
+display_number: S. 1596
+title: A bill to designate the facility of the United States Postal Service located
+  at 2082 Stringtown Road in Grove City, Ohio, as the "Specialist Joseph W. Riley
+  Post Office Building".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-17'
+status: became_law
+latest_action: 'Became Public Law No: 114-134.'
+last_action_date: '2016-03-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1596
+  gpo: https://api.congress.gov/v3/bill/114/s/1596/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1596/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2016-03-09'
+  text: 'Became Public Law No: 114-134.'
+  type: President
+  chamber: null
+- date: '2016-03-09'
+  text: 'Became Public Law No: 114-134.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-09'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-03-09'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-04'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-03-04'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-03-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1070)'
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1070)'
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1596.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: 'Considered under suspension of the rules. (consideration: CR H1069-1070)'
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: Mr. Russell moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-10-09'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-10-09'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-09-08'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-08-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6424-6425; text as passed Senate: CR S6424)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S6424-6425; text as passed Senate: CR S6424)'
+  type: Floor
+  chamber: null
+- date: '2015-07-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 172.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-17'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

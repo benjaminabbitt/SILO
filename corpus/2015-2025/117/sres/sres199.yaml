@@ -1,0 +1,48 @@
+bill_id: sres199-117
+congress: 117
+bill_type: sres
+bill_number: 199
+display_number: S.Res. 199
+title: A resolution condemning the horrific shootings in Atlanta, Georgia, on March
+  16, 2021, and reaffirming the commitment of the Senate to combating hate, bigotry,
+  and violence against the Asian American and Pacific Islander community.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2369; text: CR S2369)'
+last_action_date: '2021-04-29'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 34
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/199
+  gpo: https://api.congress.gov/v3/bill/117/sres/199/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/199/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2021-04-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2369; text: CR S2369)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2369; text: CR S2369)'
+  type: Floor
+  chamber: null
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

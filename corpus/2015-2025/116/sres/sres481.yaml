@@ -1,0 +1,60 @@
+bill_id: sres481-116
+congress: 116
+bill_type: sres
+bill_number: 481
+display_number: S.Res. 481
+title: A resolution commemorating the 75th anniversary of the liberation of the Auschwitz
+  extermination camp in Nazi-occupied Poland.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-21'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 01/21/2020 CR S437)'
+last_action_date: '2020-02-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 55
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/481
+  gpo: https://api.congress.gov/v3/bill/116/sres/481/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/481/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2020-02-24'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 01/21/2020 CR S437)'
+  type: Floor
+  chamber: senate
+- date: '2020-02-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 01/21/2020 CR S437)'
+  type: Floor
+  chamber: null
+- date: '2020-02-24'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S1120-1121)'
+  type: Discharge
+  chamber: senate
+- date: '2020-02-24'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S1120-1121)'
+  type: Committee
+  chamber: null
+- date: '2020-01-21'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

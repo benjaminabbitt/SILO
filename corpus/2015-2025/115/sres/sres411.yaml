@@ -1,0 +1,41 @@
+bill_id: sres411-115
+congress: 115
+bill_type: sres
+bill_number: 411
+display_number: S.Res. 411
+title: A resolution recognizing the 50th anniversary of the first 9-1-1 call in the
+  United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced: CR S1169)'
+last_action_date: '2018-02-15'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/411
+  gpo: https://api.congress.gov/v3/bill/115/sres/411/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/411/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-02-15'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S1169)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

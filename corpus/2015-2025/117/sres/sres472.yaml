@@ -1,0 +1,79 @@
+bill_id: sres472-117
+congress: 117
+bill_type: sres
+bill_number: 472
+display_number: S.Res. 472
+title: A resolution reaffirming the partnership between the United States and the
+  Dominican Republic and advancing opportunities to deepen diplomatic, economic, and
+  security cooperation between the two nations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-07'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and with a preamble
+  by Unanimous Consent. (text of amendment in the nature of a substitute: CR S9754)'
+last_action_date: '2022-12-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/472
+  gpo: https://api.congress.gov/v3/bill/117/sres/472/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/472/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-12-21'
+  text: 'Resolution agreed to in Senate with an amendment and with a preamble by Unanimous
+    Consent. (text of amendment in the nature of a substitute: CR S9754)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and with a preamble by Unanimous Consent.(text of amendment in the nature of a
+    substitute: CR S9754)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: The committee substitute withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-12-21'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S9753-9755)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 602.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S8964-8965)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

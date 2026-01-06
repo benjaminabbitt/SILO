@@ -1,0 +1,45 @@
+bill_id: sres414-119
+congress: 119
+bill_type: sres
+bill_number: 414
+display_number: S.Res. 414
+title: A resolution designating September 2025 as "National Child Awareness Month"
+  to promote awareness of charities that benefit children as well as youth-serving
+  organizations throughout the United States and recognizing the efforts made by those
+  charities and organizations on behalf of children and youth as critical contributions
+  to the future of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-19'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)'
+last_action_date: '2025-09-19'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/414
+  gpo: https://api.congress.gov/v3/bill/119/sres/414/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/414/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2025-09-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null

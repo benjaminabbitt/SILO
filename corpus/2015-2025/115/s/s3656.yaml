@@ -1,0 +1,44 @@
+bill_id: s3656-115
+congress: 115
+bill_type: s
+bill_number: 3656
+display_number: S. 3656
+title: Department of Energy Veterans Health Initiative Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-26'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Senate Subcommittee on Energy.
+  Hearings held. With printed Hearing: S.Hrg. 115-534.'
+last_action_date: '2018-11-29'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3656
+  gpo: https://api.congress.gov/v3/bill/115/s/3656/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3656/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2018-11-29'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on Energy.
+    Hearings held. With printed Hearing: S.Hrg. 115-534.'
+  type: Committee
+  chamber: senate
+- date: '2018-11-26'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

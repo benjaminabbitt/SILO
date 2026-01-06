@@ -1,0 +1,62 @@
+bill_id: sres774-116
+congress: 116
+bill_type: sres
+bill_number: 774
+display_number: S.Res. 774
+title: A resolution honoring the United Nations World Food Programme on the occasion
+  of being awarded the 2020 Nobel Peace Prize.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-16'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (text: CR S7928)'
+last_action_date: '2020-12-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/774
+  gpo: https://api.congress.gov/v3/bill/116/sres/774/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/774/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2020-12-22'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (text: CR S7928)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(text: CR S7928)'
+  type: Floor
+  chamber: null
+- date: '2020-12-22'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7928)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-22'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-12-22'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-11-16'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6723)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

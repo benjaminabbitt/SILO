@@ -1,0 +1,43 @@
+bill_id: s2931-114
+congress: 114
+bill_type: s
+bill_number: 2931
+display_number: S. 2931
+title: Botnet Prevention Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-16'
+status: died_in_committee
+latest_action: Committee on the Judiciary Subcommittee on Crime and Terrorism. Hearings
+  held.
+last_action_date: '2016-05-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2931
+  gpo: https://api.congress.gov/v3/bill/114/s/2931/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2931/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2016-05-18'
+  text: Committee on the Judiciary Subcommittee on Crime and Terrorism. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2016-05-16'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

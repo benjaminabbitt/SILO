@@ -1,0 +1,40 @@
+bill_id: sres391-117
+congress: 117
+bill_type: sres
+bill_number: 391
+display_number: S.Res. 391
+title: A resolution expressing concern about the rise in illicit mining and trafficking
+  of gold in Latin America and the pervasive problem that such mining poses for the
+  security, stability, and environment of the region.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6744-6745)'
+last_action_date: '2021-09-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/391
+  gpo: https://api.congress.gov/v3/bill/117/sres/391/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/391/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-09-28'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6744-6745)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

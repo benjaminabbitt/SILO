@@ -1,0 +1,38 @@
+bill_id: s2492-115
+congress: 115
+bill_type: s
+bill_number: 2492
+display_number: S. 2492
+title: NICS Denial Notification Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2018-03-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2492
+  gpo: https://api.congress.gov/v3/bill/115/s/2492/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2492/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2018-03-05'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

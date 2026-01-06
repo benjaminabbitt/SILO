@@ -1,0 +1,62 @@
+bill_id: sres765-116
+congress: 116
+bill_type: sres
+bill_number: 765
+display_number: S.Res. 765
+title: A resolution calling on Congress, schools, and State and local educational
+  agencies to recognize the significant educational implications of dyslexia that
+  must be addressed, and designating October 2020 as "National Dyslexia Awareness
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-26'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: CR 10/26/2020 S6602)'
+last_action_date: '2020-11-12'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/765
+  gpo: https://api.congress.gov/v3/bill/116/sres/765/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/765/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2020-11-12'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: CR 10/26/2020 S6602)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: CR 10/26/2020 S6602)'
+  type: Floor
+  chamber: null
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6679)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6679)'
+  type: Committee
+  chamber: null
+- date: '2020-10-26'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

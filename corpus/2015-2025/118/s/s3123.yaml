@@ -1,0 +1,80 @@
+bill_id: s3123-118
+congress: 118
+bill_type: s
+bill_number: 3123
+display_number: S. 3123
+title: Modernizing Access to Our Public Waters Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-10-25'
+status: passed_senate
+latest_action: Received in the House.
+last_action_date: '2024-12-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/3123
+  gpo: https://api.congress.gov/v3/bill/118/s/3123/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/3123/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2024-12-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-18'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S7145; text: CR S7145-7146)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-18'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-11-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 595.
+  type: Calendars
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-06-12'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 118-394.'
+  type: Committee
+  chamber: senate
+- date: '2023-10-25'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-10-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

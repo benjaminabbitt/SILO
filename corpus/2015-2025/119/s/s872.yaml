@@ -1,0 +1,59 @@
+bill_id: s872-119
+congress: 119
+bill_type: s
+bill_number: 872
+display_number: S. 872
+title: Stop Secret Spending Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-05'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 265.
+last_action_date: '2025-11-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/872
+  gpo: https://api.congress.gov/v3/bill/119/s/872/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/872/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-11-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 265.
+  type: Calendars
+  chamber: senate
+- date: '2025-11-07'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Paul with amendments. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-11-07'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Paul with amendments. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-30'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

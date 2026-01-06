@@ -1,0 +1,46 @@
+bill_id: sres495-119
+congress: 119
+bill_type: sres
+bill_number: 495
+display_number: S.Res. 495
+title: A resolution recognizing the 50th anniversary of the end of the Vietnam War
+  and honoring the United States veterans who served during the conflict.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-10'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8183; text: CR S8134-8135)'
+last_action_date: '2025-11-10'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/495
+  gpo: https://api.congress.gov/v3/bill/119/sres/495/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/495/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-11-10'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8183; text: CR S8134-8135)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-10'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-11-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

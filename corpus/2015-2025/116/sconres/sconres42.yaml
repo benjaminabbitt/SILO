@@ -1,0 +1,41 @@
+bill_id: sconres42-116
+congress: 116
+bill_type: sconres
+bill_number: 42
+display_number: S.Con.Res. 42
+title: A concurrent resolution expressing the sense of Congress that August 30, 2020,
+  be observed as the 130th anniversary of the 1890 Land-Grant Educational Institutions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Agriculture, Nutrition, and Forestry.
+  (text: CR S4638)'
+last_action_date: '2020-07-30'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/42
+  gpo: https://api.congress.gov/v3/bill/116/sconres/42/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/42/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2020-07-30'
+  text: 'Referred to the Committee on Agriculture, Nutrition, and Forestry. (text:
+    CR S4638)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

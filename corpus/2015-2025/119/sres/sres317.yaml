@@ -1,0 +1,41 @@
+bill_id: sres317-119
+congress: 119
+bill_type: sres
+bill_number: 317
+display_number: S.Res. 317
+title: A resolution commending the courage, bravery, and resolve of the fathers, mothers,
+  sons, and daughters of Cuba, who, 4 years ago, stood in the face of brutal harassment,
+  beatings, and torture to protest against the Communist Cuban regime, demanding access
+  to their fundamental rights to life, dignity, and freedom.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-10'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S4318)'
+last_action_date: '2025-07-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/317
+  gpo: https://api.congress.gov/v3/bill/119/sres/317/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/317/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-07-10'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S4318)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: sres330-114
+congress: 114
+bill_type: sres
+bill_number: 330
+display_number: S.Res. 330
+title: A resolution congratulating the Tunisian National Dialogue Quartet for winning
+  the 2015 Nobel Peace Prize.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-07'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 366.
+last_action_date: '2016-02-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/330
+  gpo: https://api.congress.gov/v3/bill/114/sres/330/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/330/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2016-02-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 366.
+  type: Calendars
+  chamber: senate
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S8440-8441)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

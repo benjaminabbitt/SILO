@@ -1,0 +1,42 @@
+bill_id: sres678-117
+congress: 117
+bill_type: sres
+bill_number: 678
+display_number: S.Res. 678
+title: A resolution recognizing the month of June 2022 as "Immigrant Heritage Month",
+  a celebration of the accomplishments and contributions of immigrants and their children
+  in making the United States a healthier, safer, more diverse, prosperous country,
+  and acknowledging the importance of immigrants and their children to the future
+  successes of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-15'
+status: died_in_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2022-06-15'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/678
+  gpo: https://api.congress.gov/v3/bill/117/sres/678/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/678/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-06-15'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

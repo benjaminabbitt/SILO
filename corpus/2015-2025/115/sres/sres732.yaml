@@ -1,0 +1,41 @@
+bill_id: sres732-115
+congress: 115
+bill_type: sres
+bill_number: 732
+display_number: S.Res. 732
+title: A resolution expressing the sense of the Senate that the United States should
+  recognize Israel's sovereignty over the Golan Heights.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S7657-7658)'
+last_action_date: '2018-12-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/732
+  gpo: https://api.congress.gov/v3/bill/115/sres/732/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/732/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2018-12-17'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S7657-7658)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

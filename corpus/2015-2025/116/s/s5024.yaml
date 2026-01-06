@@ -1,0 +1,39 @@
+bill_id: s5024-116
+congress: 116
+bill_type: s
+bill_number: 5024
+display_number: S. 5024
+title: National Ocean Exploration Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2020-12-16'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5024
+  gpo: https://api.congress.gov/v3/bill/116/s/5024/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5024/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-12-16'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

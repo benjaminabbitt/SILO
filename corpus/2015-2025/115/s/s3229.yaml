@@ -1,0 +1,40 @@
+bill_id: s3229-115
+congress: 115
+bill_type: s
+bill_number: 3229
+display_number: S. 3229
+title: Energy Security Cooperation with Allied Partners in Europe Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations. (Sponsor
+  introductory remarks on measure. (CR S5069)
+last_action_date: '2018-07-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3229
+  gpo: https://api.congress.gov/v3/bill/115/s/3229/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3229/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2018-07-18'
+  text: Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure. (CR S5069)
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

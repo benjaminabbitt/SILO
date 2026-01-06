@@ -1,0 +1,38 @@
+bill_id: sjres12-116
+congress: 116
+bill_type: sjres
+bill_number: 12
+display_number: S.J.Res. 12
+title: AFGHAN Service Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2019-03-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/12
+  gpo: https://api.congress.gov/v3/bill/116/sjres/12/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/12/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2019-03-04'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

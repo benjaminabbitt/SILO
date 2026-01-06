@@ -1,0 +1,59 @@
+bill_id: s4902-117
+congress: 117
+bill_type: s
+bill_number: 4902
+display_number: S. 4902
+title: Invent Here, Make Here for Homeland Security Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 617.
+last_action_date: '2022-12-12'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4902
+  gpo: https://api.congress.gov/v3/bill/117/s/4902/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4902/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2022-12-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 617.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-12'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-239.
+  type: Committee
+  chamber: senate
+- date: '2022-12-12'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-239.
+  type: Committee
+  chamber: null
+- date: '2022-09-28'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-09-21'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

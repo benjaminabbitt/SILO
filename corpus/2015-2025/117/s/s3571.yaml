@@ -1,0 +1,49 @@
+bill_id: s3571-117
+congress: 117
+bill_type: s
+bill_number: 3571
+display_number: S. 3571
+title: Good Samaritan Remediation of Abandoned Hardrock Mines Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-03'
+status: died_in_committee
+latest_action: Committee on Environment and Public Works Subcommittee on Fisheries,
+  Wildlife, and Water. Hearings held.
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3571
+  gpo: https://api.congress.gov/v3/bill/117/s/3571/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3571/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2022-09-29'
+  text: Committee on Environment and Public Works Subcommittee on Fisheries, Wildlife,
+    and Water. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-09-29'
+  text: Committee on Environment and Public Works Subcommittee on Chemical Safety,
+    Waste Management, Environmental Justice, and Regulatory Oversight. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-02-03'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

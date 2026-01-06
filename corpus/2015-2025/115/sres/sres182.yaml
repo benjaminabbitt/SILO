@@ -1,0 +1,48 @@
+bill_id: sres182-115
+congress: 115
+bill_type: sres
+bill_number: 182
+display_number: S.Res. 182
+title: A resolution designating May 2017 as "Melanoma Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3225; text as passed
+  Senate: CR S3224)'
+last_action_date: '2017-05-25'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/182
+  gpo: https://api.congress.gov/v3/bill/115/sres/182/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/182/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2017-05-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3225; text as passed
+    Senate: CR S3224)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3225; text as passed Senate: CR S3224)'
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

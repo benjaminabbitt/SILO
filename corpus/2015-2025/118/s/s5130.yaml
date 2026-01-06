@@ -1,0 +1,68 @@
+bill_id: s5130-118
+congress: 118
+bill_type: s
+bill_number: 5130
+display_number: S. 5130
+title: Opioid Overdose Data Collection Enhancement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-09-19'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2024-12-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5130
+  gpo: https://api.congress.gov/v3/bill/118/s/5130/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5130/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2024-12-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-17'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7096-7097; text: CR S7096-7097)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2024-12-17'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2024-09-19'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

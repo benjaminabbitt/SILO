@@ -1,0 +1,47 @@
+bill_id: sres520-116
+congress: 116
+bill_type: sres
+bill_number: 520
+display_number: S.Res. 520
+title: A resolution designating March 6, 2020, as "National Speech and Debate Education
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-27'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S1236; text: CR S1233)'
+last_action_date: '2020-02-27'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/520
+  gpo: https://api.congress.gov/v3/bill/116/sres/520/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/520/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2020-02-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S1236; text: CR S1233)'
+  type: Floor
+  chamber: senate
+- date: '2020-02-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S1236;
+    text: CR S1233)'
+  type: Floor
+  chamber: null
+- date: '2020-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

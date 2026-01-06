@@ -1,0 +1,60 @@
+bill_id: sres405-115
+congress: 115
+bill_type: sres
+bill_number: 405
+display_number: S.Res. 405
+title: A resolution designating the third week of March 2018 as "National CACFP Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-13'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-03-22'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/405
+  gpo: https://api.congress.gov/v3/bill/115/sres/405/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/405/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-03-22'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-03-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S1978)'
+  type: Discharge
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S1978)'
+  type: Committee
+  chamber: null
+- date: '2018-02-13'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S909-910)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

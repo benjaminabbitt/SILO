@@ -1,0 +1,48 @@
+bill_id: sres316-115
+congress: 115
+bill_type: sres
+bill_number: 316
+display_number: S.Res. 316
+title: A resolution recognizing National Native American Heritage Month and celebrating
+  the heritages and cultures of Native Americans and the contributions of Native Americans
+  to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-31'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6931; text: CR S6930)'
+last_action_date: '2017-10-31'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/316
+  gpo: https://api.congress.gov/v3/bill/115/sres/316/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/316/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2017-10-31'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6931; text: CR S6930)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-31'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6931; text: CR S6930)'
+  type: Floor
+  chamber: null
+- date: '2017-10-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

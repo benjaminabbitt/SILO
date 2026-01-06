@@ -1,0 +1,129 @@
+bill_id: s1300-114
+congress: 114
+bill_type: s
+bill_number: 1300
+display_number: S. 1300
+title: Adoptive Family Relief Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-12'
+status: became_law
+latest_action: 'Became Public Law No: 114-70.'
+last_action_date: '2015-10-16'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1300
+  gpo: https://api.congress.gov/v3/bill/114/s/1300/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1300/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-10-16'
+  text: 'Became Public Law No: 114-70.'
+  type: President
+  chamber: null
+- date: '2015-10-16'
+  text: 'Became Public Law No: 114-70.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-10-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-10-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-10-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-10-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-10-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H6815-6816)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H6815-6816)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1300.
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'Considered under suspension of the rules. (consideration: CR H6815-6817)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: Mr. Franks (AZ) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-07-14'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5057; text as passed Senate: CR S5057)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-14'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S5057; text as passed Senate: CR S5057)'
+  type: Floor
+  chamber: null
+- date: '2015-07-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 145.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-09'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-07-09'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-07-09'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-05-12'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S2798)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

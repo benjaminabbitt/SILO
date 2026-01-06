@@ -1,0 +1,38 @@
+bill_id: s617-117
+congress: 117
+bill_type: s
+bill_number: 617
+display_number: S. 617
+title: Death Tax Repeal Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-09'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text: CR S1425)'
+last_action_date: '2021-03-09'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 36
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/617
+  gpo: https://api.congress.gov/v3/bill/117/s/617/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/617/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2021-03-09'
+  text: 'Read twice and referred to the Committee on Finance. (text: CR S1425)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

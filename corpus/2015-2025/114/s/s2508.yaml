@@ -1,0 +1,58 @@
+bill_id: s2508-114
+congress: 114
+bill_type: s
+bill_number: 2508
+display_number: S. 2508
+title: Youth Sports Concussion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 701.
+last_action_date: '2016-12-06'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2508
+  gpo: https://api.congress.gov/v3/bill/114/s/2508/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2508/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2016-12-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 701.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-27'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-02-04'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

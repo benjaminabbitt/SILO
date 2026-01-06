@@ -1,0 +1,43 @@
+bill_id: s1203-115
+congress: 115
+bill_type: s
+bill_number: 1203
+display_number: S. 1203
+title: A bill to require the Administrator of the Environmental Protection Agency
+  to establish a program under which the Administrator shall defer the designation
+  of an area as a nonattainment area for purposes of the 8-hour ozone national ambient
+  air quality standard if the area achieves and maintains certain standards under
+  a voluntary early action compact plan.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2017-05-23'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1203
+  gpo: https://api.congress.gov/v3/bill/115/s/1203/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1203/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2017-05-23'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

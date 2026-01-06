@@ -1,0 +1,61 @@
+bill_id: sconres28-117
+congress: 117
+bill_type: sconres
+bill_number: 28
+display_number: S.Con.Res. 28
+title: A concurrent resolution expressing the sense of Congress that September 30
+  should be observed as a national day of remembrance for the Native American children
+  who died while attending a United States Indian boarding school and recognizing,
+  honoring, and supporting the survivors of Indian boarding schools, their families,
+  and their communities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-20'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2022-01-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/28
+  gpo: https://api.congress.gov/v3/bill/117/sconres/28/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/28/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2022-01-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-01-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-01-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-01-20'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S387; text: CR S385-386)'
+  type: Floor
+  chamber: senate
+- date: '2022-01-20'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S387; text: CR S385-386)'
+  type: Floor
+  chamber: null
+- date: '2022-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

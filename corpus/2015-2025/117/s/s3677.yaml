@@ -1,0 +1,59 @@
+bill_id: s3677-117
+congress: 117
+bill_type: s
+bill_number: 3677
+display_number: S. 3677
+title: Post-Disaster Mental Health Response Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 504.
+last_action_date: '2022-09-27'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3677
+  gpo: https://api.congress.gov/v3/bill/117/s/3677/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3677/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2022-09-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 504.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-27'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-162.
+  type: Committee
+  chamber: senate
+- date: '2022-09-27'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-162.
+  type: Committee
+  chamber: null
+- date: '2022-03-30'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-02-17'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (text: CR S788)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

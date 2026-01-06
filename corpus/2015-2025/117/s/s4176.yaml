@@ -1,0 +1,68 @@
+bill_id: s4176-117
+congress: 117
+bill_type: s
+bill_number: 4176
+display_number: S. 4176
+title: A bill to amend the Infrastructure Investment and Jobs Act to modify the eligibility
+  requirements for certain small water storage and groundwater storage projects and
+  to authorize the use of funds for certain additional Carey Act projects, and for
+  other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-10'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 539.
+last_action_date: '2022-10-18'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4176
+  gpo: https://api.congress.gov/v3/bill/117/s/4176/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4176/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 539.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 with an amendment. With written
+    report No. 117-188.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 with an amendment. With written
+    report No. 117-188.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-05-10'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

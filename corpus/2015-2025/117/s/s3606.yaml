@@ -1,0 +1,75 @@
+bill_id: s3606-117
+congress: 117
+bill_type: s
+bill_number: 3606
+display_number: S. 3606
+title: A bill to amend title 38, United States Code, to eliminate the requirement
+  to specify an effective period of transfer of Post-9/11 educational assistance to
+  a dependent, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-09'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-08-09'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3606
+  gpo: https://api.congress.gov/v3/bill/117/s/3606/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3606/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tuberville, Tommy [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: T000278
+actions:
+- date: '2022-08-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-08-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-08-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-08-04'
+  text: 'Passed Senate without amendment by Voice Vote. (text: CR S4033)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-04'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(text:
+    CR S4033)'
+  type: Floor
+  chamber: null
+- date: '2022-08-04'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S4033)'
+  type: Discharge
+  chamber: senate
+- date: '2022-08-04'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S4033)'
+  type: Committee
+  chamber: null
+- date: '2022-07-13'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-02-09'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

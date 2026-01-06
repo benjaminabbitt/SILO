@@ -1,0 +1,79 @@
+bill_id: s93-119
+congress: 119
+bill_type: s
+bill_number: 93
+display_number: S. 93
+title: Harmful Algal Bloom and Hypoxia Research and Control Amendments Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-14'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-09-11'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/93
+  gpo: https://api.congress.gov/v3/bill/119/s/93/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/93/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-09-11'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-09-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-09-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-09-10'
+  text: Passed Senate without amendment and an amendment to the Title by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-09-10'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment and an amendment
+    to the Title by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-07-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 109.
+  type: Calendars
+  chamber: senate
+- date: '2025-07-01'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    without amendment and an amendment to the title. With written report No. 119-34.
+  type: Committee
+  chamber: senate
+- date: '2025-07-01'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    without amendment and an amendment to the title. With written report No. 119-34.
+  type: Committee
+  chamber: null
+- date: '2025-02-05'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-14'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

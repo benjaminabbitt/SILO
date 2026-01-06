@@ -1,0 +1,39 @@
+bill_id: sres409-116
+congress: 116
+bill_type: sres
+bill_number: 409
+display_number: S.Res. 409
+title: A resolution requesting information on Turkey's human rights practices in Syria
+  pursuant to section 502B(c) of the Foreign Assistance Act of 1961.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6451)'
+last_action_date: '2019-11-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/409
+  gpo: https://api.congress.gov/v3/bill/116/sres/409/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/409/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-11-06'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6451)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

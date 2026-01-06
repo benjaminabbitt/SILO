@@ -1,0 +1,79 @@
+bill_id: s1440-119
+congress: 119
+bill_type: s
+bill_number: 1440
+display_number: S. 1440
+title: Uniformed Services Leave Parity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-10'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-10-17'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1440
+  gpo: https://api.congress.gov/v3/bill/119/s/1440/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1440/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2025-10-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-10-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-10-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-10-09'
+  text: Passed Senate without amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-10-09'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-09-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 151.
+  type: Calendars
+  chamber: senate
+- date: '2025-09-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-09-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-30'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-04-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sres227-114
+congress: 114
+bill_type: sres
+bill_number: 227
+display_number: S.Res. 227
+title: A resolution condemning the attacks of July 16, 2015, in Chattanooga, Tennessee,
+  honoring the members of the Armed Forces who lost their lives, and expressing support
+  and prayers for all those affected.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-21'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5429; text as passed
+  Senate: CR S5214)'
+last_action_date: '2015-07-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/227
+  gpo: https://api.congress.gov/v3/bill/114/sres/227/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/227/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2015-07-21'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5429; text as passed
+    Senate: CR S5214)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-21'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5429; text as passed Senate: CR S5214)'
+  type: Floor
+  chamber: null
+- date: '2015-07-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

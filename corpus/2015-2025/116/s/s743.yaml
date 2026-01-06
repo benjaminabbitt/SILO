@@ -1,0 +1,139 @@
+bill_id: s743-116
+congress: 116
+bill_type: s
+bill_number: 743
+display_number: S. 743
+title: Merrill's Marauders Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-12'
+status: became_law
+latest_action: 'Became Public Law No: 116-170.'
+last_action_date: '2020-10-17'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 76
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/743
+  gpo: https://api.congress.gov/v3/bill/116/s/743/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/743/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2020-10-17'
+  text: 'Became Public Law No: 116-170.'
+  type: President
+  chamber: null
+- date: '2020-10-17'
+  text: 'Became Public Law No: 116-170.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-17'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-17'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-06'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-10-06'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-09-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: 'On passage Passed without objection. (text: CR H4712)'
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: 'Considered by unanimous consent. (consideration: CR H4712)'
+  type: Floor
+  chamber: null
+- date: '2020-09-22'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2020-09-22'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2020-09-22'
+  text: Committee on Financial Services discharged.
+  type: Discharge
+  chamber: null
+- date: '2020-09-22'
+  text: Committee on Financial Services discharged.
+  type: Committee
+  chamber: null
+- date: '2020-09-22'
+  text: Mr. Cleaver asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2019-12-09'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-12-09'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-12-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-12-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-12-05'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S6895-6896)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-05'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S6895-6896)'
+  type: Floor
+  chamber: null
+- date: '2019-12-05'
+  text: 'Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent. (consideration: CR S6895-6896)'
+  type: Discharge
+  chamber: senate
+- date: '2019-12-05'
+  text: 'Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.(consideration: CR S6895-6896)'
+  type: Committee
+  chamber: null
+- date: '2019-03-12'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

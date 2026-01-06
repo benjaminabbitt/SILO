@@ -1,0 +1,44 @@
+bill_id: s2718-116
+congress: 116
+bill_type: s
+bill_number: 2718
+display_number: S. 2718
+title: Western Water Security Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-28'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on Water and
+  Power. Hearings held. With printed Hearing: S.Hrg. 116-375.'
+last_action_date: '2020-07-22'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2718
+  gpo: https://api.congress.gov/v3/bill/116/s/2718/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2718/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2020-07-22'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held. With printed Hearing: S.Hrg. 116-375.'
+  type: Committee
+  chamber: senate
+- date: '2019-10-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

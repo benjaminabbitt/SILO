@@ -1,0 +1,39 @@
+bill_id: s2668-115
+congress: 115
+bill_type: s
+bill_number: 2668
+display_number: S. 2668
+title: A bill to require a pilot program on the earning by special operations forces
+  medics of credits towards a physician assistant degree.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2018-04-12'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2668
+  gpo: https://api.congress.gov/v3/bill/115/s/2668/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2668/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2018-04-12'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,160 @@
+bill_id: s3084-116
+congress: 116
+bill_type: s
+bill_number: 3084
+display_number: S. 3084
+title: A bill to amend title 38, United States Code, to modify the limitation on pay
+  for certain high-level employees and officers of the Department of Veterans Affairs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-18'
+status: became_law
+latest_action: 'Became Public Law No: 116-146.'
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3084
+  gpo: https://api.congress.gov/v3/bill/116/s/3084/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3084/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2020-07-02'
+  text: 'Became Public Law No: 116-146.'
+  type: President
+  chamber: null
+- date: '2020-07-02'
+  text: 'Became Public Law No: 116-146.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-02'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-07-02'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-06-22'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-06-22'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-06-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-08'
+  text: 'Senate agreed to the House amendment to S. 3084 by Unanimous Consent. (consideration:
+    CR S2769)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-06-08'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 3084 by Unanimous Consent.(consideration: CR S2769)'
+  type: NotUsed
+  chamber: null
+- date: '2020-06-04'
+  text: Senate vitiated previous action of 06/04/2020 by Unanimous Consent. (CR S2745)
+  type: Floor
+  chamber: senate
+- date: '2020-06-04'
+  text: 'Senate agreed to the House amendment to S. 3084 by Unanimous Consent. (consideration:
+    CR S2745)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-06-04'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 3084 by Unanimous Consent.(consideration: CR S2745)'
+  type: NotUsed
+  chamber: null
+- date: '2020-06-01'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2020-05-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H2329)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H2329)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3084.
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H2329-2330)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: Mr. Takano moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2020-03-12'
+  text: Ordered to be Reported by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2020-03-12'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2020-01-17'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2020-01-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-01-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-01-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S262)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-01-16'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S262)'
+  type: Discharge
+  chamber: senate
+- date: '2020-01-16'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-12-18'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

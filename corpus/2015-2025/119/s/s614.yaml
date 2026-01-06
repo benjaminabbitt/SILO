@@ -1,0 +1,41 @@
+bill_id: s614-119
+congress: 119
+bill_type: s
+bill_number: 614
+display_number: S. 614
+title: A bill to designate the area of Sumner Row between 16th Street and Northwest
+  and L Street Northwest in Washington, District of Columbia, as "Alexi Navalny Way".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-18'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Homeland Security and
+  Governmental Affairs. (text: CR S1010-1011)'
+last_action_date: '2025-02-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/614
+  gpo: https://api.congress.gov/v3/bill/119/s/614/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/614/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-02-18'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (text: CR S1010-1011)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

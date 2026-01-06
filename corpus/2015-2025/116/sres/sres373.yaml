@@ -1,0 +1,50 @@
+bill_id: sres373-116
+congress: 116
+bill_type: sres
+bill_number: 373
+display_number: S.Res. 373
+title: A resolution expressing support for the designation of September 2019 as "Sickle
+  Cell Disease Awareness Month" in order to educate communities across the United
+  States about sickle cell disease and the need for research, early detection methods,
+  effective treatments, and preventative care programs with respect to complications
+  from sickle cell disease and conditions related to sickle cell disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-22'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6047; text: CR S5977)'
+last_action_date: '2019-10-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/373
+  gpo: https://api.congress.gov/v3/bill/116/sres/373/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/373/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2019-10-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6047; text: CR S5977)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6047; text: CR S5977)'
+  type: Floor
+  chamber: null
+- date: '2019-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

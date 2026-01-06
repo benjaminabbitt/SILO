@@ -1,0 +1,124 @@
+bill_id: s3283-114
+congress: 114
+bill_type: s
+bill_number: 3283
+display_number: S. 3283
+title: A bill to designate the community-based outpatient clinic of the Department
+  of Veterans Affairs in Pueblo, Colorado, as the "PFC James Dunn VA Clinic".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: became_law
+latest_action: 'Became Public Law No: 114-243.'
+last_action_date: '2016-10-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3283
+  gpo: https://api.congress.gov/v3/bill/114/s/3283/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3283/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-243.'
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-243.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-10-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-10-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-09-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 423 - 0, 1 Present (Roll no. 567). (text: CR H6021)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 423 - 0, 1 Present (Roll no. 567).(text:
+    CR H6021)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Considered as unfinished business. (consideration: CR H6034-6035)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3283.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H6021-6023)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: Mr. Lamborn moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2016-07-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2016-07-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S5185; text:
+    CR S5185)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S5185; text: CR S5185)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

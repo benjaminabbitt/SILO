@@ -1,0 +1,38 @@
+bill_id: s3112-115
+congress: 115
+bill_type: s
+bill_number: 3112
+display_number: S. 3112
+title: Dignity for Detained Immigrants Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2018-06-21'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3112
+  gpo: https://api.congress.gov/v3/bill/115/s/3112/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3112/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2018-06-21'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,62 @@
+bill_id: s10-114
+congress: 114
+bill_type: s
+bill_number: 10
+display_number: S. 10
+title: Anti-Semitism Awareness Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-01'
+status: passed_senate
+latest_action: Referred to the Subcommittee on the Constitution and Civil Justice.
+last_action_date: '2016-12-22'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/10
+  gpo: https://api.congress.gov/v3/bill/114/s/10/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/10/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2016-12-22'
+  text: Referred to the Subcommittee on the Constitution and Civil Justice.
+  type: Committee
+  chamber: null
+- date: '2016-12-02'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2016-12-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-12-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S6649-6650;
+    text as passed Senate: CR S6650)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S6649-6650; text as passed Senate: CR S6650)'
+  type: Floor
+  chamber: null
+- date: '2016-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

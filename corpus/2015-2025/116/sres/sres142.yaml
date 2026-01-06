@@ -1,0 +1,70 @@
+bill_id: sres142-116
+congress: 116
+bill_type: sres
+bill_number: 142
+display_number: S.Res. 142
+title: A resolution condemning the Government of the Philippines for its continued
+  detention of Senator Leila De Lima, calling for her immediate release, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-04'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Voice Vote. (consideration: CR S79-80; text: CR S79-80)'
+last_action_date: '2020-01-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/142
+  gpo: https://api.congress.gov/v3/bill/116/sres/142/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/142/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-01-08'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Voice Vote. (consideration: CR S79-80; text: CR S79-80)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Voice Vote.(consideration: CR S79-80; text: CR S79-80)'
+  type: Floor
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 365.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-11'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-04-04'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (text: CR
+    S2278-2279)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

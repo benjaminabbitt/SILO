@@ -1,0 +1,145 @@
+bill_id: s4205-117
+congress: 117
+bill_type: s
+bill_number: 4205
+display_number: S. 4205
+title: PAW Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-12'
+status: became_law
+latest_action: 'Became Public Law No: 117-212.'
+last_action_date: '2022-10-17'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4205
+  gpo: https://api.congress.gov/v3/bill/117/s/4205/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4205/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-10-17'
+  text: 'Became Public Law No: 117-212.'
+  type: President
+  chamber: null
+- date: '2022-10-17'
+  text: 'Became Public Law No: 117-212.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-10-17'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-10-17'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-10-17'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-10-17'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-09-14'
+  text: 'Pursuant to section 11 of H. Res. 1339, and the motion offered by Mr. Hoyer,
+    the following bills passed under suspension of the rules: H.R. 1468, as amended;
+    H.R. 5865; H.R. 5916, as amended; H.R. 7735, as amended; H.R. 7846; H.R. 7939,
+    as amended; H.R. 8260, as amended; and S. 4205. (consideration: CR H7814-7822;
+    text: CR H7814)'
+  type: Floor
+  chamber: null
+- date: '2022-09-14'
+  text: 'Passed/agreed to in House: Pursuant to section 11 of H. Res. 1339, and the
+    motion offered by Mr. Hoyer, the following bills passed under suspension of the
+    rules: H.R. 1468, as amended; H.R. 5865; H.R. 5916, as amended; H.R. 7735, as
+    amended; H.R. 7846; H.R. 7939, as amended; H.R. 8260, as amended; and S. 4205.'
+  type: Floor
+  chamber: null
+- date: '2022-09-14'
+  text: Pursuant to the provisions of H. Res. 1339, proceedings on S. 4205 are considered
+    vacated.
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 4205.
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: 'Considered under suspension of the rules. (consideration: CR H7758-7759;
+    text: CR H7758-7759)'
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: Ms. Norton moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-08-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-08-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-08-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-08-06'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S4165)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S4165)'
+  type: Floor
+  chamber: null
+- date: '2022-08-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 466.
+  type: Calendars
+  chamber: senate
+- date: '2022-08-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-140.
+  type: Committee
+  chamber: senate
+- date: '2022-08-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-140.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-12'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

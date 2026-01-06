@@ -1,0 +1,39 @@
+bill_id: sres220-117
+congress: 117
+bill_type: sres
+bill_number: 220
+display_number: S.Res. 220
+title: A resolution calling upon the United States Senate to give its advice and consent
+  to the ratification of the United Nations Convention on the Law of the Sea.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S2576-2577)'
+last_action_date: '2021-05-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/220
+  gpo: https://api.congress.gov/v3/bill/117/sres/220/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/220/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2021-05-18'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2576-2577)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s3677-115
+congress: 115
+bill_type: s
+bill_number: 3677
+display_number: S. 3677
+title: Enhancing Grid Security through Public-Private Partnerships Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2018-11-29'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3677
+  gpo: https://api.congress.gov/v3/bill/115/s/3677/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3677/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2018-11-29'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

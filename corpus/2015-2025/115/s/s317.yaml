@@ -1,0 +1,59 @@
+bill_id: s317-115
+congress: 115
+bill_type: s
+bill_number: 317
+display_number: S. 317
+title: Taxpayers Right-To-Know Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-06'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 43.
+last_action_date: '2017-05-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/317
+  gpo: https://api.congress.gov/v3/bill/115/s/317/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/317/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2017-05-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 43.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment. With written report No. 115-34.
+  type: Committee
+  chamber: senate
+- date: '2017-05-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment. With written report No. 115-34.
+  type: Committee
+  chamber: null
+- date: '2017-03-15'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-06'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

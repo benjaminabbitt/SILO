@@ -1,0 +1,63 @@
+bill_id: s4822-117
+congress: 117
+bill_type: s
+bill_number: 4822
+display_number: S. 4822
+title: DISCLOSE Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-12'
+status: died_in_committee
+latest_action: 'Cloture on the motion to proceed to the measure not invoked in Senate
+  by Yea-Nay Vote. 49 - 49. Record Vote Number: 346. (CR S4949-4950)'
+last_action_date: '2022-09-22'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 49
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4822
+  gpo: https://api.congress.gov/v3/bill/117/s/4822/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4822/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2022-09-22'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 49 - 49. Record Vote Number: 346. (CR S4949-4950)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-22'
+  text: Motion to proceed to measure considered in Senate. (CR S4941)
+  type: Floor
+  chamber: senate
+- date: '2022-09-19'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S4815-4816)
+  type: Floor
+  chamber: senate
+- date: '2022-09-19'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S4815-4816)
+  type: Floor
+  chamber: senate
+- date: '2022-09-13'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 484.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-12'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

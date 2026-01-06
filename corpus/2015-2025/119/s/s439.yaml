@@ -1,0 +1,39 @@
+bill_id: s439-119
+congress: 119
+bill_type: s
+bill_number: 439
+display_number: S. 439
+title: Incentivizing Readiness and Environmental Protection Integration Sales Act
+  of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-06'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-02-06'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/439
+  gpo: https://api.congress.gov/v3/bill/119/s/439/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/439/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Budd, Ted [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001305
+actions:
+- date: '2025-02-06'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

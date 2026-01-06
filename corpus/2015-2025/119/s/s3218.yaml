@@ -1,0 +1,41 @@
+bill_id: s3218-119
+congress: 119
+bill_type: s
+bill_number: 3218
+display_number: S. 3218
+title: A bill to provide for the first credible audit of gold owned by the United
+  States in decades, to upgrade the purity of gold to meet global market standards,
+  and to conduct subsequent audits every 5 years.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3218
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

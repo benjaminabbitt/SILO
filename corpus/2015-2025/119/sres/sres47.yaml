@@ -1,0 +1,39 @@
+bill_id: sres47-119
+congress: 119
+bill_type: sres
+bill_number: 47
+display_number: S.Res. 47
+title: A resolution designating January 30, 2025, as "Fred Korematsu Day of Civil
+  Liberties and the Constitution".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-30'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S525)'
+last_action_date: '2025-01-30'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/47
+  gpo: https://api.congress.gov/v3/bill/119/sres/47/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/47/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-01-30'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S525)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

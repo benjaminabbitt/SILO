@@ -1,0 +1,41 @@
+bill_id: sres192-117
+congress: 117
+bill_type: sres
+bill_number: 192
+display_number: S.Res. 192
+title: A resolution expressing support for the designation of May 2021 as "Motorcycle
+  Safety Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S2366-2367)'
+last_action_date: '2021-04-29'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/192
+  gpo: https://api.congress.gov/v3/bill/117/sres/192/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/192/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2021-04-29'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S2366-2367)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

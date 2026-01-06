@@ -1,0 +1,68 @@
+bill_id: s3450-117
+congress: 117
+bill_type: s
+bill_number: 3450
+display_number: S. 3450
+title: Sun River Hydropower Authorization Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-10'
+status: died_on_floor
+latest_action: An errata sheet on written report No. 117-187 was printed.
+last_action_date: '2022-11-07'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3450
+  gpo: https://api.congress.gov/v3/bill/117/s/3450/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3450/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2022-11-07'
+  text: An errata sheet on written report No. 117-187 was printed.
+  type: Floor
+  chamber: senate
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 538.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 without amendment. With written
+    report No. 117-187.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin under
+    authority of the order of the Senate of 10/14/2022 without amendment. With written
+    report No. 117-187.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-01-10'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

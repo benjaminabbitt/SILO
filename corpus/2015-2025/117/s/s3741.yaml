@@ -1,0 +1,40 @@
+bill_id: s3741-117
+congress: 117
+bill_type: s
+bill_number: 3741
+display_number: S. 3741
+title: A bill to prohibit the use of Federal funds for the private interim storage
+  of spent nuclear fuel, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2022-03-02'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3741
+  gpo: https://api.congress.gov/v3/bill/117/s/3741/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3741/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2022-03-02'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

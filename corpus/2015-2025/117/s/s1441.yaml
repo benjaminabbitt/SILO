@@ -1,0 +1,39 @@
+bill_id: s1441-117
+congress: 117
+bill_type: s
+bill_number: 1441
+display_number: S. 1441
+title: SHIPYARD Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2021-04-28'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1441
+  gpo: https://api.congress.gov/v3/bill/117/s/1441/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1441/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2021-04-28'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,134 @@
+bill_id: s233-117
+congress: 117
+bill_type: s
+bill_number: 233
+display_number: S. 233
+title: Donna M. Doss Memorial Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-04'
+status: became_law
+latest_action: 'Became Public Law No: 117-115.'
+last_action_date: '2022-05-05'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/233
+  gpo: https://api.congress.gov/v3/bill/117/s/233/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/233/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2022-05-05'
+  text: 'Became Public Law No: 117-115.'
+  type: President
+  chamber: null
+- date: '2022-05-05'
+  text: 'Became Public Law No: 117-115.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-05-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-05-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-03-30'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H3994)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H3994)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 233.
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'Considered under suspension of the rules. (consideration: CR H3994)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: Ms. Williams (GA) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6991-6992; text: CR S6992)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S6991-6992; text: CR S6992)'
+  type: Floor
+  chamber: null
+- date: '2021-09-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 130.
+  type: Calendars
+  chamber: senate
+- date: '2021-09-22'
+  text: Committee on Environment and Public Works. Reported by Senator Carper without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-09-22'
+  text: Committee on Environment and Public Works. Reported by Senator Carper without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-09-22'
+  text: Committee on Environment and Public Works. Committee consideration held. Business
+    Meeting printed. S. Hrg. 117-108.
+  type: Committee
+  chamber: senate
+- date: '2021-09-22'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-04'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

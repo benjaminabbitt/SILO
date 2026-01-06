@@ -1,0 +1,139 @@
+bill_id: s5087-117
+congress: 117
+bill_type: s
+bill_number: 5087
+display_number: S. 5087
+title: A bill to amend the Not Invisible Act of 2019 to extend, and provide additional
+  support for, the activities of the Department of the Interior and the Department
+  of Justice Joint Commission on Reducing Violent Crime Against Indians, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-11-15'
+status: became_law
+latest_action: 'Became Public Law No: 117-359.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5087
+  gpo: https://api.congress.gov/v3/bill/117/s/5087/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5087/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-359.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-359.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 374 - 44 (Roll no. 543). (text: 12/21/2022 CR H9954)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 374 - 44 (Roll no. 543).'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered as unfinished business. (consideration: CR H10034-10035)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 5087.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H9954-9955)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Mrs. Peltola moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S7803-7804)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7803-7804)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: Senate Committee on Indian Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-12-20'
+  text: Senate Committee on Indian Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-11-16'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-11-15'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

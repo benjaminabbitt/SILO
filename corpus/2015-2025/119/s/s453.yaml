@@ -1,0 +1,40 @@
+bill_id: s453-119
+congress: 119
+bill_type: s
+bill_number: 453
+display_number: S. 453
+title: Wildfire Intelligence Collaboration and Coordination Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-06'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry. (Sponsor introductory remarks on measure: CR S794-795)'
+last_action_date: '2025-02-06'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/453
+  gpo: https://api.congress.gov/v3/bill/119/s/453/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/453/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-02-06'
+  text: 'Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+    (Sponsor introductory remarks on measure: CR S794-795)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

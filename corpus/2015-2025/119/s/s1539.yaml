@@ -1,0 +1,38 @@
+bill_id: s1539-119
+congress: 119
+bill_type: s
+bill_number: 1539
+display_number: S. 1539
+title: Depot Investment Reform Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2025-04-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1539
+  gpo: https://api.congress.gov/v3/bill/119/s/1539/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1539/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fetterman, John [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: F000479
+actions:
+- date: '2025-04-30'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

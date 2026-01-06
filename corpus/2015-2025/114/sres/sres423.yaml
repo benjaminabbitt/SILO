@@ -1,0 +1,48 @@
+bill_id: sres423-114
+congress: 114
+bill_type: sres
+bill_number: 423
+display_number: S.Res. 423
+title: A resolution congratulating the University of Minnesota Women's Ice Hockey
+  Team on winning the 2016 National Collegiate Athletic Association Women's Ice Hockey
+  Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2064; text: CR S2028-2029)'
+last_action_date: '2016-04-13'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/423
+  gpo: https://api.congress.gov/v3/bill/114/sres/423/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/423/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2016-04-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2064; text: CR S2028-2029)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2064; text: CR S2028-2029)'
+  type: Floor
+  chamber: null
+- date: '2016-04-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

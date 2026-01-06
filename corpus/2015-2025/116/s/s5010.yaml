@@ -1,0 +1,38 @@
+bill_id: s5010-116
+congress: 116
+bill_type: s
+bill_number: 5010
+display_number: S. 5010
+title: Servicemembers and Veterans Initiative Act of 2020.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2020-12-10'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5010
+  gpo: https://api.congress.gov/v3/bill/116/s/5010/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5010/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2020-12-10'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

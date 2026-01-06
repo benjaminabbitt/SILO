@@ -1,0 +1,39 @@
+bill_id: sjres6-117
+congress: 117
+bill_type: sjres
+bill_number: 6
+display_number: S.J.Res. 6
+title: A joint resolution proposing an amendment to the Constitution of the United
+  States relative to balancing the budget.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-03'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2021-02-03'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/6
+  gpo: https://api.congress.gov/v3/bill/117/sjres/6/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/6/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hyde-Smith, Cindy [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: H001079
+actions:
+- date: '2021-02-03'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

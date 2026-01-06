@@ -1,0 +1,38 @@
+bill_id: s5019-116
+congress: 116
+bill_type: s
+bill_number: 5019
+display_number: S. 5019
+title: Charitable Conservation Easement Program Integrity Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-12-15'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5019
+  gpo: https://api.congress.gov/v3/bill/116/s/5019/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5019/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-12-15'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: s2342-119
+congress: 119
+bill_type: s
+bill_number: 2342
+display_number: S. 2342
+title: Intelligence Authorization Act for Fiscal Year 2026
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-17'
+status: reported_by_committee
+latest_action: By Senator Cotton from Select Committee on Intelligence filed written
+  report. Report No. 119-51. Minority views filed.
+last_action_date: '2025-07-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2342
+  gpo: https://api.congress.gov/v3/bill/119/s/2342/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2342/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2025-07-29'
+  text: By Senator Cotton from Select Committee on Intelligence filed written report.
+    Report No. 119-51. Minority views filed.
+  type: Floor
+  chamber: senate
+- date: '2025-07-29'
+  text: By Senator Cotton from Select Committee on Intelligence filed written report.
+    Report No. 119-51. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2025-07-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 120.
+  type: Calendars
+  chamber: senate
+- date: '2025-07-17'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Cotton. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-07-17'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Cotton. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

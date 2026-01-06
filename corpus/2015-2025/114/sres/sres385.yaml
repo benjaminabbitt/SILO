@@ -1,0 +1,62 @@
+bill_id: sres385-114
+congress: 114
+bill_type: sres
+bill_number: 385
+display_number: S.Res. 385
+title: A resolution recognizing the historic achievement of astronaut Scott Joseph
+  Kelly of the National Aeronautics and Space Administration as the first person of
+  the United States to complete a continuous 1-year mission in space.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-03'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-03-08'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/385
+  gpo: https://api.congress.gov/v3/bill/114/sres/385/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/385/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2016-03-08'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-03-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-03-08'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S1349)'
+  type: Discharge
+  chamber: senate
+- date: '2016-03-08'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S1349)'
+  type: Committee
+  chamber: null
+- date: '2016-03-03'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S1281)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

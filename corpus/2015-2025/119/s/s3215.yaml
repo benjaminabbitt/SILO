@@ -1,0 +1,41 @@
+bill_id: s3215-119
+congress: 119
+bill_type: s
+bill_number: 3215
+display_number: S. 3215
+title: A bill to amend the National Labor Relations Act to make it an unfair labor
+  practice to employ or represent an unauthorized alien, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3215
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Banks, Jim [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001299
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

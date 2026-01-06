@@ -1,0 +1,40 @@
+bill_id: s4898-116
+congress: 116
+bill_type: s
+bill_number: 4898
+display_number: S. 4898
+title: A bill to amend title VI of the Social Security Act to extend the period during
+  which States, Indian Tribes, and local governments may use Coronavirus Relief Fund
+  payments.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-11-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4898
+  gpo: https://api.congress.gov/v3/bill/116/s/4898/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4898/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2020-11-16'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,108 @@
+bill_id: s3414-116
+congress: 116
+bill_type: s
+bill_number: 3414
+display_number: S. 3414
+title: Major Medical Facility Authorization Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-05'
+status: became_law
+latest_action: 'Became Public Law No: 116-144.'
+last_action_date: '2020-06-16'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3414
+  gpo: https://api.congress.gov/v3/bill/116/s/3414/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3414/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2020-06-16'
+  text: 'Became Public Law No: 116-144.'
+  type: President
+  chamber: null
+- date: '2020-06-16'
+  text: 'Became Public Law No: 116-144.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-06-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-06-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-06-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-06-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-05-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2328)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2328)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3414.
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H2328-2329)'
+  type: Floor
+  chamber: null
+- date: '2020-05-28'
+  text: Mr. Takano moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-03-09'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2020-03-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-03-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-03-05'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S1613-1614;
+    text: CR S1614)'
+  type: Floor
+  chamber: senate
+- date: '2020-03-05'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S1613-1614; text: CR S1614)'
+  type: Floor
+  chamber: null
+- date: '2020-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

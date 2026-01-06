@@ -1,0 +1,58 @@
+bill_id: s2824-114
+congress: 114
+bill_type: s
+bill_number: 2824
+display_number: S. 2824
+title: Ariel Rios Federal Building Designation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-20'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 444.
+last_action_date: '2016-04-28'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2824
+  gpo: https://api.congress.gov/v3/bill/114/s/2824/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2824/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2016-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 444.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

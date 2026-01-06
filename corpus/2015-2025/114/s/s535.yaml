@@ -1,0 +1,116 @@
+bill_id: s535-114
+congress: 114
+bill_type: s
+bill_number: 535
+display_number: S. 535
+title: Energy Efficiency Improvement Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-23'
+status: became_law
+latest_action: 'Became Public Law No: 114-11.'
+last_action_date: '2015-04-30'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/535
+  gpo: https://api.congress.gov/v3/bill/114/s/535/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/535/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2015-04-30'
+  text: 'Became Public Law No: 114-11.'
+  type: President
+  chamber: null
+- date: '2015-04-30'
+  text: 'Became Public Law No: 114-11.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-04-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-04-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-04-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-04-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-04-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-04-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2324-2326)'
+  type: Floor
+  chamber: null
+- date: '2015-04-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2324-2326)'
+  type: Floor
+  chamber: null
+- date: '2015-04-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 535.
+  type: Floor
+  chamber: null
+- date: '2015-04-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H2324-2329)'
+  type: Floor
+  chamber: null
+- date: '2015-04-21'
+  text: Mr. Whitfield moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-03-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR 3/26/2015
+    S2082-2085; text as passed Senate: CR 3/26/2015 S2082-2085)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR 3/26/2015 S2082-2085; text as passed Senate: CR 3/26/2015 S2082-2085)'
+  type: Floor
+  chamber: null
+- date: '2015-02-24'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 23.
+  type: Calendars
+  chamber: senate
+- date: '2015-02-23'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2015-02-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

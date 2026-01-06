@@ -1,0 +1,41 @@
+bill_id: s3274-119
+congress: 119
+bill_type: s
+bill_number: 3274
+display_number: S. 3274
+title: A bill to amend the Public Health Service Act to provide for a special enrollment
+  period for pregnant women, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3274
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Alsobrooks, Angela D. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: A000382
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

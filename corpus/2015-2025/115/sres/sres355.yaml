@@ -1,0 +1,65 @@
+bill_id: sres355-115
+congress: 115
+bill_type: sres
+bill_number: 355
+display_number: S.Res. 355
+title: A resolution improving procedures for the consideration of nominations in the
+  Senate.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-07'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 400.
+last_action_date: '2018-05-08'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/355
+  gpo: https://api.congress.gov/v3/bill/115/sres/355/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/355/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2018-05-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 400.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-08'
+  text: Committee on Rules and Administration. Reported by Senator Blunt with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-05-08'
+  text: Committee on Rules and Administration. Reported by Senator Blunt with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-04-25'
+  text: Committee on Rules and Administration. Ordered to be reported with amendments
+    favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-12-19'
+  text: 'Committee on Rules and Administration. Hearings held. Hearings printed: S.Hrg.
+    115-582.'
+  type: Committee
+  chamber: senate
+- date: '2017-12-07'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S7934)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres574-116
+congress: 116
+bill_type: sres
+bill_number: 574
+display_number: S.Res. 574
+title: A resolution designating the week of April 18, 2020, through April 26, 2020,
+  as "National Park Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2430; text: CR S2424-2425)'
+last_action_date: '2020-05-13'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 34
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/574
+  gpo: https://api.congress.gov/v3/bill/116/sres/574/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/574/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-05-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2430; text: CR S2424-2425)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2430; text: CR S2424-2425)'
+  type: Floor
+  chamber: null
+- date: '2020-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

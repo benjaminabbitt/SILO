@@ -1,0 +1,41 @@
+bill_id: sres477-115
+congress: 115
+bill_type: sres
+bill_number: 477
+display_number: S.Res. 477
+title: A resolution recognizing and celebrating the National Comedy Center being built
+  at 203-217 West Second Street, Jamestown, New York.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S2329)'
+last_action_date: '2018-04-19'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/477
+  gpo: https://api.congress.gov/v3/bill/115/sres/477/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/477/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2018-04-19'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2329)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

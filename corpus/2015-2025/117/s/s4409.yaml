@@ -1,0 +1,40 @@
+bill_id: s4409-117
+congress: 117
+bill_type: s
+bill_number: 4409
+display_number: S. 4409
+title: Political BIAS Emails Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-15'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S2969-2970)'
+last_action_date: '2022-06-15'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4409
+  gpo: https://api.congress.gov/v3/bill/117/s/4409/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4409/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-06-15'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S2969-2970)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

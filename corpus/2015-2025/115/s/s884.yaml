@@ -1,0 +1,69 @@
+bill_id: s884-115
+congress: 115
+bill_type: s
+bill_number: 884
+display_number: S. 884
+title: A bill to amend the Omnibus Budget Reconciliation Act of 1993 to require the
+  Bureau of Land Management to provide a claimant of a small miner waiver from claim
+  maintenance fees with a period of 60 days after written receipt of 1 or more defects
+  is provided to the claimant by registered mail to cure the 1 or more defects or
+  pay the claim maintenance fee, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-06'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 651.
+last_action_date: '2018-11-14'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/884
+  gpo: https://api.congress.gov/v3/bill/115/s/884/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/884/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2018-11-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 651.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-14'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 115-364.
+  type: Committee
+  chamber: senate
+- date: '2018-11-14'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 115-364.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-07-26'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-482.'
+  type: Committee
+  chamber: senate
+- date: '2017-04-06'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,65 @@
+bill_id: sres318-115
+congress: 115
+bill_type: sres
+bill_number: 318
+display_number: S.Res. 318
+title: A resolution honoring the Portland Thorns FC as the champion of the National
+  Women's Soccer League in 2017.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-31'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S7221)'
+last_action_date: '2017-11-14'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/318
+  gpo: https://api.congress.gov/v3/bill/115/sres/318/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/318/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2017-11-14'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S7221)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S7221)'
+  type: Floor
+  chamber: null
+- date: '2017-11-14'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7221)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-14'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-11-14'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-10-31'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S6930)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

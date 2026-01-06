@@ -1,0 +1,41 @@
+bill_id: sres108-115
+congress: 115
+bill_type: sres
+bill_number: 108
+display_number: S.Res. 108
+title: A resolution reaffirming the commitment of the United States to the United
+  States-Egypt partnership.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2177)'
+last_action_date: '2017-04-03'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/108
+  gpo: https://api.congress.gov/v3/bill/115/sres/108/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/108/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-04-03'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2177)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: s3354-119
+congress: 119
+bill_type: s
+bill_number: 3354
+display_number: S. 3354
+title: A bill to amend the Communications Act of 1934 to require disclosures with
+  respect to robocalls using artificial intelligence and to provide for enhanced penalties
+  for certain violations involving artificial intelligence voice or text message impersonation,
+  and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3354
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Curtis, John R. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: C001114
+actions:
+- date: '2025-12-04'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

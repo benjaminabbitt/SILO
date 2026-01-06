@@ -1,0 +1,47 @@
+bill_id: s3261-114
+congress: 114
+bill_type: s
+bill_number: 3261
+display_number: S. 3261
+title: Native American Business Incubators Program Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported without amendment
+  favorably.
+last_action_date: '2016-09-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3261
+  gpo: https://api.congress.gov/v3/bill/114/s/3261/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3261/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2016-09-21'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-09-07'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 114-538.'
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,64 @@
+bill_id: s1648-115
+congress: 115
+bill_type: s
+bill_number: 1648
+display_number: S. 1648
+title: Legislative Branch Appropriations Act, 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 184.
+last_action_date: '2017-07-27'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1648
+  gpo: https://api.congress.gov/v3/bill/115/s/1648/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1648/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2017-07-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 184.
+  type: Calendars
+  chamber: senate
+- date: '2017-07-27'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Lankford. With written report No. 115-137.
+  type: Committee
+  chamber: senate
+- date: '2017-07-27'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Lankford. With written report No. 115-137.
+  type: Committee
+  chamber: null
+- date: '2017-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-29'
+  text: 'Committee on Appropriations Senate Subcommittee on Legislative Branch. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 115-185.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-21'
+  text: 'Committee on Appropriations Senate Subcommittee on Legislative Branch. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 115-185.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-07'
+  text: 'Committee on Appropriations Senate Subcommittee on Legislative Branch. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 115-185.'
+  type: Committee
+  chamber: senate

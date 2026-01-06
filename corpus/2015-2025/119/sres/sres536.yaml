@@ -1,0 +1,45 @@
+bill_id: sres536-119
+congress: 119
+bill_type: sres
+bill_number: 536
+display_number: S.Res. 536
+title: A resolution designating December 2, 2025, as "World Nuclear Energy Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-08'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8533; text: CR S8532)'
+last_action_date: '2025-12-08'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/536
+  gpo: https://api.congress.gov/v3/bill/119/sres/536/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/536/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2025-12-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8533; text: CR S8532)'
+  type: Floor
+  chamber: senate
+- date: '2025-12-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-12-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

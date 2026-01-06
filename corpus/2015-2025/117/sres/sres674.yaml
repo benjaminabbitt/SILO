@@ -1,0 +1,59 @@
+bill_id: sres674-117
+congress: 117
+bill_type: sres
+bill_number: 674
+display_number: S.Res. 674
+title: A resolution celebrating the 75th anniversary of the Marshall Plan and recognizing
+  the role of the Marshall Plan as the foundation of a transatlantic community committed
+  to the preservation of peace, prosperity, and democracy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 435.
+last_action_date: '2022-07-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/674
+  gpo: https://api.congress.gov/v3/bill/117/sres/674/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/674/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-07-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 435.
+  type: Calendars
+  chamber: senate
+- date: '2022-07-11'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-07-11'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-06-23'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-06-14'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

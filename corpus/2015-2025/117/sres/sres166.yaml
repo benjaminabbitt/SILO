@@ -1,0 +1,40 @@
+bill_id: sres166-117
+congress: 117
+bill_type: sres
+bill_number: 166
+display_number: S.Res. 166
+title: A resolution recognizing the duty of the Federal Government to create a Green
+  New Deal.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text:
+  CR S2086-2087)'
+last_action_date: '2021-04-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/166
+  gpo: https://api.congress.gov/v3/bill/117/sres/166/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/166/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2021-04-20'
+  text: 'Referred to the Committee on Environment and Public Works. (text: CR S2086-2087)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

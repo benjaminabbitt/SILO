@@ -1,0 +1,63 @@
+bill_id: sres385-115
+congress: 115
+bill_type: sres
+bill_number: 385
+display_number: S.Res. 385
+title: A resolution supporting the observation of "National Trafficking and Modern
+  Slavery Prevention Month" during the period beginning on January 1, 2018, and ending
+  on February 1, 2018, to raise awareness of, and opposition to, human trafficking
+  and modern slavery.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-29'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR S697)'
+last_action_date: '2018-02-07'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/385
+  gpo: https://api.congress.gov/v3/bill/115/sres/385/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/385/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2018-02-07'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR S697)'
+  type: Floor
+  chamber: senate
+- date: '2018-02-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR S697)'
+  type: Floor
+  chamber: null
+- date: '2018-02-07'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S697)'
+  type: Discharge
+  chamber: senate
+- date: '2018-02-07'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S697)'
+  type: Committee
+  chamber: null
+- date: '2018-01-29'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S552-553; text of measure as introduced: CR S552-553)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

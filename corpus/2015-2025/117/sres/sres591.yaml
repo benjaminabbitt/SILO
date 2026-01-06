@@ -1,0 +1,39 @@
+bill_id: sres591-117
+congress: 117
+bill_type: sres
+bill_number: 591
+display_number: S.Res. 591
+title: A resolution expressing support for the designation of April 10, 2022, as "Venture
+  Smith Freedom Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2100)'
+last_action_date: '2022-04-07'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/591
+  gpo: https://api.congress.gov/v3/bill/117/sres/591/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/591/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2022-04-07'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2100)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

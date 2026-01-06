@@ -1,0 +1,63 @@
+bill_id: sres606-114
+congress: 114
+bill_type: sres
+bill_number: 606
+display_number: S.Res. 606
+title: A resolution honoring the memories and legacies of the 3 law enforcement officers
+  who lost their lives in the attack on July 17, 2016, in Baton Rouge, Louisiana,
+  condemning that attack, and recognizing the heroism of law enforcement personnel
+  and first responders.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-12-01'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/606
+  gpo: https://api.congress.gov/v3/bill/114/sres/606/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/606/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2016-12-01'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-12-01'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6680)'
+  type: Discharge
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6680)'
+  type: Committee
+  chamber: null
+- date: '2016-09-29'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S6279)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

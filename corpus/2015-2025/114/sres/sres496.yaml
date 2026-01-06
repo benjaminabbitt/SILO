@@ -1,0 +1,52 @@
+bill_id: sres496-114
+congress: 114
+bill_type: sres
+bill_number: 496
+display_number: S.Res. 496
+title: A resolution condemning the terrorist attack on the Pulse Orlando nightclub,
+  honoring the memory of the victims of the attack, offering condolences to and expressing
+  support for their families and friends and all those affected, and applauding the
+  dedication and bravery of law enforcement, emergency response, and counterterrorism
+  officials in responding to the attack.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-16'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4263; text as passed
+  Senate: CR S4304)'
+last_action_date: '2016-06-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/496
+  gpo: https://api.congress.gov/v3/bill/114/sres/496/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/496/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-06-16'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4263; text as passed
+    Senate: CR S4304)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4263; text as passed Senate: CR S4304)'
+  type: Floor
+  chamber: null
+- date: '2016-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

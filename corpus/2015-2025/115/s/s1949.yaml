@@ -1,0 +1,39 @@
+bill_id: s1949-115
+congress: 115
+bill_type: s
+bill_number: 1949
+display_number: S. 1949
+title: AHEAD Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2017-10-05'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1949
+  gpo: https://api.congress.gov/v3/bill/115/s/1949/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1949/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2017-10-05'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

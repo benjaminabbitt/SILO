@@ -1,0 +1,39 @@
+bill_id: s5449-118
+congress: 118
+bill_type: s
+bill_number: 5449
+display_number: S. 5449
+title: Data Breach Prevention and Compensation Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2024-12-05'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5449
+  gpo: https://api.congress.gov/v3/bill/118/s/5449/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5449/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2024-12-05'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

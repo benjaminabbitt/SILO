@@ -1,0 +1,41 @@
+bill_id: sres514-114
+congress: 114
+bill_type: sres
+bill_number: 514
+display_number: S.Res. 514
+title: A resolution designating May 5, 2017, as the "National Day of Awareness for
+  Missing and Murdered Native Women and Girls".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S4651-4652)'
+last_action_date: '2016-06-28'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/514
+  gpo: https://api.congress.gov/v3/bill/114/sres/514/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/514/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2016-06-28'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S4651-4652)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

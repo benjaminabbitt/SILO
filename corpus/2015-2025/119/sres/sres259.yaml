@@ -1,0 +1,60 @@
+bill_id: sres259-119
+congress: 119
+bill_type: sres
+bill_number: 259
+display_number: S.Res. 259
+title: A resolution recognizing June 2, 2025, as the 39th anniversary of C-SPAN chronicling
+  democracy in the Senate.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-02'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 6/02/2025 CR S3171)'
+last_action_date: '2025-06-18'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/259
+  gpo: https://api.congress.gov/v3/bill/119/sres/259/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/259/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-06-18'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 6/02/2025 CR S3171)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3478)'
+  type: Discharge
+  chamber: senate
+- date: '2025-06-18'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-06-02'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S3171-3172)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

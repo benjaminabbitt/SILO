@@ -1,0 +1,40 @@
+bill_id: sres37-114
+congress: 114
+bill_type: sres
+bill_number: 37
+display_number: S.Res. 37
+title: A resolution supporting women's reproductive health care decisions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S426-427)'
+last_action_date: '2015-01-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 33
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/37
+  gpo: https://api.congress.gov/v3/bill/114/sres/37/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/37/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boxer, Barbara [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: B000711
+actions:
+- date: '2015-01-22'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S426-427)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres733-116
+congress: 116
+bill_type: sres
+bill_number: 733
+display_number: S.Res. 733
+title: A resolution recognizing 2020 as the centennial of the Preservation Society
+  of Charleston.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-30'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5998; text: CR S5984)'
+last_action_date: '2020-09-30'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/733
+  gpo: https://api.congress.gov/v3/bill/116/sres/733/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/733/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2020-09-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5998; text: CR S5984)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5998;
+    text: CR S5984)'
+  type: Floor
+  chamber: null
+- date: '2020-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

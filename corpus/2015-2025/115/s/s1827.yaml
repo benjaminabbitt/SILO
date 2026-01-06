@@ -1,0 +1,53 @@
+bill_id: s1827-115
+congress: 115
+bill_type: s
+bill_number: 1827
+display_number: S. 1827
+title: KIDS Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 288.
+last_action_date: '2017-12-20'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1827
+  gpo: https://api.congress.gov/v3/bill/115/s/1827/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1827/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2017-12-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 288.
+  type: Calendars
+  chamber: senate
+- date: '2017-12-20'
+  text: Committee on Finance. Reported by Senator Hatch with an amendment in the nature
+    of a substitute. With written report No. 115-197.
+  type: Committee
+  chamber: senate
+- date: '2017-12-20'
+  text: Committee on Finance. Reported by Senator Hatch with an amendment in the nature
+    of a substitute. With written report No. 115-197.
+  type: Committee
+  chamber: null
+- date: '2017-09-18'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

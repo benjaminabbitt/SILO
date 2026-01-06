@@ -1,0 +1,40 @@
+bill_id: sres99-116
+congress: 116
+bill_type: sres
+bill_number: 99
+display_number: S.Res. 99
+title: A resolution expressing the sense of the Senate that Congress should take all
+  appropriate measures to ensure that the United States Postal Service remains an
+  independent establishment of the Federal Government and is not subject to privatization.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-07'
+status: died_in_committee
+latest_action: Referred to the Committee on Homeland Security and Governmental Affairs.
+last_action_date: '2019-03-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 54
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/99
+  gpo: https://api.congress.gov/v3/bill/116/sres/99/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/99/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2019-03-07'
+  text: Referred to the Committee on Homeland Security and Governmental Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

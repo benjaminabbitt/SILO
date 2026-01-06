@@ -1,0 +1,159 @@
+bill_id: s3662-117
+congress: 117
+bill_type: s
+bill_number: 3662
+display_number: S. 3662
+title: Preventing PFAS Runoff at Airports Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-16'
+status: became_law
+latest_action: 'Became Public Law No: 117-254.'
+last_action_date: '2022-12-20'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3662
+  gpo: https://api.congress.gov/v3/bill/117/s/3662/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3662/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-12-20'
+  text: 'Became Public Law No: 117-254.'
+  type: President
+  chamber: null
+- date: '2022-12-20'
+  text: 'Became Public Law No: 117-254.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-01'
+  text: 'Senate agreed to the House amendment to S. 3662 by Unanimous Consent. (consideration:
+    CR S6945)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2022-12-01'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 3662 by Unanimous Consent.(consideration: CR S6945)'
+  type: NotUsed
+  chamber: null
+- date: '2022-10-11'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2022-09-29'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 381 - 42 (Roll no. 468). (text: CR H8169)'
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 381 - 42 (Roll no.
+    468).'
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: 'Considered as unfinished business. (consideration: CR H8276)'
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3662.
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H8168-8170)'
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: Mr. Carson moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2022-09-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-06'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S4443-4444; text: CR S4443)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 462.
+  type: Calendars
+  chamber: senate
+- date: '2022-08-02'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. With written report No. 117-138.
+  type: Committee
+  chamber: senate
+- date: '2022-08-02'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. With written report No. 117-138.
+  type: Committee
+  chamber: null
+- date: '2022-03-22'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-02-16'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

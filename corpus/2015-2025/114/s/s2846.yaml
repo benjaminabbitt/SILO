@@ -1,0 +1,71 @@
+bill_id: s2846-114
+congress: 114
+bill_type: s
+bill_number: 2846
+display_number: S. 2846
+title: Small Business Innovation Protection Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-25'
+status: died_on_floor
+latest_action: By Senator Vitter from Committee on Small Business and Entrepreneurship
+  filed written report under authority of the order of the Senate of 12/10/2016. Report
+  No. 114-419.
+last_action_date: '2016-12-20'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2846
+  gpo: https://api.congress.gov/v3/bill/114/s/2846/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2846/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2016-12-20'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report under authority of the order of the Senate of 12/10/2016. Report
+    No. 114-419.
+  type: Floor
+  chamber: senate
+- date: '2016-12-20'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report under authority of the order of the Senate of 12/10/2016. Report
+    No. 114-419.
+  type: Committee
+  chamber: null
+- date: '2016-05-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 483.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-24'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Vitter
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-05-24'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Vitter
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-05-11'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-25'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

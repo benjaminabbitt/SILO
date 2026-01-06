@@ -1,0 +1,38 @@
+bill_id: s309-115
+congress: 115
+bill_type: s
+bill_number: 309
+display_number: S. 309
+title: Community-Based Independence for Seniors Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-02-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/309
+  gpo: https://api.congress.gov/v3/bill/115/s/309/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/309/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-02-06'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

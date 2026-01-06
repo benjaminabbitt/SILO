@@ -1,0 +1,43 @@
+bill_id: s2912-114
+congress: 114
+bill_type: s
+bill_number: 2912
+display_number: S. 2912
+title: Trickett Wendler Right to Try Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-10'
+status: died_in_committee
+latest_action: Committee on Homeland Security and Governmental Affairs. Hearings held.
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 43
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2912
+  gpo: https://api.congress.gov/v3/bill/114/s/2912/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2912/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2016-09-22'
+  text: Committee on Homeland Security and Governmental Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2016-05-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

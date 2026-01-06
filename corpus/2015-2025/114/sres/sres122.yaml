@@ -1,0 +1,41 @@
+bill_id: sres122-114
+congress: 114
+bill_type: sres
+bill_number: 122
+display_number: S.Res. 122
+title: A resolution amending rule XXII of the Standing Rules of the Senate to limit
+  debate on motions to proceed.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-26'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR 3/26/2015 S2053)'
+last_action_date: '2015-03-27'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/122
+  gpo: https://api.congress.gov/v3/bill/114/sres/122/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/122/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2015-03-27'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR 3/26/2015 S2053)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

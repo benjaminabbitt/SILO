@@ -1,0 +1,125 @@
+bill_id: s826-115
+congress: 115
+bill_type: s
+bill_number: 826
+display_number: S. 826
+title: WILD Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-04'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2017-09-07'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/826
+  gpo: https://api.congress.gov/v3/bill/115/s/826/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/826/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2017-09-07'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2017-09-07'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2017-09-01'
+  text: Referred to the Subcommittee on Conservation and Forestry.
+  type: Committee
+  chamber: null
+- date: '2017-08-09'
+  text: Referred to the Subcommittee on Water Resources and Environment.
+  type: Committee
+  chamber: null
+- date: '2017-08-08'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Agriculture, Transportation and Infrastructure, and Science, Space, and Technology,
+    for a period to be subsequently determined by the Speaker, in each case for consideration
+    of such provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-08-08'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Agriculture, Transportation and Infrastructure, and Science, Space, and Technology,
+    for a period to be subsequently determined by the Speaker, in each case for consideration
+    of such provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-08-08'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Agriculture, Transportation and Infrastructure, and Science, Space, and Technology,
+    for a period to be subsequently determined by the Speaker, in each case for consideration
+    of such provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-08-08'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Agriculture, Transportation and Infrastructure, and Science, Space, and Technology,
+    for a period to be subsequently determined by the Speaker, in each case for consideration
+    of such provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-06-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-06-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-06-08'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S3375-3380; text of amendment in the nature of a substitute: CR S3375-3380)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-08'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S3375-3380; text of amendment in the nature of a substitute:
+    CR S3375-3380)'
+  type: Floor
+  chamber: null
+- date: '2017-05-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 91.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. With written report No. 115-73.
+  type: Committee
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. With written report No. 115-73.
+  type: Committee
+  chamber: null
+- date: '2017-04-05'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-04-04'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S2217)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

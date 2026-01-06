@@ -1,0 +1,173 @@
+bill_id: s914-116
+congress: 116
+bill_type: s
+bill_number: 914
+display_number: S. 914
+title: Coordinated Ocean Observations and Research Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-27'
+status: became_law
+latest_action: 'Became Public Law No: 116-271.'
+last_action_date: '2020-12-31'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/914
+  gpo: https://api.congress.gov/v3/bill/116/s/914/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/914/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-271.'
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-271.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-16'
+  text: 'Senate agreed to the House amendment to S. 914 by Unanimous Consent. (consideration:
+    CR S7556)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-12-16'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 914 by Unanimous Consent.(consideration: CR S7556)'
+  type: NotUsed
+  chamber: null
+- date: '2020-12-07'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2020-12-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H6102-6107)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H6102-6107)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 914.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'Considered under suspension of the rules. (consideration: CR H6102-6108)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: Mr. Case moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2020-09-24'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Science, Space, and Technology, and Financial Services, for a period to be
+    subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2020-09-24'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Science, Space, and Technology, and Financial Services, for a period to be
+    subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2020-09-24'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Science, Space, and Technology, and Financial Services, for a period to be
+    subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2020-08-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-08-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-07-30'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S4639-4644)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-30'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S4639-4644)'
+  type: Floor
+  chamber: null
+- date: '2020-07-30'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4647)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 318.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-05'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-168.
+  type: Committee
+  chamber: senate
+- date: '2019-12-05'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-168.
+  type: Committee
+  chamber: null
+- date: '2019-04-03'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-27'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

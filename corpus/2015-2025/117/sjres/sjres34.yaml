@@ -1,0 +1,42 @@
+bill_id: sjres34-117
+congress: 117
+bill_type: sjres
+bill_number: 34
+display_number: S.J.Res. 34
+title: A joint resolution disapproving the action of the District of Columbia Council
+  in approving the Coronavirus Immunization of School Students and Early Childhood
+  Workers Amendment Act of 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-01-19'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/117/sjres/34/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2022-01-19'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s2250-114
+congress: 114
+bill_type: s
+bill_number: 2250
+display_number: S. 2250
+title: A bill to authorize the President to award the Medal of Honor to Major Charles
+  S. Kettles of the United States Army for acts of valor during the Vietnam War.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2015-11-05'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2250
+  gpo: https://api.congress.gov/v3/bill/114/s/2250/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2250/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2015-11-05'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

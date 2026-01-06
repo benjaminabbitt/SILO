@@ -1,0 +1,131 @@
+bill_id: s164-117
+congress: 117
+bill_type: s
+bill_number: 164
+display_number: S. 164
+title: Advancing Education on Biosimilars Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-02'
+status: became_law
+latest_action: 'Became Public Law No: 117-8.'
+last_action_date: '2021-04-23'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/164
+  gpo: https://api.congress.gov/v3/bill/117/s/164/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/164/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2021-04-23'
+  text: 'Became Public Law No: 117-8.'
+  type: President
+  chamber: null
+- date: '2021-04-23'
+  text: 'Became Public Law No: 117-8.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-04-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-04-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-04-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-04-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-04-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 412 - 8 (Roll no. 101). (text: CR H1754)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 412 - 8 (Roll no. 101).(text:
+    CR H1754)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: 'Considered as unfinished business. (consideration: CR H1783-1784)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 164.
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: 'Considered under suspension of the rules. (consideration: CR H1754-1755)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: Mr. Pallone moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-03-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-03-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-03-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-03-03'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S1021)'
+  type: Floor
+  chamber: senate
+- date: '2021-03-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S1021)'
+  type: Floor
+  chamber: null
+- date: '2021-03-03'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S1021)'
+  type: Discharge
+  chamber: senate
+- date: '2021-03-03'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S1021)'
+  type: Committee
+  chamber: null
+- date: '2021-02-02'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

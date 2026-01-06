@@ -1,0 +1,38 @@
+bill_id: s3363-115
+congress: 115
+bill_type: s
+bill_number: 3363
+display_number: S. 3363
+title: Maternal CARE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2018-08-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3363
+  gpo: https://api.congress.gov/v3/bill/115/s/3363/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3363/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2018-08-22'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

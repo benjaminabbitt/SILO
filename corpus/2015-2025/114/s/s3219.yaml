@@ -1,0 +1,46 @@
+bill_id: s3219-114
+congress: 114
+bill_type: s
+bill_number: 3219
+display_number: S. 3219
+title: Housing Accountability Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs Senate Subcommittee
+  on Housing, Transportation, and Community Development. Hearings held. With printed
+  Hearing: S.Hrg. 114-511.'
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3219
+  gpo: https://api.congress.gov/v3/bill/114/s/3219/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3219/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-09-22'
+  text: 'Committee on Banking, Housing, and Urban Affairs Senate Subcommittee on Housing,
+    Transportation, and Community Development. Hearings held. With printed Hearing:
+    S.Hrg. 114-511.'
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

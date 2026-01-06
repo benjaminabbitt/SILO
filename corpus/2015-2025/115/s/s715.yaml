@@ -1,0 +1,39 @@
+bill_id: s715-115
+congress: 115
+bill_type: s
+bill_number: 715
+display_number: S. 715
+title: Removing Outdated Restrictions to Allow for Job Growth Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2017-03-23'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/715
+  gpo: https://api.congress.gov/v3/bill/115/s/715/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/715/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2017-03-23'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,111 @@
+bill_id: sjres67-116
+congress: 116
+bill_type: sjres
+bill_number: 67
+display_number: S.J.Res. 67
+title: A joint resolution providing for the reappointment of Risa Lavizzo-Mourey as
+  a citizen regent of the Board of Regents of the Smithsonian Institution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-09'
+status: became_law
+latest_action: 'Became Public Law No: 116-119.'
+last_action_date: '2020-03-02'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/67
+  gpo: https://api.congress.gov/v3/bill/116/sjres/67/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/67/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2020-03-02'
+  text: 'Became Public Law No: 116-119.'
+  type: President
+  chamber: null
+- date: '2020-03-02'
+  text: 'Became Public Law No: 116-119.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-03-02'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-03-02'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-02-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-02-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-02-05'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-02-05'
+  text: 'On passage Passed without objection. (text: CR H835)'
+  type: Floor
+  chamber: null
+- date: '2020-02-05'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2020-02-05'
+  text: 'Considered by unanimous consent. (consideration: CR H835)'
+  type: Floor
+  chamber: null
+- date: '2020-02-05'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2020-02-05'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2020-02-05'
+  text: Ms. Lofgren asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2020-01-13'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2020-01-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-01-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-01-09'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S148; text:
+    CR S148)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-09'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S148; text: CR S148)'
+  type: Floor
+  chamber: null
+- date: '2020-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

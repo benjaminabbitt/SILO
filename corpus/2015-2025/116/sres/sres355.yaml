@@ -1,0 +1,47 @@
+bill_id: sres355-116
+congress: 116
+bill_type: sres
+bill_number: 355
+display_number: S.Res. 355
+title: A resolution designating the week of September 22 through 28, 2019, as "National
+  Adult Education and Family Literacy Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5760; text: CR S5756-5757)'
+last_action_date: '2019-09-26'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/355
+  gpo: https://api.congress.gov/v3/bill/116/sres/355/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/355/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2019-09-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5760; text: CR S5756-5757)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5760; text: CR S5756-5757)'
+  type: Floor
+  chamber: null
+- date: '2019-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

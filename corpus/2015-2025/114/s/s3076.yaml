@@ -1,0 +1,130 @@
+bill_id: s3076-114
+congress: 114
+bill_type: s
+bill_number: 3076
+display_number: S. 3076
+title: Charles Duncan Buried with Honor Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-20'
+status: became_law
+latest_action: 'Became Public Law No: 114-273.'
+last_action_date: '2016-12-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3076
+  gpo: https://api.congress.gov/v3/bill/114/s/3076/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3076/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-273.'
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-273.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7246-7247)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H7246-7247)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3076.
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'Considered under suspension of the rules. (consideration: CR H7246-7247)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: Mr. Roe (TN) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-09-26'
+  text: Referred to the Subcommittee on Disability Assistance and Memorial Affairs.
+  type: Committee
+  chamber: null
+- date: '2016-09-21'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2016-09-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-09-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-09-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S5911)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S5911)'
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5911)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-20'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2016-09-20'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2016-06-20'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

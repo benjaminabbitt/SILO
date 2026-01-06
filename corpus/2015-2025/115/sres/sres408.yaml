@@ -1,0 +1,42 @@
+bill_id: sres408-115
+congress: 115
+bill_type: sres
+bill_number: 408
+display_number: S.Res. 408
+title: A resolution commemorating the 59th anniversary of Tibet's 1959 uprising as
+  "Tibetan Rights Day", and expressing support for the human rights and religious
+  freedom of the Tibetan people and the Tibetan Buddhist faith community.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S1167-1168)'
+last_action_date: '2018-02-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/408
+  gpo: https://api.congress.gov/v3/bill/115/sres/408/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/408/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2018-02-15'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1167-1168)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

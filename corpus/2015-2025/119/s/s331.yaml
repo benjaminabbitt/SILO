@@ -1,0 +1,221 @@
+bill_id: s331-119
+congress: 119
+bill_type: s
+bill_number: 331
+display_number: S. 331
+title: HALT Fentanyl Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-30'
+status: became_law
+latest_action: 'Became Public Law No: 119-26.'
+last_action_date: '2025-07-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 31
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/331
+  gpo: https://api.congress.gov/v3/bill/119/s/331/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/331/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-07-16'
+  text: 'Became Public Law No: 119-26.'
+  type: President
+  chamber: null
+- date: '2025-07-16'
+  text: 'Became Public Law No: 119-26.'
+  type: BecameLaw
+  chamber: null
+- date: '2025-07-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2025-07-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2025-07-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2025-07-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2025-06-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-06-12'
+  text: 'On passage Passed by the Yeas and Nays: 321 - 104 (Roll no. 166). (text:
+    6/11/2025 CR H2625-2627)'
+  type: Floor
+  chamber: null
+- date: '2025-06-12'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 321 -
+    104 (Roll no. 166). (text: 6/11/2025 CR H2625-2627)'
+  type: Floor
+  chamber: null
+- date: '2025-06-12'
+  text: 'Considered as unfinished business. (consideration: CR H2806)'
+  type: Floor
+  chamber: null
+- date: '2025-06-11'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 331, the Chair put
+    the question on passage of the bill and by voice vote, announced that the ayes
+    had prevailed. Mr. Pallone demanded the yeas and nays and the Chair postponed
+    further proceedings until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2025-06-11'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2025-06-11'
+  text: DEBATE - The House proceeded with one hour of debate on S. 331.
+  type: Floor
+  chamber: null
+- date: '2025-06-11'
+  text: Rule provides for consideration of H.R. 884, H.R. 2056, H.R. 2096 and S. 331.
+    The resolution provides for consideration of H.R. 884, H.R. 2056, H.R. 2096, and
+    S. 331 under a closed rule with one hour of general debate for each bill. The
+    resolution provides for one motion to recommit on H.R. 884, H.R. 2056, and H.R.
+    2096, and one motion to commit on S. 331.
+  type: Floor
+  chamber: null
+- date: '2025-06-11'
+  text: 'Considered under the provisions of rule H. Res. 489. (consideration: CR H2625-2633)'
+  type: Floor
+  chamber: null
+- date: '2025-06-10'
+  text: Rule H. Res. 489 passed House.
+  type: Floor
+  chamber: null
+- date: '2025-06-09'
+  text: Rules Committee Resolution H. Res. 489 Reported to House. Rule provides for
+    consideration of H.R. 884, H.R. 2056, H.R. 2096 and S. 331. The resolution provides
+    for consideration of H.R. 884, H.R. 2056, H.R. 2096, and S. 331 under a closed
+    rule with one hour of general debate for each bill. The resolution provides for
+    one motion to recommit on H.R. 884, H.R. 2056, and H.R. 2096, and one motion to
+    commit on S. 331.
+  type: Floor
+  chamber: null
+- date: '2025-03-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-03-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-03-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-03-14'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 84 - 16. Record Vote Number:
+    127.'
+  type: Floor
+  chamber: senate
+- date: '2025-03-14'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    84 - 16. Record Vote Number: 127.'
+  type: Floor
+  chamber: null
+- date: '2025-03-14'
+  text: The committee substitute agreed to by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-03-14'
+  text: 'Considered by Senate. (consideration: CR S1762-1765)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-13'
+  text: 'Considered by Senate. (consideration: CR S1735)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-13'
+  text: 'Cloture on the measure invoked in Senate by Yea-Nay Vote. 84 - 15. Record
+    Vote Number: 124. (CR S1735)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-11'
+  text: Cloture motion on the measure presented in Senate. (CR S1659)
+  type: Floor
+  chamber: senate
+- date: '2025-03-11'
+  text: 'Considered by Senate. (consideration: CR S1659)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-10'
+  text: Measure laid before Senate by motion.
+  type: Floor
+  chamber: senate
+- date: '2025-03-10'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote. (consideration: CR S1623)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-10'
+  text: Motion to proceed to measure considered in Senate. (CR S1623)
+  type: Floor
+  chamber: senate
+- date: '2025-03-06'
+  text: 'Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay
+    Vote. 82 - 12. Record Vote Number: 110. (CR S1596)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-06'
+  text: Motion to proceed to measure considered in Senate. (CR S1596)
+  type: Floor
+  chamber: senate
+- date: '2025-03-05'
+  text: Motion to proceed to measure considered in Senate. (CR S1521)
+  type: Floor
+  chamber: senate
+- date: '2025-03-04'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S1488)
+  type: Floor
+  chamber: senate
+- date: '2025-03-04'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S1488)
+  type: Floor
+  chamber: senate
+- date: '2025-03-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 18.
+  type: Calendars
+  chamber: senate
+- date: '2025-03-03'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-03-03'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-02-27'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-30'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres532-114
+congress: 114
+bill_type: sres
+bill_number: 532
+display_number: S.Res. 532
+title: A resolution celebrating the 140th anniversary of the State of Colorado.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-13'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5094; text as passed
+  Senate: CR S5086-5087)'
+last_action_date: '2016-07-13'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/532
+  gpo: https://api.congress.gov/v3/bill/114/sres/532/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/532/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2016-07-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5094; text as passed
+    Senate: CR S5086-5087)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5094; text as passed Senate: CR S5086-5087)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

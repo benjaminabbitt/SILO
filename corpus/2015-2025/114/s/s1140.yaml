@@ -1,0 +1,92 @@
+bill_id: s1140-114
+congress: 114
+bill_type: s
+bill_number: 1140
+display_number: S. 1140
+title: Federal Water Quality Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: died_on_floor
+latest_action: 'Motion to proceed to consideration of measure withdrawn in Senate.
+  (consideration: CR S7697)'
+last_action_date: '2015-11-03'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 47
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1140
+  gpo: https://api.congress.gov/v3/bill/114/s/1140/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1140/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2015-11-03'
+  text: 'Motion to proceed to consideration of measure withdrawn in Senate. (consideration:
+    CR S7697)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-03'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 57 - 41. Record Vote Number: 295. (consideration: CR S7697; text:
+    CR S7697)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-03'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S7679-7695,
+    S7695-7697)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-30'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S7675; text: CR S7675)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-30'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S7675)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 153.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-16'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe with
+    an amendment in the nature of a substitute. With written report No. 114-84. Minority
+    views filed.
+  type: Committee
+  chamber: senate
+- date: '2015-07-16'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe with
+    an amendment in the nature of a substitute. With written report No. 114-84. Minority
+    views filed.
+  type: Committee
+  chamber: null
+- date: '2015-06-10'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-05-19'
+  text: 'Committee on Environment and Public Works Senate Subcommittee on Fisheries,
+    Water, and Wildlife. Hearings held. With printed Hearing: S.Hrg. 114-27.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: "Read twice and referred to the Committee on Environment and Public Works.\
+    \ (Sponsor introductory remarks on measure: \r\nCR S2570-2571)"
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

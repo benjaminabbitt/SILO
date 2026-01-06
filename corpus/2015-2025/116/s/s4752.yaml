@@ -1,0 +1,38 @@
+bill_id: s4752-116
+congress: 116
+bill_type: s
+bill_number: 4752
+display_number: S. 4752
+title: Truth and Healing Commission on Indian Boarding School Policy Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Indian Affairs.
+last_action_date: '2020-09-29'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4752
+  gpo: https://api.congress.gov/v3/bill/116/s/4752/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4752/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2020-09-29'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

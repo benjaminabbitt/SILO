@@ -1,0 +1,158 @@
+bill_id: s1826-114
+congress: 114
+bill_type: s
+bill_number: 1826
+display_number: S. 1826
+title: A bill to designate the facility of the United States Postal Service located
+  at 99 West 2nd Street in Fond du Lac, Wisconsin, as the Lieutenant Colonel James
+  "Maggie" Megellas Post Office.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-22'
+status: became_law
+latest_action: 'Became Public Law No: 114-138.'
+last_action_date: '2016-03-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1826
+  gpo: https://api.congress.gov/v3/bill/114/s/1826/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1826/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2016-03-18'
+  text: 'Became Public Law No: 114-138.'
+  type: President
+  chamber: null
+- date: '2016-03-18'
+  text: 'Became Public Law No: 114-138.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-03-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-15'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-03-15'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-03-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-03-03'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 406 - 1 (Roll no. 108). (text: CR 3/01/2016 H1070)'
+  type: Floor
+  chamber: null
+- date: '2016-03-03'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 406 - 1 (Roll no. 108).(text:
+    CR 3/01/2016 H1070)'
+  type: Floor
+  chamber: null
+- date: '2016-03-03'
+  text: 'Considered as unfinished business. (consideration: H1128-1129)'
+  type: Floor
+  chamber: null
+- date: '2016-03-03'
+  text: UNFINISHED BUSINESS - The Chair announced that the unfinished business was
+    the question of adoption of motion to suspend the rules which had been debated
+    earlier and on which further proceedings had been postponed.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: At the conclusion of debate, the chair put the question on the motion to suspend
+    the rules. Mr. Russell objected to the vote on the grounds that a quorum was not
+    present. Further proceedings on the motion were postponed until March 2. The point
+    of no quorum was considered as withdrawn.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1826.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: 'Considered under suspension of the rules. (consideration: CR H1070-1071)'
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: Mr. Russell moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-10-09'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-10-09'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-09-08'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-08-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6424-6425; text as passed Senate: CR S6424-6425)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S6424-6425; text as passed Senate: CR S6424-6425)'
+  type: Floor
+  chamber: null
+- date: '2015-07-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 173.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-07-22'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

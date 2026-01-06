@@ -1,0 +1,38 @@
+bill_id: s3227-115
+congress: 115
+bill_type: s
+bill_number: 3227
+display_number: S. 3227
+title: REUNITE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2018-07-17'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3227
+  gpo: https://api.congress.gov/v3/bill/115/s/3227/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3227/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2018-07-17'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

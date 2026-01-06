@@ -1,0 +1,41 @@
+bill_id: sres232-117
+congress: 117
+bill_type: sres
+bill_number: 232
+display_number: S.Res. 232
+title: A resolution expressing the sense of the Senate that acts of violence against
+  Jewish people in the United States and around the world and the poisonous rhetoric
+  from politicians and others promoted by the media that has helped inspire such violence
+  is condemnable and has no place in society.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3426)'
+last_action_date: '2021-05-25'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/232
+  gpo: https://api.congress.gov/v3/bill/117/sres/232/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/232/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2021-05-25'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3426)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

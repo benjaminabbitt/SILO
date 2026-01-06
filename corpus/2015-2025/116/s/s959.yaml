@@ -1,0 +1,64 @@
+bill_id: s959-116
+congress: 116
+bill_type: s
+bill_number: 959
+display_number: S. 959
+title: Smithsonian American Women’s History Museum Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 599.
+last_action_date: '2020-12-03'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/959
+  gpo: https://api.congress.gov/v3/bill/116/s/959/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/959/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2020-12-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 599.
+  type: Calendars
+  chamber: senate
+- date: '2020-12-03'
+  text: Committee on Rules and Administration. Reported by Senator Blunt with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-12-03'
+  text: Committee on Rules and Administration. Reported by Senator Blunt with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-12-03'
+  text: Committee on Rules and Administration. Ordered to be reported with an amendment
+    in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-11-17'
+  text: 'Committee on Rules and Administration. Hearings held. Hearings printed: S.Hrg.
+    116-339.'
+  type: Committee
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Read twice and referred to the Committee on Rules and Administration. (Sponsor
+    introductory remarks on measure: CR S2091-2092)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

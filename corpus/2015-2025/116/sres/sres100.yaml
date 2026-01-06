@@ -1,0 +1,60 @@
+bill_id: sres100-116
+congress: 116
+bill_type: sres
+bill_number: 100
+display_number: S.Res. 100
+title: A resolution recognizing the heritage, culture, and contributions of American
+  Indian, Alaska Native, and Native Hawaiian women in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-07'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: CR 3/7/2019 S1743-1744)'
+last_action_date: '2019-03-28'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 31
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/100
+  gpo: https://api.congress.gov/v3/bill/116/sres/100/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/100/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2019-03-28'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: CR 3/7/2019 S1743-1744)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: CR 3/7/2019 S1743-1744)'
+  type: Floor
+  chamber: null
+- date: '2019-03-28'
+  text: 'Senate Committee on Indian Affairs discharged by Unanimous Consent. (consideration:
+    CR S2099-2100)'
+  type: Discharge
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Senate Committee on Indian Affairs discharged by Unanimous Consent.(consideration:
+    CR S2099-2100)'
+  type: Committee
+  chamber: null
+- date: '2019-03-07'
+  text: Referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

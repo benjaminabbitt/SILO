@@ -1,0 +1,134 @@
+bill_id: s3084-114
+congress: 114
+bill_type: s
+bill_number: 3084
+display_number: S. 3084
+title: American Innovation and Competitiveness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-22'
+status: became_law
+latest_action: 'Became Public Law No: 114-329.'
+last_action_date: '2017-01-06'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3084
+  gpo: https://api.congress.gov/v3/bill/114/s/3084/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3084/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2017-01-06'
+  text: 'Became Public Law No: 114-329.'
+  type: President
+  chamber: null
+- date: '2017-01-06'
+  text: 'Became Public Law No: 114-329.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-01-06'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-01-06'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-16'
+  text: 'On passage Passed without objection. (text of measure as passed: CR H7590-7609)'
+  type: Floor
+  chamber: null
+- date: '2016-12-16'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text of measure
+    as passed: CR H7590-7609)'
+  type: Floor
+  chamber: null
+- date: '2016-12-16'
+  text: Mr. Loudermilk asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2016-12-16'
+  text: 'Considered by unanimous consent. (consideration: CR H7590-7609)'
+  type: Floor
+  chamber: null
+- date: '2016-12-13'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-12-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: 'The committee substitute withdrawn by Unanimous Consent. (consideration:
+    CR S7167)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7149-7167;
+    text of measure as reported in Senate: CR S7149-7167)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 695.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-01'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-389.
+  type: Committee
+  chamber: senate
+- date: '2016-12-01'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-389.
+  type: Committee
+  chamber: null
+- date: '2016-06-29'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-06-22'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

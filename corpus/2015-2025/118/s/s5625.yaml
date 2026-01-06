@@ -1,0 +1,40 @@
+bill_id: s5625-118
+congress: 118
+bill_type: s
+bill_number: 5625
+display_number: S. 5625
+title: Clean Commute for Kids Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-19'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S7242)'
+last_action_date: '2024-12-19'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5625
+  gpo: https://api.congress.gov/v3/bill/118/s/5625/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5625/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2024-12-19'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S7242)'
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

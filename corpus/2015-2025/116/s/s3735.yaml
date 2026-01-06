@@ -1,0 +1,40 @@
+bill_id: s3735-116
+congress: 116
+bill_type: s
+bill_number: 3735
+display_number: S. 3735
+title: Securing America's Clean Fuels Infrastructure
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S2452)'
+last_action_date: '2020-05-14'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3735
+  gpo: https://api.congress.gov/v3/bill/116/s/3735/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3735/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2020-05-14'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S2452)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,67 @@
+bill_id: sres234-115
+congress: 115
+bill_type: sres
+bill_number: 234
+display_number: S.Res. 234
+title: A resolution recognizing the Sailors and Marines who sacrificed their lives
+  for ship and shipmates while fighting the devastating 1967 fire onboard USS Forrestal
+  and, during the week of the 50th anniversary of the tragic event, commemorating
+  the efforts of those who survived.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-27'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S6773)'
+last_action_date: '2017-10-24'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/234
+  gpo: https://api.congress.gov/v3/bill/115/sres/234/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/234/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2017-10-24'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S6773)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S6773)'
+  type: Floor
+  chamber: null
+- date: '2017-10-24'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR  S6773)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-24'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S6773)'
+  type: Discharge
+  chamber: senate
+- date: '2017-10-24'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S6773)'
+  type: Committee
+  chamber: null
+- date: '2017-07-27'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S4433)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

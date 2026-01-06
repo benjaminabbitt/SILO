@@ -1,0 +1,46 @@
+bill_id: sres38-119
+congress: 119
+bill_type: sres
+bill_number: 38
+display_number: S.Res. 38
+title: A resolution to constitute the majority party's membership on certain committees
+  for the One Hundred Nineteenth Congress, or until their successors are chosen.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-24'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S374; text: CR S373-374)'
+last_action_date: '2025-01-24'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/38
+  gpo: https://api.congress.gov/v3/bill/119/sres/38/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/38/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2025-01-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S374; text: CR S373-374)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres69-114
+congress: 114
+bill_type: sres
+bill_number: 69
+display_number: S.Res. 69
+title: A resolution calling for the protection of religious minority rights and freedoms
+  worldwide.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-05'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S840)'
+last_action_date: '2015-02-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/69
+  gpo: https://api.congress.gov/v3/bill/114/sres/69/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/69/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2015-02-05'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S840)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

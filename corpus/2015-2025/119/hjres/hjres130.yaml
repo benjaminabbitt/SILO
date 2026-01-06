@@ -1,0 +1,132 @@
+bill_id: hjres130-119
+congress: 119
+bill_type: hjres
+bill_number: 130
+display_number: H.J.Res. 130
+title: Providing for congressional disapproval under chapter 8 of title 5, United
+  States Code, of the rule submitted by the Bureau of Land Management relating to
+  "Buffalo Field Office Record of Decision and Approved Resource Management Plan Amendment".
+short_title: null
+official_title: null
+origin_chamber: house
+introduced_date: '2025-10-08'
+status: sent_to_president
+latest_action: Presented to President.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/house-bill/130
+  gpo: https://api.congress.gov/v3/bill/119/hjres/130/text?format=json
+  text: https://api.congress.gov/v3/bill/119/hjres/130/text?format=json
+related_bills: []
+sponsor:
+  name: Rep. Hageman, Harriet M. [R-WY-At Large]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: H001096
+actions:
+- date: '2025-12-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2025-12-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2025-11-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-11-20'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 51 - 43. Record Vote Number:
+    623. (consideration: CR S8249-8259; text: CR S8249)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-20'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    51 - 43. Record Vote Number: 623.'
+  type: Floor
+  chamber: null
+- date: '2025-11-20'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2025-11-19'
+  text: Received in the Senate, read twice.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-18'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: 'On passage Passed by the Yeas and Nays: 214 - 212 (Roll no. 294). (text:
+    CR H4746)'
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 214 -
+    212 (Roll no. 294). (text: CR H4746)'
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: 'Considered as unfinished business. (consideration: CR H4759)'
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on H.J. Res. 130, the
+    Chair put the question on passage of the joint resolution and by voice vote announced
+    the ayes had prevailed. Mr. Huffman demanded the yeas and nays and the Chair postponed
+    further proceedings until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: DEBATE - The House proceeded with one hour of debate on H.J. Res. 130.
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: Rule provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res.
+    131, H. Con. Res. 58, H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution
+    provides for consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con.
+    Res. 58, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214 under a closed rule with
+    one hour of general debate on each measure. The resolution also provides for one
+    motion to recommit on H.J. Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R.
+    5107, and H.R. 5214, and one motion to commit S.J. Res. 80.
+  type: Floor
+  chamber: null
+- date: '2025-11-18'
+  text: 'Considered under the provisions of rule H. Res. 879. (consideration: CR H4746-4750)'
+  type: Floor
+  chamber: null
+- date: '2025-11-17'
+  text: Rules Committee Resolution H. Res. 879 Reported to House. Rule provides for
+    consideration of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58,
+    H.R. 1949, H.R. 3109, H.R. 5107 and H.R. 5214. The resolution provides for consideration
+    of S.J. Res. 80, H.J. Res. 130, H.J. Res. 131, H. Con. Res. 58, H.R. 1949, H.R.
+    3109, H.R. 5107, and H.R. 5214 under a closed rule with one hour of general debate
+    on each measure. The resolution also provides for one motion to recommit on H.J.
+    Res. 130, H.J. Res. 131, H.R. 1949, H.R. 3109, H.R. 5107, and H.R. 5214, and one
+    motion to commit S.J. Res. 80.
+  type: Floor
+  chamber: null
+- date: '2025-10-08'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2025-10-08'
+  text: Introduced in House
+  type: IntroReferral
+  chamber: null
+- date: '2025-10-08'
+  text: Introduced in House
+  type: IntroReferral
+  chamber: null

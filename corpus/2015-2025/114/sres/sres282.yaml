@@ -1,0 +1,60 @@
+bill_id: sres282-114
+congress: 114
+bill_type: sres
+bill_number: 282
+display_number: S.Res. 282
+title: A resolution supporting the goals and ideals of American Diabetes Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-08'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-11-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/282
+  gpo: https://api.congress.gov/v3/bill/114/sres/282/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/282/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2015-11-18'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-11-18'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S8111-8112)'
+  type: Discharge
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S8111-8112)'
+  type: Committee
+  chamber: null
+- date: '2015-10-08'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S7277)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

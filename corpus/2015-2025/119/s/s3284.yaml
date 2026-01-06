@@ -1,0 +1,41 @@
+bill_id: s3284-119
+congress: 119
+bill_type: s
+bill_number: 3284
+display_number: S. 3284
+title: A bill to amend chapter 53 of title 49, United States Code, to allow funding
+  recipients to assume certain responsibilities relating to the National Environmental
+  Policy Act of 1969.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-12-01'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3284
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2025-12-01'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

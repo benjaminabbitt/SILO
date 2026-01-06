@@ -1,0 +1,43 @@
+bill_id: s2714-115
+congress: 115
+bill_type: s
+bill_number: 2714
+display_number: S. 2714
+title: A bill to award a Congressional Gold Medal to Don and Deyon Stephens, Founders
+  of Mercy Ships, in recognition of nearly 40 years of service as the leaders of a
+  humanitarian relief organization that exemplifies the compassionate character of
+  America.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-19'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (text of measure as introduced: CR S2323-2324)'
+last_action_date: '2018-04-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2714
+  gpo: https://api.congress.gov/v3/bill/115/s/2714/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2714/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-04-19'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (text of measure as introduced: CR S2323-2324)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

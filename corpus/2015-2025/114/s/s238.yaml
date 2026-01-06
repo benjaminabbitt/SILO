@@ -1,0 +1,123 @@
+bill_id: s238-114
+congress: 114
+bill_type: s
+bill_number: 238
+display_number: S. 238
+title: Eric Williams Correctional Officer Protection Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-22'
+status: became_law
+latest_action: 'Became Public Law No: 114-133.'
+last_action_date: '2016-03-09'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/238
+  gpo: https://api.congress.gov/v3/bill/114/s/238/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/238/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2016-03-09'
+  text: 'Became Public Law No: 114-133.'
+  type: President
+  chamber: null
+- date: '2016-03-09'
+  text: 'Became Public Law No: 114-133.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-09'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-03-09'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-03-01'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-03-01'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-02-24'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H865-866)'
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H865-866)'
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 238.
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: 'Considered under suspension of the rules. (consideration: CR H865-869)'
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-01-15'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2015-12-16'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2015-12-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-12-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-12-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S8703-8704)'
+  type: Floor
+  chamber: senate
+- date: '2015-12-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S8703-8704)'
+  type: Floor
+  chamber: null
+- date: '2015-12-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S8703-8704)'
+  type: Discharge
+  chamber: senate
+- date: '2015-12-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S8703-8704)'
+  type: Committee
+  chamber: null
+- date: '2015-01-22'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres354-115
+congress: 115
+bill_type: sres
+bill_number: 354
+display_number: S.Res. 354
+title: A resolution expressing the sense of the Senate regarding the courageous work
+  and life of Argentinian prosecutor Alberto Nisman, and calling for a swift and transparent
+  investigation into his tragic death in Buenos Aires on January 18, 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S7933-7934)'
+last_action_date: '2017-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/354
+  gpo: https://api.congress.gov/v3/bill/115/sres/354/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/354/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2017-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S7933-7934)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

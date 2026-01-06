@@ -1,0 +1,44 @@
+bill_id: s926-114
+congress: 114
+bill_type: s
+bill_number: 926
+display_number: S. 926
+title: Grace Period Restoration Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-14'
+status: died_in_committee
+latest_action: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+  printed: S.Hrg. 114-603.'
+last_action_date: '2016-02-25'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/926
+  gpo: https://api.congress.gov/v3/bill/114/s/926/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/926/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2016-02-25'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 114-603.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

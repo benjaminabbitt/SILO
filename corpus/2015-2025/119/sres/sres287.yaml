@@ -1,0 +1,40 @@
+bill_id: sres287-119
+congress: 119
+bill_type: sres
+bill_number: 287
+display_number: S.Res. 287
+title: A resolution reaffirming the importance of the United States promoting the
+  safety, health, and well-being of refugees and displaced persons in the United States
+  and around the world.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-18'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3473-3474)'
+last_action_date: '2025-06-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/287
+  gpo: https://api.congress.gov/v3/bill/119/sres/287/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/287/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2025-06-18'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3473-3474)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

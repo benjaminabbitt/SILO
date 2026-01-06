@@ -1,0 +1,55 @@
+bill_id: s536-115
+congress: 115
+bill_type: s
+bill_number: 536
+display_number: S. 536
+title: Cybersecurity Disclosure Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-07'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-406.'
+last_action_date: '2018-06-28'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/536
+  gpo: https://api.congress.gov/v3/bill/115/s/536/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/536/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2018-06-28'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-406.'
+  type: Committee
+  chamber: senate
+- date: '2018-05-24'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-307.'
+  type: Committee
+  chamber: senate
+- date: '2017-09-12'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-95.'
+  type: Committee
+  chamber: senate
+- date: '2017-03-07'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (Sponsor introductory remarks on measure: CR S1641-1642)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

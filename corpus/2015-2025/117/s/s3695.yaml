@@ -1,0 +1,38 @@
+bill_id: s3695-117
+congress: 117
+bill_type: s
+bill_number: 3695
+display_number: S. 3695
+title: IMF Accountability Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2022-02-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3695
+  gpo: https://api.congress.gov/v3/bill/117/s/3695/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3695/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2022-02-17'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

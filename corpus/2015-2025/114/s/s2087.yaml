@@ -1,0 +1,63 @@
+bill_id: s2087-114
+congress: 114
+bill_type: s
+bill_number: 2087
+display_number: S. 2087
+title: Fort Scott National Historic Site Boundary Modification Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 596.
+last_action_date: '2016-09-06'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2087
+  gpo: https://api.congress.gov/v3/bill/114/s/2087/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2087/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2016-09-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 596.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-06'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-323.
+  type: Committee
+  chamber: senate
+- date: '2016-09-06'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-323.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-06-15'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 114-502.'
+  type: Committee
+  chamber: senate
+- date: '2015-09-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

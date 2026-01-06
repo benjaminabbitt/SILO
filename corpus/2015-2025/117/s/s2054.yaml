@@ -1,0 +1,40 @@
+bill_id: s2054-117
+congress: 117
+bill_type: s
+bill_number: 2054
+display_number: S. 2054
+title: Partnerships for Affordability and Student Success Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-15'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S4547)'
+last_action_date: '2021-06-15'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2054
+  gpo: https://api.congress.gov/v3/bill/117/s/2054/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2054/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2021-06-15'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S4547)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

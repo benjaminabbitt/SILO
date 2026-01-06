@@ -1,0 +1,41 @@
+bill_id: s4096-116
+congress: 116
+bill_type: s
+bill_number: 4096
+display_number: S. 4096
+title: A bill to extend the Chemical Facility Anti-Terrorism Standards Program of
+  the Department of Homeland Security, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-06-29'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4096
+  gpo: https://api.congress.gov/v3/bill/116/s/4096/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4096/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2020-06-29'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

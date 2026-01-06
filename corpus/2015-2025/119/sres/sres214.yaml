@@ -1,0 +1,60 @@
+bill_id: sres214-119
+congress: 119
+bill_type: sres
+bill_number: 214
+display_number: S.Res. 214
+title: A resolution recognizing the significance of Asian American, Native Hawaiian,
+  and Pacific Islander Heritage Month as an important time to celebrate the significant
+  contributions of Asian Americans, Native Hawaiians, and Pacific Islanders to the
+  history of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-08'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S3142; text: 05/08/2025 CR S2844-2845)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/214
+  gpo: https://api.congress.gov/v3/bill/119/sres/214/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/214/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-05-22'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S3142; text: 05/08/2025 CR S2844-2845)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-22'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-05-22'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-05-08'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

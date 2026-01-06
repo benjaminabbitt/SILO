@@ -1,0 +1,49 @@
+bill_id: sres559-114
+congress: 114
+bill_type: sres
+bill_number: 559
+display_number: S.Res. 559
+title: A resolution designating the week of September 12, 2016, as "National Direct
+  Support Professionals Recognition Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5727; text as passed
+  Senate: CR S5725)'
+last_action_date: '2016-09-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/559
+  gpo: https://api.congress.gov/v3/bill/114/sres/559/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/559/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2016-09-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5727; text as passed
+    Senate: CR S5725)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5727; text as passed Senate: CR S5725)'
+  type: Floor
+  chamber: null
+- date: '2016-09-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

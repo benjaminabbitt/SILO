@@ -1,0 +1,58 @@
+bill_id: s244-119
+congress: 119
+bill_type: s
+bill_number: 244
+display_number: S. 244
+title: ROUTERS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-24'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 87.
+last_action_date: '2025-06-02'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/244
+  gpo: https://api.congress.gov/v3/bill/119/s/244/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/244/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-06-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 87.
+  type: Calendars
+  chamber: senate
+- date: '2025-06-02'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with amendments. With written report No. 119-25.
+  type: Committee
+  chamber: senate
+- date: '2025-06-02'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with amendments. With written report No. 119-25.
+  type: Committee
+  chamber: null
+- date: '2025-03-12'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-24'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

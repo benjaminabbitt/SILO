@@ -1,0 +1,39 @@
+bill_id: s2999-119
+congress: 119
+bill_type: s
+bill_number: 2999
+display_number: S. 2999
+title: Main Street Depositor Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-09'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-10-09'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2999
+  gpo: https://api.congress.gov/v3/bill/119/s/2999/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2999/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hagerty, Bill [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: H000601
+actions:
+- date: '2025-10-09'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

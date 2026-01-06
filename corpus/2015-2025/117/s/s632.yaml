@@ -1,0 +1,45 @@
+bill_id: s632-117
+congress: 117
+bill_type: s
+bill_number: 632
+display_number: S. 632
+title: IDEA Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-09'
+status: died_on_floor
+latest_action: Committee on the Judiciary. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2021-04-29'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/632
+  gpo: https://api.congress.gov/v3/bill/117/s/632/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/632/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2021-04-29'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-09'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S1425-1426)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

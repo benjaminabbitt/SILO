@@ -1,0 +1,40 @@
+bill_id: sconres7-117
+congress: 117
+bill_type: sconres
+bill_number: 7
+display_number: S.Con.Res. 7
+title: A concurrent resolution recognizing the heroism of the United States Capitol
+  personnel and journalists during the insurrectionist attack on the United States
+  Capitol on January 6, 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-01'
+status: died_in_committee
+latest_action: Referred to the Committee on Rules and Administration.
+last_action_date: '2021-03-01'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/7
+  gpo: https://api.congress.gov/v3/bill/117/sconres/7/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/7/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-03-01'
+  text: Referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

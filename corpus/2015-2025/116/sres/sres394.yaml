@@ -1,0 +1,47 @@
+bill_id: sres394-116
+congress: 116
+bill_type: sres
+bill_number: 394
+display_number: S.Res. 394
+title: A resolution honoring the members of the military and intelligence community
+  who carried out the mission that killed Abu Bakr al-Baghdadi, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-31'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6347; text: CR S6339-6340)'
+last_action_date: '2019-10-31'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/394
+  gpo: https://api.congress.gov/v3/bill/116/sres/394/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/394/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2019-10-31'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6347; text: CR S6339-6340)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-31'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6347; text: CR S6339-6340)'
+  type: Floor
+  chamber: null
+- date: '2019-10-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

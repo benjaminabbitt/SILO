@@ -1,0 +1,46 @@
+bill_id: sres739-117
+congress: 117
+bill_type: sres
+bill_number: 739
+display_number: S.Res. 739
+title: A resolution authorizing the printing with illustrations of a document entitled
+  "Committee on Appropriations, United States Senate, 1867-2022".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-08-02'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S3858; text: CR S3867)'
+last_action_date: '2022-08-02'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/739
+  gpo: https://api.congress.gov/v3/bill/117/sres/739/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/739/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2022-08-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S3858; text: CR S3867)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S3858; text: CR S3867)'
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

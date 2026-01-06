@@ -1,0 +1,39 @@
+bill_id: sres794-116
+congress: 116
+bill_type: sres
+bill_number: 794
+display_number: S.Res. 794
+title: A resolution urging the European Parliament to exempt certain technologies
+  used to detect child sexual exploitation from European Union ePrivacy directive.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S7241)'
+last_action_date: '2020-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/794
+  gpo: https://api.congress.gov/v3/bill/116/sres/794/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/794/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2020-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7241)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

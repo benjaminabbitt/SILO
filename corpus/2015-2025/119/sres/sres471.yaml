@@ -1,0 +1,50 @@
+bill_id: sres471-119
+congress: 119
+bill_type: sres
+bill_number: 471
+display_number: S.Res. 471
+title: A resolution calling on Congress, schools, and State and local educational
+  agencies to recognize the significant educational implications of dyslexia that
+  must be addressed, and designating October 2025 as "National Dyslexia Awareness
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-28'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7787-7788; text: CR
+  S7787)'
+last_action_date: '2025-10-28'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/471
+  gpo: https://api.congress.gov/v3/bill/119/sres/471/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/471/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-10-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7787-7788; text: CR
+    S7787)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

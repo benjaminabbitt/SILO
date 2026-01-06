@@ -1,0 +1,42 @@
+bill_id: s3178-119
+congress: 119
+bill_type: s
+bill_number: 3178
+display_number: S. 3178
+title: A bill to require the Secretary of Housing and Urban Development and the Secretary
+  of Agriculture to withdraw a final determination relating to energy efficiency standards
+  for housing, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-18'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (text: CR S8206)'
+last_action_date: '2025-11-18'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3178
+  gpo: https://api.congress.gov/v3/bill/119/s/3178/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3178/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2025-11-18'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (text: CR S8206)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

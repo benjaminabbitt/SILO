@@ -1,0 +1,107 @@
+bill_id: s3587-116
+congress: 116
+bill_type: s
+bill_number: 3587
+display_number: S. 3587
+title: Department of Veterans Affairs Website Accessibility Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-26'
+status: became_law
+latest_action: 'Became Public Law No: 116-213.'
+last_action_date: '2020-12-04'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3587
+  gpo: https://api.congress.gov/v3/bill/116/s/3587/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3587/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2020-12-04'
+  text: 'Became Public Law No: 116-213.'
+  type: President
+  chamber: null
+- date: '2020-12-04'
+  text: 'Became Public Law No: 116-213.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-04'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-04'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-11-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-11-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-11-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5744-5745)'
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H5744-5745)'
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3587.
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H5744-5745)'
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: Mrs. Luria moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-03-26'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-03-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-03-26'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-03-26'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S2158-2159;
+    text: CR S2158-2159)'
+  type: Floor
+  chamber: senate
+- date: '2020-03-26'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s1646-114
+congress: 114
+bill_type: s
+bill_number: 1646
+display_number: S. 1646
+title: Technical Clarification to Public Law 113-243 Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-06-23'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1646
+  gpo: https://api.congress.gov/v3/bill/114/s/1646/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1646/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2015-06-23'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

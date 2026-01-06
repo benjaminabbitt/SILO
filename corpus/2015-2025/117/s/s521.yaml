@@ -1,0 +1,60 @@
+bill_id: s521-117
+congress: 117
+bill_type: s
+bill_number: 521
+display_number: S. 521
+title: Multinational Species Conservation Funds Semipostal Stamp Reauthorization Act
+  of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-02'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 639.
+last_action_date: '2022-12-13'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/521
+  gpo: https://api.congress.gov/v3/bill/117/s/521/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/521/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2022-12-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 639.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-255.
+  type: Committee
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-255.
+  type: Committee
+  chamber: null
+- date: '2022-02-02'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,71 @@
+bill_id: s3591-116
+congress: 116
+bill_type: s
+bill_number: 3591
+display_number: S. 3591
+title: America's Water Infrastructure Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-04'
+status: died_on_floor
+latest_action: An errata sheet on written report No. 116-288 was printed.
+last_action_date: '2020-11-09'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3591
+  gpo: https://api.congress.gov/v3/bill/116/s/3591/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3591/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2020-11-09'
+  text: An errata sheet on written report No. 116-288 was printed.
+  type: Floor
+  chamber: senate
+- date: '2020-11-09'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 116-288.
+  type: Floor
+  chamber: senate
+- date: '2020-11-09'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 116-288.
+  type: Committee
+  chamber: null
+- date: '2020-05-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 453.
+  type: Calendars
+  chamber: senate
+- date: '2020-05-11'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-05-11'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-05-06'
+  text: Committee on Environment and Public Works. Committee consideration held. Business
+    Meeting printed. S.Hrg. 116-201.
+  type: Committee
+  chamber: senate
+- date: '2020-05-04'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s3207-119
+congress: 119
+bill_type: s
+bill_number: 3207
+display_number: S. 3207
+title: A bill to prohibit the manipulation of rent prices in the United States, and
+  for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3207
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

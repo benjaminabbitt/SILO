@@ -1,0 +1,41 @@
+bill_id: sres84-117
+congress: 117
+bill_type: sres
+bill_number: 84
+display_number: S.Res. 84
+title: A resolution amending the Standing Rules of the Senate to prohibit the consideration
+  of legislation in the Senate unless the text of the legislation that will be considered
+  has been made publicly available in electronic form for a mandatory minimum review
+  period.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-01'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2021-03-01'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/84
+  gpo: https://api.congress.gov/v3/bill/117/sres/84/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/84/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2021-03-01'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

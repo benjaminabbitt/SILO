@@ -1,0 +1,42 @@
+bill_id: sres499-116
+congress: 116
+bill_type: sres
+bill_number: 499
+display_number: S.Res. 499
+title: A resolution acknowledging the reprehensible policy of the United States regarding
+  the forced relocation of the Potawatomi people from their homeland east of the Mississippi
+  River to Kansas and Oklahoma and the devastating hardships the Potawatomi people
+  endured during the march west, known as the "Potawatomi Trail of Death".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-13'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Indian Affairs. (text:
+  CR S1078)'
+last_action_date: '2020-02-13'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/499
+  gpo: https://api.congress.gov/v3/bill/116/sres/499/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/499/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Young, Todd [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: Y000064
+actions:
+- date: '2020-02-13'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (text: CR S1078)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

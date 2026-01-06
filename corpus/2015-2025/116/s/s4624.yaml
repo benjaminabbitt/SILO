@@ -1,0 +1,40 @@
+bill_id: s4624-116
+congress: 116
+bill_type: s
+bill_number: 4624
+display_number: S. 4624
+title: Innovation Centers Acceleration Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-09-17'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4624
+  gpo: https://api.congress.gov/v3/bill/116/s/4624/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4624/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2020-09-17'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

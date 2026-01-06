@@ -1,0 +1,170 @@
+bill_id: s984-114
+congress: 114
+bill_type: s
+bill_number: 984
+display_number: S. 984
+title: Steve Gleason Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-16'
+status: became_law
+latest_action: 'Became Public Law No: 114-40.'
+last_action_date: '2015-07-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/984
+  gpo: https://api.congress.gov/v3/bill/114/s/984/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/984/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2015-07-30'
+  text: 'Became Public Law No: 114-40.'
+  type: President
+  chamber: null
+- date: '2015-07-30'
+  text: 'Became Public Law No: 114-40.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-07-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-07-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-07-22'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-07-22'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-07-15'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5214)'
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H5214)'
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 984.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: 'Considered under suspension of the rules. (consideration: CR H5214-5217)'
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: Mr. Ryan (WI) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-07-15'
+  text: Placed on the Union Calendar, Calendar No. 154.
+  type: Calendars
+  chamber: null
+- date: '2015-07-15'
+  text: Committee on Energy and Commerce discharged.
+  type: Discharge
+  chamber: null
+- date: '2015-07-15'
+  text: Committee on Energy and Commerce discharged.
+  type: Committee
+  chamber: null
+- date: '2015-06-24'
+  text: Reported by the Committee on Ways and Means. H. Rept. 114-178, Part I.
+  type: Committee
+  chamber: null
+- date: '2015-06-24'
+  text: Reported by the Committee on Ways and Means. H. Rept. 114-178, Part I.
+  type: Committee
+  chamber: null
+- date: '2015-06-02'
+  text: Ordered to be Reported by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2015-06-02'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-04-27'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2015-04-24'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2015-04-22'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-22'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-22'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-04-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-04-22'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S2319;
+    text as passed Senate: CR S2319)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S2319; text as passed Senate: CR S2319)'
+  type: Floor
+  chamber: null
+- date: '2015-04-20'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 59.
+  type: Calendars
+  chamber: senate
+- date: '2015-04-16'
+  text: "Introduced in the Senate. Read the first time. Placed on Senate Legislative\
+    \ Calendar under Read the First Time. (Sponsor introductory remarks on measure:\r\
+    \nCR S2284-2285)"
+  type: Calendars
+  chamber: senate
+- date: '2015-04-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

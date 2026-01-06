@@ -1,0 +1,39 @@
+bill_id: sres331-119
+congress: 119
+bill_type: sres
+bill_number: 331
+display_number: S.Res. 331
+title: A resolution calling upon the Senate to give its advice and consent to the
+  ratification of the United Nations Convention on the Law of the Sea.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-22'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S4531)'
+last_action_date: '2025-07-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/331
+  gpo: https://api.congress.gov/v3/bill/119/sres/331/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/331/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-07-22'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S4531)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

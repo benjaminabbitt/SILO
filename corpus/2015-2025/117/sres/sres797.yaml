@@ -1,0 +1,40 @@
+bill_id: sres797-117
+congress: 117
+bill_type: sres
+bill_number: 797
+display_number: S.Res. 797
+title: A resolution expressing the sense of the Senate condemning Azerbaijani forces'
+  illegal and unprovoked assault on Armenian territory and insisting upon the cessation
+  of security assistance to Azerbaijan in accordance with Federal law.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5056)'
+last_action_date: '2022-09-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/797
+  gpo: https://api.congress.gov/v3/bill/117/sres/797/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/797/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-09-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5056)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

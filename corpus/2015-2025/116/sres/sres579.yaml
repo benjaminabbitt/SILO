@@ -1,0 +1,66 @@
+bill_id: sres579-116
+congress: 116
+bill_type: sres
+bill_number: 579
+display_number: S.Res. 579
+title: A resolution encouraging the international community to remain committed to
+  collaboration and coordination to mitigate and prevent the further spread of COVID-19
+  and urging renewed United States leadership and participation in global efforts
+  on therapeutics and vaccine development and delivery to address COVID-19 and prevent
+  further deaths, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-14'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and an amended preamble by Unanimous Consent. (text: CR S3283)'
+last_action_date: '2020-06-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 40
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/579
+  gpo: https://api.congress.gov/v3/bill/116/sres/579/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/579/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2020-06-25'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and an amended preamble by Unanimous Consent. (text: CR S3283)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-25'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and an amended preamble by Unanimous Consent.(text:
+    CR S3283)'
+  type: Floor
+  chamber: null
+- date: '2020-06-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3282-3283)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-25'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-06-25'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-05-14'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2456-2457)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

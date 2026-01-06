@@ -1,0 +1,38 @@
+bill_id: s5602-118
+congress: 118
+bill_type: s
+bill_number: 5602
+display_number: S. 5602
+title: Stabenow-Blunt Behavioral Health Legacy Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2024-12-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5602
+  gpo: https://api.congress.gov/v3/bill/118/s/5602/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5602/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2024-12-19'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

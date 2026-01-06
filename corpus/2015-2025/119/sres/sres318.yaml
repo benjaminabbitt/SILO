@@ -1,0 +1,42 @@
+bill_id: sres318-119
+congress: 119
+bill_type: sres
+bill_number: 318
+display_number: S.Res. 318
+title: A resolution recognizing that climate change poses a growing threat to public
+  health and necessitates coordinated action to mitigate its impacts and safeguard
+  the health and well-being of all people in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-10'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S4318-4319)'
+last_action_date: '2025-07-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/318
+  gpo: https://api.congress.gov/v3/bill/119/sres/318/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/318/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-07-10'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S4318-4319)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

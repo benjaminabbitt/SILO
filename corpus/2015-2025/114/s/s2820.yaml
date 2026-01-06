@@ -1,0 +1,40 @@
+bill_id: s2820-114
+congress: 114
+bill_type: s
+bill_number: 2820
+display_number: S. 2820
+title: Contaminant and Lead Electronic Accounting and Reporting Requirements (CLEARR)
+  for Drinking Water Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2016-04-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2820
+  gpo: https://api.congress.gov/v3/bill/114/s/2820/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2820/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2016-04-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

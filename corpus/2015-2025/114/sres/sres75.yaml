@@ -1,0 +1,41 @@
+bill_id: sres75-114
+congress: 114
+bill_type: sres
+bill_number: 75
+display_number: S.Res. 75
+title: A resolution designating the month of February 2015, as "National Teen Dating
+  Violence Awareness and Prevention Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S1006-1007)'
+last_action_date: '2015-02-12'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/75
+  gpo: https://api.congress.gov/v3/bill/114/sres/75/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/75/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reid, Harry [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000146
+actions:
+- date: '2015-02-12'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1006-1007)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,60 @@
+bill_id: sres144-116
+congress: 116
+bill_type: sres
+bill_number: 144
+display_number: S.Res. 144
+title: A resolution designating May 5, 2019, as the "National Day of Awareness for
+  Missing and Murdered Native Women and Girls".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-04'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 4/4/2019 S2279-2280)'
+last_action_date: '2019-05-02'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/144
+  gpo: https://api.congress.gov/v3/bill/116/sres/144/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/144/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2019-05-02'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 4/4/2019 S2279-2280)'
+  type: Floor
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 4/4/2019 S2279-2280)'
+  type: Floor
+  chamber: null
+- date: '2019-05-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2623)'
+  type: Discharge
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2623)'
+  type: Committee
+  chamber: null
+- date: '2019-04-04'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

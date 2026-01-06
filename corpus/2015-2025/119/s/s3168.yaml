@@ -1,0 +1,45 @@
+bill_id: s3168-119
+congress: 119
+bill_type: s
+bill_number: 3168
+display_number: S. 3168
+title: Shutdown Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-09'
+status: introduced
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 267.
+last_action_date: '2025-11-10'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3168
+  gpo: https://api.congress.gov/v3/bill/119/s/3168/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3168/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2025-11-10'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 267.
+  type: Calendars
+  chamber: senate
+- date: '2025-11-09'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2025-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

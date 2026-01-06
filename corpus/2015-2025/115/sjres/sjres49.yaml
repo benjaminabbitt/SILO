@@ -1,0 +1,121 @@
+bill_id: sjres49-115
+congress: 115
+bill_type: sjres
+bill_number: 49
+display_number: S.J.Res. 49
+title: A joint resolution condemning the violence and domestic terrorist attack that
+  took place during events between August 11 and August 12, 2017, in Charlottesville,
+  Virginia, recognizing the first responders who lost their lives while monitoring
+  the events, offering deepest condolences to the families and friends of those individuals
+  who were killed and deepest sympathies and support to those individuals who were
+  injured by the violence, expressing support for the Charlottesville community, rejecting
+  White nationalists, White supremacists, the Ku Klux Klan, neo-Nazis, and other hate
+  groups, and urging the President and the President's Cabinet to use all available
+  resources to address the threats posed by those groups.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-06'
+status: became_law
+latest_action: 'Became Public Law No: 115-58.'
+last_action_date: '2017-09-14'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 56
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/115/sjres/49/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warner, Mark R. [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: W000805
+actions:
+- date: '2017-09-14'
+  text: 'Became Public Law No: 115-58.'
+  type: President
+  chamber: null
+- date: '2017-09-14'
+  text: 'Became Public Law No: 115-58.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-09-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-09-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-09-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-09-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-09-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: 'On passage Passed without objection. (text: CR H7288)'
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H7288)'
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: Mr. Goodlatte asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: 'Considered by unanimous consent. (consideration: CR H7287-7288)'
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-09-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-11'
+  text: 'Passed Senate without amendment and with a preamble by Unanimous Consent.
+    (consideration: CR S5165; text: CR S5165)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-11'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment and with a preamble
+    by Unanimous Consent.(consideration: CR S5165; text: CR S5165)'
+  type: Floor
+  chamber: null
+- date: '2017-09-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 212.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-06'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Sponsor introductory remarks on measure:
+    CR S5006)'
+  type: Calendars
+  chamber: senate
+- date: '2017-09-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

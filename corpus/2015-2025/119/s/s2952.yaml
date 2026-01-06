@@ -1,0 +1,39 @@
+bill_id: s2952-119
+congress: 119
+bill_type: s
+bill_number: 2952
+display_number: S. 2952
+title: $2.50 for America’s 250th Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-09-30'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2952
+  gpo: https://api.congress.gov/v3/bill/119/s/2952/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2952/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-09-30'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

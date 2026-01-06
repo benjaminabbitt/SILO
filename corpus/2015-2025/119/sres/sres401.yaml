@@ -1,0 +1,43 @@
+bill_id: sres401-119
+congress: 119
+bill_type: sres
+bill_number: 401
+display_number: S.Res. 401
+title: A resolution supporting the designation of September 19, 2025, as "National
+  Stillbirth Prevention and Awareness Day", recognizing tens of thousands of families
+  in the United States that have endured a stillbirth, and seizing the opportunity
+  to keep other families from experiencing the same tragedy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-18'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S6735)'
+last_action_date: '2025-09-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/401
+  gpo: https://api.congress.gov/v3/bill/119/sres/401/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/401/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-09-18'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S6735)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

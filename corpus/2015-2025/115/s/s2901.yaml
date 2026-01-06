@@ -1,0 +1,38 @@
+bill_id: s2901-115
+congress: 115
+bill_type: s
+bill_number: 2901
+display_number: S. 2901
+title: eTREAT Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2018-05-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2901
+  gpo: https://api.congress.gov/v3/bill/115/s/2901/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2901/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-05-22'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

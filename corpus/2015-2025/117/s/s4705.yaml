@@ -1,0 +1,41 @@
+bill_id: s4705-117
+congress: 117
+bill_type: s
+bill_number: 4705
+display_number: S. 4705
+title: A bill to authorize the Secretary of Agriculture to relocate a memorial honoring
+  the 9 Air Force crew members who lost their lives in an airplane crash in the Cherokee
+  and Nantahala National Forests during a training mission on August 31, 1982.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-08-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2022-08-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4705
+  gpo: https://api.congress.gov/v3/bill/117/s/4705/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4705/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2022-08-02'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-08-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

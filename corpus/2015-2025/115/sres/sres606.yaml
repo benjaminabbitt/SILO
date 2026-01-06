@@ -1,0 +1,42 @@
+bill_id: sres606-115
+congress: 115
+bill_type: sres
+bill_number: 606
+display_number: S.Res. 606
+title: A resolution expressing the sense of the Senate that the United States condemns
+  all forms of violence against children globally and recognizes the harmful impacts
+  of violence against children.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S5621)'
+last_action_date: '2018-08-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/606
+  gpo: https://api.congress.gov/v3/bill/115/sres/606/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/606/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2018-08-15'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5621)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

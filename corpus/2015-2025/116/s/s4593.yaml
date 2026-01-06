@@ -1,0 +1,39 @@
+bill_id: s4593-116
+congress: 116
+bill_type: s
+bill_number: 4593
+display_number: S. 4593
+title: Emmett Till and Mamie Till-Mobley Congressional Gold Medal Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2020-09-16'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 42
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4593
+  gpo: https://api.congress.gov/v3/bill/116/s/4593/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4593/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2020-09-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

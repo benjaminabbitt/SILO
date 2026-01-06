@@ -1,0 +1,39 @@
+bill_id: sconres32-116
+congress: 116
+bill_type: sconres
+bill_number: 32
+display_number: S.Con.Res. 32
+title: A concurrent resolution expressing the sense of Congress that attacks on cultural
+  sites are war crimes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S59)'
+last_action_date: '2020-01-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/32
+  gpo: https://api.congress.gov/v3/bill/116/sconres/32/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/32/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-01-07'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S59)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

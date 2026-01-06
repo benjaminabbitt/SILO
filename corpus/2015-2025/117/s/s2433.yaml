@@ -1,0 +1,63 @@
+bill_id: s2433-117
+congress: 117
+bill_type: s
+bill_number: 2433
+display_number: S. 2433
+title: Federal Land Asset Inventory Reform Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-22'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 299.
+last_action_date: '2022-03-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2433
+  gpo: https://api.congress.gov/v3/bill/117/s/2433/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2433/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cramer, Kevin [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: C001096
+actions:
+- date: '2022-03-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 299.
+  type: Calendars
+  chamber: senate
+- date: '2022-03-02'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-91.
+  type: Committee
+  chamber: senate
+- date: '2022-03-02'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-91.
+  type: Committee
+  chamber: null
+- date: '2021-11-18'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-19'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-07-22'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

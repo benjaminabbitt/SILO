@@ -1,0 +1,151 @@
+bill_id: s1393-115
+congress: 115
+bill_type: s
+bill_number: 1393
+display_number: S. 1393
+title: Jobs for Our Heroes Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-21'
+status: became_law
+latest_action: 'Became Public Law No: 115-105.'
+last_action_date: '2018-01-08'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1393
+  gpo: https://api.congress.gov/v3/bill/115/s/1393/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1393/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-01-08'
+  text: 'Became Public Law No: 115-105.'
+  type: President
+  chamber: null
+- date: '2018-01-08'
+  text: 'Became Public Law No: 115-105.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-08'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-01-08'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-12-27'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-12-27'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-12-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 418 - 0 (Roll no. 706). (text: CR 12/19/2017 H10215-10216)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 418 - 0 (Roll no. 706).(text:
+    CR 12/19/2017 H10215-10216)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: 'Considered as unfinished business. (consideration: CR H10360-10361)'
+  type: Floor
+  chamber: null
+- date: '2017-12-19'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2017-12-19'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1393.
+  type: Floor
+  chamber: null
+- date: '2017-12-19'
+  text: 'Considered under suspension of the rules. (consideration: CR H10215-10217)'
+  type: Floor
+  chamber: null
+- date: '2017-12-19'
+  text: Mr. Graves (MO) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-09-19'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 115-161.
+  type: Floor
+  chamber: senate
+- date: '2017-09-19'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 115-161.
+  type: Committee
+  chamber: null
+- date: '2017-09-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-09-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-14'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5771; text: CR S5771)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-14'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S5771; text: CR S5771)'
+  type: Floor
+  chamber: null
+- date: '2017-08-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 202.
+  type: Calendars
+  chamber: senate
+- date: '2017-08-03'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-08-03'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-06-29'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-21'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (text of measure as introduced: CR S3688)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

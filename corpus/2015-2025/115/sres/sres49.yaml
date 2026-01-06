@@ -1,0 +1,43 @@
+bill_id: sres49-115
+congress: 115
+bill_type: sres
+bill_number: 49
+display_number: S.Res. 49
+title: A resolution declaring that achieving the primary goal of the National Plan
+  to Address Alzheimer's Disease of the Department of Health and Human Services to
+  prevent and effectively treat Alzheimer's disease by 2025 is an urgent national
+  priority.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S747-748)'
+last_action_date: '2017-02-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/115/sres/49/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2017-02-06'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S747-748)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

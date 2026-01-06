@@ -1,0 +1,38 @@
+bill_id: s2125-119
+congress: 119
+bill_type: s
+bill_number: 2125
+display_number: S. 2125
+title: PICTURES Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-18'
+status: referred_to_committee
+latest_action: Read twice and referred to the Select Committee on Intelligence.
+last_action_date: '2025-06-18'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2125
+  gpo: https://api.congress.gov/v3/bill/119/s/2125/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2125/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-06-18'
+  text: Read twice and referred to the Select Committee on Intelligence.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s1591-117
+congress: 117
+bill_type: s
+bill_number: 1591
+display_number: S. 1591
+title: TRAP Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2021-05-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1591
+  gpo: https://api.congress.gov/v3/bill/117/s/1591/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1591/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2021-05-12'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

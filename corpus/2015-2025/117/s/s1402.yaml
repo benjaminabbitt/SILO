@@ -1,0 +1,147 @@
+bill_id: s1402-117
+congress: 117
+bill_type: s
+bill_number: 1402
+display_number: S. 1402
+title: Durbin Feeling Native American Languages Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-28'
+status: became_law
+latest_action: 'Became Public Law No: 117-337.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1402
+  gpo: https://api.congress.gov/v3/bill/117/s/1402/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1402/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-337.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-337.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 337 - 79 (Roll no. 545). (text: 12/21/2022 CR H9956-9957)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 337 - 79 (Roll no. 545).(text:
+    12/21/2022 CR H9956-9957)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered as unfinished business. (consideration: CR H10036-10037)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1402.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H9956-9958)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Mrs. Peltola moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-19'
+  text: 'Passed Senate with an amendment by Voice Vote. (text of amendment in the
+    nature of a substitute: CR S7289)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-19'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(text
+    of amendment in the nature of a substitute: CR S7289)'
+  type: Floor
+  chamber: null
+- date: '2022-12-19'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7289)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 175.
+  type: Calendars
+  chamber: senate
+- date: '2021-12-02'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-45.
+  type: Committee
+  chamber: senate
+- date: '2021-12-02'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-45.
+  type: Committee
+  chamber: null
+- date: '2021-08-04'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-05-26'
+  text: Committee on Indian Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-04-28'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

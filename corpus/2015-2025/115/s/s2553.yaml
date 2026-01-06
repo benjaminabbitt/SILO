@@ -1,0 +1,144 @@
+bill_id: s2553-115
+congress: 115
+bill_type: s
+bill_number: 2553
+display_number: S. 2553
+title: Know the Lowest Price Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-14'
+status: became_law
+latest_action: 'Became Public Law No: 115-262.'
+last_action_date: '2018-10-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2553
+  gpo: https://api.congress.gov/v3/bill/115/s/2553/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2553/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2018-10-10'
+  text: 'Became Public Law No: 115-262.'
+  type: President
+  chamber: null
+- date: '2018-10-10'
+  text: 'Became Public Law No: 115-262.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-10'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-10'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-04'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-10-04'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-09-28'
+  text: Correct Enrollment
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H8799)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H8799)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2553.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Considered under suspension of the rules. (consideration: CR H8799-8801)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Mr. Burgess moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-09-08'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2018-09-06'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-05'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-09-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-04'
+  text: 'Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent. (text: CR S6033)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-04'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.(text: CR S6033)'
+  type: Floor
+  chamber: null
+- date: '2018-09-04'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6033)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-04'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-09-04'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

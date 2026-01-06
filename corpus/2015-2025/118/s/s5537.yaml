@@ -1,0 +1,38 @@
+bill_id: s5537-118
+congress: 118
+bill_type: s
+bill_number: 5537
+display_number: S. 5537
+title: Leadership in CET Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2024-12-16'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5537
+  gpo: https://api.congress.gov/v3/bill/118/s/5537/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5537/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2024-12-16'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

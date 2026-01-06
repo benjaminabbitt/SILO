@@ -1,0 +1,40 @@
+bill_id: s3275-119
+congress: 119
+bill_type: s
+bill_number: 3275
+display_number: S. 3275
+title: A bill to reduce the risk to the national security of the United States posed
+  by humanoid robots produced in certain countries, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3275
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

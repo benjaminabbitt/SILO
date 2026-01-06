@@ -1,0 +1,48 @@
+bill_id: sres328-115
+congress: 115
+bill_type: sres
+bill_number: 328
+display_number: S.Res. 328
+title: A resolution recognizing November 25, 2017, as "Small Business Saturday" and
+  supporting the efforts of the Small Business Administration to increase awareness
+  of the value of locally owned small businesses.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-09'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7167; text: CR S7159)'
+last_action_date: '2017-11-09'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 55
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/328
+  gpo: https://api.congress.gov/v3/bill/115/sres/328/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/328/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2017-11-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7167; text: CR S7159)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7167; text: CR S7159)'
+  type: Floor
+  chamber: null
+- date: '2017-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,170 @@
+bill_id: sjres34-115
+congress: 115
+bill_type: sjres
+bill_number: 34
+display_number: S.J.Res. 34
+title: A joint resolution providing for congressional disapproval under chapter 8
+  of title 5, United States Code, of the rule submitted by the Federal Communications
+  Commission relating to "Protecting the Privacy of Customers of Broadband and Other
+  Telecommunications Services".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-07'
+status: became_law
+latest_action: 'Became Public Law No: 115-22.'
+last_action_date: '2017-04-03'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/115/sjres/34/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2017-04-03'
+  text: 'Became Public Law No: 115-22.'
+  type: President
+  chamber: null
+- date: '2017-04-03'
+  text: 'Became Public Law No: 115-22.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-04-03'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-04-03'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-03-30'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-03-30'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-03-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: 'On passage Passed by the Yeas and Nays: 215 - 205 (Roll no. 202). (text:
+    CR H2489)'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 215 -
+    205 (Roll no. 202).(text: CR H2489)'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: 'Considered as unfinished business. (consideration: CR H2503-2504)'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S.J.Res. 34, the Chair
+    put the question on passage and by voice vote, announced that the ayes had prevailed.
+    Mr. Doyle demanded the yeas and nays and the Chair postponed further proceedings
+    on the question of passage until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: DEBATE - The House proceeded with one hour of debate on S.J. Res. 34.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: Rule provides for consideration of S.J. Res. 34 with 1 hour of general debate.
+    Previous question shall be considered as ordered without intervening motions except
+    motion to recommit with or without instructions. Measure will be considered read.
+    Bill is closed to amendments.
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: 'Considered under the provisions of rule H. Res. 230. (consideration: CR H2489-2501)'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: Rule H. Res. 230 passed House.
+  type: Floor
+  chamber: null
+- date: '2017-03-27'
+  text: Rules Committee Resolution H. Res. 230 Reported to House. Rule provides for
+    consideration of S.J. Res. 34 with 1 hour of general debate. Previous question
+    shall be considered as ordered without intervening motions except motion to recommit
+    with or without instructions. Measure will be considered read. Bill is closed
+    to amendments.
+  type: Floor
+  chamber: null
+- date: '2017-03-23'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-03-23'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-03-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-03-23'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 50 - 48. Record Vote Number:
+    94. (text: CR S1955)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-23'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    50 - 48. Record Vote Number: 94.(text: CR S1955)'
+  type: Floor
+  chamber: null
+- date: '2017-03-23'
+  text: 'Considered by Senate. (consideration: CR S1942-1955)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-22'
+  text: 'Measure laid before Senate by motion. (consideration: CR S1925-1929, S1935-1940)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-22'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote. (consideration: CR S1925)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 16.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-15'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by petition
+    pursuant to 5 U.S.C. 802(c).
+  type: Discharge
+  chamber: senate
+- date: '2017-03-15'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by petition
+    pursuant to 5 U.S.C. 802(c).
+  type: Committee
+  chamber: null
+- date: '2017-03-07'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

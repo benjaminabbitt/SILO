@@ -1,0 +1,46 @@
+bill_id: sres13-116
+congress: 116
+bill_type: sres
+bill_number: 13
+display_number: S.Res. 13
+title: A resolution to constitute the minority party's membership on certain committees
+  for the One Hundred Sixteenth Congress, or until their successors are chosen.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-09'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S87; text: CR S106)'
+last_action_date: '2019-01-09'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/13
+  gpo: https://api.congress.gov/v3/bill/116/sres/13/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/13/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2019-01-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S87; text: CR S106)'
+  type: Floor
+  chamber: senate
+- date: '2019-01-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S87; text: CR S106)'
+  type: Floor
+  chamber: null
+- date: '2019-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

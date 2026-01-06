@@ -1,0 +1,62 @@
+bill_id: sres471-117
+congress: 117
+bill_type: sres
+bill_number: 471
+display_number: S.Res. 471
+title: A resolution commemorating the 100th anniversary of the Alabama Farmers Federation
+  and celebrating the long history of the Alabama Farmers Federation serving as the
+  voice for Alabama agriculture and forestry.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-07'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S386; text: 12/07/2021 CR S8964)'
+last_action_date: '2022-01-20'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/471
+  gpo: https://api.congress.gov/v3/bill/117/sres/471/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/471/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shelby, Richard C. [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: S000320
+actions:
+- date: '2022-01-20'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S386; text: 12/07/2021 CR S8964)'
+  type: Floor
+  chamber: senate
+- date: '2022-01-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S386; text: 12/07/2021
+    CR S8964)'
+  type: Floor
+  chamber: null
+- date: '2022-01-20'
+  text: Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-01-20'
+  text: Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-12-07'
+  text: Referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

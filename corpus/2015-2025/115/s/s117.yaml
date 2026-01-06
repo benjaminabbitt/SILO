@@ -1,0 +1,168 @@
+bill_id: s117-115
+congress: 115
+bill_type: s
+bill_number: 117
+display_number: S. 117
+title: Alex Diekmann Peak Designation Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: became_law
+latest_action: 'Became Public Law No: 115-122.'
+last_action_date: '2018-01-31'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/117
+  gpo: https://api.congress.gov/v3/bill/115/s/117/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/117/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-01-31'
+  text: 'Became Public Law No: 115-122.'
+  type: President
+  chamber: null
+- date: '2018-01-31'
+  text: 'Became Public Law No: 115-122.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-01-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-01-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-01-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 400 - 3 (Roll no. 19). (text: CR H386)'
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 400 - 3 (Roll no. 19).(text: CR
+    H386)'
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: 'Considered as unfinished business. (consideration: CR H396)'
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 117.
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H386-387)'
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: Mr. Gianforte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: Placed on the House Calendar, Calendar No. 117.
+  type: Calendars
+  chamber: null
+- date: '2018-01-16'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-516.
+  type: Committee
+  chamber: null
+- date: '2018-01-16'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-516.
+  type: Committee
+  chamber: null
+- date: '2018-01-10'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-01-10'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2018-01-10'
+  text: Subcommittee on Federal Lands Discharged.
+  type: Committee
+  chamber: null
+- date: '2018-01-02'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2017-12-21'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S8184-8185; text as passed Senate: CR S8185)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S8184-8185; text as passed Senate: CR S8185)'
+  type: Floor
+  chamber: null
+- date: '2017-06-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 124.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 115-94.
+  type: Committee
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 115-94.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

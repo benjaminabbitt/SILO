@@ -1,0 +1,73 @@
+bill_id: sconres1-116
+congress: 116
+bill_type: sconres
+bill_number: 1
+display_number: S.Con.Res. 1
+title: A concurrent resolution calling for credible, transparent, and safe elections
+  in Nigeria, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-16'
+status: died_in_committee
+latest_action: Referred to the House Committee on Foreign Affairs.
+last_action_date: '2019-02-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/1
+  gpo: https://api.congress.gov/v3/bill/116/sconres/1/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/1/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-02-19'
+  text: Referred to the House Committee on Foreign Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2019-02-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-02-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-02-14'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (text: CR S1393-1394)'
+  type: Floor
+  chamber: senate
+- date: '2019-02-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(text: CR S1393-1394)'
+  type: Floor
+  chamber: null
+- date: '2019-02-14'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1393-1394)'
+  type: Floor
+  chamber: senate
+- date: '2019-02-14'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2019-02-14'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-01-16'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

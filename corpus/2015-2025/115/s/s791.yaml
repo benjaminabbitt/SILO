@@ -1,0 +1,140 @@
+bill_id: s791-115
+congress: 115
+bill_type: s
+bill_number: 791
+display_number: S. 791
+title: Small Business Innovation Protection Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-30'
+status: passed_senate
+latest_action: By Senator Risch from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 115-435.
+last_action_date: '2018-12-19'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/791
+  gpo: https://api.congress.gov/v3/bill/115/s/791/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/791/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2018-12-19'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-435.
+  type: Floor
+  chamber: senate
+- date: '2018-12-19'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-435.
+  type: Committee
+  chamber: null
+- date: '2018-10-09'
+  text: 'Became Public Law No: 115-259.'
+  type: President
+  chamber: null
+- date: '2018-10-09'
+  text: 'Became Public Law No: 115-259.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-09'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-09'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-09-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-09-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H8813-8814)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H8813-8814)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 791.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Considered under suspension of the rules. (consideration: CR H8813-8815)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Mr. Chabot moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-07-19'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-07-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-07-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-07-18'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S5073-5074;
+    text: CR S5073-5074)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-18'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S5073-5074; text: CR S5073-5074)'
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 347.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-30'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

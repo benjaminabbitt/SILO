@@ -1,0 +1,39 @@
+bill_id: sres666-116
+congress: 116
+bill_type: sres
+bill_number: 666
+display_number: S.Res. 666
+title: A resolution honoring the faithful and unwavering service of Civil Air Transport
+  and Air America to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-04'
+status: died_in_committee
+latest_action: 'Referred to the Select Committee on Intelligence. (text: CR S4735-4736)'
+last_action_date: '2020-08-04'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/666
+  gpo: https://api.congress.gov/v3/bill/116/sres/666/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/666/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2020-08-04'
+  text: 'Referred to the Select Committee on Intelligence. (text: CR S4735-4736)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

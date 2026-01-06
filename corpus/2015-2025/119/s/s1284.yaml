@@ -1,0 +1,39 @@
+bill_id: s1284-119
+congress: 119
+bill_type: s
+bill_number: 1284
+display_number: S. 1284
+title: Driving Forward Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-04-03'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1284
+  gpo: https://api.congress.gov/v3/bill/119/s/1284/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1284/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-04-03'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

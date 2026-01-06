@@ -1,0 +1,58 @@
+bill_id: s2280-114
+congress: 114
+bill_type: s
+bill_number: 2280
+display_number: S. 2280
+title: POWER Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-10'
+status: passed_senate
+latest_action: Referred to the House Committee on the Judiciary.
+last_action_date: '2015-11-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2280
+  gpo: https://api.congress.gov/v3/bill/114/s/2280/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2280/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2015-11-16'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S7954-7955;
+    text as passed Senate: CR S7954-7955)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S7954-7955; text as passed Senate: CR S7954-7955)'
+  type: Floor
+  chamber: null
+- date: '2015-11-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

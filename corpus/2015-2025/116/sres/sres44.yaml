@@ -1,0 +1,47 @@
+bill_id: sres44-116
+congress: 116
+bill_type: sres
+bill_number: 44
+display_number: S.Res. 44
+title: A resolution raising awareness and encouraging the prevention of stalking by
+  designating January 2019 as "National Stalking Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-05'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S874; text: CR S870-871)'
+last_action_date: '2019-02-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/44
+  gpo: https://api.congress.gov/v3/bill/116/sres/44/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/44/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2019-02-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S874; text: CR S870-871)'
+  type: Floor
+  chamber: senate
+- date: '2019-02-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S874;
+    text: CR S870-871)'
+  type: Floor
+  chamber: null
+- date: '2019-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

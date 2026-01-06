@@ -1,0 +1,45 @@
+bill_id: sres539-115
+congress: 115
+bill_type: sres
+bill_number: 539
+display_number: S.Res. 539
+title: A resolution urging the President to strengthen efforts of the United States
+  to combat religious freedom violations in Eurasia, especially the use of torture
+  or cruel, inhuman, or degrading treatment or punishment, prolonged detention without
+  charges, causing the disappearance of persons by the abduction or clandestine detention
+  of those persons, and other flagrant denial of the right to life, liberty, or the
+  security of persons.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S3605-3606)'
+last_action_date: '2018-06-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/539
+  gpo: https://api.congress.gov/v3/bill/115/sres/539/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/539/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-06-11'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S3605-3606)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

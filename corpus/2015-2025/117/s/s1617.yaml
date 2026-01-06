@@ -1,0 +1,154 @@
+bill_id: s1617-117
+congress: 117
+bill_type: s
+bill_number: 1617
+display_number: S. 1617
+title: Disaster Assistance for Rural Communities Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-13'
+status: became_law
+latest_action: 'Became Public Law No: 117-249.'
+last_action_date: '2022-12-20'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1617
+  gpo: https://api.congress.gov/v3/bill/117/s/1617/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1617/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2022-12-20'
+  text: 'Became Public Law No: 117-249.'
+  type: President
+  chamber: null
+- date: '2022-12-20'
+  text: 'Became Public Law No: 117-249.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-08'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 406 - 8 (Roll no. 517). (text: 12/05/2022 CR H8741)'
+  type: Floor
+  chamber: null
+- date: '2022-12-08'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 406 - 8 (Roll no. 517).(text:
+    12/05/2022 CR H8741)'
+  type: Floor
+  chamber: null
+- date: '2022-12-08'
+  text: 'Considered as unfinished business. (consideration: CR H8853-8854)'
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: DEBATE - The House resumed debate on S. 1617.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1617.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H8741-8742)'
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: Ms. Velazquez moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S5165;
+    text: CR S5165)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(consideration:
+    CR S5165; text: CR S5165)'
+  type: Floor
+  chamber: null
+- date: '2022-05-03'
+  text: By Senator Cardin from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 117-103.
+  type: Floor
+  chamber: senate
+- date: '2022-05-03'
+  text: By Senator Cardin from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 117-103.
+  type: Committee
+  chamber: null
+- date: '2022-02-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 278.
+  type: Calendars
+  chamber: senate
+- date: '2022-02-17'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-02-17'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-02-15'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-05-13'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

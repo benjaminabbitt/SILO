@@ -1,0 +1,43 @@
+bill_id: sres727-117
+congress: 117
+bill_type: sres
+bill_number: 727
+display_number: S.Res. 727
+title: A resolution expressing the sense of the Senate that the United States should
+  negotiate strong, inclusive, and forward-looking rules on digital trade and the
+  digital economy with like-minded countries as part of its broader trade and economic
+  strategy in order to ensure that the United States values of democracy, rule of
+  law, freedom of speech, human and worker rights, privacy, and a free and open internet
+  are at the very core of digital governance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Finance. (text: CR S3785-3786)'
+last_action_date: '2022-07-28'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/727
+  gpo: https://api.congress.gov/v3/bill/117/sres/727/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/727/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Young, Todd [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: Y000064
+actions:
+- date: '2022-07-28'
+  text: 'Referred to the Committee on Finance. (text: CR S3785-3786)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,71 @@
+bill_id: s2432-115
+congress: 115
+bill_type: s
+bill_number: 2432
+display_number: S. 2432
+title: National FFA Organization's Federal Charter Amendments Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-15'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2018-12-21'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2432
+  gpo: https://api.congress.gov/v3/bill/115/s/2432/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Young, Todd [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: Y000064
+actions:
+- date: '2018-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-12-20'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S8002)'
+  type: Floor
+  chamber: senate
+- date: '2018-12-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-12-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-02-15'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

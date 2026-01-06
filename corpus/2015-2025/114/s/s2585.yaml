@@ -1,0 +1,39 @@
+bill_id: s2585-114
+congress: 114
+bill_type: s
+bill_number: 2585
+display_number: S. 2585
+title: Airspace Management Advisory Committee Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2016-02-25'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2585
+  gpo: https://api.congress.gov/v3/bill/114/s/2585/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2016-02-25'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

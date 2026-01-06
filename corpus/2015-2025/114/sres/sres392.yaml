@@ -1,0 +1,72 @@
+bill_id: sres392-114
+congress: 114
+bill_type: sres
+bill_number: 392
+display_number: S.Res. 392
+title: A resolution expressing the sense of the Senate regarding the prosecution and
+  conviction of former President Mohamed Nasheed without due process and urging the
+  Government of the Maldives to take all necessary steps to redress this injustice,
+  to release all political prisoners, and to ensure due process and freedom from political
+  prosecution for all the people of the Maldives.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-08'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S1795)'
+last_action_date: '2016-04-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/392
+  gpo: https://api.congress.gov/v3/bill/114/sres/392/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/392/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2016-04-07'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S1795)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S1795)'
+  type: Floor
+  chamber: null
+- date: '2016-03-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 402.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-03-10'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-08'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1347)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

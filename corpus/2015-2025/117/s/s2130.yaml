@@ -1,0 +1,63 @@
+bill_id: s2130-117
+congress: 117
+bill_type: s
+bill_number: 2130
+display_number: S. 2130
+title: RISEE Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 551.
+last_action_date: '2022-11-17'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2130
+  gpo: https://api.congress.gov/v3/bill/117/s/2130/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2130/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2022-11-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 551.
+  type: Calendars
+  chamber: senate
+- date: '2022-11-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-200.
+  type: Committee
+  chamber: senate
+- date: '2022-11-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-200.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-19'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-06-17'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

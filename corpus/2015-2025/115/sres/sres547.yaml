@@ -1,0 +1,48 @@
+bill_id: sres547-115
+congress: 115
+bill_type: sres
+bill_number: 547
+display_number: S.Res. 547
+title: A resolution designating June 19, 2018, as "Juneteenth Independence Day" in
+  recognition of June 19, 1865, the date on which slavery legally came to an end in
+  the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-14'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3958; text: CR S3954)'
+last_action_date: '2018-06-14'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 47
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/547
+  gpo: https://api.congress.gov/v3/bill/115/sres/547/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/547/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-06-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3958; text: CR S3954)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3958; text: CR S3954)'
+  type: Floor
+  chamber: null
+- date: '2018-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

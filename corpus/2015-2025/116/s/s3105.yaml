@@ -1,0 +1,110 @@
+bill_id: s3105-116
+congress: 116
+bill_type: s
+bill_number: 3105
+display_number: S. 3105
+title: A bill to designate the facility of the United States Postal Service located
+  at 456 North Meridian Street in Indianapolis, Indiana, as the "Richard G. Lugar
+  Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-18'
+status: became_law
+latest_action: 'Became Public Law No: 116-161.'
+last_action_date: '2020-10-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3105
+  gpo: https://api.congress.gov/v3/bill/116/s/3105/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3105/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2020-10-01'
+  text: 'Became Public Law No: 116-161.'
+  type: President
+  chamber: null
+- date: '2020-10-01'
+  text: 'Became Public Law No: 116-161.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-01'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-01'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-09-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-09-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-09-14'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H4368)'
+  type: Floor
+  chamber: null
+- date: '2020-09-14'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-09-14'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3105.
+  type: Floor
+  chamber: null
+- date: '2020-09-14'
+  text: 'Considered under suspension of the rules. (consideration: CR H4368-4369)'
+  type: Floor
+  chamber: null
+- date: '2020-09-14'
+  text: Mrs. Maloney, Carolyn B. moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2019-12-19'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2019-12-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-12-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-12-18'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S7165; text:
+    CR S7165)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-18'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S7165; text: CR S7165)'
+  type: Floor
+  chamber: null
+- date: '2019-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

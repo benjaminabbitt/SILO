@@ -1,0 +1,101 @@
+bill_id: s1425-115
+congress: 115
+bill_type: s
+bill_number: 1425
+display_number: S. 1425
+title: Coordinated Ocean Monitoring and Research Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2018-01-12'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1425
+  gpo: https://api.congress.gov/v3/bill/115/s/1425/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-01-12'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2018-01-09'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committee on Natural Resources, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-09'
+  text: Referred to the Committee on Science, Space, and Technology, and in addition
+    to the Committee on Natural Resources, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-01-08'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S72)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-08'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S72)'
+  type: Floor
+  chamber: null
+- date: '2018-01-08'
+  text: 'The committee substitute as amended agreed to by Unanimous Consent. (text
+    of amendment in the nature of a substitute: CR S69-72)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S69-75)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 265.
+  type: Calendars
+  chamber: senate
+- date: '2017-11-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-186.
+  type: Committee
+  chamber: senate
+- date: '2017-11-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-186.
+  type: Committee
+  chamber: null
+- date: '2017-08-02'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-22'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

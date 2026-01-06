@@ -1,0 +1,38 @@
+bill_id: s2293-119
+congress: 119
+bill_type: s
+bill_number: 2293
+display_number: S. 2293
+title: Muslim Brotherhood Terrorist Designation Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-15'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2025-07-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2293
+  gpo: https://api.congress.gov/v3/bill/119/s/2293/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2293/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-07-15'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

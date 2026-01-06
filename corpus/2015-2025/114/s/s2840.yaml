@@ -1,0 +1,136 @@
+bill_id: s2840-114
+congress: 114
+bill_type: s
+bill_number: 2840
+display_number: S. 2840
+title: POLICE Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-21'
+status: became_law
+latest_action: 'Became Public Law No: 114-199.'
+last_action_date: '2016-07-22'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2840
+  gpo: https://api.congress.gov/v3/bill/114/s/2840/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2840/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-07-22'
+  text: 'Became Public Law No: 114-199.'
+  type: President
+  chamber: null
+- date: '2016-07-22'
+  text: 'Became Public Law No: 114-199.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-22'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-07-22'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-07-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: 'On passage Passed without objection. (text: CR H4697-4698)'
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H4697-4698)'
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: 'Considered by unanimous consent. (consideration: CR H4697-4698)'
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: Mr. Goodlatte asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2016-07-12'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2016-05-23'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2016-05-18'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-05-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-05-18'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S2933-2935;
+    text as passed Senate: CR S2933)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-18'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S2933-2935; text as passed Senate: CR S2933)'
+  type: Floor
+  chamber: null
+- date: '2016-05-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 464.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-21'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S2390)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

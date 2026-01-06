@@ -1,0 +1,48 @@
+bill_id: sres696-116
+congress: 116
+bill_type: sres
+bill_number: 696
+display_number: S.Res. 696
+title: A resolution designating September 4, 2020, as "National Polycystic Kidney
+  Disease Awareness Day", and raising awareness and understanding of polycystic kidney
+  disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5616; text: CR S5615)'
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/696
+  gpo: https://api.congress.gov/v3/bill/116/sres/696/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/696/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2020-09-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5616; text: CR S5615)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5616; text: CR S5615)'
+  type: Floor
+  chamber: null
+- date: '2020-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

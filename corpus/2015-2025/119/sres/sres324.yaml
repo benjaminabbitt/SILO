@@ -1,0 +1,44 @@
+bill_id: sres324-119
+congress: 119
+bill_type: sres
+bill_number: 324
+display_number: S.Res. 324
+title: A resolution expressing the sense of the Senate that the actions of the Trump
+  Administration that drastically and indiscriminately reduce staff at Federal agencies,
+  freeze vast swaths of critical Federal funding, and dismantle Federal agencies are
+  destructive and harmful to communities across the United States and have raised
+  costs for American families.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-16'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text: CR S4423)'
+last_action_date: '2025-07-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/324
+  gpo: https://api.congress.gov/v3/bill/119/sres/324/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/324/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2025-07-16'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text: CR S4423)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

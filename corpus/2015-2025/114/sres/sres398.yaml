@@ -1,0 +1,49 @@
+bill_id: sres398-114
+congress: 114
+bill_type: sres
+bill_number: 398
+display_number: S.Res. 398
+title: A resolution designating March 15, 2016, as "National Speech and Debate Education
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1469; text as passed
+  Senate: CR S1466)'
+last_action_date: '2016-03-14'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/398
+  gpo: https://api.congress.gov/v3/bill/114/sres/398/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/398/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2016-03-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1469; text as passed
+    Senate: CR S1466)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1469; text as passed Senate: CR S1466)'
+  type: Floor
+  chamber: null
+- date: '2016-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

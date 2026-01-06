@@ -1,0 +1,41 @@
+bill_id: sres239-114
+congress: 114
+bill_type: sres
+bill_number: 239
+display_number: S.Res. 239
+title: A resolution commemorating the 75th anniversary of the Virginia Institute of
+  Marine Science of the College of William & Mary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-30'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text of
+  measure as introduced: CR S6194)'
+last_action_date: '2015-07-30'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/239
+  gpo: https://api.congress.gov/v3/bill/114/sres/239/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/239/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2015-07-30'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S6194)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

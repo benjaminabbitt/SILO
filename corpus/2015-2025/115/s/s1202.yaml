@@ -1,0 +1,46 @@
+bill_id: s1202-115
+congress: 115
+bill_type: s
+bill_number: 1202
+display_number: S. 1202
+title: Little Rock Central High School National Historic Site Boundary Modification
+  Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-23'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+  Parks. Hearings held. With printed Hearing: S.Hrg. 115-417.'
+last_action_date: '2017-07-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1202
+  gpo: https://api.congress.gov/v3/bill/115/s/1202/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1202/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2017-07-19'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 115-417.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-23'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S3099-3100)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sconres9-115
+congress: 115
+bill_type: sconres
+bill_number: 9
+display_number: S.Con.Res. 9
+title: A concurrent resolution recognizing the George C. Marshall Museum and George
+  C. Marshall Research Library in Lexington, Virginia, as the National George C. Marshall
+  Museum and Library.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (Sponsor
+  introductory remarks on measure: CR S1848; text of measure as introduced: CR S1847-1848)'
+last_action_date: '2017-03-15'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/9
+  gpo: https://api.congress.gov/v3/bill/115/sconres/9/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/9/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2017-03-15'
+  text: 'Referred to the Committee on Energy and Natural Resources. (Sponsor introductory
+    remarks on measure: CR S1848; text of measure as introduced: CR S1847-1848)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

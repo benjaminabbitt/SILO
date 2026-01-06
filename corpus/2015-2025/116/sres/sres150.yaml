@@ -1,0 +1,61 @@
+bill_id: sres150-116
+congress: 116
+bill_type: sres
+bill_number: 150
+display_number: S.Res. 150
+title: A resolution expressing the sense of the Senate that it is the policy of the
+  United States to commemorate the Armenian Genocide through official recognition
+  and remembrance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-09'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 4/9/2019 CR S2333)'
+last_action_date: '2019-12-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/150
+  gpo: https://api.congress.gov/v3/bill/116/sres/150/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/150/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-12-12'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 4/9/2019 CR S2333)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 4/9/2019 CR S2333)'
+  type: Floor
+  chamber: null
+- date: '2019-12-12'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S7010)'
+  type: Discharge
+  chamber: senate
+- date: '2019-12-12'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S7010)'
+  type: Committee
+  chamber: null
+- date: '2019-04-09'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s745-115
+congress: 115
+bill_type: s
+bill_number: 745
+display_number: S. 745
+title: A bill to reauthorize the State Criminal Alien Assistance Program, and for
+  other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-28'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S2050-2051)'
+last_action_date: '2017-03-28'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/745
+  gpo: https://api.congress.gov/v3/bill/115/s/745/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/745/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2017-03-28'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S2050-2051)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,139 @@
+bill_id: s144-117
+congress: 117
+bill_type: s
+bill_number: 144
+display_number: S. 144
+title: Desert Sage Youth Wellness Center Access Improvement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-01'
+status: became_law
+latest_action: 'Became Public Law No: 117-161.'
+last_action_date: '2022-07-29'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/144
+  gpo: https://api.congress.gov/v3/bill/117/s/144/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/144/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2022-07-29'
+  text: 'Became Public Law No: 117-161.'
+  type: President
+  chamber: null
+- date: '2022-07-29'
+  text: 'Became Public Law No: 117-161.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-07-29'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-07-29'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-07-27'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-07-27'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-07-19'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-07-19'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 379 - 41 (Roll no. 375). (text: 7/18/2022 CR H6686-6687)'
+  type: Floor
+  chamber: null
+- date: '2022-07-19'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 379 - 41 (Roll no. 375).'
+  type: Floor
+  chamber: null
+- date: '2022-07-19'
+  text: 'Considered as unfinished business. (consideration: CR H6865)'
+  type: Floor
+  chamber: null
+- date: '2022-07-18'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-07-18'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 144.
+  type: Floor
+  chamber: null
+- date: '2022-07-18'
+  text: 'Considered under suspension of the rules. (consideration: CR H6686-6687)'
+  type: Floor
+  chamber: null
+- date: '2022-07-18'
+  text: Mr. Huffman moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-05-28'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-05-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-05-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-05-26'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S3489;
+    text: CR S3489)'
+  type: Floor
+  chamber: senate
+- date: '2021-05-26'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S3489; text: CR S3489)'
+  type: Floor
+  chamber: null
+- date: '2021-03-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 21.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-5.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-5.
+  type: Committee
+  chamber: null
+- date: '2021-03-10'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-01'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory
+    remarks on measure: CR S213)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

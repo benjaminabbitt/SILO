@@ -1,0 +1,86 @@
+bill_id: sconres14-116
+congress: 116
+bill_type: sconres
+bill_number: 14
+display_number: S.Con.Res. 14
+title: A concurrent resolution authorizing the use of Emancipation Hall in the Capitol
+  Visitor Center for an event to celebrate the birthday of King Kamehameha I.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-11'
+status: died_in_committee
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2019-05-22'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/116/sconres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2019-05-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2019-05-22'
+  text: 'On agreeing to the resolution Agreed to without objection. (text: CR H4110)'
+  type: Floor
+  chamber: null
+- date: '2019-05-22'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.(text: CR H4110)'
+  type: Floor
+  chamber: null
+- date: '2019-05-22'
+  text: 'Considered by unanimous consent. (consideration: CR H4110)'
+  type: Floor
+  chamber: null
+- date: '2019-05-22'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2019-05-22'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2019-05-22'
+  text: Ms. Fudge asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2019-04-15'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2019-04-15'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-04-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-04-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S2456; text: CR S2446)'
+  type: Floor
+  chamber: senate
+- date: '2019-04-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S2456; text: CR S2446)'
+  type: Floor
+  chamber: null
+- date: '2019-04-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

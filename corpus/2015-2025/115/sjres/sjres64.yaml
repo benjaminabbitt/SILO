@@ -1,0 +1,87 @@
+bill_id: sjres64-115
+congress: 115
+bill_type: sjres
+bill_number: 64
+display_number: S.J.Res. 64
+title: A joint resolution providing for congressional disapproval under chapter 8
+  of title 5, United States Code, of the rule submitted by the Department of the Treasury
+  relating to "Returns by Exempt Organizations and Returns by Certain Non-Exempt Organizations".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-24'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2018-12-12'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 41
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/64
+  gpo: https://api.congress.gov/v3/bill/115/sjres/64/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/64/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2018-12-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-12-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 50 - 49. Record Vote Number:
+    260.'
+  type: Floor
+  chamber: senate
+- date: '2018-12-12'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    50 - 49. Record Vote Number: 260.'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Considered by Senate. (consideration: CR S7458-7474)'
+  type: Floor
+  chamber: senate
+- date: '2018-12-11'
+  text: Measure laid before Senate by motion.
+  type: Floor
+  chamber: senate
+- date: '2018-12-11'
+  text: Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 630.
+  type: Calendars
+  chamber: senate
+- date: '2018-10-11'
+  text: Senate Committee on Finance discharged by petition pursuant to 5 U.S.C. 802(c).
+  type: Discharge
+  chamber: senate
+- date: '2018-10-11'
+  text: Senate Committee on Finance discharged by petition pursuant to 5 U.S.C. 802(c).
+  type: Committee
+  chamber: null
+- date: '2018-09-24'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-09-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

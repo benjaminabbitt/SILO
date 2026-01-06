@@ -1,0 +1,50 @@
+bill_id: sres448-114
+congress: 114
+bill_type: sres
+bill_number: 448
+display_number: S.Res. 448
+title: A resolution recognizing the roles and contributions of the teachers of the
+  United States in building and enhancing the civic, cultural, and economic well-being
+  of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-28'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2576-2577; text as
+  passed Senate: CR S2564)'
+last_action_date: '2016-04-28'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/448
+  gpo: https://api.congress.gov/v3/bill/114/sres/448/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/448/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2016-04-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2576-2577; text as passed
+    Senate: CR S2564)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2576-2577; text as passed Senate: CR S2564)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

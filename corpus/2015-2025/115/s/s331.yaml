@@ -1,0 +1,60 @@
+bill_id: s331-115
+congress: 115
+bill_type: s
+bill_number: 331
+display_number: S. 331
+title: A bill to remove the use restrictions on certain land transferred to Rockingham
+  County, Virginia, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-07'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 53.
+last_action_date: '2017-05-03'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/331
+  gpo: https://api.congress.gov/v3/bill/115/s/331/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/331/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2017-05-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 53.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-39.
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-39.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-07'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S868-869)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

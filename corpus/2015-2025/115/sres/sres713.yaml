@@ -1,0 +1,41 @@
+bill_id: sres713-115
+congress: 115
+bill_type: sres
+bill_number: 713
+display_number: S.Res. 713
+title: A resolution celebrating the 160th anniversary of the Ladies Christian Association,
+  which became the Young Women's Christian Association.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S7257)'
+last_action_date: '2018-12-03'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/713
+  gpo: https://api.congress.gov/v3/bill/115/sres/713/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/713/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2018-12-03'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7257)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

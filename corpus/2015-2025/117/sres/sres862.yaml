@@ -1,0 +1,40 @@
+bill_id: sres862-117
+congress: 117
+bill_type: sres
+bill_number: 862
+display_number: S.Res. 862
+title: A resolution calling for the dissolution of the biased United Nations Independent
+  International Commission of Inquiry on the Occupied Palestinian Territory, including
+  East Jerusalem, and Israel.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S7036-7037)'
+last_action_date: '2022-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/862
+  gpo: https://api.congress.gov/v3/bill/117/sres/862/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/862/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2022-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7036-7037)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s122-114
+congress: 114
+bill_type: s
+bill_number: 122
+display_number: S. 122
+title: Safe and Affordable Drugs from Canada Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-08'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2015-01-08'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/122
+  gpo: https://api.congress.gov/v3/bill/114/s/122/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/122/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2015-01-08'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

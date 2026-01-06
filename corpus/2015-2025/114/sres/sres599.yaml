@@ -1,0 +1,41 @@
+bill_id: sres599-114
+congress: 114
+bill_type: sres
+bill_number: 599
+display_number: S.Res. 599
+title: A resolution expressing support for the designation of October 20, 2016, as
+  the "National Day on Writing".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S6276-6277)'
+last_action_date: '2016-09-29'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/599
+  gpo: https://api.congress.gov/v3/bill/114/sres/599/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/599/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2016-09-29'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S6276-6277)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

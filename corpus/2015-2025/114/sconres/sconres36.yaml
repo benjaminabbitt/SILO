@@ -1,0 +1,45 @@
+bill_id: sconres36-114
+congress: 114
+bill_type: sconres
+bill_number: 36
+display_number: S.Con.Res. 36
+title: A concurrent resolution expressing support of the goal of ensuring that all
+  Holocaust victims live with dignity, comfort, and security in their remaining years,
+  and urging the Federal Republic of Germany to reaffirm its commitment to that goal
+  through a financial commitment to comprehensively address the unique health and
+  welfare needs of vulnerable Holocaust victims, including home care and other medically
+  prescribed needs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2395-2396)'
+last_action_date: '2016-04-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/36
+  gpo: https://api.congress.gov/v3/bill/114/sconres/36/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/36/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-04-21'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2395-2396)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

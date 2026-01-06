@@ -1,0 +1,39 @@
+bill_id: sres11-115
+congress: 115
+bill_type: sres
+bill_number: 11
+display_number: S.Res. 11
+title: A resolution encouraging the development of best business practices to fully
+  utilize the potential of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-10'
+status: died_in_committee
+latest_action: Referred to the Committee on Health, Education, Labor, and Pensions.
+last_action_date: '2017-01-10'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/11
+  gpo: https://api.congress.gov/v3/bill/115/sres/11/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/11/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2017-01-10'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

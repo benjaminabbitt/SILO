@@ -1,0 +1,38 @@
+bill_id: s2345-114
+congress: 114
+bill_type: s
+bill_number: 2345
+display_number: S. 2345
+title: IRS Accountability Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-12-02'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2345
+  gpo: https://api.congress.gov/v3/bill/114/s/2345/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2345/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2015-12-02'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

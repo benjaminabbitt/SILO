@@ -1,0 +1,40 @@
+bill_id: sres30-116
+congress: 116
+bill_type: sres
+bill_number: 30
+display_number: S.Res. 30
+title: A resolution condemning efforts to undermine democracy in Hungary and urging
+  President Trump to defend the universal human rights and democratic norms under
+  attack by the Orban government.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S681-682)'
+last_action_date: '2019-01-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/30
+  gpo: https://api.congress.gov/v3/bill/116/sres/30/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/30/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2019-01-25'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S681-682)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

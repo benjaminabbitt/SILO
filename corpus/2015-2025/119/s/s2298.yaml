@@ -1,0 +1,40 @@
+bill_id: s2298-119
+congress: 119
+bill_type: s
+bill_number: 2298
+display_number: S. 2298
+title: Asunción Valdivia Heat Illness, Injury, and Fatality Prevention Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-16'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S4421-4422)'
+last_action_date: '2025-07-16'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2298
+  gpo: https://api.congress.gov/v3/bill/119/s/2298/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2298/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-07-16'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S4421-4422)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

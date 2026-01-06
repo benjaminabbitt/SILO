@@ -1,0 +1,208 @@
+bill_id: s2882-119
+congress: 119
+bill_type: s
+bill_number: 2882
+display_number: S. 2882
+title: Continuing Appropriations and Extensions and Other Matters Act, 2026
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-18'
+status: introduced
+latest_action: Motion by Senator Schumer to reconsider, under the order of 10/9/2025,
+  not having voted on the prevailing side, the vote by which the third cloture motion
+  on the motion to proceed to S. 2882 was not invoked (Record Vote No. 557) entered
+  in Senate.
+last_action_date: '2025-10-09'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2882
+  gpo: https://api.congress.gov/v3/bill/119/s/2882/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2882/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2025-10-09'
+  text: Motion by Senator Schumer to reconsider, under the order of 10/9/2025, not
+    having voted on the prevailing side, the vote by which the third cloture motion
+    on the motion to proceed to S. 2882 was not invoked (Record Vote No. 557) entered
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-10-09'
+  text: 'Third cloture motion on the motion to proceed to the measure not invoked
+    in Senate by Yea-Nay Vote. 47 - 50. Record Vote Number: 557.'
+  type: Floor
+  chamber: senate
+- date: '2025-10-08'
+  text: 'Upon reconsideration, the second cloture on the motion to proceed to the
+    measure not invoked in Senate by Yea-Nay Vote. 47 - 52. Record Vote Number: 550.'
+  type: Floor
+  chamber: senate
+- date: '2025-10-08'
+  text: Motion by Senator Schumer to reconsider the vote by which the second cloture
+    on the motion to proceed to S. 2882 was not invoked (Record Vote No. 544) in Senate
+    by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-10-08'
+  text: Motion to proceed to consideration of the motion to reconsider the vote by
+    which the second cloture on the motion to proceed to the S. 2882 was not invoked
+    (Record Vote No. 544) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-10-07'
+  text: Motion to proceed to consideration of measure withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-10-07'
+  text: Third cloture motion on the motion to proceed to the measure presented in
+    Senate. (CR S6989)
+  type: Floor
+  chamber: senate
+- date: '2025-10-07'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S6989)
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: Motion by Senator Schumer to reconsider, under the order of 10/6/2025, not
+    having voted on the prevailing side, the vote by which the second cloture on the
+    motion to proceed to S. 2882 was not invoked (Record Vote No. 544) entered in
+    Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: 'Second cloture on the motion to proceed to the measure not invoked in Senate
+    by Yea-Nay Vote. 45 - 50. Record Vote Number: 544. (CR S6951)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: 'Motion to proceed to consideration of measure withdrawn in Senate. (consideration:
+    CR S6936)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: Second cloture motion on the motion to proceed to the measure presented in
+    Senate. (CR S6931)
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S6931)
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: 'Upon reconsideration, cloture on the motion to proceed to the measure not
+    invoked in Senate by Yea-Nay Vote. 46 - 52. Record Vote Number: 542.'
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: Motion by Senator Schumer to reconsider the vote by which cloture on the motion
+    to proceed to S. 2882 was not invoked (Record Vote No. 536) agreed to in Senate
+    by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-10-03'
+  text: Motion to proceed to consideration of the motion to reconsider the vote by
+    which cloture on the motion to proceed to S. 2882 was not invoked (Record Vote
+    No. 536) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-10-01'
+  text: Motion by Senator Schumer to reconsider, under the order of 10/1/2025, not
+    having voted on the prevailing side, the vote by which cloture on the motion to
+    proceed to S. 2882 was not invoked (Record Vote No. 536) entered in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-10-01'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 47 - 53. Record Vote Number: 536.'
+  type: Floor
+  chamber: senate
+- date: '2025-09-30'
+  text: 'Upon reconsideration, under the order of 9/18/2025, not having achieved 60
+    votes in the affirmative, failed of passage in Senate by Yea-Nay Vote. 47 - 53.
+    Record Vote Number: 534.'
+  type: Floor
+  chamber: senate
+- date: '2025-09-30'
+  text: 'Failed of passage/not agreed to in Senate: Upon reconsideration, under the
+    order of 9/18/2025, not having achieved 60 votes in the affirmative, failed of
+    passage in Senate by Yea-Nay Vote. 47 - 53. Record Vote Number: 534.'
+  type: Floor
+  chamber: null
+- date: '2025-09-30'
+  text: Motion by Senator Schumer to reconsider the vote by which S. 2882 failed of
+    passage (Record Vote No. 527) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-09-30'
+  text: Motion to proceed to consideration of the motion to reconsider the vote by
+    which S. 2882 failed of passage (Record Vote No. 527) agreed to in Senate by Voice
+    Vote.
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: Motion to proceed to consideration of measure withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S6842)
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S6842)
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: Ordered placed on Senate Legislative Calendar under General Orders. Calendar
+    No. 167.
+  type: Calendars
+  chamber: senate
+- date: '2025-09-19'
+  text: Under the order of 9/19/2025, the third reading was vitiated. (CR S6785)
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Motion to reconsider by Senator Schumer, under the order of 9/19/2025 not
+    having voted on the prevailing side, the vote by which S. 2882 failed of passage
+    (Record Vote No. 527) entered in Senate. (consideration: CR S6785)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Under the order of 9/18/2025, not having achieved 60 votes in the affirmative,
+    failed of passage in Senate by Yea-Nay Vote. 47 - 45. Record Vote Number: 527.'
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Failed of passage/not agreed to in Senate: Under the order of 9/18/2025,
+    not having achieved 60 votes in the affirmative, failed of passage in Senate by
+    Yea-Nay Vote. 47 - 45. Record Vote Number: 527.'
+  type: Floor
+  chamber: null
+- date: '2025-09-19'
+  text: Under the order of 9/18/2025 considered read the third time.
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: Considered read the second time.
+  type: Floor
+  chamber: senate
+- date: '2025-09-18'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2025-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s398-117
+congress: 117
+bill_type: s
+bill_number: 398
+display_number: S. 398
+title: Linemen Legacy Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2021-02-23'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/398
+  gpo: https://api.congress.gov/v3/bill/117/s/398/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/398/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2021-02-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

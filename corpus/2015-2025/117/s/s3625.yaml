@@ -1,0 +1,38 @@
+bill_id: s3625-117
+congress: 117
+bill_type: s
+bill_number: 3625
+display_number: S. 3625
+title: Employee Retention Tax Credit Reinstatement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-02-10'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3625
+  gpo: https://api.congress.gov/v3/bill/117/s/3625/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3625/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2022-02-10'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

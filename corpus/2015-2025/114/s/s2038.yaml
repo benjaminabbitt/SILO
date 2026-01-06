@@ -1,0 +1,39 @@
+bill_id: s2038-114
+congress: 114
+bill_type: s
+bill_number: 2038
+display_number: S. 2038
+title: Jumpstart GSE Reform Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2015-09-16'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2038
+  gpo: https://api.congress.gov/v3/bill/114/s/2038/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2038/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2015-09-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

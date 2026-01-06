@@ -1,0 +1,43 @@
+bill_id: sres583-115
+congress: 115
+bill_type: sres
+bill_number: 583
+display_number: S.Res. 583
+title: A resolution commending the Department of Justice for its investigation into
+  the interference by the Russian Federation in the 2016 United States presidential
+  election, and maintaining that the Russian Federation must be held accountable for
+  its actions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S5110)'
+last_action_date: '2018-07-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/583
+  gpo: https://api.congress.gov/v3/bill/115/sres/583/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/583/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2018-07-19'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5110)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

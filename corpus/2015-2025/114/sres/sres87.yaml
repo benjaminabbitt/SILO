@@ -1,0 +1,71 @@
+bill_id: sres87-114
+congress: 114
+bill_type: sres
+bill_number: 87
+display_number: S.Res. 87
+title: A resolution to express the sense of the Senate regarding the rise of anti-Semitism
+  in Europe and to encourage greater cooperation with the European governments, the
+  European Union, and the Organization for Security and Co-operation in Europe in
+  preventing and responding to anti-Semitism.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-25'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S3728)'
+last_action_date: '2015-06-03'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 61
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/87
+  gpo: https://api.congress.gov/v3/bill/114/sres/87/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/87/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2015-06-03'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S3728)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-03'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S3728)'
+  type: Floor
+  chamber: null
+- date: '2015-05-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 92.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-21'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-05-21'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-05-21'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-02-25'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1122-1123)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

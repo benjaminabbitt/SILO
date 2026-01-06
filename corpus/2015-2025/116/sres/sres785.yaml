@@ -1,0 +1,46 @@
+bill_id: sres785-116
+congress: 116
+bill_type: sres
+bill_number: 785
+display_number: S.Res. 785
+title: A resolution expressing support for the goals of Stomach Cancer Awareness Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-02'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7189; text: CR S7181)'
+last_action_date: '2020-12-02'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/785
+  gpo: https://api.congress.gov/v3/bill/116/sres/785/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/785/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Young, Todd [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: Y000064
+actions:
+- date: '2020-12-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7189; text: CR S7181)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7189; text: CR S7181)'
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

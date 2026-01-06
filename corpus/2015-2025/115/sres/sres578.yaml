@@ -1,0 +1,61 @@
+bill_id: sres578-115
+congress: 115
+bill_type: sres
+bill_number: 578
+display_number: S.Res. 578
+title: A resolution honoring the men and women of the Drug Enforcement Administration
+  on the 45th anniversary of the agency.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-18'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-07-24'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/578
+  gpo: https://api.congress.gov/v3/bill/115/sres/578/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/578/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2018-07-24'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-07-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S5312)'
+  type: Discharge
+  chamber: senate
+- date: '2018-07-24'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S5312)'
+  type: Committee
+  chamber: null
+- date: '2018-07-18'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S5070)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

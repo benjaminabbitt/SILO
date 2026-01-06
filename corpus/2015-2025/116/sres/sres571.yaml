@@ -1,0 +1,62 @@
+bill_id: sres571-116
+congress: 116
+bill_type: sres
+bill_number: 571
+display_number: S.Res. 571
+title: A resolution congratulating the students, parents, teachers, and leaders of
+  charter schools across the United States for making ongoing contributions to education
+  and supporting the ideals and goals of the 21st annual National Charter Schools
+  Week, to be held May 10 through May 16, 2020.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-12'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 05/12/2020 CR S2382-2383)'
+last_action_date: '2020-05-20'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/571
+  gpo: https://api.congress.gov/v3/bill/116/sres/571/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/571/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Bennet, Michael F. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: B001267
+actions:
+- date: '2020-05-20'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 05/12/2020 CR S2382-2383)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 05/12/2020 CR S2382-2383)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S2559)'
+  type: Discharge
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S2559)'
+  type: Committee
+  chamber: null
+- date: '2020-05-12'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

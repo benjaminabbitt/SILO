@@ -1,0 +1,39 @@
+bill_id: s765-114
+congress: 114
+bill_type: s
+bill_number: 765
+display_number: S. 765
+title: A bill to appropriately determine the budgetary effects of energy savings performance
+  contracts and utility energy service contracts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Budget.
+last_action_date: '2015-03-17'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/765
+  gpo: https://api.congress.gov/v3/bill/114/s/765/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/765/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2015-03-17'
+  text: Read twice and referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

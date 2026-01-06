@@ -1,0 +1,41 @@
+bill_id: s1678-115
+congress: 115
+bill_type: s
+bill_number: 1678
+display_number: S. 1678
+title: A bill to amend the Consolidated Farm and Rural Development Act to improve
+  access to grants and loans for evidence-based substance use disorder treatment services
+  in rural areas, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-31'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2017-07-31'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1678
+  gpo: https://api.congress.gov/v3/bill/115/s/1678/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1678/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2017-07-31'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

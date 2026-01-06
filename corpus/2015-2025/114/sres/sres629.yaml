@@ -1,0 +1,41 @@
+bill_id: sres629-114
+congress: 114
+bill_type: sres
+bill_number: 629
+display_number: S.Res. 629
+title: A resolution recognizing the 225th anniversary of Alexander Hamilton's seminal
+  Report on the Subject of Manufactures.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-05'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced in Senate: CR S6710)'
+last_action_date: '2016-12-05'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/629
+  gpo: https://api.congress.gov/v3/bill/114/sres/629/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/629/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2016-12-05'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced in Senate: CR S6710)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

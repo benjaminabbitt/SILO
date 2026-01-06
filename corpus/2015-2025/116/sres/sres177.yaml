@@ -1,0 +1,41 @@
+bill_id: sres177-116
+congress: 116
+bill_type: sres
+bill_number: 177
+display_number: S.Res. 177
+title: A resolution expressing support for the designation of April 30, 2019, as "National
+  Adult Hepatitis B Vaccination Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S2524)'
+last_action_date: '2019-04-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/177
+  gpo: https://api.congress.gov/v3/bill/116/sres/177/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/177/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2019-04-30'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S2524)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: s2785-115
+congress: 115
+bill_type: s
+bill_number: 2785
+display_number: S. 2785
+title: DETER Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-26'
+status: died_on_floor
+latest_action: Committee on the Judiciary. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2018-10-11'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2785
+  gpo: https://api.congress.gov/v3/bill/115/s/2785/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2785/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2018-10-11'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-09-12'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-378.'
+  type: Committee
+  chamber: senate
+- date: '2018-04-26'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S2487)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

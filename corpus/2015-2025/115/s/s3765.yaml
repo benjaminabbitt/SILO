@@ -1,0 +1,41 @@
+bill_id: s3765-115
+congress: 115
+bill_type: s
+bill_number: 3765
+display_number: S. 3765
+title: A bill to require the Secretary of Commerce, acting through the Director of
+  the National Institute of Standards and Technology, to help facilitate the adoption
+  of composite technology in infrastructure in the United States, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2018-12-18'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3765
+  gpo: https://api.congress.gov/v3/bill/115/s/3765/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3765/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2018-12-18'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

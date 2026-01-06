@@ -1,0 +1,42 @@
+bill_id: s3336-119
+congress: 119
+bill_type: s
+bill_number: 3336
+display_number: S. 3336
+title: A bill to require the Secretary of Homeland Security to carry out prize competitions
+  to advance the science of interpretability and to develop adversarial robustness
+  with respect to artificial intelligence products, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3336
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2025-12-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

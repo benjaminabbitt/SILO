@@ -1,0 +1,38 @@
+bill_id: s2362-114
+congress: 114
+bill_type: s
+bill_number: 2362
+display_number: S. 2362
+title: Visa Waiver Program Improvement and Terrorist Travel Prevention Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2015-12-07'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2362
+  gpo: https://api.congress.gov/v3/bill/114/s/2362/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2362/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-12-07'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

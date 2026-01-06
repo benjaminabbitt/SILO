@@ -1,0 +1,62 @@
+bill_id: s278-115
+congress: 115
+bill_type: s
+bill_number: 278
+display_number: S. 278
+title: Support for Rapid Innovation Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-02'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 735.
+last_action_date: '2018-12-19'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/278
+  gpo: https://api.congress.gov/v3/bill/115/s/278/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/278/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-12-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 735.
+  type: Calendars
+  chamber: senate
+- date: '2018-12-19'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    115-444.
+  type: Committee
+  chamber: senate
+- date: '2018-12-19'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    115-444.
+  type: Committee
+  chamber: null
+- date: '2018-09-26'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-02'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (Sponsor introductory remarks on measure: CR S657-658; text of measure
+    as introduced: CR S658)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

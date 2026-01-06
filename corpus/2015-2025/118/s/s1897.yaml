@@ -1,0 +1,61 @@
+bill_id: s1897-118
+congress: 118
+bill_type: s
+bill_number: 1897
+display_number: S. 1897
+title: Enhancing Southbound Inspections to Combat Cartels Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-06-08'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 672.
+last_action_date: '2024-12-09'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/1897
+  gpo: https://api.congress.gov/v3/bill/118/s/1897/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/1897/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2024-12-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 672.
+  type: Calendars
+  chamber: senate
+- date: '2024-12-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    118-269.
+  type: Committee
+  chamber: senate
+- date: '2024-12-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    118-269.
+  type: Committee
+  chamber: null
+- date: '2024-04-10'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2023-06-08'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-06-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

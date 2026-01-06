@@ -1,0 +1,39 @@
+bill_id: sres465-116
+congress: 116
+bill_type: sres
+bill_number: 465
+display_number: S.Res. 465
+title: A resolution condemning threats by President Donald J. Trump to violate the
+  law of armed conflict with respect to Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-08'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S96-97)'
+last_action_date: '2020-01-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/465
+  gpo: https://api.congress.gov/v3/bill/116/sres/465/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/465/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-01-08'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S96-97)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

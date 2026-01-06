@@ -1,0 +1,61 @@
+bill_id: sres378-114
+congress: 114
+bill_type: sres
+bill_number: 378
+display_number: S.Res. 378
+title: A resolution expressing the sense of the Senate regarding the courageous work
+  and life of Russian opposition leader Boris Yefimovich Nemtsov and renewing the
+  call for a full and transparent investigation into the tragic murder of Boris Yefimovich
+  Nemtsov in Moscow on February 27, 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-29'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 399.
+last_action_date: '2016-03-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/378
+  gpo: https://api.congress.gov/v3/bill/114/sres/378/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/378/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2016-03-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 399.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-03-10'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-02-29'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1088)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

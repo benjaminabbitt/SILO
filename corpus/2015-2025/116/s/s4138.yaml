@@ -1,0 +1,80 @@
+bill_id: s4138-116
+congress: 116
+bill_type: s
+bill_number: 4138
+display_number: S. 4138
+title: Telework for U.S. Innovation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-01'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-12-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4138
+  gpo: https://api.congress.gov/v3/bill/116/s/4138/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4138/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2020-12-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-12-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-12-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-08'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7285-7286; text: CR S7285-7286)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-08'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 569.
+  type: Calendars
+  chamber: senate
+- date: '2020-10-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 116-276.
+  type: Committee
+  chamber: senate
+- date: '2020-10-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 116-276.
+  type: Committee
+  chamber: null
+- date: '2020-07-22'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-07-01'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

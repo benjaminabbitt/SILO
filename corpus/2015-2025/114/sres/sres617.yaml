@@ -1,0 +1,48 @@
+bill_id: sres617-114
+congress: 114
+bill_type: sres
+bill_number: 617
+display_number: S.Res. 617
+title: A resolution designating November 27, 2016, as "Drive Safer Sunday".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-11-17'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6495; text as passed
+  Senate: CR S6489)'
+last_action_date: '2016-11-17'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/617
+  gpo: https://api.congress.gov/v3/bill/114/sres/617/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/617/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2016-11-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6495; text as passed
+    Senate: CR S6489)'
+  type: Floor
+  chamber: senate
+- date: '2016-11-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6495; text as passed Senate: CR S6489)'
+  type: Floor
+  chamber: null
+- date: '2016-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

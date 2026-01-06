@@ -1,0 +1,44 @@
+bill_id: sconres58-115
+congress: 115
+bill_type: sconres
+bill_number: 58
+display_number: S.Con.Res. 58
+title: A concurrent resolution recognizing the honorable service of military working
+  dogs and soldier handlers in the tactical explosive detection dog program of the
+  Army and encouraging the Army and other government agencies, including law enforcement
+  agencies, with former tactical explosive detection dogs to prioritize adoption of
+  the dogs to former tactical explosive detection dog handlers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S7360-7361)'
+last_action_date: '2018-12-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/58
+  gpo: https://api.congress.gov/v3/bill/115/sconres/58/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/58/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2018-12-06'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S7360-7361)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

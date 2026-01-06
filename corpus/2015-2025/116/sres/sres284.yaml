@@ -1,0 +1,39 @@
+bill_id: sres284-116
+congress: 116
+bill_type: sres
+bill_number: 284
+display_number: S.Res. 284
+title: A resolution calling upon the United States Senate to give its advice and consent
+  to the ratification of the United Nations Convention on the Law of the Sea.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5111-5112)'
+last_action_date: '2019-07-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/284
+  gpo: https://api.congress.gov/v3/bill/116/sres/284/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/284/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2019-07-25'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5111-5112)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

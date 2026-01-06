@@ -1,0 +1,41 @@
+bill_id: s3999-117
+congress: 117
+bill_type: s
+bill_number: 3999
+display_number: S. 3999
+title: A bill to prohibit Amnesty International and its employees from receiving financial
+  assistance from the United States Government.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-04-05'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3999
+  gpo: https://api.congress.gov/v3/bill/117/s/3999/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3999/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2022-04-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,137 @@
+bill_id: s796-117
+congress: 117
+bill_type: s
+bill_number: 796
+display_number: S. 796
+title: Protecting Moms Who Served Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-17'
+status: became_law
+latest_action: 'Became Public Law No: 117-69.'
+last_action_date: '2021-11-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/796
+  gpo: https://api.congress.gov/v3/bill/117/s/796/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/796/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2021-11-30'
+  text: 'Became Public Law No: 117-69.'
+  type: President
+  chamber: null
+- date: '2021-11-30'
+  text: 'Became Public Law No: 117-69.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-11-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-11-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-11-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 414 - 9 (Roll no. 374).'
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 414 - 9 (Roll no. 374).'
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: 'Considered as unfinished business. (consideration: CR H6297-6298)'
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 796.
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H6286-6288)'
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: Mr. Takano moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-10-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S6993-6994)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S6993-6994)'
+  type: Floor
+  chamber: null
+- date: '2021-10-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6993-6994)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-10-07'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-06-23'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    117-231.'
+  type: Committee
+  chamber: senate
+- date: '2021-03-17'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

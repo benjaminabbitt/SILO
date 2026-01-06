@@ -1,0 +1,40 @@
+bill_id: s5203-117
+congress: 117
+bill_type: s
+bill_number: 5203
+display_number: S. 5203
+title: Bring Our Heroes Home Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-12-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5203
+  gpo: https://api.congress.gov/v3/bill/117/s/5203/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5203/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2022-12-07'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

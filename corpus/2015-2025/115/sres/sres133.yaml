@@ -1,0 +1,62 @@
+bill_id: sres133-115
+congress: 115
+bill_type: sres
+bill_number: 133
+display_number: S.Res. 133
+title: A resolution congratulating the University of North Carolina Tar Heels basketball
+  team for winning the 2016-2017 National Collegiate Athletic Association men's basketball
+  national championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-07'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-04-25'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/133
+  gpo: https://api.congress.gov/v3/bill/115/sres/133/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/133/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2017-04-25'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-04-25'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-04-25'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S2535-2536)'
+  type: Discharge
+  chamber: senate
+- date: '2017-04-25'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S2535-2536)'
+  type: Committee
+  chamber: null
+- date: '2017-04-07'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S2461-2462)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

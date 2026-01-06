@@ -1,0 +1,42 @@
+bill_id: sjres75-119
+congress: 119
+bill_type: sjres
+bill_number: 75
+display_number: S.J.Res. 75
+title: A joint resolution terminating the emergency determined by the President on
+  August 11, 2025, in the Executive Order titled "Declaring a crime emergency in the
+  District of Columbia".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-02'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-09-02'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/75
+  gpo: https://api.congress.gov/v3/bill/119/sjres/75/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sjres/75/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2025-09-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

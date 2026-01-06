@@ -1,0 +1,183 @@
+bill_id: s245-115
+congress: 115
+bill_type: s
+bill_number: 245
+display_number: S. 245
+title: Indian Tribal Energy Development and Self-Determination Act Amendments of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-30'
+status: became_law
+latest_action: 'Became Public Law No: 115-325.'
+last_action_date: '2018-12-18'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/245
+  gpo: https://api.congress.gov/v3/bill/115/s/245/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/245/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2018-12-18'
+  text: 'Became Public Law No: 115-325.'
+  type: President
+  chamber: null
+- date: '2018-12-18'
+  text: 'Became Public Law No: 115-325.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-12'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-12-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-12-10'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H9782-9788)'
+  type: Floor
+  chamber: null
+- date: '2018-12-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H9782-9788)'
+  type: Floor
+  chamber: null
+- date: '2018-12-10'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 245.
+  type: Floor
+  chamber: null
+- date: '2018-12-10'
+  text: 'Considered under suspension of the rules. (consideration: CR H9782-9789)'
+  type: Floor
+  chamber: null
+- date: '2018-12-10'
+  text: Mr. Bishop (UT) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-11-30'
+  text: Placed on the Union Calendar, Calendar No. 823.
+  type: Calendars
+  chamber: null
+- date: '2018-11-30'
+  text: Committee on Energy and Commerce discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-11-30'
+  text: Committee on Energy and Commerce discharged.
+  type: Committee
+  chamber: null
+- date: '2018-11-30'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-1057, Part I.
+  type: Committee
+  chamber: null
+- date: '2018-11-30'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-1057, Part I.
+  type: Committee
+  chamber: null
+- date: '2018-11-15'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-11-15'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2018-11-15'
+  text: Subcommittee on Indian, Insular and Alaska Native Affairs Discharged.
+  type: Committee
+  chamber: null
+- date: '2017-12-04'
+  text: Referred to the Subcommittee on Energy and Mineral Resources.
+  type: Committee
+  chamber: null
+- date: '2017-12-04'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2017-12-01'
+  text: Referred to the Subcommittee on Energy.
+  type: Committee
+  chamber: null
+- date: '2017-11-30'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-11-30'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-11-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-11-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7491-7497; text: CR S7491-7497)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S7491-7497; text: CR S7491-7497)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 104.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-84.
+  type: Committee
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-84.
+  type: Committee
+  chamber: null
+- date: '2017-02-08'
+  text: Committee on Indian Affairs. Ordered to be reported favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-30'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory
+    remarks on measure: CR S492)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

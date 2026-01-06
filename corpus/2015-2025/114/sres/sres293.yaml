@@ -1,0 +1,65 @@
+bill_id: sres293-114
+congress: 114
+bill_type: sres
+bill_number: 293
+display_number: S.Res. 293
+title: A resolution supporting the goals and ideals of National Domestic Violence
+  Awareness Month, commending domestic violence victim advocates, domestic violence
+  victim service providers, crisis hotline staff, and first responders serving victims
+  of domestic violence for their compassionate support of victims of domestic violence,
+  and expressing the sense of the Senate that Congress should continue to support
+  efforts to end domestic violence and hold perpetrators of domestic violence accountable.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-22'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-10-28'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/293
+  gpo: https://api.congress.gov/v3/bill/114/sres/293/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/293/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2015-10-28'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-10-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-10-28'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S7598)'
+  type: Discharge
+  chamber: senate
+- date: '2015-10-28'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S7598)'
+  type: Committee
+  chamber: null
+- date: '2015-10-22'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7474)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

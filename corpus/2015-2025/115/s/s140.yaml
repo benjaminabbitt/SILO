@@ -1,0 +1,361 @@
+bill_id: s140-115
+congress: 115
+bill_type: s
+bill_number: 140
+display_number: S. 140
+title: Frank LoBiondo Coast Guard Authorization Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: became_law
+latest_action: 'Became Public Law No: 115-282.'
+last_action_date: '2018-12-04'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/140
+  gpo: https://api.congress.gov/v3/bill/115/s/140/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/140/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2018-12-04'
+  text: 'Became Public Law No: 115-282.'
+  type: President
+  chamber: null
+- date: '2018-12-04'
+  text: 'Became Public Law No: 115-282.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-04'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-04'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-11-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2018-11-27'
+  text: 'On motion that the House suspend the rules and agree to the Senate amendment
+    to the House amendment Agreed to by voice vote. (text as House agreed to Senate
+    Amendment: CR H9604-9647)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2018-11-27'
+  text: 'Resolving differences -- House actions: On motion that the House suspend
+    the rules and agree to the Senate amendment to the House amendment Agreed to by
+    voice vote.(text as House agreed to Senate Amendment: CR H9604-9647)'
+  type: NotUsed
+  chamber: null
+- date: '2018-11-27'
+  text: DEBATE - The House proceeded with forty minutes of debate on the motion to
+    suspend the rules and agree to the Senate amendment to the House amendment to
+    S. 140.
+  type: Floor
+  chamber: null
+- date: '2018-11-27'
+  text: 'Mr. Shuster moved that the House suspend the rules and agree to the Senate
+    amendment to the House amendment. (consideration: CR H9604-9652)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2018-11-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-11-16'
+  text: Pursuant to the provisions of S. Con. Res. 51, enrollment corrections on S.
+    140 have been made.
+  type: Floor
+  chamber: null
+- date: '2018-11-14'
+  text: 'Senate concurred in the House amendment to S. 140 with an amendment (SA 4054
+    as modified) by Yea-Nay Vote. 94 - 6. Record Vote Number: 241.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-11-14'
+  text: 'Resolving differences -- Senate actions: Senate concurred in the House amendment
+    to S. 140 with an amendment (SA 4054 as modified) by Yea-Nay Vote. 94 - 6. Record
+    Vote Number: 241.'
+  type: NotUsed
+  chamber: null
+- date: '2018-11-14'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6940)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-13'
+  text: 'Cloture on the motion to concur in the House amendment to S. 140 with the
+    following amendment (SA 4054 as modified) invoked in Senate by Yea-Nay Vote. 93
+    - 5. Record Vote Number: 240. (CR S6908)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-13'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6904-6909)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Cloture motion on the motion to concur in the House amendment to S. 140 with
+    the following amendment (SA 4054) presented in Senate. (CR S6803)
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 with
+    the following amendment (SA 4054) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 withdrawn
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 with
+    the following amendment (SA 2232) withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Motion by Senator McConnell to refer to Senate Committee on Commerce, Science,
+    and Transportation the House message to accompany S. 140 with instructions to
+    report back forthwith with the following amendment (SA 2234) withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6803)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-18'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture on the
+    motion to concur in the House amendment to S. 140 with an amendment (SA 2232)
+    was not invoked (Record Vote No. 77) entered in Senate. (CR S2240)
+  type: Floor
+  chamber: senate
+- date: '2018-04-18'
+  text: 'Cloture on the motion to concur in the House amendment to S. 140 with an
+    amendment (SA 2232) not invoked in Senate by Yea-Nay Vote. 56 - 42. Record Vote
+    Number: 77. (CR S2240)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-18'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S2240-2241)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: Motion by Senator McConnell to refer to Senate Committee on Commerce, Science,
+    and Transportation the House message to accompany S. 140 with instructions to
+    report back forthwith with the following amendment (SA 2234) made in Senate. (CR
+    S2137)
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: Cloture motion on the motion to concur in the House amendment to S. 140 with
+    an amendment (SA 2232) presented in Senate. (CR S2137)
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 with
+    an amendment (SA 2232) made in Senate. (CR S2137)
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: Motion to table the motion by Senator McConnell to concur in the House amendment
+    to S. 140 with an amendment (SA 2227) agreed to in Senate by Voice Vote. (CR S2137)
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: Motion by Senator McConnell to refer to Senate Committee on Indian Affairs
+    the House message to accompany S. 140 with instructions to report back forthwith
+    with the following amendment (SA 2229) tabled in Senate by Voice Vote. (CR S2137)
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: 'Cloture on the motion to concur in the House amendment to S. 140 not invoked
+    in Senate by Yea-Nay Vote. 55 - 41. Record Vote Number: 74. (CR S2137)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-16'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S2131-2138)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-12'
+  text: Motion by Senator McConnell to refer to Senate Committee on Indian Affairs
+    the House message to accompany S. 140 with instructions to report back forthwith
+    with the following amendment (SA 2229) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-04-12'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 with
+    an amendment (SA 2227) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-04-12'
+  text: Cloture motion on the motion to concur in the House amendment to S. 140 presented
+    in Senate. (CR S2111)
+  type: Floor
+  chamber: senate
+- date: '2018-04-12'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 140 made
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-04-12'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2111-2112)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-01-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: 'On passage Passed by recorded vote: 239 - 173 (Roll no. 11).'
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 239 - 173
+    (Roll no. 11).'
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: DEBATE - The House proceeded with one hour of debate on S. 140.
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: Previous question shall be considered as ordered without intervening motions
+    except motion to recommit with or without instructions. The amendment in the nature
+    of a substitute consisting of the text of Rules Committee Print 115-54 shall be
+    considered as adopted.
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: 'Considered under the provisions of rule H. Res. 681. (consideration: CR H114-125;
+    text: CR H114)'
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: Rule H. Res. 681 passed House.
+  type: Floor
+  chamber: null
+- date: '2018-01-09'
+  text: Rules Committee Resolution H. Res. 681 Reported to House. Previous question
+    shall be considered as ordered without intervening motions except motion to recommit
+    with or without instructions. The amendment in the nature of a substitute consisting
+    of the text of Rules Committee Print 115-54 shall be considered as adopted
+  type: Floor
+  chamber: null
+- date: '2017-12-06'
+  text: Placed on the Union Calendar, Calendar No. 326.
+  type: Calendars
+  chamber: null
+- date: '2017-12-06'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-441.
+  type: Committee
+  chamber: null
+- date: '2017-12-06'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-441.
+  type: Committee
+  chamber: null
+- date: '2017-11-08'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-11-08'
+  text: Subcommittee on Water, Power and Oceans Discharged.
+  type: Committee
+  chamber: null
+- date: '2017-11-08'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2017-11-07'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2017-11-02'
+  text: Subcommittee Hearings Held.
+  type: Committee
+  chamber: null
+- date: '2017-05-16'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2017-05-11'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-08'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S2814; text as passed Senate: CR S2814)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-08'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S2814; text as passed Senate: CR S2814)'
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 20.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-21'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-7.
+  type: Committee
+  chamber: senate
+- date: '2017-03-21'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-7.
+  type: Committee
+  chamber: null
+- date: '2017-02-08'
+  text: Committee on Indian Affairs. Ordered to be reported favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

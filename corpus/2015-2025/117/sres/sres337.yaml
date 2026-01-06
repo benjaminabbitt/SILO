@@ -1,0 +1,39 @@
+bill_id: sres337-117
+congress: 117
+bill_type: sres
+bill_number: 337
+display_number: S.Res. 337
+title: A resolution recognizing the anniversary of the explosion at the Port of Beirut
+  on August 4, 2020, and expressing solidarity with the Lebanese people.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-04'
+status: died_in_committee
+latest_action: Referred to the Committee on Foreign Relations.
+last_action_date: '2021-08-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/337
+  gpo: https://api.congress.gov/v3/bill/117/sres/337/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/337/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2021-08-04'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sjres13-116
+congress: 116
+bill_type: sjres
+bill_number: 13
+display_number: S.J.Res. 13
+title: A joint resolution to repeal the authorizations for use of military force against
+  Iraq, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-06'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor
+  introductory remarks on measure: CR S1709-1710)'
+last_action_date: '2019-03-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/13
+  gpo: https://api.congress.gov/v3/bill/116/sjres/13/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/13/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2019-03-06'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S1709-1710)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

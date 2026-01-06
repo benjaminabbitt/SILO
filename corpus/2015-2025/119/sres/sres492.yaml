@@ -1,0 +1,39 @@
+bill_id: sres492-119
+congress: 119
+bill_type: sres
+bill_number: 492
+display_number: S.Res. 492
+title: A resolution recognizing community care as an essential tool for meeting the
+  health care needs of the veterans of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-10'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Veterans'' Affairs. (text: CR S8133)'
+last_action_date: '2025-11-10'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/492
+  gpo: https://api.congress.gov/v3/bill/119/sres/492/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/492/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-11-10'
+  text: 'Referred to the Committee on Veterans'' Affairs. (text: CR S8133)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

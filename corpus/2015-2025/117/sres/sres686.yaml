@@ -1,0 +1,58 @@
+bill_id: sres686-117
+congress: 117
+bill_type: sres
+bill_number: 686
+display_number: S.Res. 686
+title: A resolution designating July 23, 2022, as "National Day of the American Cowboy".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-22'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S3528-3529; text: 06/22/2022 CR S3079)'
+last_action_date: '2022-07-20'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/686
+  gpo: https://api.congress.gov/v3/bill/117/sres/686/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/686/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2022-07-20'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S3528-3529; text: 06/22/2022 CR S3079)'
+  type: Floor
+  chamber: senate
+- date: '2022-07-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S3528-3529; text:
+    06/22/2022 CR S3079)'
+  type: Floor
+  chamber: null
+- date: '2022-07-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-07-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-06-22'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

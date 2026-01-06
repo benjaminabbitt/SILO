@@ -1,0 +1,40 @@
+bill_id: s1777-119
+congress: 119
+bill_type: s
+bill_number: 1777
+display_number: S. 1777
+title: Joshua Tree National Park Expansion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-15'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Energy and Natural Resources.
+  (Sponsor introductory remarks on measure: S2953)'
+last_action_date: '2025-05-15'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1777
+  gpo: https://api.congress.gov/v3/bill/119/s/1777/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1777/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-05-15'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: S2953)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

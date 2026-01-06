@@ -1,0 +1,40 @@
+bill_id: sres68-119
+congress: 119
+bill_type: sres
+bill_number: 68
+display_number: S.Res. 68
+title: A resolution expressing the sense of the Senate that the United States shall
+  not deploy United States military assets or personnel to Gaza for purposes of "taking
+  over" Gaza.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-10'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S821)'
+last_action_date: '2025-02-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/68
+  gpo: https://api.congress.gov/v3/bill/119/sres/68/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/68/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2025-02-10'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S821)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

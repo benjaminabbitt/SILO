@@ -1,0 +1,63 @@
+bill_id: s1717-114
+congress: 114
+bill_type: s
+bill_number: 1717
+display_number: S. 1717
+title: A bill to amend title 46, United States Code, to exempt old vessels that only
+  operate within inland waterways from the fire-retardant materials requirement if
+  the owners of such vessels make annual structural alterations to at least 10 percent
+  of the areas of the vessels that are not constructed of fire-retardant materials.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-08'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 658.
+last_action_date: '2016-10-27'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1717
+  gpo: https://api.congress.gov/v3/bill/114/s/1717/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1717/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2016-10-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 658.
+  type: Calendars
+  chamber: senate
+- date: '2016-10-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    under authority of the order of the Senate of 09/29/2016 without amendment. With
+    written report No. 114-367.
+  type: Committee
+  chamber: senate
+- date: '2016-10-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    under authority of the order of the Senate of 09/29/2016 without amendment. With
+    written report No. 114-367.
+  type: Committee
+  chamber: null
+- date: '2016-06-29'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-07-08'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

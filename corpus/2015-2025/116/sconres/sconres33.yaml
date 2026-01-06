@@ -1,0 +1,40 @@
+bill_id: sconres33-116
+congress: 116
+bill_type: sconres
+bill_number: 33
+display_number: S.Con.Res. 33
+title: A concurrent resolution directing the President pursuant to section 5(c) of
+  the War Powers Resolution to terminate the use of United States Armed Forces to
+  engage in hostilities in or against Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-09'
+status: died_in_committee
+latest_action: Referred to the Committee on Foreign Relations.
+last_action_date: '2020-01-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/33
+  gpo: https://api.congress.gov/v3/bill/116/sconres/33/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/33/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2020-01-09'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

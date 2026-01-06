@@ -1,0 +1,39 @@
+bill_id: s3062-114
+congress: 114
+bill_type: s
+bill_number: 3062
+display_number: S. 3062
+title: A bill to require the Federal Trade Commission to consider including smart
+  grid capability on Energy Guide labels for products.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2016-06-15'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3062
+  gpo: https://api.congress.gov/v3/bill/114/s/3062/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3062/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2016-06-15'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

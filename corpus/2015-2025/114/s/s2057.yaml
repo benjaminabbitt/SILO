@@ -1,0 +1,39 @@
+bill_id: s2057-114
+congress: 114
+bill_type: s
+bill_number: 2057
+display_number: S. 2057
+title: A bill providing for additional space for the protection and preservation of
+  national collections held by the Smithsonian Institution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2015-09-17'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2057
+  gpo: https://api.congress.gov/v3/bill/114/s/2057/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2057/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2015-09-17'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,103 @@
+bill_id: s1109-114
+congress: 114
+bill_type: s
+bill_number: 1109
+display_number: S. 1109
+title: Truth in Settlements Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-28'
+status: passed_senate
+latest_action: Placed on the Union Calendar, Calendar No. 476.
+last_action_date: '2016-06-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1109
+  gpo: https://api.congress.gov/v3/bill/114/s/1109/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1109/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2016-06-09'
+  text: Placed on the Union Calendar, Calendar No. 476.
+  type: Calendars
+  chamber: null
+- date: '2016-06-09'
+  text: Reported by the Committee on Oversight and Government Reform. H. Rept. 114-613.
+  type: Committee
+  chamber: null
+- date: '2016-06-09'
+  text: Reported by the Committee on Oversight and Government Reform. H. Rept. 114-613.
+  type: Committee
+  chamber: null
+- date: '2016-03-01'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2016-03-01'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-09-22'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-09-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-09-21'
+  text: 'Passed Senate with amendments by Unanimous Consent. (text: CR S6852)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-21'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(text:
+    CR S6852)'
+  type: Floor
+  chamber: null
+- date: '2015-09-21'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6851-6852)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 140.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-07'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 114-76.
+  type: Committee
+  chamber: senate
+- date: '2015-07-07'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 114-76.
+  type: Committee
+  chamber: null
+- date: '2015-05-06'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-28'
+  text: "Read twice and referred to the Committee on Homeland Security and Governmental\
+    \ Affairs. (Sponsor introductory remarks on measure:\r\nCR S2476-2477)"
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres26-117
+congress: 117
+bill_type: sres
+bill_number: 26
+display_number: S.Res. 26
+title: A resolution expressing the sense of the Senate that the activities of Russian
+  national Yevgeniy Prigozhin and his affiliated entities pose a threat to the national
+  interests and national security of the United States and allies and partners of
+  the United States around the world.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: S320-321)'
+last_action_date: '2021-02-03'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/26
+  gpo: https://api.congress.gov/v3/bill/117/sres/26/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/26/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2021-02-03'
+  text: 'Referred to the Committee on Foreign Relations. (text: S320-321)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

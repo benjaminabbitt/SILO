@@ -1,0 +1,78 @@
+bill_id: s1153-115
+congress: 115
+bill_type: s
+bill_number: 1153
+display_number: S. 1153
+title: Veterans ACCESS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-17'
+status: passed_senate
+latest_action: Referred to the House Committee on Veterans' Affairs.
+last_action_date: '2017-11-13'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1153
+  gpo: https://api.congress.gov/v3/bill/115/s/1153/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1153/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2017-11-13'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2017-11-13'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2017-11-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-11-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S7166)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S7166)'
+  type: Floor
+  chamber: null
+- date: '2017-11-09'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S7166)'
+  type: Discharge
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S7166)'
+  type: Committee
+  chamber: null
+- date: '2017-07-11'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    115-320.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-17'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

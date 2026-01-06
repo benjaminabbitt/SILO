@@ -1,0 +1,296 @@
+bill_id: s1-114
+congress: 114
+bill_type: s
+bill_number: 1
+display_number: S. 1
+title: Keystone XL Pipeline Approval Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-06'
+status: passed_both
+latest_action: Message on Senate action sent to the House.
+last_action_date: '2015-03-04'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 59
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1
+  gpo: https://api.congress.gov/v3/bill/114/s/1/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2015-03-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Failed of passage in Senate over veto by Yea-Nay Vote. 62 - 37. Record Vote
+    Number: 68.'
+  type: Veto
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Failed of passage in Senate over veto: Failed of passage in Senate over veto
+    by Yea-Nay Vote. 62 - 37. Record Vote Number: 68.'
+  type: Veto
+  chamber: null
+- date: '2015-03-04'
+  text: 'Cloture motion on veto message withdrawn by unanimous consent in Senate.
+    (consideration: CR S1274)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Veto Message considered in Senate. (consideration: CR S1274-1285, S1274)'
+  type: Veto
+  chamber: senate
+- date: '2015-03-02'
+  text: 'Cloture motion on veto message presented in Senate. (consideration: CR S1215;
+    text: CR S1215)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-02'
+  text: Veto Message considered in Senate.
+  type: Veto
+  chamber: senate
+- date: '2015-02-24'
+  text: Veto message received in Senate. Ordered held at the desk.
+  type: Veto
+  chamber: senate
+- date: '2015-02-24'
+  text: 'Vetoed by President. (text of veto message: CR S1073)'
+  type: President
+  chamber: null
+- date: '2015-02-24'
+  text: 'Vetoed by President.(text of veto message: CR S1073)'
+  type: President
+  chamber: null
+- date: '2015-02-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-02-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-02-11'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'On passage Passed by the Yeas and Nays: 270 - 152 (Roll no. 75). (text: CR
+    H947-950)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 270 -
+    152 (Roll no. 75).(text: CR H947-950)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'On motion to commit with instructions Failed by the Yeas and Nays: 181 -
+    241 (Roll no. 74). (consideration: CR H959-960)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'The previous question on the motion to commit with instructions was ordered
+    without objection. (consideration: CR H959)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the motion to commit
+    with instructions, pending the reservation of a point of order. The instructions
+    contained in the motion seek to require the bill to be reported back to the House
+    with an amendment to require that TransCanada Keystone Pipeline, L.P. pay for
+    any oil spill cleanup on American soil. The point of order was subsequently withdrawn.
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'Mrs. Capps moved to commit with instructions to the Committee on Energy and
+    Commerce. (consideration: CR H958; text: CR H958)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'The previous question was ordered pursuant to the rule. (consideration: CR
+    H958)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: DEBATE - Pursuant to the provisions of H. Res. 100, the House proceeded with
+    one hour of debate on S. 1.
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: Rule provides for consideration of S. 1 with 1 hour of general debate. Previous
+    question shall be considered as ordered without intervening motions. Measure will
+    be considered read. Bill is closed to amendments. After disposition of the previous
+    question, the resolution allows for one motion to commit during consideration
+    of S. 1. The resolution also provides for proceedings during the period from Feb.
+    16, 2015 through Feb. 23, 2015.
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: 'Considered under the provisions of rule H. Res. 100. (consideration: CR H947-960)'
+  type: Floor
+  chamber: null
+- date: '2015-02-11'
+  text: Rule H. Res. 100 passed House.
+  type: Floor
+  chamber: null
+- date: '2015-02-10'
+  text: Rules Committee Resolution H. Res. 100 Reported to House. Rule provides for
+    consideration of S. 1 with 1 hour of general debate. Previous question shall be
+    considered as ordered without intervening motions. Measure will be considered
+    read. Bill is closed to amendments. After disposition of the previous question,
+    the resolution allows for one motion to commit during consideration of S. 1. The
+    resolution also provides for proceedings during the period from Feb. 16, 2015
+    through Feb. 23, 2015.
+  type: Floor
+  chamber: null
+- date: '2015-01-30'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-01-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-01-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-01-29'
+  text: 'Passed Senate with amendments by Yea-Nay Vote. 62 - 36. Record Vote Number:
+    49. (text: CR S637-641)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-29'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Yea-Nay Vote.
+    62 - 36. Record Vote Number: 49.(text: CR S637-641)'
+  type: Floor
+  chamber: null
+- date: '2015-01-29'
+  text: 'Upon reconsideration, cloture on the measure invoked in Senate by Yea-Nay
+    Vote. 62 - 35. Record Vote Number: 45. (consideration: CR S626; text: CR S626)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-29'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the measure (Roll Call Vote No. 30) agreed to in Senate by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-01-29'
+  text: 'Motion to proceed to consideration of the motion to reconsider the vote by
+    which cloture was not invoked on the measure (Roll Call Vote No. 30) agreed to
+    in Senate by Unanimous Consent. (consideration: CR S626)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-29'
+  text: 'Considered by Senate. (consideration: CR S620-645)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-28'
+  text: 'Considered by Senate. (consideration: CR S555-577)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-27'
+  text: 'Considered by Senate. (consideration: CR S497-503, S503-537)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-26'
+  text: 'Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked (Record Vote No. 30) entered in Senate. (consideration: CR S455)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-26'
+  text: 'Cloture on the measure not invoked in Senate by Yea-Nay Vote. 53 - 39. Record
+    Vote Number: 30. (consideration: CR S455; text: CR S455)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-26'
+  text: 'Considered by Senate. (consideration: CR S449-460)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-22'
+  text: 'Cloture motion on the measure presented in Senate. (consideration: CR S407-408;
+    text: CR S407-408)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-22'
+  text: 'Considered by Senate. (consideration: CR S372-376, S376-383, S387-388, S390-404,
+    S404-408)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-21'
+  text: 'Considered by Senate. (consideration: CR S311-321, S323-338)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-20'
+  text: 'Considered by Senate. (consideration: CR S255-259, S260-272)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-16'
+  text: 'Considered by Senate. (consideration: CR S221-235)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-13'
+  text: 'Measure laid before Senate by motion. (consideration: CR S184-197)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-13'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote. (consideration: CR S184)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-13'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S162-174,
+    S181-184)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-12'
+  text: 'Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay
+    Vote. 63 - 32. Record Vote Number: 3. (consideration: CR S145-146; text: CR S145)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-12'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S136-146)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-09'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S121-128)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-08'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S85; text: CR S85)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-08'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S69-72, S85-94)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 1.
+  type: Calendars
+  chamber: senate
+- date: '2015-01-06'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Sponsor introductory remarks on measure:
+    CR S40-41)'
+  type: Calendars
+  chamber: senate
+- date: '2015-01-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

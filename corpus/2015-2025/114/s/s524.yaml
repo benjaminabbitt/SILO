@@ -1,0 +1,472 @@
+bill_id: s524-114
+congress: 114
+bill_type: s
+bill_number: 524
+display_number: S. 524
+title: Comprehensive Addiction and Recovery Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-12'
+status: became_law
+latest_action: 'Became Public Law No: 114-198.'
+last_action_date: '2016-07-22'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 44
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/524
+  gpo: https://api.congress.gov/v3/bill/114/s/524/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/524/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2016-07-22'
+  text: 'Became Public Law No: 114-198.'
+  type: President
+  chamber: null
+- date: '2016-07-22'
+  text: 'Became Public Law No: 114-198.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-22'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-07-22'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-07-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Senate agreed to conference report to accompany S. 524 by Yea-Nay Vote. 92
+    - 2. Record Vote Number: 129.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Conference report agreed to in Senate: Senate agreed to conference report
+    to accompany S. 524 by Yea-Nay Vote. 92 - 2. Record Vote Number: 129.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-13'
+  text: 'Cloture on the conference report to accompany S. 524 invoked in Senate by
+    Yea-Nay Vote. 90 - 2. Record Vote Number: 126. (consideration: CR S5027-5028;
+    text: CR S5027)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Conference report considered in Senate. (consideration: CR S5022-5028, S5045-5058,
+    S5058-5066)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Conference report considered in Senate. (consideration: CR S4955-4962, S4975-4993)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-11'
+  text: 'Cloture motion on the conference report to accompany S. 524 presented in
+    Senate. (consideration: CR S4926; text: CR S4926)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-11'
+  text: 'Conference report considered in Senate. (consideration: CR S4926-4929)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-11'
+  text: 'Conference papers: Senate report and manager''s statement and message on
+    House action held at the desk in Senate.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-08'
+  text: Motions to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-08'
+  text: 'On agreeing to the conference report Agreed to by the Yeas and Nays: 407
+    - 5 (Roll No. 399). (consideration: CR H4561)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-08'
+  text: 'Conference report agreed to in House: On agreeing to the conference report
+    Agreed to by the Yeas and Nays: 407 - 5 (Roll No. 399).(consideration: CR H4561)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-08'
+  text: 'The previous question was ordered pursuant to the rule. (consideration: CR
+    H4561)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-08'
+  text: DEBATE - The House proceeded with one hour of debate on the conference report
+    to accompany S. 524.
+  type: Floor
+  chamber: null
+- date: '2016-07-08'
+  text: 'Mr. Upton brought up conference report H. Rept. 114-669 for consideration
+    as a privileged matter. (consideration: CR H4554-4561)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-08'
+  text: CALLING UP CONFERENCE REPORT - Pursuant to the provisions of H. Res. 809,
+    the Chair recognized Mr. Upton for the purpose of calling up the conference report
+    to accompany S. 524.
+  type: Floor
+  chamber: null
+- date: '2016-07-07'
+  text: Rule H. Res. 809 passed House.
+  type: Floor
+  chamber: null
+- date: '2016-07-07'
+  text: Rules Committee Resolution H. Res. 809 Reported to House. Rule provides for
+    consideration of the conference report to S. 524 with 1 hour of general debate.
+    Previous question shall be considered as ordered without intervening motions except
+    motion to recommit. Sec. 2 provides that upon adoption of the resolution, the
+    House shall be considered to have taken S. 2943 from the Speaker's table, stricken
+    all after the enacting clause and inserted the provisions of H.R. 4909 as passed
+    by the House. S. 2943 shall be considered as passed as amended. It shall also
+    be in order for the Chair of the Committee on Armed services to move that the
+    House insist on its amendment to S. 2943 and request a conference with the Senate
+    thereon.
+  type: Floor
+  chamber: null
+- date: '2016-07-06'
+  text: 'Conference report H. Rept. 114-669 filed. (text of conference report: CR
+    H4392-4419)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-06'
+  text: 'Conference report filed: Conference report H. Rept. 114-669 filed.(text of
+    conference report: CR H4392-4419)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-07-06'
+  text: Conferees agreed to file conference report.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-07-06'
+  text: 'Conference committee actions: Conferees agreed to file conference report.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-06-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Motion by Senator Whitehouse to instruct Senate conferees agreed to in Senate
+    by Yea-Nay Vote. 70 - 24. Record Vote Number: 102. (consideration: CR S4284; text:
+    CR S4284)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Motion by Senator Shaheen to instruct Senate conferees agreed to in Senate
+    by Yea-Nay Vote. 66 - 29. Record Vote Number: 101. (consideration: CR S4284; text:
+    CR S4284)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Senate disagrees to the House amendments to the Senate bill, agrees to the
+    request for conference, and the Presiding Officer appoints the following conferees:
+    Grassley, Alexander, Hatch, Sessions, Leahy, Murray, and Wyden.'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Motion to disagree to the House amendments to the Senate bill, agree to the
+    request for conference, and the Presiding Officer appoint the following conferees:
+    Grassley, Alexander, Hatch, Sessions, Leahy, Murray, and Wyden agreed to in Senate
+    by Voice Vote.'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Cloture on the motion to disagree to the House amendments to the Senate bill,
+    agree to the request for conference, and the Presiding Officer appoint the following
+    conferees: Grassley, Alexander, Hatch, Sessions, Leahy, Murray, and Wyden invoked
+    in Senate by Yea-Nay Vote. 95 - 1. Record Vote Number: 100. (consideration: CR
+    S4283; text: CR S4283)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Cloture motion on the motion to disagree to the House amendments to the Senate
+    bill, agree to the request for conference, and the Presiding Officer appoint the
+    following conferees: Grassley, Alexander, Hatch, Sessions, Leahy, Murray, and
+    Wyden presented in Senate. (consideration: CR S4277; text: CR S4277)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Motion to disagree to the House amendments to the Senate bill, agree to the
+    request for conference, and the Presiding Officer appoint the following conferees:
+    Grassley, Alexander, Hatch, Sessions, Leahy, Murray, and Wyden made in Senate.
+    (consideration: CR S4277)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4277-4285)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: 'Message on House action received in Senate and at desk: House amendments
+    to Senate bill and House requests a conference.'
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: 'The Speaker appointed conferees - from the Committee on Ways and Means for
+    consideration of sec. 705 of the Senate bill, and sec. 804 of the House amendment,
+    and modifications committed to conference: Meehan, Dold, and McDermott.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: 'The Speaker appointed conferees - from the Committee on Veterans'' Affairs
+    for consideration of title III of the House amendment, and modifications committed
+    to conference: Bilirakis, Walorski, and Ruiz.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: 'The Speaker appointed conferees - from the Committee on Education and the
+    Workforce for consideration of title VII of the House amendment, and modifications
+    committed to conference: Barletta, Carter of Georgia, and Scott of Virginia.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: 'The Speaker appointed conferees for consideration of the Senate bill and
+    the House amendments, and modifications committed to conference: Upton, Pitts,
+    Lance, Guthrie, Kinzinger of Illinois, Bucshon, Brooks of Indiana, Goodlatte,
+    Sensenbrenner, Smith of Texas, Marino, Collins of Georgia, Trott, Bishop of Michigan,
+    McCarthy, Pallone, Ben Ray Luján of New Mexico, Sarbanes, Gene Green of Texas,
+    Conyers, Jackson Lee, Judy Chu of California, Cohen, Esty, Kuster, and Courtney.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: 'On motion that the House instruct conferees Failed by the Yeas and Nays:
+    182 - 236 (Roll no. 198).'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-17'
+  text: 'Considered as unfinished business. (consideration: CR H2456-2457)'
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: POSTPONED PROCEEDINGS - The Chair put the question on adoption of the motion
+    to instruct conferees and by voice vote, announced that the noes had prevailed.
+    Ms. Esty demanded the yeas and nays and the Chair postponed further proceedings
+    on the question of adoption of the motion until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'The previous question was ordered without objection. (consideration: CR H2376)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-13'
+  text: DEBATE - The House proceeded with one hour of debate on the Esty motion to
+    instruct conferees. The instructions contained in the motion seek to require the
+    managers on the part of the House to recede to title III of the bill (relating
+    to treatment and recovery programs).
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'Ms. Esty moved that the House instruct conferees. (consideration: CR H2374-2375;
+    text: CR H2374)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-13'
+  text: On motion that the House insist upon its amendments, and request a conference
+    Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-13'
+  text: 'Mrs. Brooks (IN) asked unanimous consent that the House insist upon its amendments,
+    and request a conference. (consideration: CR H2374)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-13'
+  text: The title of the measure was amended pursuant to H. Res. 725.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'On passage Passed by the Yeas and Nays: 400 - 5 (Roll no. 193). (text: CR
+    H2355-2368)'
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 400 -
+    5 (Roll no. 193).(text: CR H2355-2368)'
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'The previous question was ordered pursuant to the rule. (consideration: CR
+    H2373)'
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: DEBATE - The House continued with debate on S. 524.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: DEBATE - The House proceeded with one hour of debate on S. 524.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: Rule provides for consideration of S. 524. Motion to recommit with or without
+    instructions allowed. Bill is closed to amendments.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: 'Considered under the provisions of rule H. Res. 725. (consideration: CR H2355-2374)'
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: Rule H. Res. 725 passed House.
+  type: Floor
+  chamber: null
+- date: '2016-05-12'
+  text: Rules Committee Resolution H. Res. 725 Reported to House. Rule provides for
+    consideration of S. 524. Motion to recommit with or without instructions allowed.
+    Bill is closed to amendments.
+  type: Floor
+  chamber: null
+- date: '2016-03-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-03-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-03-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-03-10'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 94 - 1. Record Vote Number:
+    34. (text as passed Senate: CR S1404-1416)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    94 - 1. Record Vote Number: 34.(text as passed Senate: CR S1404-1416)'
+  type: Floor
+  chamber: null
+- date: '2016-03-10'
+  text: 'Considered by Senate. (consideration: CR S1403-1416)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-09'
+  text: 'Cloture on the measure invoked in Senate by Yea-Nay Vote. 93 - 3. Record
+    Vote Number: 33. (consideration: CR S1361; text: CR S1361)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-09'
+  text: 'Considered by Senate. (consideration: CR S1357-1384)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-08'
+  text: 'Considered by Senate. (consideration: CR S1328-1332, S1332-1341)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-07'
+  text: 'Considered by Senate. (consideration: CR S1303-1313)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-03'
+  text: 'Cloture motion on the measure presented in Senate. (consideration: CR S1273;
+    text: CR S1273)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-03'
+  text: 'Considered by Senate. (consideration: CR S1245-1273)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-02'
+  text: 'The committee substitute withdrawn by Unanimous Consent. (consideration:
+    CR S1180)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-02'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1171-1218;
+    text of measure as reported in Senate: CR S1171-1180)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-02'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Unanimous
+    Consent. (consideration: CR S1171)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-01'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S1106-1115,
+    S1115-1132)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-29'
+  text: 'Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay
+    Vote. 89 - 0. Record Vote Number: 27. (consideration: CR S1076; text: CR S1076)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-29'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S1074-1080)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-25'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S1037-1038; text: CR S1037)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-25'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S1037-1038)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 369.
+  type: Calendars
+  chamber: senate
+- date: '2016-02-22'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-02-22'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-02-11'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-01-27'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2015-02-12'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

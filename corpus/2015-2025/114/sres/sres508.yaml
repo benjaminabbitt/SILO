@@ -1,0 +1,42 @@
+bill_id: sres508-114
+congress: 114
+bill_type: sres
+bill_number: 508
+display_number: S.Res. 508
+title: A resolution expressing support for the expeditious consideration and finalization
+  of a new, robust, and long-term Memorandum of Understanding on military assistance
+  to Israel between the United States Government and the Government of Israel.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S4473-4474)'
+last_action_date: '2016-06-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/508
+  gpo: https://api.congress.gov/v3/bill/114/sres/508/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/508/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2016-06-22'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S4473-4474)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

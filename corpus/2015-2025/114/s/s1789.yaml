@@ -1,0 +1,57 @@
+bill_id: s1789-114
+congress: 114
+bill_type: s
+bill_number: 1789
+display_number: S. 1789
+title: United States-Jordan Defense Cooperation Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-16'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 281.
+last_action_date: '2015-10-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1789
+  gpo: https://api.congress.gov/v3/bill/114/s/1789/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1789/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2015-10-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 281.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-27'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-10-27'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-10-08'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-07-16'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

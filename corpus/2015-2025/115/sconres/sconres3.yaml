@@ -1,0 +1,204 @@
+bill_id: sconres3-115
+congress: 115
+bill_type: sconres
+bill_number: 3
+display_number: S.Con.Res. 3
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2017 and setting forth the appropriate budgetary
+  levels for fiscal years 2018 through 2026.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-03'
+status: passed_senate
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2017-01-13'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3
+  gpo: https://api.congress.gov/v3/bill/115/sconres/3/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/3/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2017-01-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: 'On agreeing to the resolution Agreed to by the Yeas and Nays: 227 - 198 (Roll
+    no. 58). (text: CR H510)'
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to by the
+    Yeas and Nays: 227 - 198 (Roll no. 58).(text: CR H510)'
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: The House rose from the Committee of the Whole House on the state of the Union
+    to report S. Con. Res. 3.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: The House resolved into Committee of the Whole House on the state of the Union
+    for further consideration.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: 'Considered as unfinished business. (consideration: CR H529-531)'
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: UNFINISHED BUSINESS - The Chair announced that the unfinished business was
+    the question on adoption of an amendment in the nature of a substitute which had
+    been debated earlier and on which further proceedings had been postponed.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: Committee of the Whole House on the state of the Union rises leaving S. Con.
+    Res. 3 as unfinished business.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: On motion that the Committee rise Agreed to by voice vote.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: Mrs. Black moved that the Committee rise.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the Yarmuth amendment,
+    the Chair put the question on adoption of the amendment and by voice vote announced
+    that the noes had prevailed. Mr. Yarmuth demanded a recorded vote and the Chair
+    postponed further proceedings on the question of adoption of the amendment until
+    a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: DEBATE - Pursuant to the provisions of H.Res. 48, the Committee of the Whole
+    proceeded with 20 minutes of debate on the Yarmuth amendment No. 1.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: GENERAL DEBATE - The Committee of the Whole proceeded with two hours of general
+    debate on S. Con. Res. 3.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: The Speaker designated the Honorable Randy Hultgren to act as Chairman of
+    the Committee.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: House resolved itself into the Committee of the Whole House on the state of
+    the Union pursuant to H. Res. 48 and Rule XVIII.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: Rule provides for consideration of S. Con. Res. 3 and S. 84. The resolution
+    provides for two hours of general debate on S. Con. Res. 3 under a structured
+    rule, and ninety minutes of debate on S.84. The resolution also provides for one
+    motion to commit on S. 84.
+  type: Floor
+  chamber: null
+- date: '2017-01-13'
+  text: 'Considered under the provisions of rule H. Res. 48. (consideration: CR H490-520)'
+  type: Floor
+  chamber: null
+- date: '2017-01-12'
+  text: Rules Committee Resolution H. Res. 48 Reported to House. Rule provides for
+    consideration of S. Con. Res. 3 and S. 84. The resolution provides for two hours
+    of general debate on S. Con. Res. 3 under a structured rule, and ninety minutes
+    of debate on S.84. The resolution also provides for one motion to commit on S.
+    84.
+  type: Floor
+  chamber: null
+- date: '2017-01-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-01-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-01-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-01-12'
+  text: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote. 51 - 48.
+    Record Vote Number: 26. (text as passed Senate: 01/11/17 CR S268-272)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Yea-Nay Vote. 51 - 48. Record Vote Number: 26.(text as passed Senate: 01/11/17
+    CR S268-272)'
+  type: Floor
+  chamber: null
+- date: '2017-01-11'
+  text: 'Considered by Senate. (consideration: CR S224-228, S232-243, S245-272)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-10'
+  text: 'Considered by Senate. (consideration: CR S184-199)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-09'
+  text: 'Considered by Senate. (consideration: CR S125-151, S161-179)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-05'
+  text: 'Considered by Senate. (consideration: CR S75-107)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-04'
+  text: 'Considered by Senate. (consideration: CR S30-42)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-04'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay
+    Vote. 51 - 48. Record Vote Number: 1.'
+  type: Floor
+  chamber: senate
+- date: '2017-01-04'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S30)
+  type: Floor
+  chamber: senate
+- date: '2017-01-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 1.
+  type: Calendars
+  chamber: senate
+- date: '2017-01-03'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Discharge
+  chamber: senate
+- date: '2017-01-03'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Committee
+  chamber: null
+- date: '2017-01-03'
+  text: Referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

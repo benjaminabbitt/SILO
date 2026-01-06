@@ -1,0 +1,61 @@
+bill_id: sres94-119
+congress: 119
+bill_type: sres
+bill_number: 94
+display_number: S.Res. 94
+title: An original resolution authorizing expenditures by committees of the Senate
+  for the periods March 1, 2025, through September 30, 2025, October 1, 2025, through
+  September 30, 2026, and October 1, 2026, through February 28, 2027.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-25'
+status: reported_by_committee
+latest_action: 'Resolution agreed to in Senate without amendment by Unanimous Consent.
+  (consideration: CR S1434; text: 02/25/2025 CR S1352-1358)'
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/94
+  gpo: https://api.congress.gov/v3/bill/119/sres/94/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/94/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2025-02-27'
+  text: 'Resolution agreed to in Senate without amendment by Unanimous Consent. (consideration:
+    CR S1434; text: 02/25/2025 CR S1352-1358)'
+  type: Floor
+  chamber: senate
+- date: '2025-02-27'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-02-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 16.
+  type: Calendars
+  chamber: senate
+- date: '2025-02-25'
+  text: Committee on Rules and Administration. Original measure reported to Senate
+    by Senator McConnell. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-02-25'
+  text: Committee on Rules and Administration. Original measure reported to Senate
+    by Senator McConnell. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

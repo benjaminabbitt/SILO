@@ -1,0 +1,38 @@
+bill_id: s231-115
+congress: 115
+bill_type: s
+bill_number: 231
+display_number: S. 231
+title: Life at Conception Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-24'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2017-01-24'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/231
+  gpo: https://api.congress.gov/v3/bill/115/s/231/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/231/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2017-01-24'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

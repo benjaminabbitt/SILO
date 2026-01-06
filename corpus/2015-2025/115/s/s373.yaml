@@ -1,0 +1,39 @@
+bill_id: s373-115
+congress: 115
+bill_type: s
+bill_number: 373
+display_number: S. 373
+title: A bill to require the Secretary of Defense to submit to Congress a report on
+  hearing loss, tinnitus, and noise pollution due to small arms fire.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-02-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/373
+  gpo: https://api.congress.gov/v3/bill/115/s/373/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/373/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2017-02-14'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

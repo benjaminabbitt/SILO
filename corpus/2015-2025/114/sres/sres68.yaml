@@ -1,0 +1,42 @@
+bill_id: sres68-114
+congress: 114
+bill_type: sres
+bill_number: 68
+display_number: S.Res. 68
+title: A resolution expressing the sense of the Senate regarding the January 24, 2015,
+  attacks carried out by Russian-backed rebels on the civilian population in Mariupol,
+  Ukraine, and the provision of lethal and non-lethal military assistance to Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S785-786)'
+last_action_date: '2015-02-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/68
+  gpo: https://api.congress.gov/v3/bill/114/sres/68/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/68/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-02-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S785-786)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,43 @@
+bill_id: s4456-117
+congress: 117
+bill_type: s
+bill_number: 4456
+display_number: S. 4456
+title: A bill to prohibit certain former employees of the intelligence community from
+  providing certain services to governments of countries that are state sponsors of
+  terrorism, the People's Republic of China, and the Russian Federation, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-22'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Select Committee on Intelligence. (Sponsor
+  introductory remarks on measure: CR S3078; text: CR S3078-3079)'
+last_action_date: '2022-06-22'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4456
+  gpo: https://api.congress.gov/v3/bill/117/s/4456/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4456/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2022-06-22'
+  text: 'Read twice and referred to the Select Committee on Intelligence. (Sponsor
+    introductory remarks on measure: CR S3078; text: CR S3078-3079)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres531-115
+congress: 115
+bill_type: sres
+bill_number: 531
+display_number: S.Res. 531
+title: A resolution expressing support for the designation of May 2018 as "National
+  Brain Tumor Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-24'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2943; text: CR S2941-2942;
+  Sponsor introductory remarks on measure: CR S2942)'
+last_action_date: '2018-05-24'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/531
+  gpo: https://api.congress.gov/v3/bill/115/sres/531/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/531/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-05-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2943; text: CR S2941-2942;
+    Sponsor introductory remarks on measure: CR S2942)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2943; text: CR S2941-2942; Sponsor introductory remarks on measure: CR S2942)'
+  type: Floor
+  chamber: null
+- date: '2018-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

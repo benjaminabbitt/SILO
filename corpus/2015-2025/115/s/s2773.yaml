@@ -1,0 +1,59 @@
+bill_id: s2773-115
+congress: 115
+bill_type: s
+bill_number: 2773
+display_number: S. 2773
+title: Driftnet Modernization and Bycatch Reduction Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 729.
+last_action_date: '2018-12-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2773
+  gpo: https://api.congress.gov/v3/bill/115/s/2773/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2773/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2018-12-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 729.
+  type: Calendars
+  chamber: senate
+- date: '2018-12-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-430.
+  type: Committee
+  chamber: senate
+- date: '2018-12-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-430.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-04-26'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S2487)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres348-116
+congress: 116
+bill_type: sres
+bill_number: 348
+display_number: S.Res. 348
+title: A resolution proclaiming the week of September 23 through September 27, 2019,
+  as "National Clean Energy Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5760; text: CR S5754)'
+last_action_date: '2019-09-26'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/348
+  gpo: https://api.congress.gov/v3/bill/116/sres/348/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/348/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2019-09-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5760; text: CR S5754)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5760;
+    text: CR S5754)'
+  type: Floor
+  chamber: null
+- date: '2019-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

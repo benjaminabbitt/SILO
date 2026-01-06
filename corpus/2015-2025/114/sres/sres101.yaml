@@ -1,0 +1,40 @@
+bill_id: sres101-114
+congress: 114
+bill_type: sres
+bill_number: 101
+display_number: S.Res. 101
+title: Shutdown Accountability Resolution
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S1497-1498)'
+last_action_date: '2015-03-12'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/101
+  gpo: https://api.congress.gov/v3/bill/114/sres/101/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/101/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Bennet, Michael F. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: B001267
+actions:
+- date: '2015-03-12'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S1497-1498)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

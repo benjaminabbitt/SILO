@@ -1,0 +1,44 @@
+bill_id: s1463-115
+congress: 115
+bill_type: s
+bill_number: 1463
+display_number: S. 1463
+title: Financial Stability Oversight Council Insurance Member Continuity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-28'
+status: died_on_floor
+latest_action: Committee on Banking, Housing, and Urban Affairs. Ordered to be reported
+  without amendment favorably.
+last_action_date: '2017-09-07'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1463
+  gpo: https://api.congress.gov/v3/bill/115/s/1463/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1463/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2017-09-07'
+  text: Committee on Banking, Housing, and Urban Affairs. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-28'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

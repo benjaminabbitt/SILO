@@ -1,0 +1,186 @@
+bill_id: s35-115
+congress: 115
+bill_type: s
+bill_number: 35
+display_number: S. 35
+title: Black Hills National Cemetery Boundary Expansion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-05'
+status: became_law
+latest_action: 'Became Public Law No: 115-175.'
+last_action_date: '2018-05-25'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/35
+  gpo: https://api.congress.gov/v3/bill/115/s/35/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/35/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-05-25'
+  text: 'Became Public Law No: 115-175.'
+  type: President
+  chamber: null
+- date: '2018-05-25'
+  text: 'Became Public Law No: 115-175.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-05-25'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-05-25'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-05-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-05-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-05-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 407 - 0 (Roll no. 187). (text: CR 5/16/2018 H3951-3952)'
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 407 - 0 (Roll no. 187).(text:
+    CR 5/16/2018 H3951-3952)'
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: Considered as unfinished business. (CR H4008)
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 35.
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: 'Considered under suspension of the rules. (consideration: CR H3951-3953)'
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: Mr. Bishop (UT) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-04-10'
+  text: Placed on the Union Calendar, Calendar No. 479.
+  type: Calendars
+  chamber: null
+- date: '2018-04-10'
+  text: Committee on Veterans' Affairs discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-04-10'
+  text: Committee on Veterans' Affairs discharged.
+  type: Committee
+  chamber: null
+- date: '2018-04-10'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-626, Part I.
+  type: Committee
+  chamber: null
+- date: '2018-04-10'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-626, Part I.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2018-03-07'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Veterans' Affairs, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-07'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Veterans' Affairs, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-07'
+  text: Referred to the Subcommittee on Disability Assistance and Memorial Affairs.
+  type: Committee
+  chamber: null
+- date: '2017-12-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S8267-8269;
+    text: CR S8267-8268)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(consideration:
+    CR S8267-8269; text: CR S8267-8268)'
+  type: Floor
+  chamber: null
+- date: '2017-05-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 49.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. With written report No. 115-35.
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. With written report No. 115-35.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-05'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

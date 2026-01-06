@@ -1,0 +1,63 @@
+bill_id: s4897-116
+congress: 116
+bill_type: s
+bill_number: 4897
+display_number: S. 4897
+title: American Nuclear Infrastructure Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-16'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 598.
+last_action_date: '2020-12-02'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4897
+  gpo: https://api.congress.gov/v3/bill/116/s/4897/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4897/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2020-12-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 598.
+  type: Calendars
+  chamber: senate
+- date: '2020-12-02'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-12-02'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-12-02'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-11-16'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2020-08-05'
+  text: 'Senate Committee on Environment and Public Works. Hearings held prior to
+    introduction and/or referral. Hearings printed: S.Hrg. 116-270.'
+  type: Committee
+  chamber: senate

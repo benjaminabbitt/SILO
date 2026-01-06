@@ -1,0 +1,39 @@
+bill_id: s629-119
+congress: 119
+bill_type: s
+bill_number: 629
+display_number: S. 629
+title: Emergency Conservation Program Improvement Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-02-19'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/629
+  gpo: https://api.congress.gov/v3/bill/119/s/629/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/629/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2025-02-19'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

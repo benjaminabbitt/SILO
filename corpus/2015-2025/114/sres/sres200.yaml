@@ -1,0 +1,63 @@
+bill_id: sres200-114
+congress: 114
+bill_type: sres
+bill_number: 200
+display_number: S.Res. 200
+title: A resolution wishing His Holiness the 14th Dalai Lama a happy 80th birthday
+  on July 6, 2015, and recognizing the outstanding contributions His Holiness has
+  made to the promotion of nonviolence, human rights, interfaith dialogue, environmental
+  awareness, and democracy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-11'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-07-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/200
+  gpo: https://api.congress.gov/v3/bill/114/sres/200/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/200/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-07-08'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-07-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-07-08'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4894)'
+  type: Discharge
+  chamber: senate
+- date: '2015-07-08'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4894)'
+  type: Committee
+  chamber: null
+- date: '2015-06-11'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S4110)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

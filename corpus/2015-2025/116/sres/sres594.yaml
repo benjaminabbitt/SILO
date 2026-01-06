@@ -1,0 +1,42 @@
+bill_id: sres594-116
+congress: 116
+bill_type: sres
+bill_number: 594
+display_number: S.Res. 594
+title: A resolution calling for the payments to States for the Child Care and Development
+  Block Grant program to be sufficient to cover losses experienced by child care providers
+  due to the COVID-19 pandemic.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S2605)'
+last_action_date: '2020-05-21'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/594
+  gpo: https://api.congress.gov/v3/bill/116/sres/594/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/594/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Loeffler, Kelly [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: L000594
+actions:
+- date: '2020-05-21'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S2605)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

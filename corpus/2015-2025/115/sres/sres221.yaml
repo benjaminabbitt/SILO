@@ -1,0 +1,59 @@
+bill_id: sres221-115
+congress: 115
+bill_type: sres
+bill_number: 221
+display_number: S.Res. 221
+title: A resolution designating September 25, 2017, as "National Lobster Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-19'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S4695; text: 7/19/2017 CR S4083)'
+last_action_date: '2017-08-01'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/221
+  gpo: https://api.congress.gov/v3/bill/115/sres/221/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/221/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2017-08-01'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S4695; text: 7/19/2017 CR S4083)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S4695; text: 7/19/2017
+    CR S4083)'
+  type: Floor
+  chamber: null
+- date: '2017-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-07-19'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S4083)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres579-114
+congress: 114
+bill_type: sres
+bill_number: 579
+display_number: S.Res. 579
+title: A resolution recognizing the 40th Anniversary of the first class of women admitted
+  to the Coast Guard Academy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-26'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-09-29'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/579
+  gpo: https://api.congress.gov/v3/bill/114/sres/579/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/579/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2016-09-29'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S6286)'
+  type: Discharge
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S6286)'
+  type: Committee
+  chamber: null
+- date: '2016-09-26'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S6084-6085)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

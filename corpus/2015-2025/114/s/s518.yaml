@@ -1,0 +1,42 @@
+bill_id: s518-114
+congress: 114
+bill_type: s
+bill_number: 518
+display_number: S. 518
+title: Highway Runoff Management Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-12'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S992-994; text of measure as
+  introduced: CR S994)'
+last_action_date: '2015-02-12'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/518
+  gpo: https://api.congress.gov/v3/bill/114/s/518/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/518/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-02-12'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S992-994; text of measure as introduced:
+    CR S994)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

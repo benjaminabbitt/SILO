@@ -1,0 +1,77 @@
+bill_id: s2093-117
+congress: 117
+bill_type: s
+bill_number: 2093
+display_number: S. 2093
+title: For the People Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-16'
+status: died_in_committee
+latest_action: Cloture motion on the motion to proceed to the measure withdrawn by
+  unanimous consent in Senate. (CR S6516-6517)
+last_action_date: '2021-09-15'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2093
+  gpo: https://api.congress.gov/v3/bill/117/s/2093/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2093/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2021-09-15'
+  text: Cloture motion on the motion to proceed to the measure withdrawn by unanimous
+    consent in Senate. (CR S6516-6517)
+  type: Floor
+  chamber: senate
+- date: '2021-08-11'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S6254)
+  type: Floor
+  chamber: senate
+- date: '2021-08-11'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S6254)
+  type: Floor
+  chamber: senate
+- date: '2021-06-22'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 50 - 50. Record Vote Number: 246. (CR S4685)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-22'
+  text: Motion to proceed to measure considered in Senate. (CR S4671)
+  type: Floor
+  chamber: senate
+- date: '2021-06-17'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S4617)
+  type: Floor
+  chamber: senate
+- date: '2021-06-17'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S4617)
+  type: Floor
+  chamber: senate
+- date: '2021-06-17'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 77.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-16'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

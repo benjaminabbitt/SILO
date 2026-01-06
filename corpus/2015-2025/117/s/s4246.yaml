@@ -1,0 +1,59 @@
+bill_id: s4246-117
+congress: 117
+bill_type: s
+bill_number: 4246
+display_number: S. 4246
+title: AAIM Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 646.
+last_action_date: '2022-12-14'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4246
+  gpo: https://api.congress.gov/v3/bill/117/s/4246/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4246/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2022-12-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 646.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-14'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with amendments. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-14'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with amendments. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-18'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S2587-2588)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

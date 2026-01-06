@@ -1,0 +1,40 @@
+bill_id: s4870-116
+congress: 116
+bill_type: s
+bill_number: 4870
+display_number: S. 4870
+title: A bill to rename the Saint Lawrence Seaway Development Corporation the Great
+  Lakes St. Lawrence Seaway Development Corporation.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-26'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2020-10-26'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4870
+  gpo: https://api.congress.gov/v3/bill/116/s/4870/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4870/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2020-10-26'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

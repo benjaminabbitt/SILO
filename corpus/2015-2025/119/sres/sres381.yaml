@@ -1,0 +1,40 @@
+bill_id: sres381-119
+congress: 119
+bill_type: sres
+bill_number: 381
+display_number: S.Res. 381
+title: A resolution to designate September 9, 2025, as "National World War II Italian
+  Campaign Remembrance Day", and to recognize the sacrifices made by American and
+  Allied soldiers who liberated Italy from German occupation during World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-09'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S6472)'
+last_action_date: '2025-09-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/381
+  gpo: https://api.congress.gov/v3/bill/119/sres/381/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/381/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-09-09'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S6472)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

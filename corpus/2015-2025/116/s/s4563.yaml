@@ -1,0 +1,38 @@
+bill_id: s4563-116
+congress: 116
+bill_type: s
+bill_number: 4563
+display_number: S. 4563
+title: Choice for Every Child Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-09-10'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4563
+  gpo: https://api.congress.gov/v3/bill/116/s/4563/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4563/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Loeffler, Kelly [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: L000594
+actions:
+- date: '2020-09-10'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

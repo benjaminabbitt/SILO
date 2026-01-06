@@ -1,0 +1,137 @@
+bill_id: s906-116
+congress: 116
+bill_type: s
+bill_number: 906
+display_number: S. 906
+title: Driftnet Modernization and Bycatch Reduction Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-27'
+status: vetoed
+latest_action: Vetoed by President.
+last_action_date: '2021-01-01'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/906
+  gpo: https://api.congress.gov/v3/bill/116/s/906/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/906/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2021-01-01'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2021-01-01'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2021-01-01'
+  text: 'Veto message received in Senate. Ordered held at the desk. (consideration:
+    CR S8001-8002; text: CR S8002)'
+  type: Veto
+  chamber: senate
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 283 - 105 (Roll no. 242). (text: CR H7115)'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 283 - 105 (Roll no. 242).(text:
+    CR H7115)'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'Considered as unfinished business. (consideration: CR H7126-7127)'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 906.
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'Considered under suspension of the rules. (consideration: CR H7115-7118)'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: Mr. Huffman moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-07-23'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-07-23'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-07-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-07-22'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S4398-4399;
+    text: CR S4398-4399)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-22'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(consideration:
+    CR S4398-4399; text: CR S4398-4399)'
+  type: Floor
+  chamber: null
+- date: '2019-12-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 316.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-05'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment. With written report No. 116-166.
+  type: Committee
+  chamber: senate
+- date: '2019-12-05'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment. With written report No. 116-166.
+  type: Committee
+  chamber: null
+- date: '2019-04-03'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-27'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

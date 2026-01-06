@@ -1,0 +1,177 @@
+bill_id: s1942-117
+congress: 117
+bill_type: s
+bill_number: 1942
+display_number: S. 1942
+title: National Heritage Area Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-27'
+status: became_law
+latest_action: 'Became Public Law No: 117-339.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1942
+  gpo: https://api.congress.gov/v3/bill/117/s/1942/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1942/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-339.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-339.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'On passage Passed by the Yeas and Nays: 326 - 95 (Roll no. 540). (text: CR
+    H10002-10006)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 326 -
+    95 (Roll no. 540).'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered as unfinished business. (consideration: CR H10030-10031)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 1942, the Chair
+    put the question on passage and by voice vote, announced that the ayes had prevailed.
+    Mr. Westerman demanded the yeas and nays and the Chair postponed further proceedings
+    on passage until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: DEBATE - The House proceeded with one hour of debate on S. 1942.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Rule provides for consideration of H.R. 9640 and S. 1942. Measure will be
+    considered read. Bill is closed to amendments. Rule provides for one hour of debate
+    on each measure. Also provides for a motion to recommit H.R. 9640 and a motion
+    to commit S. 1942. H. Res. 693 and H. Res. 1434 are adopted. Provides for the
+    Majority Leader or a designee that the House suspend the rules as though under
+    clause 1 of rule XV with respect to multile measures.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered under the provisions of rule H. Res. 1529. (consideration: CR
+    H10002-10009)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Rule H. Res. 1529 passed House.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Rules Committee Resolution H. Res. 1529 Reported to House. Rule provides for
+    consideration of H.R. 9640 and S. 1942. Measure will be considered read. Bill
+    is closed to amendments. Rule provides for one hour of debate on each measure.
+    Also provides for a motion to recommit H.R. 9640 and a motion to commit S. 1942.
+    H. Res. 693 and H. Res. 1434 are adopted. Provides for the Majority Leader or
+    a designee that the House suspend the rules as though under clause 1 of rule XV
+    with respect to multile measures.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S9677-9681)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: The committee substitute withdrawn by Unanimous Consent. (CR S9618)
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S9614-9618)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 499.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-156.
+  type: Committee
+  chamber: senate
+- date: '2022-09-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-156.
+  type: Committee
+  chamber: null
+- date: '2022-05-03'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-06'
+  text: Committee on Energy and Natural Resources Subcommittee on National Parks.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-05-27'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

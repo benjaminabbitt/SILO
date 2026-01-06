@@ -1,0 +1,39 @@
+bill_id: sres689-116
+congress: 116
+bill_type: sres
+bill_number: 689
+display_number: S.Res. 689
+title: A resolution condemning the crackdown on peaceful protestors in Belarus and
+  calling for the imposition of sanctions on responsible officials.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5573-5574)'
+last_action_date: '2020-09-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/689
+  gpo: https://api.congress.gov/v3/bill/116/sres/689/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/689/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2020-09-14'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5573-5574)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

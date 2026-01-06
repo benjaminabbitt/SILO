@@ -1,0 +1,41 @@
+bill_id: sres149-116
+congress: 116
+bill_type: sres
+bill_number: 149
+display_number: S.Res. 149
+title: A resolution expressing support for the designation of the week of April 8
+  through April 12, 2019, as "National Assistant Principals Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-09'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S2332-2333)'
+last_action_date: '2019-04-09'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/149
+  gpo: https://api.congress.gov/v3/bill/116/sres/149/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/149/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2019-04-09'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S2332-2333)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

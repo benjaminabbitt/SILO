@@ -1,0 +1,42 @@
+bill_id: s2706-115
+congress: 115
+bill_type: s
+bill_number: 2706
+display_number: S. 2706
+title: A bill to amend the Robert T. Stafford Disaster Relief and Emergency Assistance
+  Act to provide snow removal assistance to Indian tribes under a Federal emergency
+  declaration, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2018-04-18'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2706
+  gpo: https://api.congress.gov/v3/bill/115/s/2706/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2706/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2018-04-18'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

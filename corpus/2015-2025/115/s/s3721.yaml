@@ -1,0 +1,39 @@
+bill_id: s3721-115
+congress: 115
+bill_type: s
+bill_number: 3721
+display_number: S. 3721
+title: A bill to amend title 11, United States Code, with respect to the definition
+  of the term "family farmer".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2018-12-06'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3721
+  gpo: https://api.congress.gov/v3/bill/115/s/3721/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3721/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2018-12-06'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

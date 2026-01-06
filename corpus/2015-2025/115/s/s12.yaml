@@ -1,0 +1,72 @@
+bill_id: s12-115
+congress: 115
+bill_type: s
+bill_number: 12
+display_number: S. 12
+title: Increasing the Department of Veterans Affairs Accountability to Veterans Act
+  of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-03'
+status: passed_senate
+latest_action: Referred to the House Committee on Veterans' Affairs.
+last_action_date: '2017-05-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/12
+  gpo: https://api.congress.gov/v3/bill/115/s/12/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/12/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2017-05-26'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S3189-3190)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S3189-3190)'
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3189-3190)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-05-25'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-01-03'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

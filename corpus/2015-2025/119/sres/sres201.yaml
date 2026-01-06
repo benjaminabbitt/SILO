@@ -1,0 +1,47 @@
+bill_id: sres201-119
+congress: 119
+bill_type: sres
+bill_number: 201
+display_number: S.Res. 201
+title: A resolution expressing support for the designation of the week of May 4, 2025,
+  through May 10, 2025, as "National Small Business Week" to celebrate the contributions
+  of small businesses and entrepreneurs in every community in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-05'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758)'
+last_action_date: '2025-05-05'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 81
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/201
+  gpo: https://api.congress.gov/v3/bill/119/sres/201/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/201/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-05-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

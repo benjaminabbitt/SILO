@@ -1,0 +1,60 @@
+bill_id: sres174-116
+congress: 116
+bill_type: sres
+bill_number: 174
+display_number: S.Res. 174
+title: A resolution expressing support for the designation of the week of June 1,
+  2019, through June 9, 2019, as "National Fishing and Boating Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-30'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 04/30/2019 S2523)'
+last_action_date: '2019-06-05'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/174
+  gpo: https://api.congress.gov/v3/bill/116/sres/174/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/174/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2019-06-05'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 04/30/2019 S2523)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-05'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 04/30/2019 S2523)'
+  type: Floor
+  chamber: null
+- date: '2019-06-05'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S3267-3268)'
+  type: Discharge
+  chamber: senate
+- date: '2019-06-05'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S3267-3268)'
+  type: Committee
+  chamber: null
+- date: '2019-04-30'
+  text: Referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

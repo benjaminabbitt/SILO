@@ -1,0 +1,38 @@
+bill_id: s1432-117
+congress: 117
+bill_type: s
+bill_number: 1432
+display_number: S. 1432
+title: POWER ON Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2021-04-28'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1432
+  gpo: https://api.congress.gov/v3/bill/117/s/1432/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2021-04-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres495-115
+congress: 115
+bill_type: sres
+bill_number: 495
+display_number: S.Res. 495
+title: A resolution expressing the sense of the Senate that, during Public Service
+  Recognition Week, public servants should be commended for their dedication and continued
+  service to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S2498; text: CR S2494-2495)'
+last_action_date: '2018-04-26'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/495
+  gpo: https://api.congress.gov/v3/bill/115/sres/495/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/495/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2018-04-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S2498; text: CR S2494-2495)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S2498;
+    text: CR S2494-2495)'
+  type: Floor
+  chamber: null
+- date: '2018-04-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

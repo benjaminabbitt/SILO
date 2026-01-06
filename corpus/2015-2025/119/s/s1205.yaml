@@ -1,0 +1,38 @@
+bill_id: s1205-119
+congress: 119
+bill_type: s
+bill_number: 1205
+display_number: S. 1205
+title: Free Speech Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-31'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-03-31'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1205
+  gpo: https://api.congress.gov/v3/bill/119/s/1205/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1205/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2025-03-31'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

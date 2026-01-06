@@ -1,0 +1,38 @@
+bill_id: s3725-116
+congress: 116
+bill_type: s
+bill_number: 3725
+display_number: S. 3725
+title: VoteSafe Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-13'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2020-05-13'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3725
+  gpo: https://api.congress.gov/v3/bill/116/s/3725/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3725/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2020-05-13'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

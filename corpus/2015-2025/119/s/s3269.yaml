@@ -1,0 +1,40 @@
+bill_id: s3269-119
+congress: 119
+bill_type: s
+bill_number: 3269
+display_number: S. 3269
+title: A bill to direct the Comptroller General of the United States to conduct a
+  technology assessment focused on liquid cooling systems for artificial intelligence
+  compute clusters and high-performance computing facilities, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3269
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. McCormick, David [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: M001243
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

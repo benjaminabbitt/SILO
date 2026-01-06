@@ -1,0 +1,58 @@
+bill_id: sres124-119
+congress: 119
+bill_type: sres
+bill_number: 124
+display_number: S.Res. 124
+title: A resolution recognizing the 250th anniversary of the United States Marine
+  Corps.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-12'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S8036-8038; text: CR S8038)'
+last_action_date: '2025-11-09'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/124
+  gpo: https://api.congress.gov/v3/bill/119/sres/124/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/124/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-11-09'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S8036-8038; text: CR S8038)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-09'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-11-09'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-11-09'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-03-12'
+  text: 'Referred to the Committee on Armed Services. (text: CR S1716)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

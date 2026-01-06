@@ -1,0 +1,50 @@
+bill_id: sres590-116
+congress: 116
+bill_type: sres
+bill_number: 590
+display_number: S.Res. 590
+title: A resolution supporting the designation of May 15, 2020, as "National Senior
+  Fraud Awareness Day" to raise awareness about the increasing number of fraudulent
+  schemes targeting seniors in the United States, to encourage the implementation
+  of policies to prevent those schemes, and to improve protections from those schemes
+  for seniors.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-20'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2559; text: CR S2555)'
+last_action_date: '2020-05-20'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/590
+  gpo: https://api.congress.gov/v3/bill/116/sres/590/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/590/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2020-05-20'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2559; text: CR S2555)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2559; text: CR S2555)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

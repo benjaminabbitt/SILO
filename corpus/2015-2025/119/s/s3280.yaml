@@ -1,0 +1,41 @@
+bill_id: s3280-119
+congress: 119
+bill_type: s
+bill_number: 3280
+display_number: S. 3280
+title: A bill to require the Secretary of Veterans Affairs to conduct a study on the
+  feasibility of establishing a full-service hospital of the Department of Veterans
+  Affairs in Alaska, Hawaii, and New Hampshire and to provide continued access to
+  care under the Veterans Community Care Program in States that establish such a hospital.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3280
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres729-117
+congress: 117
+bill_type: sres
+bill_number: 729
+display_number: S.Res. 729
+title: A resolution designating the week beginning November 7, 2022, as "National
+  Pregnancy Center Week" to recognize the vital role that community-supported pregnancy
+  centers play in saving lives and serving women and men faced with difficult pregnancy
+  decisions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3787-3788)'
+last_action_date: '2022-07-28'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/729
+  gpo: https://api.congress.gov/v3/bill/117/sres/729/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/729/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2022-07-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3787-3788)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

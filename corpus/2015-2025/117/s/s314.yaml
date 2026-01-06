@@ -1,0 +1,164 @@
+bill_id: s314-117
+congress: 117
+bill_type: s
+bill_number: 314
+display_number: S. 314
+title: Klamath Tribe Judgment Fund Repeal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-12'
+status: became_law
+latest_action: 'Became Public Law No: 117-261.'
+last_action_date: '2022-12-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/314
+  gpo: https://api.congress.gov/v3/bill/117/s/314/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/314/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2022-12-21'
+  text: 'Became Public Law No: 117-261.'
+  type: President
+  chamber: null
+- date: '2022-12-21'
+  text: 'Became Public Law No: 117-261.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-21'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-21'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-16'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H9676)'
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H9676)'
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 314.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: 'Considered under suspension of the rules. (consideration: H9676-9677)'
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: Mr. Grijalva moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: Placed on the Union Calendar, Calendar No. 445.
+  type: Calendars
+  chamber: null
+- date: '2022-12-12'
+  text: Reported by the Committee on Natural Resources. H. Rept. 117-617.
+  type: Committee
+  chamber: null
+- date: '2022-12-12'
+  text: Reported by the Committee on Natural Resources. H. Rept. 117-617.
+  type: Committee
+  chamber: null
+- date: '2022-12-08'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-12-08'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2022-12-08'
+  text: Subcommittee for Indigenous Peoples of the United States Discharged.
+  type: Committee
+  chamber: null
+- date: '2022-04-27'
+  text: Subcommittee Hearings Held.
+  type: Committee
+  chamber: null
+- date: '2022-02-08'
+  text: Referred to the Subcommittee for Indigenous Peoples of the United States.
+  type: Committee
+  chamber: null
+- date: '2022-02-07'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2021-05-28'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-05-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-05-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-05-26'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3490; text: CR S3490)'
+  type: Floor
+  chamber: senate
+- date: '2021-05-26'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3490; text: CR S3490)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 39.
+  type: Calendars
+  chamber: senate
+- date: '2021-04-14'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-11.
+  type: Committee
+  chamber: senate
+- date: '2021-04-14'
+  text: Committee on Indian Affairs. Reported by Senator Schatz without amendment.
+    With written report No. 117-11.
+  type: Committee
+  chamber: null
+- date: '2021-03-10'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-12'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

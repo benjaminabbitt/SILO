@@ -1,0 +1,40 @@
+bill_id: sres598-114
+congress: 114
+bill_type: sres
+bill_number: 598
+display_number: S.Res. 598
+title: A resolution designating October 2016 as "Filipino American History Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S6276)'
+last_action_date: '2016-09-29'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/598
+  gpo: https://api.congress.gov/v3/bill/114/sres/598/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/598/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2016-09-29'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S6276)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

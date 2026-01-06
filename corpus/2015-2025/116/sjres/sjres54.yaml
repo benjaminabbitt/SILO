@@ -1,0 +1,151 @@
+bill_id: sjres54-116
+congress: 116
+bill_type: sjres
+bill_number: 54
+display_number: S.J.Res. 54
+title: A joint resolution relating to a national emergency declared by the President
+  on February 15, 2019.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-10'
+status: passed_both
+latest_action: 'Failed of passage in Senate over veto by Yea-Nay Vote. 53 - 36. Record
+  Vote Number: 325.'
+last_action_date: '2019-10-17'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/54
+  gpo: https://api.congress.gov/v3/bill/116/sjres/54/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/54/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2019-10-17'
+  text: 'Failed of passage in Senate over veto by Yea-Nay Vote. 53 - 36. Record Vote
+    Number: 325.'
+  type: Veto
+  chamber: senate
+- date: '2019-10-17'
+  text: 'Failed of passage in Senate over veto: Failed of passage in Senate over veto
+    by Yea-Nay Vote. 53 - 36. Record Vote Number: 325.'
+  type: Veto
+  chamber: null
+- date: '2019-10-17'
+  text: 'Veto Message considered in Senate. (consideration: CR S5869, S5874-5875)'
+  type: Veto
+  chamber: senate
+- date: '2019-10-16'
+  text: 'Veto message received in Senate. Ordered held at the desk. (text: CR S5852)'
+  type: Veto
+  chamber: senate
+- date: '2019-10-15'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2019-10-15'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2019-10-04'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2019-10-04'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2019-09-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: 'On passage Passed by the Yeas and Nays: 236 - 174 (Roll no. 553). (text:
+    CR H8061)'
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 236 -
+    174 (Roll no. 553).(text: CR H8061)'
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: DEBATE - The House proceeded with one hour of debate on S.J. Res. 54.
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: Rule provides for consideration of S.J. Res. 54 with 1 hour of general debate.
+    Motion to commit allowed. Measure will be considered read. Bill is closed to amendments.
+  type: Floor
+  chamber: null
+- date: '2019-09-27'
+  text: 'Considered under the provisions of rule H. Res. 591. (consideration: CR H8061-8071)'
+  type: Floor
+  chamber: null
+- date: '2019-09-26'
+  text: Rule H. Res. 591 passed House.
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: Rules Committee Resolution H. Res. 591 Reported to House. Rule provides for
+    consideration of S.J. Res. 54 with 1 hour of general debate. Motion to recommit
+    with or without instructions allowed. Measure will be considered read. Bill is
+    closed to amendments.
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 54 - 41. Record Vote Number:
+    302. (text: 09/26/2019 CR S5759)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    54 - 41. Record Vote Number: 302.(text: 09/26/2019 CR S5759)'
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5674-5677,
+    S5680-5681)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2019-09-25'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-09-10'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

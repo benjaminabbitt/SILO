@@ -1,0 +1,39 @@
+bill_id: sres427-116
+congress: 116
+bill_type: sres
+bill_number: 427
+display_number: S.Res. 427
+title: A resolution recognizing the historical, cultural, and religious significance
+  of Sikh Americans, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S6612-6613)'
+last_action_date: '2019-11-14'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/427
+  gpo: https://api.congress.gov/v3/bill/116/sres/427/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/427/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2019-11-14'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S6612-6613)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

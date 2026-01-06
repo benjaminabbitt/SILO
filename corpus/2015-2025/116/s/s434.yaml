@@ -1,0 +1,89 @@
+bill_id: s434-116
+congress: 116
+bill_type: s
+bill_number: 434
+display_number: S. 434
+title: A bill to require the collection of certain data relating to Bureau of Land
+  Management land acquisitions, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-11'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-12-03'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/434
+  gpo: https://api.congress.gov/v3/bill/116/s/434/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/434/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2020-12-03'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-02'
+  text: 'Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent. (consideration: CR S7187; text of amendment in the nature of a substitute:
+    CR S7187)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-02'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.(consideration: CR S7187; text of amendment
+    in the nature of a substitute: CR S7187)'
+  type: Floor
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 349.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. Without
+    written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. Without
+    written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-12'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-05-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 116-323.'
+  type: Committee
+  chamber: senate
+- date: '2019-02-11'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

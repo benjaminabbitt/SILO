@@ -1,0 +1,50 @@
+bill_id: sres170-115
+congress: 115
+bill_type: sres
+bill_number: 170
+display_number: S.Res. 170
+title: A resolution expressing the sense of the Senate that defense laboratories are
+  on the cutting-edge of scientific and technological advancement, and supporting
+  the designation of May 18, 2017, as "Department of Defense Laboratory Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-17'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S3021; text as passed Senate:
+  CR S3020)'
+last_action_date: '2017-05-17'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/170
+  gpo: https://api.congress.gov/v3/bill/115/sres/170/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/170/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2017-05-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S3021; text as passed Senate:
+    CR S3020)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S3021;
+    text as passed Senate: CR S3020)'
+  type: Floor
+  chamber: null
+- date: '2017-05-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

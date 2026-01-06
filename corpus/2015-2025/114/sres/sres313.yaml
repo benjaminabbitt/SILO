@@ -1,0 +1,52 @@
+bill_id: sres313-114
+congress: 114
+bill_type: sres
+bill_number: 313
+display_number: S.Res. 313
+title: A resolution condemning the terrorist attacks in Paris and offering thoughts
+  and prayers for the victims, condolences to their families, resolve to support the
+  people of France, and the pledge to defend democracy and stand in solidarity with
+  the country of France and all our allies in the face of this horrific attack on
+  freedom and liberty.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-16'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7970; text as passed
+  Senate: CR S7970)'
+last_action_date: '2015-11-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/313
+  gpo: https://api.congress.gov/v3/bill/114/sres/313/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/313/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2015-11-16'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7970; text as passed
+    Senate: CR S7970)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-16'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7970; text as passed Senate: CR S7970)'
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

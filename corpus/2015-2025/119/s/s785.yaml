@@ -1,0 +1,38 @@
+bill_id: s785-119
+congress: 119
+bill_type: s
+bill_number: 785
+display_number: S. 785
+title: Alaska Native Vietnam Era Veterans Land Allotment Extension Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/785
+  gpo: https://api.congress.gov/v3/bill/119/s/785/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/785/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-02-27'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

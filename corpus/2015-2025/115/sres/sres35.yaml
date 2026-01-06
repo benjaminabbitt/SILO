@@ -1,0 +1,63 @@
+bill_id: sres35-115
+congress: 115
+bill_type: sres
+bill_number: 35
+display_number: S.Res. 35
+title: A resolution expressing profound concern about the ongoing political, economic,
+  social and humanitarian crisis in Venezuela, urging the release of political prisoners,
+  and calling for respect of constitutional and democratic processes, including free
+  and fair elections.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-01'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-02-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/35
+  gpo: https://api.congress.gov/v3/bill/115/sres/35/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/35/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-02-28'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-02-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-02-28'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S1506)'
+  type: Discharge
+  chamber: senate
+- date: '2017-02-28'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S1506)'
+  type: Committee
+  chamber: null
+- date: '2017-02-01'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S600-601)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,68 @@
+bill_id: s957-114
+congress: 114
+bill_type: s
+bill_number: 957
+display_number: S. 957
+title: Veterans Entrepreneurship Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-15'
+status: died_on_floor
+latest_action: By Senator Vitter from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 114-240.
+last_action_date: '2016-04-21'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/957
+  gpo: https://api.congress.gov/v3/bill/114/s/957/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/957/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2016-04-21'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 114-240.
+  type: Floor
+  chamber: senate
+- date: '2016-04-21'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 114-240.
+  type: Committee
+  chamber: null
+- date: '2015-06-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 105.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-10'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Vitter
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-06-10'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Vitter
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-04-23'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-15'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

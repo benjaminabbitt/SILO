@@ -1,0 +1,74 @@
+bill_id: s1557-115
+congress: 115
+bill_type: s
+bill_number: 1557
+display_number: S. 1557
+title: Military Construction, Veterans Affairs, and Related Agencies Appropriations
+  Act, 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-13'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 173.
+last_action_date: '2017-07-13'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1557
+  gpo: https://api.congress.gov/v3/bill/115/s/1557/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1557/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2017-07-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 173.
+  type: Calendars
+  chamber: senate
+- date: '2017-07-13'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 115-130.
+  type: Committee
+  chamber: senate
+- date: '2017-07-13'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 115-130.
+  type: Committee
+  chamber: null
+- date: '2017-07-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-21'
+  text: 'Committee on Appropriations Senate Subcommittee on Military Construction
+    and Veterans Affairs, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 115-608.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-06'
+  text: 'Committee on Appropriations Senate Subcommittee on Military Construction
+    and Veterans Affairs, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 115-608.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-11'
+  text: 'Committee on Appropriations Senate Subcommittee on Military Construction
+    and Veterans Affairs, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 115-608.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-04'
+  text: 'Committee on Appropriations Senate Subcommittee on Military Construction
+    and Veterans Affairs, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 115-608.'
+  type: Committee
+  chamber: senate

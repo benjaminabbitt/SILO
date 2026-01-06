@@ -1,0 +1,47 @@
+bill_id: sres101-115
+congress: 115
+bill_type: sres
+bill_number: 101
+display_number: S.Res. 101
+title: A resolution providing for members on the part of the Senate of the Joint Committee
+  on Printing and the Joint Committee of Congress on the Library.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-28'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S2051; text as passed Senate: CR S2051)'
+last_action_date: '2017-03-28'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/101
+  gpo: https://api.congress.gov/v3/bill/115/sres/101/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/101/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shelby, Richard C. [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: S000320
+actions:
+- date: '2017-03-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S2051; text as passed Senate: CR S2051)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S2051; text as passed
+    Senate: CR S2051)'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

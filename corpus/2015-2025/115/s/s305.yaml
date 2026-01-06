@@ -1,0 +1,123 @@
+bill_id: s305-115
+congress: 115
+bill_type: s
+bill_number: 305
+display_number: S. 305
+title: Vietnam War Veterans Recognition Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-03'
+status: became_law
+latest_action: 'Became Public Law No: 115-15.'
+last_action_date: '2017-03-28'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/305
+  gpo: https://api.congress.gov/v3/bill/115/s/305/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/305/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2017-03-28'
+  text: 'Became Public Law No: 115-15.'
+  type: President
+  chamber: null
+- date: '2017-03-28'
+  text: 'Became Public Law No: 115-15.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-03-28'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-03-28'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-03-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-03-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-03-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: 'On passage Passed by voice vote. (text of measure as passed: CR H2267)'
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: 'Passed/agreed to in House: On passage Passed by voice vote.(text of measure
+    as passed: CR H2267)'
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: 'Considered by unanimous consent. (consideration: CR H2267)'
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2017-03-21'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2017-03-21'
+  text: Mr. Goodlatte asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2017-03-16'
+  text: Ordered to be Reported.
+  type: Committee
+  chamber: null
+- date: '2017-03-16'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2017-02-14'
+  text: Referred to the Subcommittee on the Constitution and Civil Justice.
+  type: Committee
+  chamber: null
+- date: '2017-02-06'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2017-02-06'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-02-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-02-03'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S683; text as
+    passed Senate: CR S683)'
+  type: Floor
+  chamber: senate
+- date: '2017-02-03'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S683; text as passed Senate: CR S683)'
+  type: Floor
+  chamber: null
+- date: '2017-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

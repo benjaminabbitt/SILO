@@ -1,0 +1,41 @@
+bill_id: sconres43-116
+congress: 116
+bill_type: sconres
+bill_number: 43
+display_number: S.Con.Res. 43
+title: A concurrent resolution expressing the sense of Congress that the President
+  should do everything in his power to achieve resolution and repayment of the defaulted
+  sovereign debt of the People's Republic of China held by 20,000 families in the
+  United States represented by the American Bondholders Foundation, LLC.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5412)'
+last_action_date: '2020-08-13'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/43
+  gpo: https://api.congress.gov/v3/bill/116/sconres/43/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/43/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McSally, Martha [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M001197
+actions:
+- date: '2020-08-13'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5412)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

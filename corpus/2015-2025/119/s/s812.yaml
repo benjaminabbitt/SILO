@@ -1,0 +1,40 @@
+bill_id: s812-119
+congress: 119
+bill_type: s
+bill_number: 812
+display_number: S. 812
+title: A bill to direct the Secretary of Veterans Affairs to ensure veterans may obtain
+  a physical copy of a form for reimbursement of certain travel expenses by mail or
+  at medical facilities of the Department of Veterans Affairs, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-03-03'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/812
+  gpo: https://api.congress.gov/v3/bill/119/s/812/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/812/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-03-03'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

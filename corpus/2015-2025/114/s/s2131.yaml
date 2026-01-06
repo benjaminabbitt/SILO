@@ -1,0 +1,45 @@
+bill_id: s2131-114
+congress: 114
+bill_type: s
+bill_number: 2131
+display_number: S. 2131
+title: An Act Making Appropriations for Law Enforcement and for Other Purposes, 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-05'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 250.
+last_action_date: '2015-10-06'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2131
+  gpo: https://api.congress.gov/v3/bill/114/s/2131/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2131/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cochran, Thad [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: C000567
+actions:
+- date: '2015-10-06'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 250.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-05'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

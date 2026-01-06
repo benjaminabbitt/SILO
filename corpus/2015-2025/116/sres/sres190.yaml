@@ -1,0 +1,50 @@
+bill_id: sres190-116
+congress: 116
+bill_type: sres
+bill_number: 190
+display_number: S.Res. 190
+title: A resolution promoting minority health awareness and supporting the goals and
+  ideals of National Minority Health Month in April 2019, which include bringing attention
+  to the health disparities faced by minority populations of the United States such
+  as American Indians, Alaska Natives, Asian Americans, African Americans, Hispanics,
+  and Native Hawaiians or other Pacific Islanders.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-06'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and passed without amendment
+  and with a preamble by Voice Vote. (consideration: CR S2655-2656; text: CR S2649)'
+last_action_date: '2019-05-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/190
+  gpo: https://api.congress.gov/v3/bill/116/sres/190/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/190/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2019-05-06'
+  text: 'Submitted in the Senate, considered, and passed without amendment and with
+    a preamble by Voice Vote. (consideration: CR S2655-2656; text: CR S2649)'
+  type: Floor
+  chamber: senate
+- date: '2019-05-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and passed
+    without amendment and with a preamble by Voice Vote.(consideration: CR S2655-2656;
+    text: CR S2649)'
+  type: Floor
+  chamber: null
+- date: '2019-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

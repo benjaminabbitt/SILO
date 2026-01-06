@@ -1,0 +1,127 @@
+bill_id: s324-115
+congress: 115
+bill_type: s
+bill_number: 324
+display_number: S. 324
+title: State Veterans Home Adult Day Health Care Improvement Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-07'
+status: became_law
+latest_action: 'Became Public Law No: 115-159.'
+last_action_date: '2018-03-27'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 36
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/324
+  gpo: https://api.congress.gov/v3/bill/115/s/324/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/324/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-03-27'
+  text: 'Became Public Law No: 115-159.'
+  type: President
+  chamber: null
+- date: '2018-03-27'
+  text: 'Became Public Law No: 115-159.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-03-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-03-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-03-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-03-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1513)'
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1513)'
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 324.
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: 'Considered under suspension of the rules. (consideration: CR H1513-1515)'
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: Mr. Roe (TN) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-11-13'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-11-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-11-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S7164)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S7164)'
+  type: Floor
+  chamber: null
+- date: '2017-11-09'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7163-7164)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-11-09'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    115-299.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-07'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

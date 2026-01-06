@@ -1,0 +1,59 @@
+bill_id: s34-115
+congress: 115
+bill_type: s
+bill_number: 34
+display_number: S. 34
+title: Midnight Rules Relief Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-05'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 233.
+last_action_date: '2017-10-05'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/115/s/34/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2017-10-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 233.
+  type: Calendars
+  chamber: senate
+- date: '2017-10-05'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-164. Minority views filed.
+  type: Committee
+  chamber: senate
+- date: '2017-10-05'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-164. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

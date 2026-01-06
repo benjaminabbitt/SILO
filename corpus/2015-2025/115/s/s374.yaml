@@ -1,0 +1,58 @@
+bill_id: s374-115
+congress: 115
+bill_type: s
+bill_number: 374
+display_number: S. 374
+title: Concrete Masonry Products Research, Education, and Promotion Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 365.
+last_action_date: '2018-03-22'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/374
+  gpo: https://api.congress.gov/v3/bill/115/s/374/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/374/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2018-03-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 365.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-22'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-218.
+  type: Committee
+  chamber: senate
+- date: '2018-03-22'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-218.
+  type: Committee
+  chamber: null
+- date: '2017-08-02'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-14'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

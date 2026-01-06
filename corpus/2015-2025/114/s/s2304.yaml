@@ -1,0 +1,49 @@
+bill_id: s2304-114
+congress: 114
+bill_type: s
+bill_number: 2304
+display_number: S. 2304
+title: Tribal Early Childhood, Education, and Related Services Integration Act of
+  2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-18'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2016-04-27'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2304
+  gpo: https://api.congress.gov/v3/bill/114/s/2304/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2304/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2016-04-27'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-06'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 114-287.'
+  type: Committee
+  chamber: senate
+- date: '2015-11-18'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

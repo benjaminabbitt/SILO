@@ -1,0 +1,41 @@
+bill_id: sres629-115
+congress: 115
+bill_type: sres
+bill_number: 629
+display_number: S.Res. 629
+title: A resolution expressing the sense of the Senate with respect to enhanced relations
+  with the Republic of Moldova and support for Moldova's territorial integrity.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S6192)'
+last_action_date: '2018-09-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/629
+  gpo: https://api.congress.gov/v3/bill/115/sres/629/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/629/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2018-09-17'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6192)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

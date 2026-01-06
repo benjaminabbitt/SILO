@@ -1,0 +1,125 @@
+bill_id: s1147-118
+congress: 118
+bill_type: s
+bill_number: 1147
+display_number: S. 1147
+title: Jenna Quinn Law
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-03-30'
+status: became_law
+latest_action: 'Became Public Law No: 118-193.'
+last_action_date: '2024-12-23'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/1147
+  gpo: https://api.congress.gov/v3/bill/118/s/1147/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/1147/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-193.'
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-193.'
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2024-12-17'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7261)'
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote. (text: CR H7261)'
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1147.
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: 'Considered under suspension of the rules. (consideration: CR H7261-7263)'
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: Ms. Foxx moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2024-02-13'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-02-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-02-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-02-09'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S803)'
+  type: Floor
+  chamber: senate
+- date: '2024-02-09'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-02-09'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S802-803)'
+  type: Floor
+  chamber: senate
+- date: '2024-02-09'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2024-02-09'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2023-03-30'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-03-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

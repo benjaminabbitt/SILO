@@ -1,0 +1,41 @@
+bill_id: s159-114
+congress: 114
+bill_type: s
+bill_number: 159
+display_number: S. 159
+title: A bill to improve the operation of the Department of Homeland Security's Unmanned
+  Aircraft System Program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-13'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2015-01-13'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/159
+  gpo: https://api.congress.gov/v3/bill/114/s/159/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/159/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2015-01-13'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

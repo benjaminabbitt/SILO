@@ -1,0 +1,59 @@
+bill_id: s2113-115
+congress: 115
+bill_type: s
+bill_number: 2113
+display_number: S. 2113
+title: Construction Consensus Procurement Improvement Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-09'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 382.
+last_action_date: '2018-04-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2113
+  gpo: https://api.congress.gov/v3/bill/115/s/2113/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2113/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2018-04-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 382.
+  type: Calendars
+  chamber: senate
+- date: '2018-04-18'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-231.
+  type: Committee
+  chamber: senate
+- date: '2018-04-18'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-231.
+  type: Committee
+  chamber: null
+- date: '2018-02-14'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-11-09'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

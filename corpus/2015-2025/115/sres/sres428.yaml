@@ -1,0 +1,41 @@
+bill_id: sres428-115
+congress: 115
+bill_type: sres
+bill_number: 428
+display_number: S.Res. 428
+title: A resolution recognizing the heritage, culture, and contributions of Latinas
+  in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-08'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S1583)'
+last_action_date: '2018-03-08'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/428
+  gpo: https://api.congress.gov/v3/bill/115/sres/428/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/428/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2018-03-08'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1583)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres608-114
+congress: 114
+bill_type: sres
+bill_number: 608
+display_number: S.Res. 608
+title: A resolution designating the week of September 17 through September 24, 2016,
+  as "National Estuaries Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote.
+last_action_date: '2016-11-16'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/608
+  gpo: https://api.congress.gov/v3/bill/114/sres/608/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/608/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2016-11-16'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote.
+  type: Floor
+  chamber: senate
+- date: '2016-11-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2016-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6421)'
+  type: Discharge
+  chamber: senate
+- date: '2016-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6421)'
+  type: Committee
+  chamber: null
+- date: '2016-09-29'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S6280)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

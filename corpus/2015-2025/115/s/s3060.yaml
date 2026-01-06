@@ -1,0 +1,44 @@
+bill_id: s3060-115
+congress: 115
+bill_type: s
+bill_number: 3060
+display_number: S. 3060
+title: A bill to repeal section 2141 of the Revised Statutes to remove the prohibition
+  on certain alcohol manufacturing on Indian lands.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-13'
+status: died_in_committee
+latest_action: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg.
+  115-343.'
+last_action_date: '2018-07-18'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3060
+  gpo: https://api.congress.gov/v3/bill/115/s/3060/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3060/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2018-07-18'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 115-343.'
+  type: Committee
+  chamber: senate
+- date: '2018-06-13'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

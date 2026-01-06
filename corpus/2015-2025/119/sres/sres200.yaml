@@ -1,0 +1,46 @@
+bill_id: sres200-119
+congress: 119
+bill_type: sres
+bill_number: 200
+display_number: S.Res. 200
+title: A resolution expressing support for the designation of May 5, 2025, as the
+  "National Day of Awareness for Missing and Murdered Indigenous Women and Girls".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-05'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758)'
+last_action_date: '2025-05-05'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/200
+  gpo: https://api.congress.gov/v3/bill/119/sres/200/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/200/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2025-05-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: s1780-115
+congress: 115
+bill_type: s
+bill_number: 1780
+display_number: S. 1780
+title: Department of State, Foreign Operations, and Related Programs Appropriations
+  Act, 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-07'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 216.
+last_action_date: '2017-09-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1780
+  gpo: https://api.congress.gov/v3/bill/115/s/1780/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1780/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2017-09-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 216.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-07'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Graham. With written report No. 115-152.
+  type: Committee
+  chamber: senate
+- date: '2017-09-07'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Graham. With written report No. 115-152.
+  type: Committee
+  chamber: null
+- date: '2017-09-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

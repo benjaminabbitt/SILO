@@ -1,0 +1,41 @@
+bill_id: sres467-116
+congress: 116
+bill_type: sres
+bill_number: 467
+display_number: S.Res. 467
+title: A resolution expressing the sense of the Senate that the House of Representatives
+  should, consistent with its constitutional obligations, immediately transmit the
+  2 articles of impeachment against President Donald J. Trump passed by the House
+  of Representatives on December 18, 2019, under House Resolution 755.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-09'
+status: died_in_committee
+latest_action: Referred to the Committee on Rules and Administration.
+last_action_date: '2020-01-09'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/467
+  gpo: https://api.congress.gov/v3/bill/116/sres/467/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/467/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2020-01-09'
+  text: Referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

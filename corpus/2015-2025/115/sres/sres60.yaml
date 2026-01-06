@@ -1,0 +1,61 @@
+bill_id: sres60-115
+congress: 115
+bill_type: sres
+bill_number: 60
+display_number: S.Res. 60
+title: A resolution designating May 5, 2017, as the "National Day of Awareness for
+  Missing and Murdered Native Women and Girls".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-13'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S2728)'
+last_action_date: '2017-05-03'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/60
+  gpo: https://api.congress.gov/v3/bill/115/sres/60/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/60/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2017-05-03'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S2728)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-03'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S2728)'
+  type: Floor
+  chamber: null
+- date: '2017-05-03'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2728)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-03'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2728)'
+  type: Committee
+  chamber: null
+- date: '2017-02-13'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1131)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

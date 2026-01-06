@@ -1,0 +1,39 @@
+bill_id: s2450-119
+congress: 119
+bill_type: s
+bill_number: 2450
+display_number: S. 2450
+title: Biochar Research Network Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-24'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-07-24'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2450
+  gpo: https://api.congress.gov/v3/bill/119/s/2450/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2450/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-07-24'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

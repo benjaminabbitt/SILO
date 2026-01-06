@@ -1,0 +1,42 @@
+bill_id: sres460-115
+congress: 115
+bill_type: sres
+bill_number: 460
+display_number: S.Res. 460
+title: A resolution condemning Boko Haram and calling on the Governments of the United
+  States of America and Nigeria to swiftly implement measures to defeat the terrorist
+  organization.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S2125-2126)'
+last_action_date: '2018-04-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/460
+  gpo: https://api.congress.gov/v3/bill/115/sres/460/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/460/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2018-04-12'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2125-2126)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

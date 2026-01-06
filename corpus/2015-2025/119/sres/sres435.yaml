@@ -1,0 +1,47 @@
+bill_id: sres435-119
+congress: 119
+bill_type: sres
+bill_number: 435
+display_number: S.Res. 435
+title: A resolution honoring the life of Brian Douglas Wilson as a rock-n-roll and
+  pop icon, a musical genius, and one of the greatest composers, songwriters, and
+  innovators in the history of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-06'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6958)'
+last_action_date: '2025-10-06'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/435
+  gpo: https://api.congress.gov/v3/bill/119/sres/435/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/435/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schiff, Adam B. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: S001150
+actions:
+- date: '2025-10-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6958)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

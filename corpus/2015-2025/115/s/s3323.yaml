@@ -1,0 +1,39 @@
+bill_id: s3323-115
+congress: 115
+bill_type: s
+bill_number: 3323
+display_number: S. 3323
+title: Senior Security Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-01'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2018-08-01'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3323
+  gpo: https://api.congress.gov/v3/bill/115/s/3323/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3323/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2018-08-01'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

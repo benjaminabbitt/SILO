@@ -1,0 +1,82 @@
+bill_id: s2515-115
+congress: 115
+bill_type: s
+bill_number: 2515
+display_number: S. 2515
+title: PROGRESS for Indian Tribes Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-07'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+last_action_date: '2018-10-03'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2515
+  gpo: https://api.congress.gov/v3/bill/115/s/2515/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2515/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2018-10-03'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2018-10-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-10-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-28'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S6391-6397;
+    text: CR S6391-6397)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-28'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S6391-6397; text: CR S6391-6397)'
+  type: Floor
+  chamber: null
+- date: '2018-09-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 567.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-05'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-335.
+  type: Committee
+  chamber: senate
+- date: '2018-09-05'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-335.
+  type: Committee
+  chamber: null
+- date: '2018-04-11'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-03-07'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

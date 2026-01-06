@@ -1,0 +1,40 @@
+bill_id: s3245-119
+congress: 119
+bill_type: s
+bill_number: 3245
+display_number: S. 3245
+title: A bill to require the Department of Veterans Affairs-Department of Defense
+  Joint Executive Committee to improve mental health screening conducted under separation
+  health assessments for members of the Armed Forces, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3245
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Ricketts, Pete [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: R000618
+actions:
+- date: '2025-11-20'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

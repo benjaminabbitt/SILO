@@ -1,0 +1,38 @@
+bill_id: s1728-115
+congress: 115
+bill_type: s
+bill_number: 1728
+display_number: S. 1728
+title: Private Prison Information Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-08-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2017-08-02'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1728
+  gpo: https://api.congress.gov/v3/bill/115/s/1728/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1728/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-08-02'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-08-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

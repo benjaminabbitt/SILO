@@ -1,0 +1,38 @@
+bill_id: s2863-117
+congress: 117
+bill_type: s
+bill_number: 2863
+display_number: S. 2863
+title: Afghanistan Counterterrorism, Oversight, and Accountability Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2021-09-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2863
+  gpo: https://api.congress.gov/v3/bill/117/s/2863/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2863/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2021-09-27'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

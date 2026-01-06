@@ -1,0 +1,114 @@
+bill_id: s3637-116
+congress: 116
+bill_type: s
+bill_number: 3637
+display_number: S. 3637
+title: A bill to amend the Servicemembers Civil Relief Act to extend lease protections
+  for servicemembers under stop movement orders in response to a local, national,
+  or global emergency, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-06'
+status: became_law
+latest_action: 'Became Public Law No: 116-158.'
+last_action_date: '2020-08-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3637
+  gpo: https://api.congress.gov/v3/bill/116/s/3637/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3637/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2020-08-14'
+  text: 'Became Public Law No: 116-158.'
+  type: President
+  chamber: null
+- date: '2020-08-14'
+  text: 'Became Public Law No: 116-158.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-08-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-08-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-08-04'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-08-04'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-07-20'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-07-20'
+  text: 'On passage Passed without objection. (text: CR H3113)'
+  type: Floor
+  chamber: null
+- date: '2020-07-20'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2020-07-20'
+  text: 'Considered by unanimous consent. (consideration: CR H3113)'
+  type: Floor
+  chamber: null
+- date: '2020-07-20'
+  text: Mr. Takano asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2020-06-15'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-06-15'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-06-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-10'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S2898-2899)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-10'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-06-10'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S2898-2899)'
+  type: Discharge
+  chamber: senate
+- date: '2020-06-10'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-05-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

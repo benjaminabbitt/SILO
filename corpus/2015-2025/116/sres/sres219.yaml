@@ -1,0 +1,41 @@
+bill_id: sres219-116
+congress: 116
+bill_type: sres
+bill_number: 219
+display_number: S.Res. 219
+title: A resolution honoring the life and legacy of Patsy Takemoto Mink, the first
+  woman of color to serve in Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (Sponsor introductory
+  remarks on measure: CR S3113-3114; text: CR S3113)'
+last_action_date: '2019-05-23'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/219
+  gpo: https://api.congress.gov/v3/bill/116/sres/219/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/219/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2019-05-23'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S3113-3114; text: CR S3113)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

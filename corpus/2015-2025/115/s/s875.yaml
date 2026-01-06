@@ -1,0 +1,85 @@
+bill_id: s875-115
+congress: 115
+bill_type: s
+bill_number: 875
+display_number: S. 875
+title: A bill to require the Comptroller General of the United States to conduct a
+  study and submit a report on filing requirements under the Universal Service Fund
+  programs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-06'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Communications and Technology.
+last_action_date: '2018-01-12'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/875
+  gpo: https://api.congress.gov/v3/bill/115/s/875/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/875/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2018-01-12'
+  text: Referred to the Subcommittee on Communications and Technology.
+  type: Committee
+  chamber: null
+- date: '2018-01-11'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S141-142; text: CR S142)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S141-142; text: CR S142)'
+  type: Floor
+  chamber: null
+- date: '2017-12-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 282.
+  type: Calendars
+  chamber: senate
+- date: '2017-12-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-192.
+  type: Committee
+  chamber: senate
+- date: '2017-12-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-192.
+  type: Committee
+  chamber: null
+- date: '2017-06-29'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-04-06'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

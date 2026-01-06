@@ -1,0 +1,38 @@
+bill_id: sconres5-116
+congress: 116
+bill_type: sconres
+bill_number: 5
+display_number: S.Con.Res. 5
+title: A concurrent resolution supporting the Local Radio Freedom Act.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-14'
+status: died_in_committee
+latest_action: Referred to the Committee on Commerce, Science, and Transportation.
+last_action_date: '2019-02-14'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5
+  gpo: https://api.congress.gov/v3/bill/116/sconres/5/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/5/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2019-02-14'
+  text: Referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

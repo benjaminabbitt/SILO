@@ -1,0 +1,40 @@
+bill_id: s49-115
+congress: 115
+bill_type: s
+bill_number: 49
+display_number: S. 49
+title: Alaska Oil and Gas Production Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-05'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Energy and Natural Resources.
+  (Sponsor introductory remarks on measure: CR S115-116)'
+last_action_date: '2017-01-05'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/115/s/49/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2017-01-05'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S115-116)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

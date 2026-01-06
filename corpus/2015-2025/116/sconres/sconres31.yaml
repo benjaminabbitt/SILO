@@ -1,0 +1,59 @@
+bill_id: sconres31-116
+congress: 116
+bill_type: sconres
+bill_number: 31
+display_number: S.Con.Res. 31
+title: A concurrent resolution recognizing the importance and significance of the
+  2020 Census and encouraging individuals, families, and households across the United
+  States to participate in the 2020 Census to ensure a complete and accurate count.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-18'
+status: died_in_committee
+latest_action: Referred to the House Committee on Oversight and Reform.
+last_action_date: '2019-12-19'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 42
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/31
+  gpo: https://api.congress.gov/v3/bill/116/sconres/31/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/31/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2019-12-19'
+  text: Referred to the House Committee on Oversight and Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2019-12-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-12-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-12-18'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7165; text: CR S7163)'
+  type: Floor
+  chamber: senate
+- date: '2019-12-18'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7165; text: CR S7163)'
+  type: Floor
+  chamber: null
+- date: '2019-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

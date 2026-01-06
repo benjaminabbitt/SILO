@@ -1,0 +1,48 @@
+bill_id: sres490-117
+congress: 117
+bill_type: sres
+bill_number: 490
+display_number: S.Res. 490
+title: A resolution recognizing the essential work of United States Capitol personnel
+  on the anniversary of the insurrectionist attack on the United States Capitol on
+  January 6, 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S226; text: CR S222)'
+last_action_date: '2022-01-13'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 49
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/490
+  gpo: https://api.congress.gov/v3/bill/117/sres/490/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/490/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2022-01-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S226; text: CR S222)'
+  type: Floor
+  chamber: senate
+- date: '2022-01-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S226;
+    text: CR S222)'
+  type: Floor
+  chamber: null
+- date: '2022-01-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

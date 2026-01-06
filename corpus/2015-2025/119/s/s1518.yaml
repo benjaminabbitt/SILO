@@ -1,0 +1,38 @@
+bill_id: s1518-119
+congress: 119
+bill_type: s
+bill_number: 1518
+display_number: S. 1518
+title: Strengthening America’s Turning Point Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-29'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-04-29'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1518
+  gpo: https://api.congress.gov/v3/bill/119/s/1518/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1518/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2025-04-29'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

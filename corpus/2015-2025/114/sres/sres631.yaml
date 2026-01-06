@@ -1,0 +1,43 @@
+bill_id: sres631-114
+congress: 114
+bill_type: sres
+bill_number: 631
+display_number: S.Res. 631
+title: A resolution celebrating the history of the Detroit River with the 15-year
+  commemoration of the International Underground Railroad Memorial Monument, comprised
+  of the Gateway to Freedom Monument in Detroit, Michigan, and the Tower of Freedom
+  Monument in Windsor, Ontario, Canada.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced in Senate: CR S6761)'
+last_action_date: '2016-12-06'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/631
+  gpo: https://api.congress.gov/v3/bill/114/sres/631/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/631/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2016-12-06'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced in Senate: CR S6761)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-12-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres572-114
+congress: 114
+bill_type: sres
+bill_number: 572
+display_number: S.Res. 572
+title: A resolution designating November 5, 2016, as National Bison Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-20'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (text as passed Senate: CR S5909-5910)'
+last_action_date: '2016-09-20'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/572
+  gpo: https://api.congress.gov/v3/bill/114/sres/572/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/572/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2016-09-20'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (text as passed Senate: CR S5909-5910)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-20'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(text as passed
+    Senate: CR S5909-5910)'
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

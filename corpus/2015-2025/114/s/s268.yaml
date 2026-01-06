@@ -1,0 +1,39 @@
+bill_id: s268-114
+congress: 114
+bill_type: s
+bill_number: 268
+display_number: S. 268
+title: Rebuild America Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2015-01-27'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/268
+  gpo: https://api.congress.gov/v3/bill/114/s/268/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/268/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2015-01-27'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

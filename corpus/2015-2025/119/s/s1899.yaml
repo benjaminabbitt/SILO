@@ -1,0 +1,40 @@
+bill_id: s1899-119
+congress: 119
+bill_type: s
+bill_number: 1899
+display_number: S. 1899
+title: Federal Contractor Cybersecurity Vulnerability Reduction Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1899
+  gpo: https://api.congress.gov/v3/bill/119/s/1899/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1899/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warner, Mark R. [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: W000805
+actions:
+- date: '2025-05-22'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

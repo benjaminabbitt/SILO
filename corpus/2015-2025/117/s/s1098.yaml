@@ -1,0 +1,169 @@
+bill_id: s1098-117
+congress: 117
+bill_type: s
+bill_number: 1098
+display_number: S. 1098
+title: Joint Consolidation Loan Separation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-13'
+status: became_law
+latest_action: 'Became Public Law No: 117-200.'
+last_action_date: '2022-10-11'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1098
+  gpo: https://api.congress.gov/v3/bill/117/s/1098/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1098/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warner, Mark R. [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: W000805
+actions:
+- date: '2022-10-11'
+  text: 'Became Public Law No: 117-200.'
+  type: President
+  chamber: null
+- date: '2022-10-11'
+  text: 'Became Public Law No: 117-200.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-10-11'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-10-11'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-10-11'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-10-11'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-09-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-09-21'
+  text: 'On passage Passed by the Yeas and Nays: 232 - 193 (Roll no. 448). (text:
+    9/20/2022 CR H7993-7994)'
+  type: Floor
+  chamber: null
+- date: '2022-09-21'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 232 -
+    193 (Roll no. 448).'
+  type: Floor
+  chamber: null
+- date: '2022-09-21'
+  text: 'On motion to commit Failed by the Yeas and Nays: 202 - 228 (Roll no. 447).'
+  type: Floor
+  chamber: null
+- date: '2022-09-21'
+  text: 'Considered as unfinished business. (consideration: CR H8030-8032)'
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: POSTPONED PROCEEDINGS - The Chair put the question on the motion to commit
+    and by voice vote, announced that the noes had prevailed Ms. Foxx demanded the
+    yeas and nays and the Chair postponed further proceedings on the motion to commit
+    until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: The previous question on the motion to commit was ordered pursuant to clause
+    2(b) of rule XIX.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: Ms. Foxx moved to commit to the Committee on Education and Labor.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: DEBATE - The House proceeded with one hour of debate on S. 1098.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: Rule provides for consideration of S. 1098 with 1 hour of general debate.
+    Resolution also provides one motion to commit.
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: 'Considered under the provisions of rule H. Res. 1361. (consideration: CR
+    H7993-7998)'
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: Rule H. Res. 1361 passed House.
+  type: Floor
+  chamber: null
+- date: '2022-09-19'
+  text: Rules Committee Resolution H. Res. 1361 Reported to House. Rule provides for
+    consideration of S. 1098 with 1 hour of general debate. Resolution also provides
+    one motion to commit.
+  type: Floor
+  chamber: null
+- date: '2022-06-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-06-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-06-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-06-15'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S2961)'
+  type: Floor
+  chamber: senate
+- date: '2022-06-15'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S2961)'
+  type: Floor
+  chamber: null
+- date: '2022-06-15'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2961)'
+  type: Floor
+  chamber: senate
+- date: '2022-06-15'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-06-15'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2022-05-05'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-04-13'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

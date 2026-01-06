@@ -1,0 +1,45 @@
+bill_id: s3533-115
+congress: 115
+bill_type: s
+bill_number: 3533
+display_number: S. 3533
+title: Wood-Pawcatuck Watershed Wild and Scenic River Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-01'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on National
+  Parks. Hearings held. With printed Hearing: S.Hrg. 115-535.'
+last_action_date: '2018-12-12'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3533
+  gpo: https://api.congress.gov/v3/bill/115/s/3533/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3533/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2018-12-12'
+  text: 'Committee on Energy and Natural Resources Subcommittee on National Parks.
+    Hearings held. With printed Hearing: S.Hrg. 115-535.'
+  type: Committee
+  chamber: senate
+- date: '2018-10-01'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S6414)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

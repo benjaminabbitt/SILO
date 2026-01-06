@@ -1,0 +1,43 @@
+bill_id: s3443-117
+congress: 117
+bill_type: s
+bill_number: 3443
+display_number: S. 3443
+title: MOWA Band of Choctaw Indians Recognition Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-05'
+status: died_in_committee
+latest_action: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg.
+  117-360.'
+last_action_date: '2022-03-23'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3443
+  gpo: https://api.congress.gov/v3/bill/117/s/3443/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3443/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shelby, Richard C. [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: S000320
+actions:
+- date: '2022-03-23'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 117-360.'
+  type: Committee
+  chamber: senate
+- date: '2022-01-05'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,44 @@
+bill_id: s1955-114
+congress: 114
+bill_type: s
+bill_number: 1955
+display_number: S. 1955
+title: Alaska Native Veterans Land Allotment Equity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on Public Lands,
+  Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 114-490.'
+last_action_date: '2015-10-08'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1955
+  gpo: https://api.congress.gov/v3/bill/114/s/1955/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1955/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2015-10-08'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 114-490.'
+  type: Committee
+  chamber: senate
+- date: '2015-08-05'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

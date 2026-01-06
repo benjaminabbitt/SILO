@@ -1,0 +1,61 @@
+bill_id: s1761-115
+congress: 115
+bill_type: s
+bill_number: 1761
+display_number: S. 1761
+title: Intelligence Authorization Act for Fiscal Year 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-08-18'
+status: died_on_floor
+latest_action: By Senator Burr from Select Committee on Intelligence filed written
+  report. Report No. 115-151. Additional and Minority views filed.
+last_action_date: '2017-09-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1761
+  gpo: https://api.congress.gov/v3/bill/115/s/1761/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1761/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2017-09-07'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 115-151. Additional and Minority views filed.
+  type: Floor
+  chamber: senate
+- date: '2017-09-07'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 115-151. Additional and Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2017-08-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 207.
+  type: Calendars
+  chamber: senate
+- date: '2017-08-18'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr under authority of the order of the Senate of 08/03/2017. Without written
+    report.
+  type: Committee
+  chamber: senate
+- date: '2017-08-18'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr under authority of the order of the Senate of 08/03/2017. Without written
+    report.
+  type: Committee
+  chamber: null
+- date: '2017-08-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

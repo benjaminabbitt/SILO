@@ -1,0 +1,61 @@
+bill_id: sres607-114
+congress: 114
+bill_type: sres
+bill_number: 607
+display_number: S.Res. 607
+title: A resolution recognizing the National Geospatial-Intelligence Agency on its
+  20th anniversary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-11-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/607
+  gpo: https://api.congress.gov/v3/bill/114/sres/607/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/607/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2016-11-29'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S6575-6576)'
+  type: Discharge
+  chamber: senate
+- date: '2016-11-29'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S6575-6576)'
+  type: Committee
+  chamber: null
+- date: '2016-09-29'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S6279-6280)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

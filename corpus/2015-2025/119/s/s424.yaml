@@ -1,0 +1,39 @@
+bill_id: s424-119
+congress: 119
+bill_type: s
+bill_number: 424
+display_number: S. 424
+title: Retirement Fairness for Charities and Educational Institutions Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-05'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-02-05'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/424
+  gpo: https://api.congress.gov/v3/bill/119/s/424/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/424/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Britt, Katie Boyd [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: B001319
+actions:
+- date: '2025-02-05'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

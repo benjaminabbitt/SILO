@@ -1,0 +1,49 @@
+bill_id: s292-114
+congress: 114
+bill_type: s
+bill_number: 292
+display_number: S. 292
+title: 21st Century Endangered Species Transparency Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-28'
+status: died_in_committee
+latest_action: 'Committee on Environment and Public Works. Hearings held. Hearings
+  printed: S.Hrg. 114-37.'
+last_action_date: '2015-05-06'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/292
+  gpo: https://api.congress.gov/v3/bill/114/s/292/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2015-05-06'
+  text: 'Committee on Environment and Public Works. Hearings held. Hearings printed:
+    S.Hrg. 114-37.'
+  type: Committee
+  chamber: senate
+- date: '2015-01-28'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text of measure as introduced: CR S601)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

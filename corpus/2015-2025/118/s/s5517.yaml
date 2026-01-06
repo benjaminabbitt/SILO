@@ -1,0 +1,38 @@
+bill_id: s5517-118
+congress: 118
+bill_type: s
+bill_number: 5517
+display_number: S. 5517
+title: United States-Abraham Accords Cooperation and Security Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2024-12-12'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5517
+  gpo: https://api.congress.gov/v3/bill/118/s/5517/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5517/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Budd, Ted [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001305
+actions:
+- date: '2024-12-12'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

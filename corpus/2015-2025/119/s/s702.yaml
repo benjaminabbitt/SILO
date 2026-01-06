@@ -1,0 +1,47 @@
+bill_id: s702-119
+congress: 119
+bill_type: s
+bill_number: 702
+display_number: S. 702
+title: Veterans Mental Health and Addiction Therapy Quality of Care Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-25'
+status: reported_by_committee
+latest_action: Committee on Veterans' Affairs. Ordered to be reported without amendment
+  favorably.
+last_action_date: '2025-07-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/702
+  gpo: https://api.congress.gov/v3/bill/119/s/702/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/702/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-07-30'
+  text: Committee on Veterans' Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-11'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-02-25'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

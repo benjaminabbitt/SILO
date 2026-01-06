@@ -1,0 +1,41 @@
+bill_id: sres436-116
+congress: 116
+bill_type: sres
+bill_number: 436
+display_number: S.Res. 436
+title: A resolution supporting the goals, activities, and ideals of Prematurity Awareness
+  Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S6759)'
+last_action_date: '2019-11-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/436
+  gpo: https://api.congress.gov/v3/bill/116/sres/436/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/436/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2019-11-21'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S6759)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

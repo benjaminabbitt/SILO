@@ -1,0 +1,70 @@
+bill_id: sres22-117
+congress: 117
+bill_type: sres
+bill_number: 22
+display_number: S.Res. 22
+title: A resolution reaffirming the partnership between the United States and the
+  Republic of Ecuador and recognizing the restoration and advancement of economic
+  relations, security, and development opportunities in both nations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-01-28'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S1994; text: 01/28/2021 CR S203-204)'
+last_action_date: '2021-04-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/22
+  gpo: https://api.congress.gov/v3/bill/117/sres/22/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/22/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-04-15'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S1994; text: 01/28/2021 CR S203-204)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S1994; text: 01/28/2021
+    CR S203-204)'
+  type: Floor
+  chamber: null
+- date: '2021-03-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 16.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-01-28'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

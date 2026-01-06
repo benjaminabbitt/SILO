@@ -1,0 +1,59 @@
+bill_id: s522-117
+congress: 117
+bill_type: s
+bill_number: 522
+display_number: S. 522
+title: Providing Accountability Through Transparency Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-02'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 79.
+last_action_date: '2021-06-21'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/522
+  gpo: https://api.congress.gov/v3/bill/117/s/522/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/522/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2021-06-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-21'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-25.
+  type: Committee
+  chamber: senate
+- date: '2021-06-21'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-25.
+  type: Committee
+  chamber: null
+- date: '2021-03-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

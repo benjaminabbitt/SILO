@@ -1,0 +1,39 @@
+bill_id: s1972-114
+congress: 114
+bill_type: s
+bill_number: 1972
+display_number: S. 1972
+title: Airline Access to Emergency Epinephrine Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2015-08-05'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1972
+  gpo: https://api.congress.gov/v3/bill/114/s/1972/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1972/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kirk, Mark Steven [R-IL]
+  party: R
+  state: IL
+  district: null
+  bioguide_id: K000360
+actions:
+- date: '2015-08-05'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

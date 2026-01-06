@@ -1,0 +1,38 @@
+bill_id: s439-115
+congress: 115
+bill_type: s
+bill_number: 439
+display_number: S. 439
+title: Timely Mental Health for Foster Youth Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-02-17'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/439
+  gpo: https://api.congress.gov/v3/bill/115/s/439/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/439/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2017-02-17'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

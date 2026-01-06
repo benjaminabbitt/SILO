@@ -1,0 +1,38 @@
+bill_id: s456-119
+congress: 119
+bill_type: s
+bill_number: 456
+display_number: S. 456
+title: STEAM Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-06'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-02-06'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/456
+  gpo: https://api.congress.gov/v3/bill/119/s/456/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/456/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2025-02-06'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

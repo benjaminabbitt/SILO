@@ -1,0 +1,43 @@
+bill_id: s2898-119
+congress: 119
+bill_type: s
+bill_number: 2898
+display_number: S. 2898
+title: Dennis John Benigno Traumatic Brain Injury Program Reauthorization Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-18'
+status: referred_to_committee
+latest_action: Star Print ordered on the bill.
+last_action_date: '2025-10-08'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2898
+  gpo: https://api.congress.gov/v3/bill/119/s/2898/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2898/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Mullin, Markwayne [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: M001190
+actions:
+- date: '2025-10-08'
+  text: Star Print ordered on the bill.
+  type: Floor
+  chamber: senate
+- date: '2025-09-18'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

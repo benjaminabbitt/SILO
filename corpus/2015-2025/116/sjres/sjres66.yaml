@@ -1,0 +1,109 @@
+bill_id: sjres66-116
+congress: 116
+bill_type: sjres
+bill_number: 66
+display_number: S.J.Res. 66
+title: A joint resolution providing for the appointment of Denise O'Leary as a citizen
+  regent of the Board of Regents of the Smithsonian Institution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-09'
+status: became_law
+latest_action: 'Became Public Law No: 116-138.'
+last_action_date: '2020-04-10'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/66
+  gpo: https://api.congress.gov/v3/bill/116/sjres/66/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/66/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2020-04-10'
+  text: 'Became Public Law No: 116-138.'
+  type: President
+  chamber: null
+- date: '2020-04-10'
+  text: 'Became Public Law No: 116-138.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-04-10'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-04-10'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-04-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-04-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-03-31'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-03-31'
+  text: 'On passage Passed without objection. (text: CR H1870)'
+  type: Floor
+  chamber: null
+- date: '2020-03-31'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H1870)'
+  type: Floor
+  chamber: null
+- date: '2020-03-31'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2020-03-31'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2020-03-31'
+  text: 'Without objection, the Chair laid before the House S.J. Res. 66. (consideration:
+    CR H1870)'
+  type: Floor
+  chamber: null
+- date: '2020-01-13'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2020-01-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-01-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-01-09'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S148; text:
+    CR S148)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-09'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S148; text: CR S148)'
+  type: Floor
+  chamber: null
+- date: '2020-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

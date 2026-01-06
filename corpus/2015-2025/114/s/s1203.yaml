@@ -1,0 +1,135 @@
+bill_id: s1203-114
+congress: 114
+bill_type: s
+bill_number: 1203
+display_number: S. 1203
+title: 21st Century Veterans Benefits Delivery and Other Improvements Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-06'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Disability Assistance and Memorial
+  Affairs.
+last_action_date: '2015-12-03'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1203
+  gpo: https://api.congress.gov/v3/bill/114/s/1203/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1203/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2015-12-03'
+  text: Referred to the Subcommittee on Disability Assistance and Memorial Affairs.
+  type: Committee
+  chamber: null
+- date: '2015-11-23'
+  text: Referred to the Subcommittee on Military Personnel.
+  type: Committee
+  chamber: null
+- date: '2015-11-16'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committees
+    on Armed Services, Education and the Workforce, and the Budget, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committees
+    on Armed Services, Education and the Workforce, and the Budget, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committees
+    on Armed Services, Education and the Workforce, and the Budget, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committees
+    on Armed Services, Education and the Workforce, and the Budget, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committees
+    on Armed Services, Education and the Workforce, and the Budget, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-11-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-11-10'
+  text: 'The committee substitute as amended agreed to by Unanimous Consent. (text
+    of committee substitute as amended: CR S7939-7954)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7939-7954)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 267.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-19'
+  text: Committee on Veterans' Affairs. Reported by Senator Isakson with an amendment
+    in the nature of a substitute and an amendment to the title. With written report
+    No. 114-153.
+  type: Committee
+  chamber: senate
+- date: '2015-10-19'
+  text: Committee on Veterans' Affairs. Reported by Senator Isakson with an amendment
+    in the nature of a substitute and an amendment to the title. With written report
+    No. 114-153.
+  type: Committee
+  chamber: null
+- date: '2015-07-22'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-05-13'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-182.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

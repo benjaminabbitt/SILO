@@ -1,0 +1,42 @@
+bill_id: s4906-116
+congress: 116
+bill_type: s
+bill_number: 4906
+display_number: S. 4906
+title: A bill to establish a portal and database to receive and maintain information
+  regarding blocked railroad-highway grade crossings and to require the Secretary
+  of Transportation to evaluate the requirements of the railway-highway crossings
+  program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2020-11-18'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4906
+  gpo: https://api.congress.gov/v3/bill/116/s/4906/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4906/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2020-11-18'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

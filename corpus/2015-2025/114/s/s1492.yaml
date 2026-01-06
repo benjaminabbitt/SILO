@@ -1,0 +1,135 @@
+bill_id: s1492-114
+congress: 114
+bill_type: s
+bill_number: 1492
+display_number: S. 1492
+title: A bill to direct the Administrator of General Services, on behalf of the Archivist
+  of the United States, to convey certain Federal property located in the State of
+  Alaska to the Municipality of Anchorage, Alaska.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-03'
+status: became_law
+latest_action: 'Became Public Law No: 114-161.'
+last_action_date: '2016-05-20'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1492
+  gpo: https://api.congress.gov/v3/bill/114/s/1492/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1492/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2016-05-20'
+  text: 'Became Public Law No: 114-161.'
+  type: President
+  chamber: null
+- date: '2016-05-20'
+  text: 'Became Public Law No: 114-161.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-05-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-18'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-05-18'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2391)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2391)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1492.
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H2391-2392)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: Mr. Young (AK) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-04-11'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-04-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-04-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-04-06'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S1774; text of committee substitute as amended: CR S1774)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S1774; text of committee substitute as amended: CR
+    S1774)'
+  type: Floor
+  chamber: null
+- date: '2016-03-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 390.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-15'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    114-228.
+  type: Committee
+  chamber: senate
+- date: '2016-03-15'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    114-228.
+  type: Committee
+  chamber: null
+- date: '2015-12-09'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

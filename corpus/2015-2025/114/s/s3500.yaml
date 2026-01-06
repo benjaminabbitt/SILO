@@ -1,0 +1,41 @@
+bill_id: s3500-114
+congress: 114
+bill_type: s
+bill_number: 3500
+display_number: S. 3500
+title: A bill to require the appropriate Federal banking agencies to treat certain
+  non-significant investments in the capital of unconsolidated financial institutions
+  as qualifying capital instruments, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2016-12-05'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3500
+  gpo: https://api.congress.gov/v3/bill/114/s/3500/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3500/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-12-05'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

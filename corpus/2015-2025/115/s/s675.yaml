@@ -1,0 +1,63 @@
+bill_id: s675-115
+congress: 115
+bill_type: s
+bill_number: 675
+display_number: S. 675
+title: Long Island Sound Restoration and Stewardship Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 90.
+last_action_date: '2017-05-17'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/675
+  gpo: https://api.congress.gov/v3/bill/115/s/675/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/675/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2017-05-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 90.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. With written report No. 115-72.
+  type: Committee
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. With written report No. 115-72.
+  type: Committee
+  chamber: null
+- date: '2017-04-05'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-28'
+  text: 'Committee on Environment and Public Works Subcommittee on Fisheries, Water,
+    and Wildlife. Hearings held. With printed Hearing: S.Hrg. 115-12.'
+  type: Committee
+  chamber: senate
+- date: '2017-03-21'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

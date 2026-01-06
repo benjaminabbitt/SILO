@@ -1,0 +1,41 @@
+bill_id: sres636-116
+congress: 116
+bill_type: sres
+bill_number: 636
+display_number: S.Res. 636
+title: A resolution recognizing the 75th anniversary of the commencement of continuous
+  operations of the Stars and Stripes newspaper in the Pacific and the invaluable
+  service of the Stars and Stripes as the "hometown newspaper" for members of the
+  Armed Forces, civilian employees, and family members stationed across the globe.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3158-3159)'
+last_action_date: '2020-06-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/636
+  gpo: https://api.congress.gov/v3/bill/116/sres/636/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/636/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2020-06-23'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3158-3159)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

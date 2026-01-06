@@ -1,0 +1,51 @@
+bill_id: sres449-114
+congress: 114
+bill_type: sres
+bill_number: 449
+display_number: S.Res. 449
+title: A resolution congratulating the students, parents, teachers, and leaders of
+  charter schools across the United States for making ongoing contributions to education,
+  and supporting the ideals and goals of the 17th annual National Charter Schools
+  Week, to be held May 1 through May 7, 2016.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-28'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2576-2577; text as
+  passed Senate: CR S2564)'
+last_action_date: '2016-04-28'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/449
+  gpo: https://api.congress.gov/v3/bill/114/sres/449/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/449/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2016-04-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2576-2577; text as passed
+    Senate: CR S2564)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2576-2577; text as passed Senate: CR S2564)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sres201-114
+congress: 114
+bill_type: sres
+bill_number: 201
+display_number: S.Res. 201
+title: A resolution designating June 19, 2015, as "Juneteenth Independence Day" in
+  recognition of June 19, 1865, the date on which slavery legally came to an end in
+  the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-15'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4168; text as passed
+  Senate: CR S4140)'
+last_action_date: '2015-06-15'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 40
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/201
+  gpo: https://api.congress.gov/v3/bill/114/sres/201/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/201/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2015-06-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4168; text as passed
+    Senate: CR S4140)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4168; text as passed Senate: CR S4140)'
+  type: Floor
+  chamber: null
+- date: '2015-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres74-117
+congress: 117
+bill_type: sres
+bill_number: 74
+display_number: S.Res. 74
+title: A resolution designating February 28, 2021, as "Rare Disease Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-24'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S869; text: CR S866-867)'
+last_action_date: '2021-02-24'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/74
+  gpo: https://api.congress.gov/v3/bill/117/sres/74/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/74/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2021-02-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S869; text: CR S866-867)'
+  type: Floor
+  chamber: senate
+- date: '2021-02-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S869; text: CR S866-867)'
+  type: Floor
+  chamber: null
+- date: '2021-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

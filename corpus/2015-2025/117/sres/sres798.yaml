@@ -1,0 +1,49 @@
+bill_id: sres798-117
+congress: 117
+bill_type: sres
+bill_number: 798
+display_number: S.Res. 798
+title: A resolution expressing support for the designation of the week of September
+  19 through September 25, 2022, as "Rail Safety Week" in the United States and supporting
+  the goals and ideals of Rail Safety Week to reduce rail-related accidents, fatalities,
+  and injuries.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-27'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5112; text: CR S5056-5057)'
+last_action_date: '2022-09-27'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/798
+  gpo: https://api.congress.gov/v3/bill/117/sres/798/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/798/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2022-09-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5112; text: CR S5056-5057)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5112; text: CR S5056-5057)'
+  type: Floor
+  chamber: null
+- date: '2022-09-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

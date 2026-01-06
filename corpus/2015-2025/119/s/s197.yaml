@@ -1,0 +1,39 @@
+bill_id: s197-119
+congress: 119
+bill_type: s
+bill_number: 197
+display_number: S. 197
+title: Protecting Military Installations and Ranges Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-01-22'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/197
+  gpo: https://api.congress.gov/v3/bill/119/s/197/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/197/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-01-22'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

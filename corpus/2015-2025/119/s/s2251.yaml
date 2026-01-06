@@ -1,0 +1,40 @@
+bill_id: s2251-119
+congress: 119
+bill_type: s
+bill_number: 2251
+display_number: S. 2251
+title: Say No to Indoctrination Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-10'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-07-10'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2251
+  gpo: https://api.congress.gov/v3/bill/119/s/2251/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2251/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2025-07-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

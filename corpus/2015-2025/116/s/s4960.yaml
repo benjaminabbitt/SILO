@@ -1,0 +1,38 @@
+bill_id: s4960-116
+congress: 116
+bill_type: s
+bill_number: 4960
+display_number: S. 4960
+title: A bill to extend of period for adjustment of status for certain Liberian nationals.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-03'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2020-12-03'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4960
+  gpo: https://api.congress.gov/v3/bill/116/s/4960/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4960/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2020-12-03'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

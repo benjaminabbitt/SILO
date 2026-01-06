@@ -1,0 +1,41 @@
+bill_id: sres63-116
+congress: 116
+bill_type: sres
+bill_number: 63
+display_number: S.Res. 63
+title: A resolution expressing support for the designation of February 12, 2019, as
+  "Darwin Day" and recognizing the importance of science in the betterment of humanity.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S1168)'
+last_action_date: '2019-02-11'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/63
+  gpo: https://api.congress.gov/v3/bill/116/sres/63/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/63/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2019-02-11'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S1168)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

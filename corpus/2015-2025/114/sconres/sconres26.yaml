@@ -1,0 +1,41 @@
+bill_id: sconres26-114
+congress: 114
+bill_type: sconres
+bill_number: 26
+display_number: S.Con.Res. 26
+title: A concurrent resolution expressing the sense of Congress regarding the right
+  of States and local governments to maintain economic sanctions against Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-01'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S8244-8245)'
+last_action_date: '2015-12-01'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/26
+  gpo: https://api.congress.gov/v3/bill/114/sconres/26/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/26/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kirk, Mark Steven [R-IL]
+  party: R
+  state: IL
+  district: null
+  bioguide_id: K000360
+actions:
+- date: '2015-12-01'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S8244-8245)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sres218-116
+congress: 116
+bill_type: sres
+bill_number: 218
+display_number: S.Res. 218
+title: A resolution recognizing the significance of Asian/Pacific American Heritage
+  Month as an important time to celebrate the significant contributions of Asian Americans
+  and Pacific Islanders to the history of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3063-3064)'
+last_action_date: '2019-05-22'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/218
+  gpo: https://api.congress.gov/v3/bill/116/sres/218/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/218/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2019-05-22'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3063-3064)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s4273-116
+congress: 116
+bill_type: s
+bill_number: 4273
+display_number: S. 4273
+title: A bill to amend the Rosie the Riveter/World War II Home Front National Historical
+  Park Establishment Act of 2000 to provide for additional areas to be added to the
+  park, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2020-07-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4273
+  gpo: https://api.congress.gov/v3/bill/116/s/4273/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4273/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2020-07-22'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres186-115
+congress: 115
+bill_type: sres
+bill_number: 186
+display_number: S.Res. 186
+title: A resolution recognizing the Aviation Cadet Museum in Eureka Springs, Arkansas,
+  as the national aviation cadet museum of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced: CR S3339)'
+last_action_date: '2017-06-07'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/186
+  gpo: https://api.congress.gov/v3/bill/115/sres/186/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/186/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2017-06-07'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced: CR S3339)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

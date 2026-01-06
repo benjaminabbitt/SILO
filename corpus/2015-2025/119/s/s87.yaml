@@ -1,0 +1,39 @@
+bill_id: s87-119
+congress: 119
+bill_type: s
+bill_number: 87
+display_number: S. 87
+title: Let's Get to Work Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-14'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-01-14'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/87
+  gpo: https://api.congress.gov/v3/bill/119/s/87/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/87/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-01-14'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s429-117
+congress: 117
+bill_type: s
+bill_number: 429
+display_number: S. 429
+title: Countering Chinese Propaganda Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-24'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2021-02-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/429
+  gpo: https://api.congress.gov/v3/bill/117/s/429/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/429/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2021-02-24'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

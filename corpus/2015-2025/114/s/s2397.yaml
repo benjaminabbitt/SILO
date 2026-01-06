@@ -1,0 +1,42 @@
+bill_id: s2397-114
+congress: 114
+bill_type: s
+bill_number: 2397
+display_number: S. 2397
+title: A bill to amend the Child Abuse Prevention and Treatment Act to authorize the
+  Secretary of Health and Human Services to make grants to States that extend or eliminate
+  unexpired statutes of limitation applicable to laws involving child sexual abuse.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-10'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (text of measure as introduced: CR S8609-8610)'
+last_action_date: '2015-12-10'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2397
+  gpo: https://api.congress.gov/v3/bill/114/s/2397/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2397/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reid, Harry [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000146
+actions:
+- date: '2015-12-10'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (text of measure as introduced: CR S8609-8610)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

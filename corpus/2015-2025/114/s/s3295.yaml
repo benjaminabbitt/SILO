@@ -1,0 +1,40 @@
+bill_id: s3295-114
+congress: 114
+bill_type: s
+bill_number: 3295
+display_number: S. 3295
+title: National Cybersecurity Preparedness Consortium Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-07'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Homeland Security and
+  Governmental Affairs. (text of measure as introduced: CR S5373)'
+last_action_date: '2016-09-07'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3295
+  gpo: https://api.congress.gov/v3/bill/114/s/3295/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3295/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-09-07'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (text of measure as introduced: CR S5373)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

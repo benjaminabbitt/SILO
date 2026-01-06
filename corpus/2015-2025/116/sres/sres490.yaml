@@ -1,0 +1,66 @@
+bill_id: sres490-116
+congress: 116
+bill_type: sres
+bill_number: 490
+display_number: S.Res. 490
+title: A resolution congratulating the Kansas City Chiefs on their victory in Super
+  Bowl LIV in the successful 100th season of the National Football League.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-03'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amendment
+  to the Title and an amended preamble by Unanimous Consent. (text: 02/25/2020 CR
+  S1159-1160)'
+last_action_date: '2020-02-13'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/490
+  gpo: https://api.congress.gov/v3/bill/116/sres/490/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/490/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2020-02-13'
+  text: 'Resolution agreed to in Senate without amendment and an amendment to the
+    Title and an amended preamble by Unanimous Consent. (text: 02/25/2020 CR S1159-1160)'
+  type: Floor
+  chamber: senate
+- date: '2020-02-13'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amendment to the Title and an amended preamble by Unanimous Consent.(text:
+    02/25/2020 CR S1159-1160)'
+  type: Floor
+  chamber: null
+- date: '2020-02-13'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1083)'
+  type: Floor
+  chamber: senate
+- date: '2020-02-13'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-02-13'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2020-02-03'
+  text: Referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

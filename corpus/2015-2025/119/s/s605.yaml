@@ -1,0 +1,42 @@
+bill_id: s605-119
+congress: 119
+bill_type: s
+bill_number: 605
+display_number: S. 605
+title: CHAMPVA Children's Care Protection Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-18'
+status: referred_to_committee
+latest_action: Committee on Veterans' Affairs. Hearings held.
+last_action_date: '2025-05-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/605
+  gpo: https://api.congress.gov/v3/bill/119/s/605/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/605/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-05-21'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-02-18'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

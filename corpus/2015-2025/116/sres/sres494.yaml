@@ -1,0 +1,40 @@
+bill_id: sres494-116
+congress: 116
+bill_type: sres
+bill_number: 494
+display_number: S.Res. 494
+title: A resolution denouncing female genital mutilation or cutting as a violation
+  of the human rights of women and girls and urging the international community and
+  the Federal Government to increase efforts to eliminate the harmful practice.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S966)'
+last_action_date: '2020-02-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/494
+  gpo: https://api.congress.gov/v3/bill/116/sres/494/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/494/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2020-02-10'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S966)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

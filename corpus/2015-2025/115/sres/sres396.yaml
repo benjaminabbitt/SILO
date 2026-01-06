@@ -1,0 +1,41 @@
+bill_id: sres396-115
+congress: 115
+bill_type: sres
+bill_number: 396
+display_number: S.Res. 396
+title: A resolution to establish a special committee of the Senate to address sexual
+  abuse within United States Olympic Gymnastics.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S707)'
+last_action_date: '2018-02-07'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/396
+  gpo: https://api.congress.gov/v3/bill/115/sres/396/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/396/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2018-02-07'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S707)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

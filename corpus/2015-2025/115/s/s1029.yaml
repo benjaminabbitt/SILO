@@ -1,0 +1,46 @@
+bill_id: s1029-115
+congress: 115
+bill_type: s
+bill_number: 1029
+display_number: S. 1029
+title: A bill to amend the Public Utility Regulatory Policies Act of 1978 to exempt
+  certain small hydroelectric power projects that are applying for relicensing under
+  the Federal Power Act from the licensing requirements of that Act.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-03'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on Water and
+  Power. Hearings held. With printed Hearing: S.Hrg. 115-38.'
+last_action_date: '2017-06-14'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1029
+  gpo: https://api.congress.gov/v3/bill/115/s/1029/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1029/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2017-06-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held. With printed Hearing: S.Hrg. 115-38.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

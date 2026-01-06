@@ -1,0 +1,138 @@
+bill_id: s1502-117
+congress: 117
+bill_type: s
+bill_number: 1502
+display_number: S. 1502
+title: COPS Counseling Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: became_law
+latest_action: 'Became Public Law No: 117-60.'
+last_action_date: '2021-11-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1502
+  gpo: https://api.congress.gov/v3/bill/117/s/1502/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1502/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2021-11-18'
+  text: 'Became Public Law No: 117-60.'
+  type: President
+  chamber: null
+- date: '2021-11-18'
+  text: 'Became Public Law No: 117-60.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-11-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-09'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-11-09'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-10-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 424 - 3 (Roll no. 337). (text: CR H5944)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 424 - 3 (Roll no. 337).(text:
+    CR H5944)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Considered as unfinished business. (consideration: CR H5953-5954)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1502.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Considered under suspension of the rules. (consideration: CR H5944-5948)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: Ms. Jackson Lee moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-07'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S3965-3966)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-07'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S3965-3966)'
+  type: Floor
+  chamber: null
+- date: '2021-06-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3965-3966)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-07'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-06-07'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-05-13'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-29'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

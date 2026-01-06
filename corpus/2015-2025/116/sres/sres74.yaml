@@ -1,0 +1,78 @@
+bill_id: sres74-116
+congress: 116
+bill_type: sres
+bill_number: 74
+display_number: S.Res. 74
+title: A resolution marking the fifth anniversary of Ukraine's Revolution of Dignity
+  by honoring the bravery, determination, and sacrifice of the people of Ukraine during
+  and since the Revolution, and condemning continued Russian aggression against Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-14'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Voice Vote. (consideration: CR S4860-4864; text: CR S4863-4864)'
+last_action_date: '2019-07-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/74
+  gpo: https://api.congress.gov/v3/bill/116/sres/74/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/74/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2019-07-16'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Voice Vote. (consideration: CR S4860-4864; text: CR S4863-4864)'
+  type: Floor
+  chamber: senate
+- date: '2019-07-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Voice Vote.(consideration: CR S4860-4864; text: CR
+    S4863-4864)'
+  type: Floor
+  chamber: null
+- date: '2019-07-16'
+  text: The committee amendment to the preamble withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2019-07-16'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2019-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 103.
+  type: Calendars
+  chamber: senate
+- date: '2019-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-05-22'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-02-14'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

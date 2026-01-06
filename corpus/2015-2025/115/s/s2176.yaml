@@ -1,0 +1,39 @@
+bill_id: s2176-115
+congress: 115
+bill_type: s
+bill_number: 2176
+display_number: S. 2176
+title: SAFE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2017-11-30'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2176
+  gpo: https://api.congress.gov/v3/bill/115/s/2176/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2176/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2017-11-30'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

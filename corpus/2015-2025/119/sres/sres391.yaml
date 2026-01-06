@@ -1,0 +1,46 @@
+bill_id: sres391-119
+congress: 119
+bill_type: sres
+bill_number: 391
+display_number: S.Res. 391
+title: A resolution condemning the assassination of Charlie Kirk and honoring his
+  life and legacy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-16'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6637; text: CR S6652)'
+last_action_date: '2025-09-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 54
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/391
+  gpo: https://api.congress.gov/v3/bill/119/sres/391/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/391/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2025-09-16'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6637; text: CR S6652)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-16'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-09-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

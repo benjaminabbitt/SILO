@@ -1,0 +1,40 @@
+bill_id: s494-119
+congress: 119
+bill_type: s
+bill_number: 494
+display_number: S. 494
+title: National Plan for Epilepsy Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-10'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-02-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/494
+  gpo: https://api.congress.gov/v3/bill/119/s/494/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/494/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-02-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

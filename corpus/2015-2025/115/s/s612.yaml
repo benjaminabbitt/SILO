@@ -1,0 +1,63 @@
+bill_id: s612-115
+congress: 115
+bill_type: s
+bill_number: 612
+display_number: S. 612
+title: Udall Park Land Exchange Completion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-13'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 525.
+last_action_date: '2018-07-23'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/612
+  gpo: https://api.congress.gov/v3/bill/115/s/612/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/612/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2018-07-23'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 525.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-23'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-306.
+  type: Committee
+  chamber: senate
+- date: '2018-07-23'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-306.
+  type: Committee
+  chamber: null
+- date: '2018-05-17'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-02-07'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-502.'
+  type: Committee
+  chamber: senate
+- date: '2017-03-13'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

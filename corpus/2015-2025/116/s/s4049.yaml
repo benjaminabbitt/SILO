@@ -1,0 +1,146 @@
+bill_id: s4049-116
+congress: 116
+bill_type: s
+bill_number: 4049
+display_number: S. 4049
+title: National Defense Authorization Act for Fiscal Year 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-23'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-08-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4049
+  gpo: https://api.congress.gov/v3/bill/116/s/4049/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4049/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2020-08-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-08-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-08-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-07-23'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 86 - 14. Record Vote Number:
+    140.'
+  type: Floor
+  chamber: senate
+- date: '2020-07-23'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    86 - 14. Record Vote Number: 140.'
+  type: Floor
+  chamber: null
+- date: '2020-07-23'
+  text: 'Cloture on the measure invoked in Senate by Yea-Nay Vote. 86 - 14. Record
+    Vote Number: 139. (CR S4435)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-23'
+  text: 'Considered by Senate. (consideration: CR S4434-4448)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-22'
+  text: 'Considered by Senate. (consideration: CR S4365-4397, S4399-4414)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-21'
+  text: 'Considered by Senate. (consideration: CR S4310-4339)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-02'
+  text: Cloture motion on the measure presented in Senate. (CR S4197)
+  type: Floor
+  chamber: senate
+- date: '2020-07-02'
+  text: 'Considered by Senate. (consideration: CR S4183-4198)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-01'
+  text: 'Considered by Senate. (consideration: CR S4084-4085, S4091-4093, S4096-4101,
+    S4114-4117, S4129)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-30'
+  text: 'Considered by Senate. (consideration: CR S3980, S3984-3993, S3996-3998, S4008-4010,
+    S4013-4014)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-29'
+  text: 'Measure laid before Senate by motion. (consideration: CR S3642)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-29'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay
+    Vote. 89 - 4. Record Vote Number: 128.'
+  type: Floor
+  chamber: senate
+- date: '2020-06-29'
+  text: Motion to proceed to measure considered in Senate. (CR S3630)
+  type: Floor
+  chamber: senate
+- date: '2020-06-25'
+  text: 'Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay
+    Vote. 90 - 7. Record Vote Number: 127. (CR S3296)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-25'
+  text: Motion to proceed to measure considered in Senate. (CR S3278)
+  type: Floor
+  chamber: senate
+- date: '2020-06-24'
+  text: By Senator Inhofe from Committee on Armed Services filed written report. Report
+    No. 116-236.
+  type: Floor
+  chamber: senate
+- date: '2020-06-24'
+  text: By Senator Inhofe from Committee on Armed Services filed written report. Report
+    No. 116-236.
+  type: Committee
+  chamber: null
+- date: '2020-06-24'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S3170)
+  type: Floor
+  chamber: senate
+- date: '2020-06-24'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S3170)
+  type: Floor
+  chamber: senate
+- date: '2020-06-23'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 483.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-23'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    Inhofe. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-06-23'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    Inhofe. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

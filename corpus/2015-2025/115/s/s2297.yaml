@@ -1,0 +1,63 @@
+bill_id: s2297-115
+congress: 115
+bill_type: s
+bill_number: 2297
+display_number: S. 2297
+title: Custer County Airport Conveyance Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-11'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 654.
+last_action_date: '2018-11-15'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2297
+  gpo: https://api.congress.gov/v3/bill/115/s/2297/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2297/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-11-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 654.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-15'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    amendments. With written report No. 115-367.
+  type: Committee
+  chamber: senate
+- date: '2018-11-15'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    amendments. With written report No. 115-367.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-08-22'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-528.'
+  type: Committee
+  chamber: senate
+- date: '2018-01-11'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

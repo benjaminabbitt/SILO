@@ -1,0 +1,78 @@
+bill_id: s1463-114
+congress: 114
+bill_type: s
+bill_number: 1463
+display_number: S. 1463
+title: Access to Community Care for Veterans Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-22'
+status: passed_senate
+latest_action: Referred to the Committee on Veterans' Affairs, and in addition to
+  the Committee on the Budget, for a period to be subsequently determined by the Speaker,
+  in each case for consideration of such provisions as fall within the jurisdiction
+  of the committee concerned.
+last_action_date: '2015-05-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1463
+  gpo: https://api.congress.gov/v3/bill/114/s/1463/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1463/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2015-05-26'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committee
+    on the Budget, for a period to be subsequently determined by the Speaker, in each
+    case for consideration of such provisions as fall within the jurisdiction of the
+    committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-26'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committee
+    on the Budget, for a period to be subsequently determined by the Speaker, in each
+    case for consideration of such provisions as fall within the jurisdiction of the
+    committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-26'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committee
+    on the Budget, for a period to be subsequently determined by the Speaker, in each
+    case for consideration of such provisions as fall within the jurisdiction of the
+    committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-22'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S3288-3289;
+    text as passed Senate: CR S3289)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-22'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S3288-3289; text as passed Senate: CR S3289)'
+  type: Floor
+  chamber: null
+- date: '2015-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

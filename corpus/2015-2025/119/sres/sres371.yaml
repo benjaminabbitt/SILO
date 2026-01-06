@@ -1,0 +1,62 @@
+bill_id: sres371-119
+congress: 119
+bill_type: sres
+bill_number: 371
+display_number: S.Res. 371
+title: A resolution honoring the victims and survivors of the mass shooting at the
+  Annunciation Catholic Church and School in Minneapolis, Minnesota.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-02'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S6439)'
+last_action_date: '2025-09-08'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/371
+  gpo: https://api.congress.gov/v3/bill/119/sres/371/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/371/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-09-08'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S6439)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent. (text: CR S6439: 2)'
+  type: Floor
+  chamber: null
+- date: '2025-09-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6439)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-08'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-09-08'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-09-02'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S5566-5567)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

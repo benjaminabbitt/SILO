@@ -1,0 +1,52 @@
+bill_id: sres622-114
+congress: 114
+bill_type: sres
+bill_number: 622
+display_number: S.Res. 622
+title: A resolution expressing support for the goals of National Adoption Day and
+  National Adoption Month by promoting national awareness of adoption and the children
+  awaiting families, celebrating children and families involved in adoption, and encouraging
+  the people of the United States to secure safety, permanency, and well-being, for
+  all children.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-11-29'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6576; text as passed
+  Senate: CR S6552-6553)'
+last_action_date: '2016-11-29'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/622
+  gpo: https://api.congress.gov/v3/bill/114/sres/622/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/622/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2016-11-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6576; text as passed
+    Senate: CR S6552-6553)'
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6576; text as passed Senate: CR S6552-6553)'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

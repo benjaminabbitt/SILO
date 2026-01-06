@@ -1,0 +1,129 @@
+bill_id: s665-114
+congress: 114
+bill_type: s
+bill_number: 665
+display_number: S. 665
+title: Rafael Ramos and Wenjian Liu National Blue Alert Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: became_law
+latest_action: 'Became Public Law No: 114-12.'
+last_action_date: '2015-05-19'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/665
+  gpo: https://api.congress.gov/v3/bill/114/s/665/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/665/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-05-19'
+  text: 'Became Public Law No: 114-12.'
+  type: President
+  chamber: null
+- date: '2015-05-19'
+  text: 'Became Public Law No: 114-12.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-19'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-05-19'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-05-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2840-2841)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2840-2841)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 665.
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'Considered under suspension of the rules. (consideration: CR H2840-2846)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-05-05'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S2587-2589;
+    text as passed Senate: CR S2588-2589)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S2587-2589; text as passed Senate: CR S2588-2589)'
+  type: Floor
+  chamber: null
+- date: '2015-03-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 33.
+  type: Calendars
+  chamber: senate
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-03-26'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S1307)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

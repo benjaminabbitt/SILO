@@ -1,0 +1,39 @@
+bill_id: s1894-119
+congress: 119
+bill_type: s
+bill_number: 1894
+display_number: S. 1894
+title: SPEED Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1894
+  gpo: https://api.congress.gov/v3/bill/119/s/1894/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1894/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-05-22'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

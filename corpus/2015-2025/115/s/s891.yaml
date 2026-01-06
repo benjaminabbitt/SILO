@@ -1,0 +1,38 @@
+bill_id: s891-115
+congress: 115
+bill_type: s
+bill_number: 891
+display_number: S. 891
+title: American Jobs Matter Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-04-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/891
+  gpo: https://api.congress.gov/v3/bill/115/s/891/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/891/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2017-04-07'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,62 @@
+bill_id: sres317-117
+congress: 117
+bill_type: sres
+bill_number: 317
+display_number: S.Res. 317
+title: A resolution congratulating the Milwaukee Bucks, and the fans of the Milwaukee
+  Bucks around the world, on winning the 2021 National Basketball Association championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-22'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S5111; text: 07/22/2021 CR S5110)'
+last_action_date: '2021-07-27'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/317
+  gpo: https://api.congress.gov/v3/bill/117/sres/317/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/317/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2021-07-27'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S5111; text: 07/22/2021 CR S5110)'
+  type: Floor
+  chamber: senate
+- date: '2021-07-27'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S5111; text: 07/22/2021
+    CR S5110)'
+  type: Floor
+  chamber: null
+- date: '2021-07-27'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-07-27'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-07-22'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S5055)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,62 @@
+bill_id: sres148-117
+congress: 117
+bill_type: sres
+bill_number: 148
+display_number: S.Res. 148
+title: A resolution recognizing the importance of paying tribute to those individuals
+  who have faithfully served and retired from the Armed Forces of the United States,
+  designating April 18, 2021, as "Military Retiree Appreciation Day", and encouraging
+  the people of the United States to honor the past and continued service of military
+  retirees to their local communities and the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-12'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S1950; text: 04/12/2021 CR S1876)'
+last_action_date: '2021-04-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/148
+  gpo: https://api.congress.gov/v3/bill/117/sres/148/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/148/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2021-04-14'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S1950; text: 04/12/2021 CR S1876)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S1950; text: 04/12/2021
+    CR S1876)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-04-14'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-04-12'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

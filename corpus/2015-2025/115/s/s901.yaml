@@ -1,0 +1,41 @@
+bill_id: s901-115
+congress: 115
+bill_type: s
+bill_number: 901
+display_number: S. 901
+title: A bill to prohibit any reduction in the amount of the per diem allowance to
+  which members of the Army, Navy, Air Force, and Marine Corps or civilian employees
+  of the Department of Defense are entitled based on the duration of temporary duty
+  assignments or official travel, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-04-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/901
+  gpo: https://api.congress.gov/v3/bill/115/s/901/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/901/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-04-07'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

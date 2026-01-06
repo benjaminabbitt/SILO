@@ -1,0 +1,70 @@
+bill_id: sres120-117
+congress: 117
+bill_type: sres
+bill_number: 120
+display_number: S.Res. 120
+title: A resolution recognizing the Ninth Summit of the Americas and reaffirming the
+  commitment of the United States to a more prosperous, secure, and democratic Western
+  Hemisphere.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-17'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S2494; text: 3/17/2021 CR S1617-1618)'
+last_action_date: '2021-05-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/120
+  gpo: https://api.congress.gov/v3/bill/117/sres/120/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/120/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2021-05-12'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S2494; text: 3/17/2021 CR S1617-1618)'
+  type: Floor
+  chamber: senate
+- date: '2021-05-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S2494; text: 3/17/2021
+    CR S1617-1618)'
+  type: Floor
+  chamber: null
+- date: '2021-03-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 28.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-17'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s3629-116
+congress: 116
+bill_type: s
+bill_number: 3629
+display_number: S. 3629
+title: Invest in Child Safety Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-05-06'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3629
+  gpo: https://api.congress.gov/v3/bill/116/s/3629/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3629/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2020-05-06'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

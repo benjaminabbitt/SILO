@@ -1,0 +1,47 @@
+bill_id: sres823-117
+congress: 117
+bill_type: sres
+bill_number: 823
+display_number: S.Res. 823
+title: A resolution to authorize testimony and representation in United States v.
+  Groseclose.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-10-11'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6472)'
+last_action_date: '2022-10-11'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/823
+  gpo: https://api.congress.gov/v3/bill/117/sres/823/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/823/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2022-10-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6472)'
+  type: Floor
+  chamber: senate
+- date: '2022-10-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6614; text: CR S6472)'
+  type: Floor
+  chamber: null
+- date: '2022-10-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

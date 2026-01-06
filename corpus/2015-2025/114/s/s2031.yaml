@@ -1,0 +1,44 @@
+bill_id: s2031-114
+congress: 114
+bill_type: s
+bill_number: 2031
+display_number: S. 2031
+title: American Soda Ash Competitiveness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Senate Subcommittee on Public
+  Lands, Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 114-368.'
+last_action_date: '2015-10-01'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2031
+  gpo: https://api.congress.gov/v3/bill/114/s/2031/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2031/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2015-10-01'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on Public Lands,
+    Forests, and Mining. Hearings held. With printed Hearing: S.Hrg. 114-368.'
+  type: Committee
+  chamber: senate
+- date: '2015-09-15'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: sres18-115
+congress: 115
+bill_type: sres
+bill_number: 18
+display_number: S.Res. 18
+title: A resolution reaffirming the United States-Argentina partnership and recognizing
+  Argentina's economic reforms.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 114.
+last_action_date: '2017-06-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/18
+  gpo: https://api.congress.gov/v3/bill/115/sres/18/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/18/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2017-06-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 114.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-05'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-06-05'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-05-25'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-23'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S404)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

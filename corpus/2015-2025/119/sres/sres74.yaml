@@ -1,0 +1,49 @@
+bill_id: sres74-119
+congress: 119
+bill_type: sres
+bill_number: 74
+display_number: S.Res. 74
+title: An original resolution authorizing expenditures by the Committee on Veterans'
+  Affairs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-11'
+status: reported_by_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text: CR S864)'
+last_action_date: '2025-02-11'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/74
+  gpo: https://api.congress.gov/v3/bill/119/sres/74/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/74/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-02-11'
+  text: 'Referred to the Committee on Rules and Administration. (text: CR S864)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-11'
+  text: Committee on Veterans' Affairs. Original measure reported to Senate by Senator
+    Moran. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-02-11'
+  text: Committee on Veterans' Affairs. Original measure reported to Senate by Senator
+    Moran. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

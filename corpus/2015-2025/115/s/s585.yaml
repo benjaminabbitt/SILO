@@ -1,0 +1,205 @@
+bill_id: s585-115
+congress: 115
+bill_type: s
+bill_number: 585
+display_number: S. 585
+title: Dr. Chris Kirkpatrick Whistleblower Protection Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-08'
+status: became_law
+latest_action: 'Became Public Law No: 115-73.'
+last_action_date: '2017-10-26'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/585
+  gpo: https://api.congress.gov/v3/bill/115/s/585/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2017-10-26'
+  text: 'Became Public Law No: 115-73.'
+  type: President
+  chamber: null
+- date: '2017-10-26'
+  text: 'Became Public Law No: 115-73.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-10-26'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-10-26'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-10-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-10-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-10-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'On passage Passed by recorded vote: 420 - 0 (Roll no. 568). (text: CR H7989)'
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 420 - 0 (Roll
+    no. 568).(text: CR H7989)'
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'On motion to recommit with instructions Failed by the Yeas and Nays: 190
+    - 232 (Roll no. 567).'
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'Considered as unfinished business. (consideration: CR H8010-8012)'
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the O'Halleran motion
+    to recommit, the Chair put the question on the motion, and by voice vote, announced
+    that the noes had prevailed. Mr. O'Halleran demanded the yeas and nays and the
+    Chair postponed further proceedings on the motion to recommit until a time to
+    be announced.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: The previous question on the motion to recommit with instructions was ordered
+    without objection.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the O'Halleran motion
+    to recommit with instructions. The instructions contained in the motion seek to
+    require the bill to be reported back to the House forthwith with an amendment
+    to add a new section at the end of title I related to Disclosure of Violations
+    Relating to Air Transportation.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'Mr. O''Halleran moved to recommit with instructions to the Committee on Oversight
+    and Government Reform. (text: CR H8003)'
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: DEBATE - The House proceeded with one hour of debate on S. 585.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: Rule provides for consideration of S. 585 with 1 hour of general debate. Bill
+    is closed to amendments. The resolution provides for proceedings during the period
+    from October 16, 2017, through October 20, 2017; and provides for consideration
+    of motions to suspend the rules.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: 'Considered under the provisions of rule H. Res. 562. (consideration: CR H7998-8004)'
+  type: Floor
+  chamber: null
+- date: '2017-10-11'
+  text: Rule H. Res. 562 passed House.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: Rules Committee Resolution H. Res. 562 Reported to House. Rule provides for
+    consideration of S. 585 with 1 hour of general debate. Bill is closed to amendments.
+    The resolution provides for proceedings during the period from October 16, 2017,
+    through October 20, 2017; and provides for consideration of motions to suspend
+    the rules.
+  type: Floor
+  chamber: null
+- date: '2017-05-26'
+  text: Referred to the Subcommittee on Economic Opportunity.
+  type: Committee
+  chamber: null
+- date: '2017-05-26'
+  text: Subcommittee on Oversight and Investigations Discharged.
+  type: Committee
+  chamber: null
+- date: '2017-05-26'
+  text: Referred to the Subcommittee on Oversight and Investigations.
+  type: Committee
+  chamber: null
+- date: '2017-05-26'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committee on Veterans' Affairs, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-26'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committee on Veterans' Affairs, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed Senate with amendments by Unanimous Consent. (consideration: CR S3190;
+    text as passed Senate: CR S3192-3194)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(consideration:
+    CR S3190; text as passed Senate: CR S3192-3194)'
+  type: Floor
+  chamber: null
+- date: '2017-05-04'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 57.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-04'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-44.
+  type: Committee
+  chamber: senate
+- date: '2017-05-04'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-44.
+  type: Committee
+  chamber: null
+- date: '2017-03-15'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-08'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

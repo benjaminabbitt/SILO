@@ -1,0 +1,61 @@
+bill_id: s1350-117
+congress: 117
+bill_type: s
+bill_number: 1350
+display_number: S. 1350
+title: National Risk Management Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-22'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 652.
+last_action_date: '2022-12-15'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1350
+  gpo: https://api.congress.gov/v3/bill/117/s/1350/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1350/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2022-12-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 652.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-261.
+  type: Committee
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-261.
+  type: Committee
+  chamber: null
+- date: '2021-05-12'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-22'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

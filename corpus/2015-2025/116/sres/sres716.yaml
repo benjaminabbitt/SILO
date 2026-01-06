@@ -1,0 +1,60 @@
+bill_id: sres716-116
+congress: 116
+bill_type: sres
+bill_number: 716
+display_number: S.Res. 716
+title: A resolution designating the week of October 5 through October 9, 2020, as
+  "Malnutrition Awareness Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-24'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: CR 09/24/2020 S5875-5876)'
+last_action_date: '2020-11-12'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/716
+  gpo: https://api.congress.gov/v3/bill/116/sres/716/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/716/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2020-11-12'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: CR 09/24/2020 S5875-5876)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: CR 09/24/2020 S5875-5876)'
+  type: Floor
+  chamber: null
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6679)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6679)'
+  type: Committee
+  chamber: null
+- date: '2020-09-24'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

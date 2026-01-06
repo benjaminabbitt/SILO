@@ -1,0 +1,41 @@
+bill_id: s2364-119
+congress: 119
+bill_type: s
+bill_number: 2364
+display_number: S. 2364
+title: A bill to direct the United States Postal Service to designate single, unique
+  ZIP Codes for certain communities, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-21'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Homeland Security and
+  Governmental Affairs. (text: CR S4507)'
+last_action_date: '2025-07-21'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2364
+  gpo: https://api.congress.gov/v3/bill/119/s/2364/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2364/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2025-07-21'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (text: CR S4507)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

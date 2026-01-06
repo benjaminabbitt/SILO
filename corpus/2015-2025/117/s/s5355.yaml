@@ -1,0 +1,54 @@
+bill_id: s5355-117
+congress: 117
+bill_type: s
+bill_number: 5355
+display_number: S. 5355
+title: Disaster Relief Supplemental Appropriations Act, 2023
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-22'
+status: died_in_committee
+latest_action: 'Under the order of 12/22/22, not having achieved 60 votes in the affirmative,
+  failed of passage in Senate by Yea-Nay Vote. 22 - 73. Record Vote Number: 407.'
+last_action_date: '2022-12-22'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5355
+  gpo: https://api.congress.gov/v3/bill/117/s/5355/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5355/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2022-12-22'
+  text: 'Under the order of 12/22/22, not having achieved 60 votes in the affirmative,
+    failed of passage in Senate by Yea-Nay Vote. 22 - 73. Record Vote Number: 407.'
+  type: Floor
+  chamber: senate
+- date: '2022-12-22'
+  text: 'Failed of passage/not agreed to in Senate: Under the order of 12/22/22, not
+    having achieved 60 votes in the affirmative, failed of passage in Senate by Yea-Nay
+    Vote. 22 - 73. Record Vote Number: 407.'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S10065)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-22'
+  text: Introduced in the Senate, read twice.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: s996-116
+congress: 116
+bill_type: s
+bill_number: 996
+display_number: S. 996
+title: Microloan Program Enhancement Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-02'
+status: died_in_committee
+latest_action: Committee on Small Business and Entrepreneurship. Hearings held.
+last_action_date: '2020-06-03'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/996
+  gpo: https://api.congress.gov/v3/bill/116/s/996/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/996/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2020-06-03'
+  text: Committee on Small Business and Entrepreneurship. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2020-06-03'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 116-604.'
+  type: Committee
+  chamber: senate
+- date: '2019-04-02'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

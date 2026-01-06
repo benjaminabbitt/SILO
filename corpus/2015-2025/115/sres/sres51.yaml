@@ -1,0 +1,43 @@
+bill_id: sres51-115
+congress: 115
+bill_type: sres
+bill_number: 51
+display_number: S.Res. 51
+title: A resolution recognizing the contributions of Federal employees and pledging
+  to oppose efforts to reduce Federal workforce pay and benefits, eliminate civil
+  service employment protections, undermine collective bargaining, and increase the
+  use of non-Federal contractors for inherently governmental activities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S750-751)'
+last_action_date: '2017-02-06'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/51
+  gpo: https://api.congress.gov/v3/bill/115/sres/51/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/51/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-02-06'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S750-751)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

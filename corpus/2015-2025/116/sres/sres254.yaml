@@ -1,0 +1,38 @@
+bill_id: sres254-116
+congress: 116
+bill_type: sres
+bill_number: 254
+display_number: S.Res. 254
+title: A resolution commemorating June 20, 2019, as "World Refugee Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S4176-4177)'
+last_action_date: '2019-06-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/254
+  gpo: https://api.congress.gov/v3/bill/116/sres/254/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/254/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-06-20'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S4176-4177)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

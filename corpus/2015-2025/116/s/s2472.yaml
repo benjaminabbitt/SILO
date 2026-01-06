@@ -1,0 +1,129 @@
+bill_id: s2472-116
+congress: 116
+bill_type: s
+bill_number: 2472
+display_number: S. 2472
+title: Neil A. Armstrong Test Facility Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-12'
+status: became_law
+latest_action: 'Became Public Law No: 116-263.'
+last_action_date: '2020-12-30'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2472
+  gpo: https://api.congress.gov/v3/bill/116/s/2472/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2472/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2020-12-30'
+  text: 'Became Public Law No: 116-263.'
+  type: President
+  chamber: null
+- date: '2020-12-30'
+  text: 'Became Public Law No: 116-263.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7222-7223)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H7222-7223)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2472.
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H7222-7224)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: Ms. Horn, Kendra S. moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-24'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3273; text: CR S3273)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-24'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3273; text: CR S3273)'
+  type: Floor
+  chamber: null
+- date: '2020-02-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.
+  type: Calendars
+  chamber: senate
+- date: '2020-02-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-218.
+  type: Committee
+  chamber: senate
+- date: '2020-02-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-218.
+  type: Committee
+  chamber: null
+- date: '2019-11-13'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-09-12'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

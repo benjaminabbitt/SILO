@@ -1,0 +1,58 @@
+bill_id: s2238-118
+congress: 118
+bill_type: s
+bill_number: 2238
+display_number: S. 2238
+title: PLAN for Broadband Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-07-11'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 719.
+last_action_date: '2024-12-17'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/2238
+  gpo: https://api.congress.gov/v3/bill/118/s/2238/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/2238/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2024-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 719.
+  type: Calendars
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-07-31'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2023-07-11'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-07-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

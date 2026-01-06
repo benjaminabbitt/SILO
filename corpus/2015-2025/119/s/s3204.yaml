@@ -1,0 +1,39 @@
+bill_id: s3204-119
+congress: 119
+bill_type: s
+bill_number: 3204
+display_number: S. 3204
+title: A bill to amend the Congressional Budget Act of 1974 respecting the scoring
+  of preventive health savings.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Budget.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3204
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

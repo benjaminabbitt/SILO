@@ -1,0 +1,42 @@
+bill_id: sres241-119
+congress: 119
+bill_type: sres
+bill_number: 241
+display_number: S.Res. 241
+title: A resolution expressing support for the designation of May 2025 as "National
+  Beef Month" to recognize the important role cattle play in the United States, and
+  to consumers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-21'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Agriculture, Nutrition, and Forestry.
+  (text: CR S3064)'
+last_action_date: '2025-05-21'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/241
+  gpo: https://api.congress.gov/v3/bill/119/sres/241/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/241/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ricketts, Pete [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: R000618
+actions:
+- date: '2025-05-21'
+  text: 'Referred to the Committee on Agriculture, Nutrition, and Forestry. (text:
+    CR S3064)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

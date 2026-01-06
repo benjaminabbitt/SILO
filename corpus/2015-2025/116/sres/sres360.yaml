@@ -1,0 +1,39 @@
+bill_id: sres360-116
+congress: 116
+bill_type: sres
+bill_number: 360
+display_number: S.Res. 360
+title: A resolution affirming the importance of access to safe, quality education,
+  including protection from attacks on education, for children in conflict settings.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5900-5901)'
+last_action_date: '2019-10-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/360
+  gpo: https://api.congress.gov/v3/bill/116/sres/360/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/360/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2019-10-17'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5900-5901)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

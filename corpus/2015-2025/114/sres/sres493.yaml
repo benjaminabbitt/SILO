@@ -1,0 +1,49 @@
+bill_id: sres493-114
+congress: 114
+bill_type: sres
+bill_number: 493
+display_number: S.Res. 493
+title: A resolution relative to the death of George V. Voinovich, former United States
+  Senator for the State of Ohio.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3846-3849; text as
+  passed Senate: CR S3863)'
+last_action_date: '2016-06-14'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/493
+  gpo: https://api.congress.gov/v3/bill/114/sres/493/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/493/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2016-06-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3846-3849; text as passed
+    Senate: CR S3863)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3846-3849; text as passed Senate: CR S3863)'
+  type: Floor
+  chamber: null
+- date: '2016-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

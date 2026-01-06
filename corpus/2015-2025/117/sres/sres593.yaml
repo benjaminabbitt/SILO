@@ -1,0 +1,50 @@
+bill_id: sres593-117
+congress: 117
+bill_type: sres
+bill_number: 593
+display_number: S.Res. 593
+title: A resolution relating to the death of Kaneaster Hodges, Jr., former United
+  States Senator for the State of Arkansas.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-07'
+status: died_in_committee
+latest_action: Message on Senate action sent to the House.
+last_action_date: '2022-04-08'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/593
+  gpo: https://api.congress.gov/v3/bill/117/sres/593/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/593/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2022-04-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-04-07'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2083; text: CR S2101)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-07'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2083; text: CR S2101)'
+  type: Floor
+  chamber: null
+- date: '2022-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

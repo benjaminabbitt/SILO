@@ -1,0 +1,60 @@
+bill_id: sres623-116
+congress: 116
+bill_type: sres
+bill_number: 623
+display_number: S.Res. 623
+title: A resolution commemorating Otto Frederick Warmbier and condemning the North
+  Korean regime for their continued human rights abuses.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-16'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 6/16/2020 CR S3013)'
+last_action_date: '2020-06-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/623
+  gpo: https://api.congress.gov/v3/bill/116/sres/623/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/623/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2020-06-18'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 6/16/2020 CR S3013)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 6/16/2020 CR S3013)'
+  type: Floor
+  chamber: null
+- date: '2020-06-18'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S3091-3092)'
+  type: Discharge
+  chamber: senate
+- date: '2020-06-18'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S3091-3092)'
+  type: Committee
+  chamber: null
+- date: '2020-06-16'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

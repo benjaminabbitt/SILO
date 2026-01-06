@@ -1,0 +1,42 @@
+bill_id: sres678-115
+congress: 115
+bill_type: sres
+bill_number: 678
+display_number: S.Res. 678
+title: A resolution recognizing the month of October 2018 as Filipino American History
+  Month and celebrating the history and culture of Filipino Americans and their immense
+  contributions to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S6823-6824)'
+last_action_date: '2018-10-11'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/678
+  gpo: https://api.congress.gov/v3/bill/115/sres/678/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/678/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2018-10-11'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S6823-6824)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres288-114
+congress: 114
+bill_type: sres
+bill_number: 288
+display_number: S.Res. 288
+title: A resolution commemorating October 22, 2015, as the 50th anniversary of the
+  enactment of the Highway Beautification Act of 1965.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-19'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-10-22'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/288
+  gpo: https://api.congress.gov/v3/bill/114/sres/288/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/288/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2015-10-22'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-10-22'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent. (consideration: CR S7477)'
+  type: Discharge
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent.(consideration: CR S7477)'
+  type: Committee
+  chamber: null
+- date: '2015-10-19'
+  text: 'Referred to the Committee on Environment and Public Works. (text of measure
+    as introduced: CR S7305)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

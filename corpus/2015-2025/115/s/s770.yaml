@@ -1,0 +1,161 @@
+bill_id: s770-115
+congress: 115
+bill_type: s
+bill_number: 770
+display_number: S. 770
+title: NIST Small Business Cybersecurity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-29'
+status: became_law
+latest_action: 'Became Public Law No: 115-236.'
+last_action_date: '2018-08-14'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/770
+  gpo: https://api.congress.gov/v3/bill/115/s/770/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/770/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2018-08-14'
+  text: 'Became Public Law No: 115-236.'
+  type: President
+  chamber: null
+- date: '2018-08-14'
+  text: 'Became Public Law No: 115-236.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-08-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-08-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-08-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-08-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-08-01'
+  text: 'Senate agreed to the House amendments to S. 770 by Unanimous Consent. (text
+    as Senate agree to the House amendment: CR S5561)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-08-01'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendments
+    to S. 770 by Unanimous Consent.(text as Senate agree to the House amendment: CR
+    S5561)'
+  type: NotUsed
+  chamber: null
+- date: '2018-07-26'
+  text: 'Message on House action received in Senate and at desk: House amendments
+    to Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-07-25'
+  text: The title of the measure was amended. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'On passage Passed without objection. (text: CR H7201)'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H7201)'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'Considered by unanimous consent. (consideration: CR H7201-7202)'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: Mr. Webster (FL) asked unanimous consent to take from the Speaker's table
+    and consider.
+  type: Floor
+  chamber: null
+- date: '2018-04-25'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 115-300.'
+  type: Committee
+  chamber: senate
+- date: '2017-10-02'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-10-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-28'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S6233)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S6233)'
+  type: Floor
+  chamber: null
+- date: '2017-09-28'
+  text: The committee substitute as amended agreed to by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-09-28'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6232-6233)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 217.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-153.
+  type: Committee
+  chamber: senate
+- date: '2017-09-11'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-153.
+  type: Committee
+  chamber: null
+- date: '2017-04-05'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-29'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

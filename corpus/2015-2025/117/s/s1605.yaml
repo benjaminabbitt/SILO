@@ -1,0 +1,222 @@
+bill_id: s1605-117
+congress: 117
+bill_type: s
+bill_number: 1605
+display_number: S. 1605
+title: National Defense Authorization Act for Fiscal Year 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-13'
+status: became_law
+latest_action: 'Became Public Law No: 117-81.'
+last_action_date: '2021-12-27'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1605
+  gpo: https://api.congress.gov/v3/bill/117/s/1605/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1605/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2021-12-27'
+  text: 'Became Public Law No: 117-81.'
+  type: President
+  chamber: null
+- date: '2021-12-27'
+  text: 'Became Public Law No: 117-81.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-12-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-12-15'
+  text: 'Senate agreed to the House amendment to S. 1605 by Yea-Nay Vote. 88 - 11.
+    Record Vote Number: 499.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2021-12-15'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1605 by Yea-Nay Vote. 88 - 11. Record Vote Number: 499.'
+  type: NotUsed
+  chamber: null
+- date: '2021-12-15'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1605 with
+    an amendment (SA 4880) withdrawn in Senate. (CR S9175)
+  type: Floor
+  chamber: senate
+- date: '2021-12-15'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S9167-9175)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-14'
+  text: Motion by Senator Schumer to refer to Senate Committee on Armed Services the
+    House message to accompany S. 1605 with instructions to report back forthwith
+    with the following amendment (SA 4882) fell when cloture invoked on the motion
+    to concur in the House amendment to S. 1605 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-12-14'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S9134)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-14'
+  text: 'Cloture on the motion to concur in the House amendment to S. 1605 invoked
+    in Senate by Yea-Nay Vote. 86 - 13. Record Vote Number: 496. (CR S9133)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: 'Motion by Senator Schumer to refer to Senate Committee on Armed Services
+    the House message to accompany S. 1605 with instructions to report back forthwith
+    with the following amendment (SA 4882) made in Senate. (text: CR S9039)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1605 with
+    an amendment (SA 4880) made in Senate. (CR S9039)
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: Cloture motion on the motion to concur in the House amendment to S. 1605 presented
+    in Senate. (CR S9039)
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1605 made
+    in Senate. (CR S9039)
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S9039)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'On passage Passed by the Yeas and Nays: 363 - 70 (Roll no. 405). (text: CR
+    H6933-7215)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 363 -
+    70 (Roll no. 405).(text: CR H6933-7215)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Considered as unfinished business. (consideration: CR H7222-7223)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 1605 the Chair put
+    the question on passage of S. 1605 and by voice vote, announced that the ayes
+    had prevailed. Mr. Smith (WA) demanded the yeas and nays and the Chair postponed
+    further proceedings on S. 1605 until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: DEBATE - The House proceeded with one hour of debate on S. 1605.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: Rule provides for consideration of H.R. 5314, S. 1605 and S. 610 with 1 hour
+    of general debate. Previous question shall be considered as ordered without intervening
+    motions except motion to recommit. Measure will be considered read. Specified
+    amendments are in order. Rule makes in order for the Speaker may entertain motions
+    offered by the Majority Leader or a designee that the House suspend the rules
+    as though under clause 1 of rule XV with respect to multiple measures that were
+    the object of motions to suspend the rules on certain legislative days.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Considered under the provisions of rule H. Res. 838. (consideration: CR H6933-7222)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: Rules Committee Resolution H. Res. 838 Reported to House. Rule provides for
+    consideration of H.R. 5314, S. 1605 and S. 610 with 1 hour of general debate.
+    Previous question shall be considered as ordered without intervening motions except
+    motion to recommit. Measure will be considered read. Specified amendments are
+    in order. Rule makes in order for the Speaker may entertain motions offered by
+    the Majority Leader or a designee that the House suspend the rules as though under
+    clause 1 of rule XV with respect to multiple measures that were the object of
+    motions to suspend the rules on certain legislative days.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-09'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S4013)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-09'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S4013)'
+  type: Floor
+  chamber: null
+- date: '2021-06-09'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent. (consideration: CR S4013)'
+  type: Discharge
+  chamber: senate
+- date: '2021-06-09'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent.(consideration: CR S4013)'
+  type: Committee
+  chamber: null
+- date: '2021-05-13'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

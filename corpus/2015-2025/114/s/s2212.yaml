@@ -1,0 +1,38 @@
+bill_id: s2212-114
+congress: 114
+bill_type: s
+bill_number: 2212
+display_number: S. 2212
+title: Real Time Transparency Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2015-10-28'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2212
+  gpo: https://api.congress.gov/v3/bill/114/s/2212/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2212/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2015-10-28'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

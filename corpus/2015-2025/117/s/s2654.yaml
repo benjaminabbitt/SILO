@@ -1,0 +1,38 @@
+bill_id: s2654-117
+congress: 117
+bill_type: s
+bill_number: 2654
+display_number: S. 2654
+title: September 11 Transparency Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Select Committee on Intelligence.
+last_action_date: '2021-08-05'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2654
+  gpo: https://api.congress.gov/v3/bill/117/s/2654/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2654/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-08-05'
+  text: Read twice and referred to the Select Committee on Intelligence.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

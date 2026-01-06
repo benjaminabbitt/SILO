@@ -1,0 +1,41 @@
+bill_id: sres585-115
+congress: 115
+bill_type: sres
+bill_number: 585
+display_number: S.Res. 585
+title: A resolution commemorating the 50th anniversary of the commissioning of the
+  USS John F. Kennedy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S5110-5111)'
+last_action_date: '2018-07-19'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/585
+  gpo: https://api.congress.gov/v3/bill/115/sres/585/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2018-07-19'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S5110-5111)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

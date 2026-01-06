@@ -1,0 +1,48 @@
+bill_id: s465-115
+congress: 115
+bill_type: s
+bill_number: 465
+display_number: S. 465
+title: Independent Outside Audit of the Indian Health Service Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-28'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2018-09-26'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/465
+  gpo: https://api.congress.gov/v3/bill/115/s/465/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/465/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2018-09-26'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-11-08'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 115-236.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-28'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

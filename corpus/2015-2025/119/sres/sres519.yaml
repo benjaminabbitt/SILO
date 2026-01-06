@@ -1,0 +1,41 @@
+bill_id: sres519-119
+congress: 119
+bill_type: sres
+bill_number: 519
+display_number: S.Res. 519
+title: A resolution recognizing the achievements and contributions of the AH-64 Apache
+  attack helicopter to the national defense of the United States and its allies and
+  honoring the dedication, service, and sacrifice of the United States Army aviators,
+  maintainers, and support personnel who operate and sustain the Apache.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-01'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S8422)'
+last_action_date: '2025-12-01'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/519
+  gpo: https://api.congress.gov/v3/bill/119/sres/519/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/519/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kelly, Mark [D-AZ]
+  party: D
+  state: AZ
+  district: null
+  bioguide_id: K000377
+actions:
+- date: '2025-12-01'
+  text: 'Referred to the Committee on Armed Services. (text: CR S8422)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

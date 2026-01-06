@@ -1,0 +1,53 @@
+bill_id: sres612-116
+congress: 116
+bill_type: sres
+bill_number: 612
+display_number: S.Res. 612
+title: A resolution expressing the sense of the Senate that the tragic death of George
+  Floyd was unjust and the perpetrators must stand trial and be brought to justice,
+  the First Amendment of the Constitution guarantees individuals the right to peaceably
+  assemble and protest, groups like Antifa and the individuals who took over peaceful
+  protests with violence, chaos, looting, and destruction should be held accountable
+  for their actions, the attacks on law enforcement, individuals, small businesses,
+  and communities are causing death, injury and millions of dollars in damage, the
+  vast majority of men and women in law enforcement work tirelessly and risk their
+  lives to protect the people of the United States without prejudice, police departments
+  are the cornerstone for maintaining a society of order, calls to defund the police
+  threaten the safety and security of the people of the United States, Congress will
+  continue to appropriate funding to local law enforcement agencies that bolster police
+  efforts, and the Nation must come together in healing, reconciliation, and prayer
+  to reaffirm that every life is sacred, our society must strive for equality, and
+  that we will work to ensure a tragedy like George Floyd's never happens again in
+  the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-09'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2810-2811)'
+last_action_date: '2020-06-09'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/612
+  gpo: https://api.congress.gov/v3/bill/116/sres/612/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/612/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Loeffler, Kelly [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: L000594
+actions:
+- date: '2020-06-09'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2810-2811)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

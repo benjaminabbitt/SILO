@@ -1,0 +1,49 @@
+bill_id: sres421-114
+congress: 114
+bill_type: sres
+bill_number: 421
+display_number: S.Res. 421
+title: A resolution congratulating the University of Connecticut Women's Basketball
+  Team for winning the 2016 National Collegiate Athletic Association Division I title.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-13'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2064; text as passed
+  Senate: CR S2028)'
+last_action_date: '2016-04-13'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/421
+  gpo: https://api.congress.gov/v3/bill/114/sres/421/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/421/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2016-04-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2064; text as passed
+    Senate: CR S2028)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2064; text as passed Senate: CR S2028)'
+  type: Floor
+  chamber: null
+- date: '2016-04-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

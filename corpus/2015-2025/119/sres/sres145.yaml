@@ -1,0 +1,39 @@
+bill_id: sres145-119
+congress: 119
+bill_type: sres
+bill_number: 145
+display_number: S.Res. 145
+title: A resolution protecting the Iranian political refugees, including female former
+  political prisoners, in Ashraf-3 in Albania.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-27'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1912-1913)'
+last_action_date: '2025-03-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/145
+  gpo: https://api.congress.gov/v3/bill/119/sres/145/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/145/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2025-03-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1912-1913)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

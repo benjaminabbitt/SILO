@@ -1,0 +1,46 @@
+bill_id: sres441-116
+congress: 116
+bill_type: sres
+bill_number: 441
+display_number: S.Res. 441
+title: A resolution celebrating the 50th anniversary of the Apollo 12 Moon landing.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-21'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6764; text: CR S6761)'
+last_action_date: '2019-11-21'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/441
+  gpo: https://api.congress.gov/v3/bill/116/sres/441/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/441/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2019-11-21'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6764; text: CR S6761)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-21'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6764; text: CR S6761)'
+  type: Floor
+  chamber: null
+- date: '2019-11-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,171 @@
+bill_id: s2971-114
+congress: 114
+bill_type: s
+bill_number: 2971
+display_number: S. 2971
+title: National Urban Search and Rescue Response System Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-23'
+status: became_law
+latest_action: 'Became Public Law No: 114-326.'
+last_action_date: '2016-12-16'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2971
+  gpo: https://api.congress.gov/v3/bill/114/s/2971/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2971/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-326.'
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-326.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: Senate agreed to the House amendment to S. 2971 by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 2971 by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2016-12-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7135)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-12-07'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 405 - 7 (Roll no. 615). (text: CR H7310-7311)'
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 405 - 7 (Roll no. 615).(text:
+    CR H7310-7311)'
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: 'Considered as unfinished business. (consideration: CR H7325-7326)'
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: DEBATE - The House continuned with debate on S. 2971.
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2971.
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: 'Considered under suspension of the rules. (consideration: CR H7310-7312)'
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: Mr. Barletta moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2016-12-01'
+  text: Referred to the House Committee on Transportation and Infrastructure.
+  type: IntroReferral
+  chamber: null
+- date: '2016-12-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-12-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-11-30'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6623-6626; text of measure as reported in Senate: CR S6623-6624; text as passed
+    Senate: CR S6624-6626)'
+  type: Floor
+  chamber: senate
+- date: '2016-11-30'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S6623-6626; text of measure as reported in Senate:
+    CR S6623-6624; text as passed Senate: CR S6624-6626)'
+  type: Floor
+  chamber: null
+- date: '2016-08-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 578.
+  type: Calendars
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson under authority of the order of the Senate of 07/14/2016 with an amendment.
+    With written report No. 114-307.
+  type: Committee
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson under authority of the order of the Senate of 07/14/2016 with an amendment.
+    With written report No. 114-307.
+  type: Committee
+  chamber: null
+- date: '2016-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-05-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,140 @@
+bill_id: s2143-114
+congress: 114
+bill_type: s
+bill_number: 2143
+display_number: S. 2143
+title: A bill to provide for the authority for the successors and assigns of the Starr-Camargo
+  Bridge Company to maintain and operate a toll bridge across the Rio Grande near
+  Rio Grande City, Texas, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-06'
+status: became_law
+latest_action: 'Became Public Law No: 114-163.'
+last_action_date: '2016-05-20'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2143
+  gpo: https://api.congress.gov/v3/bill/114/s/2143/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2143/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-05-20'
+  text: 'Became Public Law No: 114-163.'
+  type: President
+  chamber: null
+- date: '2016-05-20'
+  text: 'Became Public Law No: 114-163.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-05-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-18'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-05-18'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2397-2398)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2397-2398)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2143.
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H2397-2399)'
+  type: Floor
+  chamber: null
+- date: '2016-05-16'
+  text: Mr. Royce moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-04-20'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2016-04-20'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2016-03-21'
+  text: Referred to the House Committee on Foreign Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2016-03-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-03-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S1606; text as passed Senate: CR S1606)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S1606; text as passed Senate: CR S1606)'
+  type: Floor
+  chamber: null
+- date: '2016-02-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 374.
+  type: Calendars
+  chamber: senate
+- date: '2016-02-24'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-213.
+  type: Committee
+  chamber: senate
+- date: '2016-02-24'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-213.
+  type: Committee
+  chamber: null
+- date: '2016-01-20'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-10-06'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text of measure as introduced: CR S7161)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

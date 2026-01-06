@@ -1,0 +1,40 @@
+bill_id: sres418-116
+congress: 116
+bill_type: sres
+bill_number: 418
+display_number: S.Res. 418
+title: A resolution expressing the sense of the Senate regarding the Government of
+  Turkey's crackdown on dissent related to its incursion into northeast Syria, and
+  broader human rights violations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6511)'
+last_action_date: '2019-11-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/418
+  gpo: https://api.congress.gov/v3/bill/116/sres/418/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/418/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2019-11-12'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6511)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

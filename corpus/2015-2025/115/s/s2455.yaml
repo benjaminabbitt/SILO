@@ -1,0 +1,38 @@
+bill_id: s2455-115
+congress: 115
+bill_type: s
+bill_number: 2455
+display_number: S. 2455
+title: Ukraine Cybersecurity Cooperation Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2018-02-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2455
+  gpo: https://api.congress.gov/v3/bill/115/s/2455/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2455/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2018-02-27'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

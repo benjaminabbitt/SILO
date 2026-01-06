@@ -1,0 +1,40 @@
+bill_id: s5035-116
+congress: 116
+bill_type: s
+bill_number: 5035
+display_number: S. 5035
+title: Encouraging Americans to Save Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S7553)'
+last_action_date: '2020-12-16'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5035
+  gpo: https://api.congress.gov/v3/bill/116/s/5035/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5035/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2020-12-16'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S7553)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

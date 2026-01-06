@@ -1,0 +1,153 @@
+bill_id: s1130-116
+congress: 116
+bill_type: s
+bill_number: 1130
+display_number: S. 1130
+title: Scarlett's Sunshine on Sudden Unexpected Death Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-10'
+status: became_law
+latest_action: 'Became Public Law No: 116-273.'
+last_action_date: '2020-12-31'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/1130
+  gpo: https://api.congress.gov/v3/bill/116/s/1130/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/1130/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-273.'
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-273.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-16'
+  text: 'Senate agreed to the House amendment to S. 1130 by Voice Vote. (consideration:
+    CR S7555-7556)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-12-16'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1130 by Voice Vote.(consideration: CR S7555-7556)'
+  type: NotUsed
+  chamber: null
+- date: '2020-12-11'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2020-12-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: On passage Passed without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: 'Considered by unanimous consent. (consideration: CR H7132-7133; text: CR
+    H7132)'
+  type: Floor
+  chamber: null
+- date: '2020-12-10'
+  text: Mrs. Dingell asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed Senate with an amendment by Voice Vote. (text of amendment in the
+    nature of a substitute: CR S2561-2562)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(text
+    of amendment in the nature of a substitute: CR S2561-2562)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: The committee substitute withdrawn by Unanimous Consent. (CR S2561)
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2560-2562)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 284.
+  type: Calendars
+  chamber: senate
+- date: '2019-11-05'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-11-05'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-10-31'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-04-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

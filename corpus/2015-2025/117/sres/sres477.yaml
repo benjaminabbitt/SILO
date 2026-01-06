@@ -1,0 +1,50 @@
+bill_id: sres477-117
+congress: 117
+bill_type: sres
+bill_number: 477
+display_number: S.Res. 477
+title: A resolution expressing support for the designation of September 2021 as "Sickle
+  Cell Disease Awareness Month" in order to educate communities across the United
+  States about sickle cell disease and the need for research, early detection methods,
+  effective treatments, and preventative care programs with respect to complications
+  from sickle cell disease and conditions related to sickle cell disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S9126; text: CR S9124-9125)'
+last_action_date: '2021-12-13'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/477
+  gpo: https://api.congress.gov/v3/bill/117/sres/477/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/477/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2021-12-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S9126; text: CR S9124-9125)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S9126; text: CR S9124-9125)'
+  type: Floor
+  chamber: null
+- date: '2021-12-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,131 @@
+bill_id: s146-119
+congress: 119
+bill_type: s
+bill_number: 146
+display_number: S. 146
+title: TAKE IT DOWN Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-16'
+status: became_law
+latest_action: 'Became Public Law No: 119-12.'
+last_action_date: '2025-05-19'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/146
+  gpo: https://api.congress.gov/v3/bill/119/s/146/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/146/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-05-19'
+  text: 'Became Public Law No: 119-12.'
+  type: President
+  chamber: null
+- date: '2025-05-19'
+  text: 'Became Public Law No: 119-12.'
+  type: BecameLaw
+  chamber: null
+- date: '2025-05-19'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2025-05-19'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2025-05-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2025-05-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2025-04-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 409 - 2 (Roll no. 104). (text: CR H1644-1645)'
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 409 - 2 (Roll no. 104). (text:
+    CR H1644-1645: 1)'
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: 'Considered as unfinished business. (consideration: CR H1669)'
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 146.
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H1644-1643)'
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: Mr. Bilirakis moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2025-02-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-02-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-02-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-02-13'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S988; text: CR S988-990)'
+  type: Floor
+  chamber: senate
+- date: '2025-02-13'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-02-13'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-02-13'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2025-01-16'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

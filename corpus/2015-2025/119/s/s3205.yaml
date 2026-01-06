@@ -1,0 +1,40 @@
+bill_id: s3205-119
+congress: 119
+bill_type: s
+bill_number: 3205
+display_number: S. 3205
+title: A bill to direct the Secretary of Veterans Affairs to permit Members of Congress
+  to use facilities of the Department of Veterans Affairs for the purposes of meeting
+  with constituents, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3205
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Sheehy, Tim [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: S001232
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

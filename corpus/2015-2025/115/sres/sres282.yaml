@@ -1,0 +1,43 @@
+bill_id: sres282-115
+congress: 115
+bill_type: sres
+bill_number: 282
+display_number: S.Res. 282
+title: A resolution commending the National Archives and Records Administration and
+  its staff for working to comply with the President John F. Kennedy Assassination
+  Records Collection Act of 1992 and release all records related to the assassination
+  of President John F. Kennedy by October 26, 2017.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S6323)'
+last_action_date: '2017-10-04'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/282
+  gpo: https://api.congress.gov/v3/bill/115/sres/282/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/282/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-10-04'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S6323)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

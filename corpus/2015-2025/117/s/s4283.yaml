@@ -1,0 +1,43 @@
+bill_id: s4283-117
+congress: 117
+bill_type: s
+bill_number: 4283
+display_number: S. 4283
+title: A bill to authorize the confiscation of assets of the Russian Federation and
+  the use of such assets to offset costs to the United States of assistance to Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-19'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-09-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4283
+  gpo: https://api.congress.gov/v3/bill/117/s/4283/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4283/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2022-09-20'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-05-19'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

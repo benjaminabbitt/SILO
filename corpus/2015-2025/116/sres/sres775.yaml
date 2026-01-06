@@ -1,0 +1,48 @@
+bill_id: sres775-116
+congress: 116
+bill_type: sres
+bill_number: 775
+display_number: S.Res. 775
+title: A resolution designating September 30, 2020, as "Impact Aid Recognition Day"
+  to recognize and celebrate the 70th anniversary of the establishment of the Impact
+  Aid program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-17'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S7045; text: CR S7040)'
+last_action_date: '2020-11-17'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/775
+  gpo: https://api.congress.gov/v3/bill/116/sres/775/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/775/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2020-11-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S7045; text: CR S7040)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S7045;
+    text: CR S7040)'
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,64 @@
+bill_id: s3782-116
+congress: 116
+bill_type: s
+bill_number: 3782
+display_number: S. 3782
+title: Small Business Lending Continuity Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-20'
+status: died_in_committee
+latest_action: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+  printed: S.Hrg. 116-604.'
+last_action_date: '2020-06-03'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3782
+  gpo: https://api.congress.gov/v3/bill/116/s/3782/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3782/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2020-06-03'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 116-604.'
+  type: Committee
+  chamber: senate
+- date: '2020-05-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S2560; text:
+    CR S2560)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S2560; text: CR S2560)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

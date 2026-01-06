@@ -1,0 +1,39 @@
+bill_id: sres28-115
+congress: 115
+bill_type: sres
+bill_number: 28
+display_number: S.Res. 28
+title: A resolution designating January 27, 2017, as "Earned Income Tax Credit Awareness
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-30'
+status: died_in_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2017-01-30'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/28
+  gpo: https://api.congress.gov/v3/bill/115/sres/28/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/28/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2017-01-30'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

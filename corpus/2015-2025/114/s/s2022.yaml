@@ -1,0 +1,45 @@
+bill_id: s2022-114
+congress: 114
+bill_type: s
+bill_number: 2022
+display_number: S. 2022
+title: A bill to amend title 38, United States Code, to increase the amount of special
+  pension for Medal of Honor recipients, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-10'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-242.'
+last_action_date: '2015-10-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2022
+  gpo: https://api.congress.gov/v3/bill/114/s/2022/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2022/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2015-10-06'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-242.'
+  type: Committee
+  chamber: senate
+- date: '2015-09-10'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

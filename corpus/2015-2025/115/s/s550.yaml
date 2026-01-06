@@ -1,0 +1,40 @@
+bill_id: s550-115
+congress: 115
+bill_type: s
+bill_number: 550
+display_number: S. 550
+title: Restoring Statutory Rights and Interests of the States Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-07'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S1642)'
+last_action_date: '2017-03-07'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/550
+  gpo: https://api.congress.gov/v3/bill/115/s/550/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/550/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2017-03-07'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S1642)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

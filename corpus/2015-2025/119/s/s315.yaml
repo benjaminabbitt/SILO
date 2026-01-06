@@ -1,0 +1,58 @@
+bill_id: s315-119
+congress: 119
+bill_type: s
+bill_number: 315
+display_number: S. 315
+title: AM Radio for Every Vehicle Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-29'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 39.
+last_action_date: '2025-04-03'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 60
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/315
+  gpo: https://api.congress.gov/v3/bill/119/s/315/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/315/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-04-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 39.
+  type: Calendars
+  chamber: senate
+- date: '2025-04-03'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with an amendment in the nature of a substitute. With written report No. 119-11.
+  type: Committee
+  chamber: senate
+- date: '2025-04-03'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with an amendment in the nature of a substitute. With written report No. 119-11.
+  type: Committee
+  chamber: null
+- date: '2025-02-05'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-29'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,58 @@
+bill_id: s4936-118
+congress: 118
+bill_type: s
+bill_number: 4936
+display_number: S. 4936
+title: A bill to require a study relating to the Minidoka National Historic Site.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-08-01'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 634.
+last_action_date: '2024-11-21'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4936
+  gpo: https://api.congress.gov/v3/bill/118/s/4936/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4936/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2024-11-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 634.
+  type: Calendars
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-08-01'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

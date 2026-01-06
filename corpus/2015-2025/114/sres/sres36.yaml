@@ -1,0 +1,50 @@
+bill_id: sres36-114
+congress: 114
+bill_type: sres
+bill_number: 36
+display_number: S.Res. 36
+title: An original resolution authorizing expenditures by the Committee on the Judiciary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-22'
+status: died_on_floor
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S426)'
+last_action_date: '2015-01-22'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/36
+  gpo: https://api.congress.gov/v3/bill/114/sres/36/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/36/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2015-01-22'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S426)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-22'
+  text: Committee on the Judiciary. Original measure reported to Senate by Senator
+    Grassley. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-01-22'
+  text: Committee on the Judiciary. Original measure reported to Senate by Senator
+    Grassley. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres74-115
+congress: 115
+bill_type: sres
+bill_number: 74
+display_number: S.Res. 74
+title: A resolution congratulating the State of Nebraska on the 150th anniversary
+  of the admission of that State into the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-01'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1521-1523; text as
+  passed Senate: CR S1541-1542)'
+last_action_date: '2017-03-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/74
+  gpo: https://api.congress.gov/v3/bill/115/sres/74/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/74/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2017-03-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1521-1523; text as passed
+    Senate: CR S1541-1542)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1521-1523; text as passed Senate: CR S1541-1542)'
+  type: Floor
+  chamber: null
+- date: '2017-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

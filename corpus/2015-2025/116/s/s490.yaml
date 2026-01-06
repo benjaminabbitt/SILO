@@ -1,0 +1,138 @@
+bill_id: s490-116
+congress: 116
+bill_type: s
+bill_number: 490
+display_number: S. 490
+title: B-47 Ridge Designation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-14'
+status: became_law
+latest_action: 'Became Public Law No: 116-167.'
+last_action_date: '2020-10-13'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/490
+  gpo: https://api.congress.gov/v3/bill/116/s/490/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/490/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-10-13'
+  text: 'Became Public Law No: 116-167.'
+  type: President
+  chamber: null
+- date: '2020-10-13'
+  text: 'Became Public Law No: 116-167.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-13'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-13'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-06'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-10-06'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-09-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H4568)'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 490.
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H4568)'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: Ms. Haaland moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-02-18'
+  text: Referred to the Subcommittee on National Parks, Forests, and Public Lands.
+  type: Committee
+  chamber: null
+- date: '2020-02-14'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2020-02-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-02-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-02-12'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S1045; text: CR S1045)'
+  type: Floor
+  chamber: senate
+- date: '2020-02-12'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 343.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-12'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-05-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 116-323.'
+  type: Committee
+  chamber: senate
+- date: '2019-02-14'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

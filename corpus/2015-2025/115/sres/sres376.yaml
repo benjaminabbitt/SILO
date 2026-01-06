@@ -1,0 +1,63 @@
+bill_id: sres376-115
+congress: 115
+bill_type: sres
+bill_number: 376
+display_number: S.Res. 376
+title: A resolution urging the Governments of Burma and Bangladesh to ensure the safe,
+  dignified, voluntary, and sustainable return of the Rohingya refugees who have been
+  displaced by the campaign of ethnic cleansing conducted by the Burmese military.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 358.
+last_action_date: '2018-03-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/376
+  gpo: https://api.congress.gov/v3/bill/115/sres/376/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/376/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-03-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 358.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-21'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-21'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-20'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-01-23'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S468-469)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

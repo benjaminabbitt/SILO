@@ -1,0 +1,70 @@
+bill_id: sres418-114
+congress: 114
+bill_type: sres
+bill_number: 418
+display_number: S.Res. 418
+title: A resolution recognizing Hafsat Abiola, Khanim Latif, Yoani Sanchez, and Akanksha
+  Hazari for their selflessness and dedication to their respective causes, and for
+  other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-12'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S2674)'
+last_action_date: '2016-05-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/418
+  gpo: https://api.congress.gov/v3/bill/114/sres/418/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/418/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2016-05-10'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S2674)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-10'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S2674)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 450.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-12'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1915)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s2937-119
+congress: 119
+bill_type: s
+bill_number: 2937
+display_number: S. 2937
+title: AI LEAD Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-29'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S6836-6838)'
+last_action_date: '2025-09-29'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2937
+  gpo: https://api.congress.gov/v3/bill/119/s/2937/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2937/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-09-29'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S6836-6838)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

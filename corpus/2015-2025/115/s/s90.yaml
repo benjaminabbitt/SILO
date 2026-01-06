@@ -1,0 +1,85 @@
+bill_id: s90-115
+congress: 115
+bill_type: s
+bill_number: 90
+display_number: S. 90
+title: Red River Gradient Boundary Survey Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-10'
+status: died_on_floor
+latest_action: By Senator Murkowski from Committee on Energy and Natural Resources
+  filed written report. Report No. 115-426. Minority and Supplemental views filed.
+last_action_date: '2018-12-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/90
+  gpo: https://api.congress.gov/v3/bill/115/s/90/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/90/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-12-11'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-426. Minority and Supplemental views filed.
+  type: Floor
+  chamber: senate
+- date: '2018-12-11'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-426. Minority and Supplemental views filed.
+  type: Committee
+  chamber: null
+- date: '2018-11-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 687.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-07-26'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-482.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-28'
+  text: Referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-02-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-01-10'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

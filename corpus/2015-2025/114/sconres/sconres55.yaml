@@ -1,0 +1,61 @@
+bill_id: sconres55-114
+congress: 114
+bill_type: sconres
+bill_number: 55
+display_number: S.Con.Res. 55
+title: A concurrent resolution commemorating the 100th anniversary of the 1916 opening
+  of the Texas A&M College of Veterinary Medicine & Biomedical Sciences and the 2016
+  opening of the new Texas A&M Veterinary & Biomedical Education complex in College
+  Station, Texas.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-29'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2016-11-14'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/55
+  gpo: https://api.congress.gov/v3/bill/114/sconres/55/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/55/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-11-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-11-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6286; text as passed
+    Senate: CR S6282-6283)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6286; text as passed Senate: CR S6282-6283)'
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

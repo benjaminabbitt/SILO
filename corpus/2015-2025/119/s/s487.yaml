@@ -1,0 +1,40 @@
+bill_id: s487-119
+congress: 119
+bill_type: s
+bill_number: 487
+display_number: S. 487
+title: CHOICE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-06'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-02-06'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/487
+  gpo: https://api.congress.gov/v3/bill/119/s/487/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/487/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2025-02-06'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

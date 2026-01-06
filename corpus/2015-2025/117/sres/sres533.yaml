@@ -1,0 +1,61 @@
+bill_id: sres533-117
+congress: 117
+bill_type: sres
+bill_number: 533
+display_number: S.Res. 533
+title: A resolution celebrating the centennial of Navy aircraft carriers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-03'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S2083)'
+last_action_date: '2022-04-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/533
+  gpo: https://api.congress.gov/v3/bill/117/sres/533/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/533/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2022-04-07'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S2083)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S2083)'
+  type: Floor
+  chamber: null
+- date: '2022-04-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2083)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-07'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-04-07'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-03-03'
+  text: 'Referred to the Committee on Armed Services. (text: CR S995)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

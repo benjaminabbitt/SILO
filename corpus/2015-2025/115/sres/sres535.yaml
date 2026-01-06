@@ -1,0 +1,41 @@
+bill_id: sres535-115
+congress: 115
+bill_type: sres
+bill_number: 535
+display_number: S.Res. 535
+title: A resolution reaffirming the United States commitment to the North Atlantic
+  Treaty Organization.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S3037-3038)'
+last_action_date: '2018-06-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/535
+  gpo: https://api.congress.gov/v3/bill/115/sres/535/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/535/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2018-06-06'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S3037-3038)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

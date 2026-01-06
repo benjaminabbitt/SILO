@@ -1,0 +1,48 @@
+bill_id: sres473-116
+congress: 116
+bill_type: sres
+bill_number: 473
+display_number: S.Res. 473
+title: A resolution congratulating the University of Charleston men's soccer team
+  for winning the National Collegiate Athletic Association Division II Men's Soccer
+  Championship at Highmark Stadium in Pittsburgh, Pennsylvania.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S252; text: CR S249)'
+last_action_date: '2020-01-15'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/473
+  gpo: https://api.congress.gov/v3/bill/116/sres/473/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/473/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2020-01-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S252; text: CR S249)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S252; text: CR S249)'
+  type: Floor
+  chamber: null
+- date: '2020-01-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

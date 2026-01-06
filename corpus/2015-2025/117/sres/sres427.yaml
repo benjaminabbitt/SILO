@@ -1,0 +1,71 @@
+bill_id: sres427-117
+congress: 117
+bill_type: sres
+bill_number: 427
+display_number: S.Res. 427
+title: A resolution to commemorate the 30-year anniversary of the 1991 Paris Peace
+  Agreements with Cambodia and to call upon all signatories to those Agreements to
+  fulfill their commitments to secure a peaceful, prosperous, democratic, and sovereign
+  Cambodia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-26'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and with a preamble
+  by Voice Vote. (consideration: CR S2459; text: CR S2459-2460)'
+last_action_date: '2022-05-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/427
+  gpo: https://api.congress.gov/v3/bill/117/sres/427/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/427/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2022-05-11'
+  text: 'Resolution agreed to in Senate with an amendment and with a preamble by Voice
+    Vote. (consideration: CR S2459; text: CR S2459-2460)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and with a preamble by Voice Vote.(consideration: CR S2459; text: CR S2459-2460)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 316.
+  type: Calendars
+  chamber: senate
+- date: '2022-03-30'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-03-30'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-03-23'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-26'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7372-7373)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

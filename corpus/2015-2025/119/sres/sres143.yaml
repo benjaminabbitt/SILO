@@ -1,0 +1,59 @@
+bill_id: sres143-119
+congress: 119
+bill_type: sres
+bill_number: 143
+display_number: S.Res. 143
+title: A resolution supporting the designation of May 29, 2025, as "Mental Health
+  Awareness in Agriculture Day" to raise awareness around mental health in the agricultural
+  industry and workforce and to continue to reduce stigma associated with mental illness.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-26'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S2965-2966; text: 03/26/2025 CR S1877-1878)'
+last_action_date: '2025-05-19'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/143
+  gpo: https://api.congress.gov/v3/bill/119/sres/143/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/143/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2025-05-19'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S2965-2966; text: 03/26/2025 CR S1877-1878)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-19'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-19'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-05-19'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-03-26'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1877-1878)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

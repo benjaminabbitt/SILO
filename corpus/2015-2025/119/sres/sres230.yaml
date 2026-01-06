@@ -1,0 +1,47 @@
+bill_id: sres230-119
+congress: 119
+bill_type: sres
+bill_number: 230
+display_number: S.Res. 230
+title: A resolution supporting the goals and ideals of National Hospital Week, to
+  be observed from May 11 through May 17, 2025.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-14'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2934; text: CR S2932)'
+last_action_date: '2025-05-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/230
+  gpo: https://api.congress.gov/v3/bill/119/sres/230/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/230/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2025-05-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2934; text: CR S2932)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent. (consideration:
+    CR S2934; text: CR S2932)'
+  type: Floor
+  chamber: null
+- date: '2025-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

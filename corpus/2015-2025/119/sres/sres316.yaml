@@ -1,0 +1,40 @@
+bill_id: sres316-119
+congress: 119
+bill_type: sres
+bill_number: 316
+display_number: S.Res. 316
+title: A resolution expressing condolences of the Senate and honoring the memory of
+  the victims on the third anniversary of the mass shooting at the Fourth of July
+  parade in Highland Park, Illinois, on July 4, 2022.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-08'
+status: referred_to_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2025-07-08'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/316
+  gpo: https://api.congress.gov/v3/bill/119/sres/316/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/316/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-07-08'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

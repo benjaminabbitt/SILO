@@ -1,0 +1,43 @@
+bill_id: sres675-116
+congress: 116
+bill_type: sres
+bill_number: 675
+display_number: S.Res. 675
+title: A resolution congratulating the men and women of the Commercial Crew Program
+  of the National Aeronautics and Space Administration and Space Exploration Technologies
+  Corporation and astronauts Robert L. Behnken and Douglas G. Hurley on the successful
+  completion of the Crew Dragon Demo-2 test flight.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S5289)'
+last_action_date: '2020-08-06'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/675
+  gpo: https://api.congress.gov/v3/bill/116/sres/675/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/675/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2020-08-06'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S5289)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

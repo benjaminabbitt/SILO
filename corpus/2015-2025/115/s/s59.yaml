@@ -1,0 +1,38 @@
+bill_id: s59-115
+congress: 115
+bill_type: s
+bill_number: 59
+display_number: S. 59
+title: Hearing Protection Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-01-09'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/59
+  gpo: https://api.congress.gov/v3/bill/115/s/59/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/59/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2017-01-09'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

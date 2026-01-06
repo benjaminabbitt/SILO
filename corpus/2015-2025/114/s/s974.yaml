@@ -1,0 +1,44 @@
+bill_id: s974-114
+congress: 114
+bill_type: s
+bill_number: 974
+display_number: S. 974
+title: A bill to amend the Fair Labor Standards Act of 1938 to prohibit employment
+  of children in tobacco-related agriculture by deeming such employment as oppressive
+  child labor.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-16'
+status: died_in_committee
+latest_action: "Read twice and referred to the Committee on Health, Education, Labor,\
+  \ and Pensions. (Sponsor introductory remarks on measure: \r\nCR S2246-2247; text\
+  \ of measure as introduced: CR S2247-2249)"
+last_action_date: '2015-04-16'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/974
+  gpo: https://api.congress.gov/v3/bill/114/s/974/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/974/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2015-04-16'
+  text: "Read twice and referred to the Committee on Health, Education, Labor, and\
+    \ Pensions. (Sponsor introductory remarks on measure: \r\nCR S2246-2247; text\
+    \ of measure as introduced: CR S2247-2249)"
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

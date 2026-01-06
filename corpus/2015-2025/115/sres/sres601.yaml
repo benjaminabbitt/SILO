@@ -1,0 +1,43 @@
+bill_id: sres601-115
+congress: 115
+bill_type: sres
+bill_number: 601
+display_number: S.Res. 601
+title: A resolution condemning the decision by President Donald Trump and the White
+  House to ban members of the media from White House events for asking critical questions
+  of the President, and affirming the importance of a free and unfettered press in
+  our democracy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-01'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S5586)'
+last_action_date: '2018-08-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/601
+  gpo: https://api.congress.gov/v3/bill/115/sres/601/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/601/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2018-08-01'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S5586)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

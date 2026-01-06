@@ -1,0 +1,98 @@
+bill_id: s269-115
+congress: 115
+bill_type: s
+bill_number: 269
+display_number: S. 269
+title: A bill to provide for the conveyance of certain property to the Tanana Tribal
+  Council located in Tanana, Alaska, and to the Bristol Bay Area Health Corporation
+  located in  Dillingham, Alaska, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-01'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Environment.
+last_action_date: '2018-03-30'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/269
+  gpo: https://api.congress.gov/v3/bill/115/s/269/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/269/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2018-03-30'
+  text: Referred to the Subcommittee on Environment.
+  type: Committee
+  chamber: null
+- date: '2018-03-27'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2018-03-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-03-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S1968-1969; text: CR S1969)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S1968-1969; text: CR S1969)'
+  type: Floor
+  chamber: null
+- date: '2017-03-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 24.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-27'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-11.
+  type: Committee
+  chamber: senate
+- date: '2017-03-27'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-11.
+  type: Committee
+  chamber: null
+- date: '2017-02-08'
+  text: Committee on Indian Affairs. Ordered to be reported favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-01'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

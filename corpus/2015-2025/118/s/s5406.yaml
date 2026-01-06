@@ -1,0 +1,39 @@
+bill_id: s5406-118
+congress: 118
+bill_type: s
+bill_number: 5406
+display_number: S. 5406
+title: NRC Office of Public Engagement and Participation Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2024-12-02'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5406
+  gpo: https://api.congress.gov/v3/bill/118/s/5406/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5406/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2024-12-02'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

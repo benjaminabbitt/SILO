@@ -1,0 +1,68 @@
+bill_id: s697-117
+congress: 117
+bill_type: s
+bill_number: 697
+display_number: S. 697
+title: Harriet Tubman Bicentennial Commemorative Coin Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-11'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-02-18'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 67
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/697
+  gpo: https://api.congress.gov/v3/bill/117/s/697/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/697/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2022-02-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-02-17'
+  text: 'Passed Senate without amendment by Voice Vote. (text: CR S801-802)'
+  type: Floor
+  chamber: senate
+- date: '2022-02-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2022-02-17'
+  text: 'Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent. (consideration: CR S801-802)'
+  type: Discharge
+  chamber: senate
+- date: '2022-02-17'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-03-11'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

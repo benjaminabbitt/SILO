@@ -1,0 +1,40 @@
+bill_id: s636-119
+congress: 119
+bill_type: s
+bill_number: 636
+display_number: S. 636
+title: Public Safety Employer-Employee Cooperation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-02-19'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/636
+  gpo: https://api.congress.gov/v3/bill/119/s/636/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/636/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hickenlooper, John W. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: H000273
+actions:
+- date: '2025-02-19'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

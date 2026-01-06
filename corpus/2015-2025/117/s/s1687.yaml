@@ -1,0 +1,156 @@
+bill_id: s1687-117
+congress: 117
+bill_type: s
+bill_number: 1687
+display_number: S. 1687
+title: Small Business Cyber Training Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-18'
+status: became_law
+latest_action: 'Became Public Law No: 117-319.'
+last_action_date: '2022-12-27'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1687
+  gpo: https://api.congress.gov/v3/bill/117/s/1687/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1687/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-319.'
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-319.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-14'
+  text: Senate agreed to the House amendment to S. 1687 by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2022-12-14'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1687 by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2022-12-07'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2022-12-06'
+  text: 'Pursuant to section 3 of H. Res. 1508, and the motion offered by Mr. Hoyer,
+    the following bills passed under suspension of the rules: H.R. 8844; S. 198, as
+    amended; and S. 1687, as amended. (consideration: CR H8773-8775; text: CR H8774)'
+  type: Floor
+  chamber: null
+- date: '2022-12-06'
+  text: 'Passed/agreed to in House: Pursuant to section 3 of H. Res. 1508, and the
+    motion offered by Mr. Hoyer, the following bills passed under suspension of the
+    rules: H.R. 8844; S. 198, as amended; and S. 1687, as amended.'
+  type: Floor
+  chamber: null
+- date: '2022-12-06'
+  text: Pursuant to the provisions of H. Res. 1508, proceedings on S. 1687 are considered
+    vacated.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1687.
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H8740-8741)'
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: Ms. Velazquez moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S5165-5166;
+    text: CR S5165-5166)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(consideration:
+    CR S5165-5166; text: CR S5165-5166)'
+  type: Floor
+  chamber: null
+- date: '2022-05-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 393.
+  type: Calendars
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-18'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-05-18'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

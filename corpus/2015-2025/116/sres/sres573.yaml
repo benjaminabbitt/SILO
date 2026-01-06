@@ -1,0 +1,47 @@
+bill_id: sres573-116
+congress: 116
+bill_type: sres
+bill_number: 573
+display_number: S.Res. 573
+title: A resolution honoring the life and achievement of Pro Football Hall of Fame
+  Coach Donald Francis Shula and expressing condolences to his family on his passing.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2430; text: CR S2424)'
+last_action_date: '2020-05-13'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/573
+  gpo: https://api.congress.gov/v3/bill/116/sres/573/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/573/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2020-05-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2430; text: CR S2424)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2430; text: CR S2424)'
+  type: Floor
+  chamber: null
+- date: '2020-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

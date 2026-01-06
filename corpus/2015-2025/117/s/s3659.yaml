@@ -1,0 +1,40 @@
+bill_id: s3659-117
+congress: 117
+bill_type: s
+bill_number: 3659
+display_number: S. 3659
+title: Supporting Essential Workers in Retirement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S754-755)'
+last_action_date: '2022-02-16'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3659
+  gpo: https://api.congress.gov/v3/bill/117/s/3659/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3659/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2022-02-16'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S754-755)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

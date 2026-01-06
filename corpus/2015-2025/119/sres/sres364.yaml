@@ -1,0 +1,42 @@
+bill_id: sres364-119
+congress: 119
+bill_type: sres
+bill_number: 364
+display_number: S.Res. 364
+title: A resolution recognizing the 20th anniversary of the Renewable Fuel Standard
+  and its foundational role in strengthening American energy security, supporting
+  rural communities, growing the United States economy, and improving environmental
+  performance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-01'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text:
+  CR S5211-5212)'
+last_action_date: '2025-08-01'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/364
+  gpo: https://api.congress.gov/v3/bill/119/sres/364/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/364/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ricketts, Pete [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: R000618
+actions:
+- date: '2025-08-01'
+  text: 'Referred to the Committee on Environment and Public Works. (text: CR S5211-5212)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

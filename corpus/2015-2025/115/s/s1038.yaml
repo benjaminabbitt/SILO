@@ -1,0 +1,60 @@
+bill_id: s1038-115
+congress: 115
+bill_type: s
+bill_number: 1038
+display_number: S. 1038
+title: A bill to require the Administrator of the Small Business Administration to
+  submit to Congress a report on the utilization of small businesses with respect
+  to certain Federal contracts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 198.
+last_action_date: '2017-08-02'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1038
+  gpo: https://api.congress.gov/v3/bill/115/s/1038/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1038/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2017-08-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 198.
+  type: Calendars
+  chamber: senate
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-05-04'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

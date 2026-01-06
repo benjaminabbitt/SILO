@@ -1,0 +1,42 @@
+bill_id: sres728-117
+congress: 117
+bill_type: sres
+bill_number: 728
+display_number: S.Res. 728
+title: A resolution commending the bravery, courage, and resolve of the human rights
+  and pro-democracy activists in Cuba one year after the historic march led by such
+  activists through the streets of Cuba to exercise the fundamental right to peacefully
+  assemble and speak out against the human rights atrocities committed by the brutal,
+  totalitarian, and illegitimate Communist regime in Cuba.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3786-3787)'
+last_action_date: '2022-07-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/728
+  gpo: https://api.congress.gov/v3/bill/117/sres/728/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/728/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2022-07-28'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3786-3787)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

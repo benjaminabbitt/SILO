@@ -1,0 +1,44 @@
+bill_id: s2042-119
+congress: 119
+bill_type: s
+bill_number: 2042
+display_number: S. 2042
+title: Roadless Area Conservation Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-11'
+status: referred_to_committee
+latest_action: Committee on Energy and Natural Resources Subcommittee on Public Lands,
+  Forests, and Mining. Hearings held.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2042
+  gpo: https://api.congress.gov/v3/bill/119/s/2042/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2042/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2025-12-02'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-06-11'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

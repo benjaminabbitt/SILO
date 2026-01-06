@@ -1,0 +1,59 @@
+bill_id: sres617-116
+congress: 116
+bill_type: sres
+bill_number: 617
+display_number: S.Res. 617
+title: A resolution designating July 22, 2020, as "Glioblastoma Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-15'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 06/15/2020 S2975)'
+last_action_date: '2020-07-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/617
+  gpo: https://api.congress.gov/v3/bill/116/sres/617/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/617/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2020-07-22'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 06/15/2020 S2975)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 06/15/2020 S2975)'
+  type: Floor
+  chamber: null
+- date: '2020-07-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4431)'
+  type: Discharge
+  chamber: senate
+- date: '2020-07-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4431)'
+  type: Committee
+  chamber: null
+- date: '2020-06-15'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

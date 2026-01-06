@@ -1,0 +1,49 @@
+bill_id: sres306-117
+congress: 117
+bill_type: sres
+bill_number: 306
+display_number: S.Res. 306
+title: A resolution to authorize representation by the Senate Legal Counsel in the
+  case of Jennifer Grappell v. Alberto M. Carvalho, et al.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (Sponsor introductory remarks on measure:
+  CR S4932; consideration: CR S4933; text: CR S4931)'
+last_action_date: '2021-07-15'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/306
+  gpo: https://api.congress.gov/v3/bill/117/sres/306/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/306/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2021-07-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (Sponsor introductory remarks on measure:
+    CR S4932; consideration: CR S4933; text: CR S4931)'
+  type: Floor
+  chamber: senate
+- date: '2021-07-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(Sponsor introductory
+    remarks on measure: CR S4932; consideration: CR S4933; text: CR S4931)'
+  type: Floor
+  chamber: null
+- date: '2021-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

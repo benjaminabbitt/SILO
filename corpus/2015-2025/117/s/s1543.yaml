@@ -1,0 +1,129 @@
+bill_id: s1543-117
+congress: 117
+bill_type: s
+bill_number: 1543
+display_number: S. 1543
+title: STANDUP Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-10'
+status: became_law
+latest_action: 'Became Public Law No: 117-100.'
+last_action_date: '2022-03-15'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1543
+  gpo: https://api.congress.gov/v3/bill/117/s/1543/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1543/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2022-03-15'
+  text: 'Became Public Law No: 117-100.'
+  type: President
+  chamber: null
+- date: '2022-03-15'
+  text: 'Became Public Law No: 117-100.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-03-15'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-03-15'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-03-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-03-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-02-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1158-1159)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1158-1159)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1543.
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H1158-1159)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: Mr. Pallone moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-12-16'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-12-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-12-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-12-14'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S9155-9156;
+    text: CR S9155-9156)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-14'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2021-09-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 127.
+  type: Calendars
+  chamber: senate
+- date: '2021-09-21'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-09-21'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-08-03'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-05-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

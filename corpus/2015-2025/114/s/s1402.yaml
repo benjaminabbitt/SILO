@@ -1,0 +1,70 @@
+bill_id: s1402-114
+congress: 114
+bill_type: s
+bill_number: 1402
+display_number: S. 1402
+title: Patents for Humanity Program Improvement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-20'
+status: passed_senate
+latest_action: Referred to the House Committee on the Judiciary.
+last_action_date: '2016-05-27'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1402
+  gpo: https://api.congress.gov/v3/bill/114/s/1402/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1402/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2016-05-27'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-27'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-05-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S3379)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S3379)'
+  type: Floor
+  chamber: null
+- date: '2016-05-26'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3378-3379)'
+  type: Discharge
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S3378-3379)'
+  type: Committee
+  chamber: null
+- date: '2015-05-20'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S3187-3188)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,120 @@
+bill_id: s2487-114
+congress: 114
+bill_type: s
+bill_number: 2487
+display_number: S. 2487
+title: Female Veteran Suicide Prevention Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-03'
+status: became_law
+latest_action: 'Became Public Law No: 114-188.'
+last_action_date: '2016-06-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2487
+  gpo: https://api.congress.gov/v3/bill/114/s/2487/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2487/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boxer, Barbara [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: B000711
+actions:
+- date: '2016-06-30'
+  text: 'Became Public Law No: 114-188.'
+  type: President
+  chamber: null
+- date: '2016-06-30'
+  text: 'Became Public Law No: 114-188.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-06-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-06-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-06-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-06-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-06-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: 'On passage Passed without objection. (text: CR H4006)'
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H4006)'
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: 'Considered by unanimous consent. (consideration: CR H4006)'
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: Mr. Miller (FL) asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2016-06-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-06-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-06-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-07'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S3597)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-07'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S3597)'
+  type: Floor
+  chamber: null
+- date: '2016-06-07'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S3597)'
+  type: Discharge
+  chamber: senate
+- date: '2016-06-07'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S3597)'
+  type: Committee
+  chamber: null
+- date: '2016-05-24'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-702.'
+  type: Committee
+  chamber: senate
+- date: '2016-02-03'
+  text: Referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

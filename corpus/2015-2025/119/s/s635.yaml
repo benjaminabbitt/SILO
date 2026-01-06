@@ -1,0 +1,48 @@
+bill_id: s635-119
+congress: 119
+bill_type: s
+bill_number: 635
+display_number: S. 635
+title: Veterans Homecare Choice Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-19'
+status: reported_by_committee
+latest_action: Committee on Veterans' Affairs. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2025-07-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/635
+  gpo: https://api.congress.gov/v3/bill/119/s/635/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/635/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tuberville, Tommy [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: T000278
+actions:
+- date: '2025-07-30'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-05-21'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-02-19'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

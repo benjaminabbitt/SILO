@@ -1,0 +1,59 @@
+bill_id: sres275-119
+congress: 119
+bill_type: sres
+bill_number: 275
+display_number: S.Res. 275
+title: A resolution honoring the memory of the victims of the heinous attack at the
+  Pulse nightclub on June 12, 2016.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-12'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 6/12/2025 CR S3393)'
+last_action_date: '2025-06-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/275
+  gpo: https://api.congress.gov/v3/bill/119/sres/275/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/275/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-06-18'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 6/12/2025 CR S3393)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3478)'
+  type: Discharge
+  chamber: senate
+- date: '2025-06-18'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-06-12'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

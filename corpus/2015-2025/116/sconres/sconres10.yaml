@@ -1,0 +1,59 @@
+bill_id: sconres10-116
+congress: 116
+bill_type: sconres
+bill_number: 10
+display_number: S.Con.Res. 10
+title: A concurrent resolution recognizing that Chinese telecommunications companies
+  such as Huawei and ZTE pose serious threats to the national security of the United
+  States and its allies.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 136.
+last_action_date: '2019-07-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/10
+  gpo: https://api.congress.gov/v3/bill/116/sconres/10/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/10/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2019-07-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 136.
+  type: Calendars
+  chamber: senate
+- date: '2019-07-09'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-07-09'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-06-25'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2094-2095)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

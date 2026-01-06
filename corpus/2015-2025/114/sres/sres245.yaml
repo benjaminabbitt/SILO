@@ -1,0 +1,61 @@
+bill_id: sres245-114
+congress: 114
+bill_type: sres
+bill_number: 245
+display_number: S.Res. 245
+title: A resolution designating the week beginning September 13, 2015, as "National
+  Direct Support Professionals Recognition Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-09-15'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/245
+  gpo: https://api.congress.gov/v3/bill/114/sres/245/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/245/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-09-15'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-09-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-09-15'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6659-6660)'
+  type: Discharge
+  chamber: senate
+- date: '2015-09-15'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6659-6660)'
+  type: Committee
+  chamber: null
+- date: '2015-08-05'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S6403-6404; text of measure as introduced: CR S6403)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres415-119
+congress: 119
+bill_type: sres
+bill_number: 415
+display_number: S.Res. 415
+title: A resolution designating the week of September 21 through September 27, 2025,
+  as "Gold Star Families Remembrance Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-19'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)'
+last_action_date: '2025-09-19'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/415
+  gpo: https://api.congress.gov/v3/bill/119/sres/415/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/415/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hyde-Smith, Cindy [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: H001079
+actions:
+- date: '2025-09-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6794)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null

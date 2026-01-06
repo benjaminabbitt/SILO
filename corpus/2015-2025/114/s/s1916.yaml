@@ -1,0 +1,60 @@
+bill_id: s1916-114
+congress: 114
+bill_type: s
+bill_number: 1916
+display_number: S. 1916
+title: Rural Health Care Connectivity Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-03'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 659.
+last_action_date: '2016-10-27'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1916
+  gpo: https://api.congress.gov/v3/bill/114/s/1916/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1916/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-10-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 659.
+  type: Calendars
+  chamber: senate
+- date: '2016-10-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    under authority of the order of the Senate of 09/29/2016 without amendment. With
+    written report No. 114-368.
+  type: Committee
+  chamber: senate
+- date: '2016-10-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    under authority of the order of the Senate of 09/29/2016 without amendment. With
+    written report No. 114-368.
+  type: Committee
+  chamber: null
+- date: '2015-11-18'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-08-03'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

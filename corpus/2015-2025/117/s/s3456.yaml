@@ -1,0 +1,45 @@
+bill_id: s3456-117
+congress: 117
+bill_type: s
+bill_number: 3456
+display_number: S. 3456
+title: Navigable Waters Protection Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-10'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 236.
+last_action_date: '2022-01-18'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3456
+  gpo: https://api.congress.gov/v3/bill/117/s/3456/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3456/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2022-01-18'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 236.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

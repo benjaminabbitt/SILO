@@ -1,0 +1,40 @@
+bill_id: sconres33-117
+congress: 117
+bill_type: sconres
+bill_number: 33
+display_number: S.Con.Res. 33
+title: A concurrent resolution commending the heroism of Olathe East High School Administrator
+  Dr. Kaleb Stoppel and School Resource Officer Erik Clark in responding to a student
+  armed with a firearm.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1124)'
+last_action_date: '2022-03-10'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/33
+  gpo: https://api.congress.gov/v3/bill/117/sconres/33/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/33/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2022-03-10'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1124)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

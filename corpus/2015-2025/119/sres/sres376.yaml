@@ -1,0 +1,42 @@
+bill_id: sres376-119
+congress: 119
+bill_type: sres
+bill_number: 376
+display_number: S.Res. 376
+title: A resolution recognizing suicide as a serious public health problem, expressing
+  support for the designation of September 8, 2025, as "988 Day" and the role of 988
+  Suicide and Crisis Lifeline.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-08'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S6404)'
+last_action_date: '2025-09-08'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/376
+  gpo: https://api.congress.gov/v3/bill/119/sres/376/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/376/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2025-09-08'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S6404)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

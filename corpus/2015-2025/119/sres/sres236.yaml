@@ -1,0 +1,39 @@
+bill_id: sres236-119
+congress: 119
+bill_type: sres
+bill_number: 236
+display_number: S.Res. 236
+title: A resolution calling for the return of abducted Ukrainian children before finalizing
+  any peace agreement to end the war against Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-20'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3011-3012)'
+last_action_date: '2025-05-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/236
+  gpo: https://api.congress.gov/v3/bill/119/sres/236/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/236/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-05-20'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3011-3012)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

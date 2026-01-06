@@ -1,0 +1,45 @@
+bill_id: sconres47-116
+congress: 116
+bill_type: sconres
+bill_number: 47
+display_number: S.Con.Res. 47
+title: A concurrent resolution recognizing that the climate crisis is disproportionately
+  affecting the health, economic opportunity, and fundamental rights of children,
+  expressing the sense of Congress that renewed leadership by the United States is
+  needed to address the climate crisis, and recognizing the need of the United States
+  to develop a national, comprehensive, and science-based climate recovery plan to
+  phase out fossil fuel emissions, protect and enhance natural sequestration, and
+  put the United States on a path toward stabilizing the climate system.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text:
+  CR S5837-5838)'
+last_action_date: '2020-09-23'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/47
+  gpo: https://api.congress.gov/v3/bill/116/sconres/47/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/47/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2020-09-23'
+  text: 'Referred to the Committee on Environment and Public Works. (text: CR S5837-5838)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

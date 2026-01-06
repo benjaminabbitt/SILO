@@ -1,0 +1,45 @@
+bill_id: sres281-116
+congress: 116
+bill_type: sres
+bill_number: 281
+display_number: S.Res. 281
+title: A resolution committing to elevate the voices, leadership, and needs of communities
+  that face systemic barriers in the effort to end sexual violence and support all
+  survivors of sexual violence and gender-based violence, including immigrant survivors,
+  survivors who are incarcerated, survivors with disabilities, survivors of color,
+  American Indian or Alaska Native survivors, survivors of child sexual abuse, and
+  lesbian, gay, bisexual, transgender, queer, and intersex survivors.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S5016-5017)'
+last_action_date: '2019-07-23'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/281
+  gpo: https://api.congress.gov/v3/bill/116/sres/281/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/281/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2019-07-23'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S5016-5017)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

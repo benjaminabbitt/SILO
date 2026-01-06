@@ -1,0 +1,49 @@
+bill_id: sres562-116
+congress: 116
+bill_type: sres
+bill_number: 562
+display_number: S.Res. 562
+title: A resolution designating March 25, 2020, as "National Cerebral Palsy Awareness
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-06'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2296-2297; text: CR
+  S2294)'
+last_action_date: '2020-05-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/562
+  gpo: https://api.congress.gov/v3/bill/116/sres/562/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/562/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Loeffler, Kelly [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: L000594
+actions:
+- date: '2020-05-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2296-2297; text: CR
+    S2294)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2296-2297; text: CR S2294)'
+  type: Floor
+  chamber: null
+- date: '2020-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

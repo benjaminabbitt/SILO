@@ -1,0 +1,49 @@
+bill_id: s2452-114
+congress: 114
+bill_type: s
+bill_number: 2452
+display_number: S. 2452
+title: A bill to prohibit the use of funds to make payments to Iran relating to the
+  settlement of claims brought before the Iran-United States Claims Tribunal until
+  Iran has paid certain compensatory damages awarded to United States persons by United
+  States courts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-20'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs Subcommittee on National
+  Security and International Trade and Finance. Hearings held. With printed Hearing:
+  S.Hrg. 114-533.'
+last_action_date: '2016-09-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2452
+  gpo: https://api.congress.gov/v3/bill/114/s/2452/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2452/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2016-09-21'
+  text: 'Committee on Banking, Housing, and Urban Affairs Subcommittee on National
+    Security and International Trade and Finance. Hearings held. With printed Hearing:
+    S.Hrg. 114-533.'
+  type: Committee
+  chamber: senate
+- date: '2016-01-20'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

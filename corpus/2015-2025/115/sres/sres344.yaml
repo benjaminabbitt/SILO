@@ -1,0 +1,46 @@
+bill_id: sres344-115
+congress: 115
+bill_type: sres
+bill_number: 344
+display_number: S.Res. 344
+title: A resolution honoring the life and achievements of Dr. Robert Lawrence Jr.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-29'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7490; text: CR S7407)'
+last_action_date: '2017-11-29'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/344
+  gpo: https://api.congress.gov/v3/bill/115/sres/344/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/344/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2017-11-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7490; text: CR S7407)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7490; text: CR S7407)'
+  type: Floor
+  chamber: null
+- date: '2017-11-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

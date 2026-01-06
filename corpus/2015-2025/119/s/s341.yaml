@@ -1,0 +1,39 @@
+bill_id: s341-119
+congress: 119
+bill_type: s
+bill_number: 341
+display_number: S. 341
+title: Smoke and Heat Ready Communities Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-01-30'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/341
+  gpo: https://api.congress.gov/v3/bill/119/s/341/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/341/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-01-30'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

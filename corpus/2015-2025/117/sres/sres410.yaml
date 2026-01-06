@@ -1,0 +1,60 @@
+bill_id: sres410-117
+congress: 117
+bill_type: sres
+bill_number: 410
+display_number: S.Res. 410
+title: A resolution supporting the goals and ideals of National Cybersecurity Awareness
+  Month to raise awareness and enhance the state of cybersecurity in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-07'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 10/7/2021 S7002-7003)'
+last_action_date: '2021-11-02'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/410
+  gpo: https://api.congress.gov/v3/bill/117/sres/410/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/410/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2021-11-02'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 10/7/2021 S7002-7003)'
+  type: Floor
+  chamber: senate
+- date: '2021-11-02'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 10/7/2021 S7002-7003)'
+  type: Floor
+  chamber: null
+- date: '2021-11-02'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S7685-7686)'
+  type: Discharge
+  chamber: senate
+- date: '2021-11-02'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.(consideration: CR S7685-7686)'
+  type: Committee
+  chamber: null
+- date: '2021-10-07'
+  text: Referred to the Committee on Homeland Security and Governmental Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

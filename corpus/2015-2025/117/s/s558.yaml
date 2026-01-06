@@ -1,0 +1,142 @@
+bill_id: s558-117
+congress: 117
+bill_type: s
+bill_number: 558
+display_number: S. 558
+title: FLOODS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-03'
+status: became_law
+latest_action: 'Became Public Law No: 117-316.'
+last_action_date: '2022-12-27'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/558
+  gpo: https://api.congress.gov/v3/bill/117/s/558/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/558/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-316.'
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-316.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-14'
+  text: 'Pursuant to section 5 of H. Res. 1518, and the motion offered by Mr. Hoyer,
+    the following bills passed under suspension of the rules: H.R. 1082, as amended;
+    H.R. 5349; H.R. 6218; H.R. 6220; H.R. 6221; H.R. 6611, as amended; H.R. 6630;
+    H.R. 6725; H.R. 7077, agreed to Senate amendment; H.R. 7832; H.R. 8665; S. 558;
+    and S. 789. S. 558; and S. 789. (consideration: CR H9803-9810; text: CR H9805-9809)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Passed/agreed to in House: Pursuant to section 5 of H. Res. 1518, and the
+    motion offered by Mr. Hoyer, the following bills passed under suspension of the
+    rules: H.R. 1082, as amended; H.R. 5349; H.R. 6218; H.R. 6220; H.R. 6221; H.R.
+    6611, as amended; H.R. 6630; H.R. 6725; H.R. 7077, agreed to Senate amendment;
+    H.R. 7832; H.R. 8665; S. 558; and S. 789. S. 558; and S. 789.'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Pursuant to the provisions of H. Res. 1518, proceedings on S. 558 are considered
+    vacated.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 558.
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: 'Considered under suspension of the rules. (consideration: CR H9653, H9656-9658;
+    text: CR H9653-9656)'
+  type: Floor
+  chamber: null
+- date: '2022-12-12'
+  text: Mr. Beyer moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-10-01'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-10-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-10-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S6857-6860)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S6857-6860)'
+  type: Floor
+  chamber: null
+- date: '2021-09-30'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6856-6860)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-09-30'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-04-28'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-03'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

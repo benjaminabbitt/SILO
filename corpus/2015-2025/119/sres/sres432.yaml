@@ -1,0 +1,47 @@
+bill_id: sres432-119
+congress: 119
+bill_type: sres
+bill_number: 432
+display_number: S.Res. 432
+title: A resolution to designate September 9, 2025, as "National World War II Italian
+  Campaign Remembrance Day", and to recognize the sacrifices made by American and
+  Allied soldiers who liberated Italy from German occupation during World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-06'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6957)'
+last_action_date: '2025-10-06'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/432
+  gpo: https://api.congress.gov/v3/bill/119/sres/432/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-10-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6957)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

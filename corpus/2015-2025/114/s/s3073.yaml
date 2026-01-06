@@ -1,0 +1,38 @@
+bill_id: s3073-114
+congress: 114
+bill_type: s
+bill_number: 3073
+display_number: S. 3073
+title: Women's Suffrage Centennial Commission Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2016-06-16'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3073
+  gpo: https://api.congress.gov/v3/bill/114/s/3073/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3073/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2016-06-16'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

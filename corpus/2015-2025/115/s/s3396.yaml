@@ -1,0 +1,38 @@
+bill_id: s3396-115
+congress: 115
+bill_type: s
+bill_number: 3396
+display_number: S. 3396
+title: Intercountry Adoption Advisory Committee Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2018-08-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3396
+  gpo: https://api.congress.gov/v3/bill/115/s/3396/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3396/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-08-28'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres351-114
+congress: 114
+bill_type: sres
+bill_number: 351
+display_number: S.Res. 351
+title: A resolution designating the week of January 24 through January 30, 2016, as
+  "National School Choice Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-28'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S400; text as passed
+  Senate: CR S348)'
+last_action_date: '2016-01-28'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/351
+  gpo: https://api.congress.gov/v3/bill/114/sres/351/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/351/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2016-01-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S400; text as passed
+    Senate: CR S348)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S400; text as passed Senate: CR S348)'
+  type: Floor
+  chamber: null
+- date: '2016-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres347-115
+congress: 115
+bill_type: sres
+bill_number: 347
+display_number: S.Res. 347
+title: A resolution commemorating the 62nd anniversary of the dedication of Whiteman
+  Air Force Base.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-02'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: 12/01/17 CR S7805-7806;
+  text: 12/01/17 CR S7719-7720)'
+last_action_date: '2017-12-02'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/347
+  gpo: https://api.congress.gov/v3/bill/115/sres/347/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/347/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCaskill, Claire [D-MO]
+  party: D
+  state: MO
+  district: null
+  bioguide_id: M001170
+actions:
+- date: '2017-12-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: 12/01/17 CR S7805-7806;
+    text: 12/01/17 CR S7719-7720)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    12/01/17 CR S7805-7806; text: 12/01/17 CR S7719-7720)'
+  type: Floor
+  chamber: null
+- date: '2017-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

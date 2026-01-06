@@ -1,0 +1,39 @@
+bill_id: s1728-117
+congress: 117
+bill_type: s
+bill_number: 1728
+display_number: S. 1728
+title: Extinction Prevention Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2021-05-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1728
+  gpo: https://api.congress.gov/v3/bill/117/s/1728/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1728/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2021-05-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

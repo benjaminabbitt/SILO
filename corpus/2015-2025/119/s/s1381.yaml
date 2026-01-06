@@ -1,0 +1,39 @@
+bill_id: s1381-119
+congress: 119
+bill_type: s
+bill_number: 1381
+display_number: S. 1381
+title: Protecting Employees and Retirees in Business Bankruptcies Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-09'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S2523-2527)'
+last_action_date: '2025-04-09'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1381
+  gpo: https://api.congress.gov/v3/bill/119/s/1381/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1381/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-04-09'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S2523-2527)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

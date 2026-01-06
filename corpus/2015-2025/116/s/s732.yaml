@@ -1,0 +1,69 @@
+bill_id: s732-116
+congress: 116
+bill_type: s
+bill_number: 732
+display_number: S. 732
+title: AMBER Alert Nationwide Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-07'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-11-17'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/732
+  gpo: https://api.congress.gov/v3/bill/116/s/732/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/732/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2020-11-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S6717-6718)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S6717-6718)'
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6717-6718)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6717-6718)'
+  type: Committee
+  chamber: null
+- date: '2019-03-07'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

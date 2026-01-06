@@ -1,0 +1,48 @@
+bill_id: sres630-117
+congress: 117
+bill_type: sres
+bill_number: 630
+display_number: S.Res. 630
+title: A resolution expressing the support for the designation of the week of May
+  1, 2022, through May 7, 2022, as "National Small Business Week" to celebrate the
+  contributions of small businesses and entrepreneurs in every community in the United
+  States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-11'
+status: died_in_committee
+latest_action: Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent.
+last_action_date: '2022-05-11'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 51
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/630
+  gpo: https://api.congress.gov/v3/bill/117/sres/630/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/630/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2022-05-11'
+  text: Submitted in the Senate, considered, and agreed to without amendment and with
+    a preamble by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-05-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-05-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

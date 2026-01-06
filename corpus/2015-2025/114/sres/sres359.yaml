@@ -1,0 +1,50 @@
+bill_id: sres359-114
+congress: 114
+bill_type: sres
+bill_number: 359
+display_number: S.Res. 359
+title: A resolution celebrating the 10th anniversary of the unification of the air
+  and marine assets of U.S. Customs and Border Protection to establish the Air and
+  Marine Operations of U.S. Customs and Border Protection.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-03'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S571; text as passed
+  Senate: CR S578)'
+last_action_date: '2016-02-03'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/359
+  gpo: https://api.congress.gov/v3/bill/114/sres/359/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/359/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2016-02-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S571; text as passed
+    Senate: CR S578)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S571; text as passed Senate: CR S578)'
+  type: Floor
+  chamber: null
+- date: '2016-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

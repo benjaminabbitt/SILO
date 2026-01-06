@@ -1,0 +1,73 @@
+bill_id: sjres88-119
+congress: 119
+bill_type: sjres
+bill_number: 88
+display_number: S.J.Res. 88
+title: A joint resolution terminating the national emergency declared to impose global
+  tariffs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-07'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-10-31'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/88
+  gpo: https://api.congress.gov/v3/bill/119/sjres/88/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sjres/88/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2025-10-31'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-10-31'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-10-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-10-30'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 51 - 47. Record Vote Number:
+    600. (text: CR S7843)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-30'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    51 - 47. Record Vote Number: 600.'
+  type: Floor
+  chamber: null
+- date: '2025-10-30'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7842-7843)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-30'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-10-30'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-10-07'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

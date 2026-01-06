@@ -1,0 +1,55 @@
+bill_id: sres184-115
+congress: 115
+bill_type: sres
+bill_number: 184
+display_number: S.Res. 184
+title: A resolution relative to the death of James Paul David "Jim" Bunning, former
+  United States Senator for the Commonwealth of Kentucky.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-05'
+status: died_in_committee
+latest_action: Message on Senate action sent to the House.
+last_action_date: '2017-06-08'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/184
+  gpo: https://api.congress.gov/v3/bill/115/sres/184/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/184/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2017-06-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-06-06'
+  text: Star Print ordered on the resolution.
+  type: Floor
+  chamber: senate
+- date: '2017-06-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3244-3245; text: CR
+    S3244)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3244-3245; text: CR S3244)'
+  type: Floor
+  chamber: null
+- date: '2017-06-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

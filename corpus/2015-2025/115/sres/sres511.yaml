@@ -1,0 +1,41 @@
+bill_id: sres511-115
+congress: 115
+bill_type: sres
+bill_number: 511
+display_number: S.Res. 511
+title: A resolution honoring Las Damas de Blanco as the recipient of the 2018 Milton
+  Friedman Prize for Advancing Liberty.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-16'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2727)'
+last_action_date: '2018-05-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/511
+  gpo: https://api.congress.gov/v3/bill/115/sres/511/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/511/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2018-05-16'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2727)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

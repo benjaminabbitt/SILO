@@ -1,0 +1,38 @@
+bill_id: s1303-119
+congress: 119
+bill_type: s
+bill_number: 1303
+display_number: S. 1303
+title: Smithsonian American Women’s History Museum Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2025-04-03'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1303
+  gpo: https://api.congress.gov/v3/bill/119/s/1303/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1303/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-04-03'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

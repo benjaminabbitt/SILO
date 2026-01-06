@@ -1,0 +1,68 @@
+bill_id: s1961-115
+congress: 115
+bill_type: s
+bill_number: 1961
+display_number: S. 1961
+title: SBIR and STTR Oversight and Pilot Program Extension Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-16'
+status: died_on_floor
+latest_action: By Senator Risch from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 115-450.
+last_action_date: '2018-12-20'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1961
+  gpo: https://api.congress.gov/v3/bill/115/s/1961/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1961/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2018-12-20'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-450.
+  type: Floor
+  chamber: senate
+- date: '2018-12-20'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-450.
+  type: Committee
+  chamber: null
+- date: '2018-03-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 349.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-10-16'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

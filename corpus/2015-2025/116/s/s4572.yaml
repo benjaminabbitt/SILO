@@ -1,0 +1,39 @@
+bill_id: s4572-116
+congress: 116
+bill_type: s
+bill_number: 4572
+display_number: S. 4572
+title: Presumptive Benefits for War Fighters Exposed to Burn Pits and Other Toxins
+  Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4572
+  gpo: https://api.congress.gov/v3/bill/116/s/4572/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4572/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2020-09-15'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

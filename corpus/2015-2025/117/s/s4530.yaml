@@ -1,0 +1,40 @@
+bill_id: s4530-117
+congress: 117
+bill_type: s
+bill_number: 4530
+display_number: S. 4530
+title: Building Civic Bridges Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2022-07-14'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4530
+  gpo: https://api.congress.gov/v3/bill/117/s/4530/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4530/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2022-07-14'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

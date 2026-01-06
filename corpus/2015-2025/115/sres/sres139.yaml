@@ -1,0 +1,71 @@
+bill_id: sres139-115
+congress: 115
+bill_type: sres
+bill_number: 139
+display_number: S.Res. 139
+title: A resolution condemning the Government of Iran's state-sponsored persecution
+  of its Baha'i minority and its continued violation of the International Covenants
+  on Human Rights.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-25'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S8276-8277; text: CR S8277)'
+last_action_date: '2017-12-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 33
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/139
+  gpo: https://api.congress.gov/v3/bill/115/sres/139/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/139/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2017-12-21'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S8276-8277; text: CR S8277)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S8276-8277; text:
+    CR S8277)'
+  type: Floor
+  chamber: null
+- date: '2017-12-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 281.
+  type: Calendars
+  chamber: senate
+- date: '2017-12-11'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-12-11'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-12-05'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-04-25'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2533-2534)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

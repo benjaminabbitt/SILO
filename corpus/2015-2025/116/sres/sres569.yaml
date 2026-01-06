@@ -1,0 +1,48 @@
+bill_id: sres569-116
+congress: 116
+bill_type: sres
+bill_number: 569
+display_number: S.Res. 569
+title: A resolution expressing the sense of the Senate that, during Public Service
+  Recognition Week, public servants should be commended for their dedication and continued
+  service to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-11'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2347; text: CR S2343-2344)'
+last_action_date: '2020-05-11'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/569
+  gpo: https://api.congress.gov/v3/bill/116/sres/569/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/569/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sinema, Kyrsten [D-AZ]
+  party: D
+  state: AZ
+  district: null
+  bioguide_id: S001191
+actions:
+- date: '2020-05-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2347; text: CR S2343-2344)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2347; text: CR S2343-2344)'
+  type: Floor
+  chamber: null
+- date: '2020-05-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

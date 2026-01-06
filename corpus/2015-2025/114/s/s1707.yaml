@@ -1,0 +1,128 @@
+bill_id: s1707-114
+congress: 114
+bill_type: s
+bill_number: 1707
+display_number: S. 1707
+title: A bill to designate the Federal building located at 617 Walnut Street in Helena,
+  Arkansas, as the "Jacob Trieber Federal Building, United States Post Office, and
+  United States Court House".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-07'
+status: became_law
+latest_action: 'Became Public Law No: 114-67.'
+last_action_date: '2015-10-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1707
+  gpo: https://api.congress.gov/v3/bill/114/s/1707/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1707/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2015-10-07'
+  text: 'Became Public Law No: 114-67.'
+  type: President
+  chamber: null
+- date: '2015-10-07'
+  text: 'Became Public Law No: 114-67.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-10-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-10-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-09-29'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-09-29'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-09-24'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H6197)'
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H6197)'
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1707.
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: 'Considered under suspension of the rules. (consideration: CR H6197-6198)'
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: Mr. Crawford moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-08-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S6363)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S6363)'
+  type: Floor
+  chamber: null
+- date: '2015-08-05'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent. (consideration: CR S6363)'
+  type: Discharge
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent.(consideration: CR S6363)'
+  type: Committee
+  chamber: null
+- date: '2015-08-05'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-07-07'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S4688; text of measure as introduced:
+    CR S4688)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s1214-115
+congress: 115
+bill_type: s
+bill_number: 1214
+display_number: S. 1214
+title: Hunting, Fishing, and Recreational Shooting Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-24'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2017-05-24'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1214
+  gpo: https://api.congress.gov/v3/bill/115/s/1214/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1214/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2017-05-24'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

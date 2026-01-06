@@ -1,0 +1,50 @@
+bill_id: sres177-115
+congress: 115
+bill_type: sres
+bill_number: 177
+display_number: S.Res. 177
+title: A resolution congratulating the Webster University chess team for winning a
+  record-breaking fifth consecutive national title at the President's Cup collegiate
+  chess championship in New York City.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-24'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3150; text as passed
+  Senate: CR S3150; text of measure as introduced: CR S3148)'
+last_action_date: '2017-05-24'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/177
+  gpo: https://api.congress.gov/v3/bill/115/sres/177/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/177/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCaskill, Claire [D-MO]
+  party: D
+  state: MO
+  district: null
+  bioguide_id: M001170
+actions:
+- date: '2017-05-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3150; text as passed
+    Senate: CR S3150; text of measure as introduced: CR S3148)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3150; text as passed Senate: CR S3150; text of measure as introduced: CR S3148)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

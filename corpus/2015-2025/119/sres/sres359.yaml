@@ -1,0 +1,39 @@
+bill_id: sres359-119
+congress: 119
+bill_type: sres
+bill_number: 359
+display_number: S.Res. 359
+title: A resolution honoring the life of Undersheriff Brandon Gaede and expressing
+  condolences to his family.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-31'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S5009)'
+last_action_date: '2025-07-31'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/359
+  gpo: https://api.congress.gov/v3/bill/119/sres/359/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/359/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2025-07-31'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S5009)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

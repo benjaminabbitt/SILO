@@ -1,0 +1,128 @@
+bill_id: s1031-117
+congress: 117
+bill_type: s
+bill_number: 1031
+display_number: S. 1031
+title: A bill to require the Comptroller General of the United States to conduct a
+  study on disparities associated with race and ethnicity with respect to certain
+  benefits administered by the Secretary of Veterans Affairs, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-25'
+status: became_law
+latest_action: 'Became Public Law No: 117-66.'
+last_action_date: '2021-11-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1031
+  gpo: https://api.congress.gov/v3/bill/117/s/1031/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1031/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2021-11-30'
+  text: 'Became Public Law No: 117-66.'
+  type: President
+  chamber: null
+- date: '2021-11-30'
+  text: 'Became Public Law No: 117-66.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-11-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-11-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-11-15'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-11-15'
+  text: On motion to suspend the rules and pass the bill Agreed to by voice vote.
+  type: Floor
+  chamber: null
+- date: '2021-11-15'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2021-11-15'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1031.
+  type: Floor
+  chamber: null
+- date: '2021-11-15'
+  text: 'Considered under suspension of the rules. (consideration: CR H6251-6252)'
+  type: Floor
+  chamber: null
+- date: '2021-11-15'
+  text: Mr. Takano moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-08-10'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-08-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-08-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S5990)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S5990)'
+  type: Floor
+  chamber: null
+- date: '2021-08-06'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S5990)'
+  type: Discharge
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S5990)'
+  type: Committee
+  chamber: null
+- date: '2021-05-26'
+  text: Committee on Veterans' Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-28'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-03-25'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

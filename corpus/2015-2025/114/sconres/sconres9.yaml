@@ -1,0 +1,41 @@
+bill_id: sconres9-114
+congress: 114
+bill_type: sconres
+bill_number: 9
+display_number: S.Con.Res. 9
+title: A concurrent resolution honoring the life and memory of Reverend Theodore M.
+  Hesburgh, C.S.C., president emeritus of the University of Notre Dame.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S1310)'
+last_action_date: '2015-03-04'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/9
+  gpo: https://api.congress.gov/v3/bill/114/sconres/9/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/9/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2015-03-04'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1310)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

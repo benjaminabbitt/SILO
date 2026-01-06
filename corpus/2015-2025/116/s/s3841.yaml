@@ -1,0 +1,61 @@
+bill_id: s3841-116
+congress: 116
+bill_type: s
+bill_number: 3841
+display_number: S. 3841
+title: A bill to protect 2020 recovery rebates for individuals from assignment or
+  garnishment, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-21'
+status: passed_senate
+latest_action: Ordered held at desk by unanimous consent.
+last_action_date: '2020-07-23'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3841
+  gpo: https://api.congress.gov/v3/bill/116/s/3841/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3841/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2020-07-23'
+  text: Ordered held at desk by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2020-07-23'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S4488-4489)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-23'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-07-23'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent. (consideration:
+    CR S4488-4489)'
+  type: Discharge
+  chamber: senate
+- date: '2020-07-23'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

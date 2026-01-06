@@ -1,0 +1,40 @@
+bill_id: s1881-119
+congress: 119
+bill_type: s
+bill_number: 1881
+display_number: S. 1881
+title: Public Service Worker Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1881
+  gpo: https://api.congress.gov/v3/bill/119/s/1881/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1881/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-05-22'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

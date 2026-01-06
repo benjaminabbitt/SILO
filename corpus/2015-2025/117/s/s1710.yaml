@@ -1,0 +1,39 @@
+bill_id: s1710-117
+congress: 117
+bill_type: s
+bill_number: 1710
+display_number: S. 1710
+title: Resilient Highways Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2021-05-19'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1710
+  gpo: https://api.congress.gov/v3/bill/117/s/1710/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1710/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2021-05-19'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

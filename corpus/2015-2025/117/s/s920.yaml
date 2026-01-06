@@ -1,0 +1,45 @@
+bill_id: s920-117
+congress: 117
+bill_type: s
+bill_number: 920
+display_number: S. 920
+title: Affordable and Safe Prescription Drug Importation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-23'
+status: died_in_committee
+latest_action: Committee on Health, Education, Labor, and Pensions Subcommittee on
+  Primary Health and Retirement Security. Hearings held.
+last_action_date: '2021-03-23'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/920
+  gpo: https://api.congress.gov/v3/bill/117/s/920/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/920/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2021-03-23'
+  text: Committee on Health, Education, Labor, and Pensions Subcommittee on Primary
+    Health and Retirement Security. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-03-23'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

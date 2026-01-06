@@ -1,0 +1,38 @@
+bill_id: s1056-115
+congress: 115
+bill_type: s
+bill_number: 1056
+display_number: S. 1056
+title: Veteran Small Business Export Promotion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+last_action_date: '2017-05-04'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1056
+  gpo: https://api.congress.gov/v3/bill/115/s/1056/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1056/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-05-04'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

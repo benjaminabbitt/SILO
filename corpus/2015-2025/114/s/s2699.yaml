@@ -1,0 +1,40 @@
+bill_id: s2699-114
+congress: 114
+bill_type: s
+bill_number: 2699
+display_number: S. 2699
+title: FAIR Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2016-03-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2699
+  gpo: https://api.congress.gov/v3/bill/114/s/2699/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2699/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2016-03-16'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres213-115
+congress: 115
+bill_type: sres
+bill_number: 213
+display_number: S.Res. 213
+title: A resolution honoring the memory of Dallas Police Department Senior Corporal
+  Lorne Ahrens, Sergeant Michael Smith, Officer Michael Krol, Officer Patrick Zamarripa,
+  and Dallas Area Rapid Transit Police Officer Brent Thompson, who were killed during
+  the attack in Dallas, Texas, that occurred 1 year ago, on July 7, 2016.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-29'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S4695)'
+last_action_date: '2017-08-01'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/213
+  gpo: https://api.congress.gov/v3/bill/115/sres/213/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/213/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2017-08-01'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S4695)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S4695)'
+  type: Floor
+  chamber: null
+- date: '2017-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-06-29'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S3864)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,66 @@
+bill_id: sres336-115
+congress: 115
+bill_type: sres
+bill_number: 336
+display_number: S.Res. 336
+title: A resolution recognizing the seriousness of Polycystic Ovary Syndrome and expressing
+  support for the designation of the month of September 2018 as "Polycystic Ovary
+  Syndrome Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-16'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with amendments and an amended preamble
+  by Unanimous Consent. (text: CR S8278)'
+last_action_date: '2017-12-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/336
+  gpo: https://api.congress.gov/v3/bill/115/sres/336/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/336/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2017-12-21'
+  text: 'Resolution agreed to in Senate with amendments and an amended preamble by
+    Unanimous Consent. (text: CR S8278)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with amendments
+    and an amended preamble by Unanimous Consent.(text: CR S8278)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S8278)'
+  type: Discharge
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S8278)'
+  type: Committee
+  chamber: null
+- date: '2017-11-16'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S7303)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

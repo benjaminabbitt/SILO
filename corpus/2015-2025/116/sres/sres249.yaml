@@ -1,0 +1,47 @@
+bill_id: sres249-116
+congress: 116
+bill_type: sres
+bill_number: 249
+display_number: S.Res. 249
+title: A resolution commemorating the victory of the University of Maryland in the
+  2019 National Collegiate Athletic Association Division I Women's Lacrosse Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-12'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3450; text: CR S3369)'
+last_action_date: '2019-06-12'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/249
+  gpo: https://api.congress.gov/v3/bill/116/sres/249/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/249/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2019-06-12'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3450; text: CR S3369)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-12'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3450; text: CR S3369)'
+  type: Floor
+  chamber: null
+- date: '2019-06-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

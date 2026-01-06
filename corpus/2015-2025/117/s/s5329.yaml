@@ -1,0 +1,108 @@
+bill_id: s5329-117
+congress: 117
+bill_type: s
+bill_number: 5329
+display_number: S. 5329
+title: A bill to amend the Bill Emerson Good Samaritan Food Donation Act to improve
+  the program, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-20'
+status: became_law
+latest_action: 'Became Public Law No: 117-362.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5329
+  gpo: https://api.congress.gov/v3/bill/117/s/5329/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5329/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-362.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-362.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H9958)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 5329.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H9958-9959)'
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Mrs. Peltola moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S9613; text:
+    CR S9613)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

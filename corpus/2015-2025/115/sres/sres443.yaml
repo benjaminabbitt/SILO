@@ -1,0 +1,61 @@
+bill_id: sres443-115
+congress: 115
+bill_type: sres
+bill_number: 443
+display_number: S.Res. 443
+title: A resolution recognizing the 197th anniversary of the independence of Greece
+  and celebrating democracy in Greece and the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-22'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-05-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/443
+  gpo: https://api.congress.gov/v3/bill/115/sres/443/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/443/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2018-05-15'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-05-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S2683)'
+  type: Discharge
+  chamber: senate
+- date: '2018-05-15'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S2683)'
+  type: Committee
+  chamber: null
+- date: '2018-03-22'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1952)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

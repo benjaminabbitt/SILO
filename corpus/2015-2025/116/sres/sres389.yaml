@@ -1,0 +1,49 @@
+bill_id: sres389-116
+congress: 116
+bill_type: sres
+bill_number: 389
+display_number: S.Res. 389
+title: A resolution calling on Congress, schools, and State and local educational
+  agencies to recognize the significant educational implications of dyslexia that
+  must be addressed, and designating October 2019 as "National Dyslexia Awareness
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-30'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S6307; text: CR S6305)'
+last_action_date: '2019-10-30'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/389
+  gpo: https://api.congress.gov/v3/bill/116/sres/389/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/389/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2019-10-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S6307; text: CR S6305)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S6307;
+    text: CR S6305)'
+  type: Floor
+  chamber: null
+- date: '2019-10-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

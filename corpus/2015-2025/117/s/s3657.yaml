@@ -1,0 +1,41 @@
+bill_id: s3657-117
+congress: 117
+bill_type: s
+bill_number: 3657
+display_number: S. 3657
+title: A bill to require the Director of National Intelligence to provide notification
+  to Congress of abandoned United States military equipment used in terrorist attacks.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Select Committee on Intelligence. (text:
+  CR S754)'
+last_action_date: '2022-02-16'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3657
+  gpo: https://api.congress.gov/v3/bill/117/s/3657/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3657/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-02-16'
+  text: 'Read twice and referred to the Select Committee on Intelligence. (text: CR
+    S754)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres579-115
+congress: 115
+bill_type: sres
+bill_number: 579
+display_number: S.Res. 579
+title: A resolution honoring the life, accomplishments, and legacy of Nelson Mandela
+  on the centenary of his birth
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S5070-5071)'
+last_action_date: '2018-07-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/579
+  gpo: https://api.congress.gov/v3/bill/115/sres/579/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/579/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2018-07-18'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5070-5071)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

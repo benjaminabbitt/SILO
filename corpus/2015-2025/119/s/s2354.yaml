@@ -1,0 +1,49 @@
+bill_id: s2354-119
+congress: 119
+bill_type: s
+bill_number: 2354
+display_number: S. 2354
+title: Commerce, Justice, Science, and Related Agencies Appropriations Act, 2026
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-17'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 122.
+last_action_date: '2025-07-17'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2354
+  gpo: https://api.congress.gov/v3/bill/119/s/2354/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2354/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-07-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 122.
+  type: Calendars
+  chamber: senate
+- date: '2025-07-17'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 119-44.
+  type: Committee
+  chamber: senate
+- date: '2025-07-17'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 119-44.
+  type: Committee
+  chamber: null
+- date: '2025-07-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

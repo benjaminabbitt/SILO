@@ -1,0 +1,41 @@
+bill_id: sres437-115
+congress: 115
+bill_type: sres
+bill_number: 437
+display_number: S.Res. 437
+title: A resolution supporting the goals of World Tuberculosis Day to raise awareness
+  about tuberculosis.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S1792-1793)'
+last_action_date: '2018-03-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/437
+  gpo: https://api.congress.gov/v3/bill/115/sres/437/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/437/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2018-03-19'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1792-1793)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

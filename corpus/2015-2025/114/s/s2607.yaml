@@ -1,0 +1,60 @@
+bill_id: s2607-114
+congress: 114
+bill_type: s
+bill_number: 2607
+display_number: S. 2607
+title: DIGIT Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-01'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 652.
+last_action_date: '2016-09-27'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2607
+  gpo: https://api.congress.gov/v3/bill/114/s/2607/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2607/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2016-09-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 652.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute and an amendment to the title.
+    With written report No. 114-364.
+  type: Committee
+  chamber: senate
+- date: '2016-09-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute and an amendment to the title.
+    With written report No. 114-364.
+  type: Committee
+  chamber: null
+- date: '2016-04-27'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-01'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

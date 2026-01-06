@@ -1,0 +1,44 @@
+bill_id: s3969-116
+congress: 116
+bill_type: s
+bill_number: 3969
+display_number: S. 3969
+title: Aircraft Safety and Certification Reform Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-16'
+status: died_on_floor
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  with an amendment in the nature of a substitute favorably.
+last_action_date: '2020-11-18'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3969
+  gpo: https://api.congress.gov/v3/bill/116/s/3969/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3969/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-11-18'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-06-16'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

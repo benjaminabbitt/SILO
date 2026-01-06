@@ -1,0 +1,59 @@
+bill_id: sres331-116
+congress: 116
+bill_type: sres
+bill_number: 331
+display_number: S.Res. 331
+title: A resolution instructing the managers on the part of the Senate on the bill
+  S. 1790 (116th Congress) to insist upon the inclusion of the provisions of S. 2118
+  (116th Congress) (relating to the prohibition of United States persons from dealing
+  in certain information and communications technology or services from foreign adversaries
+  and requiring the approval of Congress to terminate certain export controls in effect
+  with respect to Huawei Technologies Co. Ltd.).
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-25'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote.
+  91 - 4. Record Vote Number: 303. (text: CR S5708)'
+last_action_date: '2019-09-25'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/331
+  gpo: https://api.congress.gov/v3/bill/116/sres/331/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/331/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2019-09-25'
+  text: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote. 91 - 4.
+    Record Vote Number: 303. (text: CR S5708)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Yea-Nay Vote. 91 - 4. Record Vote Number: 303.(text: CR S5708)'
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5681,
+    S5692)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: Submitted in the Senate.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

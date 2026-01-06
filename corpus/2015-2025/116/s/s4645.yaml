@@ -1,0 +1,39 @@
+bill_id: s4645-116
+congress: 116
+bill_type: s
+bill_number: 4645
+display_number: S. 4645
+title: Amy and Jocelyn Gannon Helicopter Tour Safety Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2020-09-22'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4645
+  gpo: https://api.congress.gov/v3/bill/116/s/4645/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4645/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2020-09-22'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

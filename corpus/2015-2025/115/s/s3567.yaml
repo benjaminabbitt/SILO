@@ -1,0 +1,38 @@
+bill_id: s3567-115
+congress: 115
+bill_type: s
+bill_number: 3567
+display_number: S. 3567
+title: No Internment Camps Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2018-10-10'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3567
+  gpo: https://api.congress.gov/v3/bill/115/s/3567/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3567/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-10-10'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres218-115
+congress: 115
+bill_type: sres
+bill_number: 218
+display_number: S.Res. 218
+title: A resolution celebrating and reaffirming the strategic partnership between
+  the United States and Romania on the twentieth anniversary of its inception.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S3923-3924)'
+last_action_date: '2017-07-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/218
+  gpo: https://api.congress.gov/v3/bill/115/sres/218/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/218/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2017-07-11'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S3923-3924)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

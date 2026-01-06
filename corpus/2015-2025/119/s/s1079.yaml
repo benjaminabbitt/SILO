@@ -1,0 +1,38 @@
+bill_id: s1079-119
+congress: 119
+bill_type: s
+bill_number: 1079
+display_number: S. 1079
+title: Restoring Law and Order Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-14'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-03-14'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1079
+  gpo: https://api.congress.gov/v3/bill/119/s/1079/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1079/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-03-14'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

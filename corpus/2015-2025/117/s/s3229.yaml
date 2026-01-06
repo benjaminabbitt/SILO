@@ -1,0 +1,39 @@
+bill_id: s3229-117
+congress: 117
+bill_type: s
+bill_number: 3229
+display_number: S. 3229
+title: Cattle Price Discovery and Transparency Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-11-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2021-11-17'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3229
+  gpo: https://api.congress.gov/v3/bill/117/s/3229/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3229/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2021-11-17'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

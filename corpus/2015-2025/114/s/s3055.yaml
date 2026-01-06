@@ -1,0 +1,120 @@
+bill_id: s3055-114
+congress: 114
+bill_type: s
+bill_number: 3055
+display_number: S. 3055
+title: Department of Veterans Affairs Dental Insurance Reauthorization Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-14'
+status: became_law
+latest_action: 'Became Public Law No: 114-218.'
+last_action_date: '2016-07-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3055
+  gpo: https://api.congress.gov/v3/bill/114/s/3055/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3055/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2016-07-29'
+  text: 'Became Public Law No: 114-218.'
+  type: President
+  chamber: null
+- date: '2016-07-29'
+  text: 'Became Public Law No: 114-218.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-29'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-07-29'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-07-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-07-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: 'On passage Passed without objection. (text: CR H4974)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H4974)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: 'Considered by unanimous consent. (consideration: CR H4974)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Mr. Wenstrup asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S5036)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S5036)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S5035-5036)'
+  type: Discharge
+  chamber: senate
+- date: '2016-07-13'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S5035-5036)'
+  type: Committee
+  chamber: null
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2016-06-14'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

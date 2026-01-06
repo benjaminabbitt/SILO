@@ -1,0 +1,42 @@
+bill_id: sres109-115
+congress: 115
+bill_type: sres
+bill_number: 109
+display_number: S.Res. 109
+title: A resolution encouraging the Government of Pakistan to release Aasiya Noreen,
+  internationally known as Asia Bibi, and reform its religiously intolerant laws regarding
+  blasphemy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2217-2218)'
+last_action_date: '2017-04-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/109
+  gpo: https://api.congress.gov/v3/bill/115/sres/109/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/109/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2017-04-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2217-2218)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

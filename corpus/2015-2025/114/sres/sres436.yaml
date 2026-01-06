@@ -1,0 +1,69 @@
+bill_id: sres436-114
+congress: 114
+bill_type: sres
+bill_number: 436
+display_number: S.Res. 436
+title: A resolution supporting the goals and ideals of World Malaria Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-21'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S2649-2650; text: CR S2649-2650)'
+last_action_date: '2016-05-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/436
+  gpo: https://api.congress.gov/v3/bill/114/sres/436/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/436/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-05-09'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S2649-2650; text: CR S2649-2650)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-09'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S2649-2650; text:
+    CR S2649-2650)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 451.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-21'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2393-2394)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

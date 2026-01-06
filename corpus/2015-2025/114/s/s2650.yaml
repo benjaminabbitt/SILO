@@ -1,0 +1,62 @@
+bill_id: s2650-114
+congress: 114
+bill_type: s
+bill_number: 2650
+display_number: S. 2650
+title: United States Appreciation for Olympians and Paralympians Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-08'
+status: passed_senate
+latest_action: Ordered held at desk.
+last_action_date: '2016-07-12'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2650
+  gpo: https://api.congress.gov/v3/bill/114/s/2650/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2650/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-07-12'
+  text: Ordered held at desk.
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S5011)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S5011)'
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent. (consideration:
+    CR S5010-5011)'
+  type: Discharge
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent.(consideration:
+    CR S5010-5011)'
+  type: Committee
+  chamber: null
+- date: '2016-03-08'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S1346)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

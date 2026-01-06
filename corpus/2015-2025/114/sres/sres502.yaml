@@ -1,0 +1,50 @@
+bill_id: sres502-114
+congress: 114
+bill_type: sres
+bill_number: 502
+display_number: S.Res. 502
+title: A resolution designating June 20, 2016, as "American Eagle Day" and celebrating
+  the recovery and restoration of the bald eagle, the national symbol of the United
+  States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-20'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4361-4362, S4371;
+  text as passed Senate: CR S4361-4362)'
+last_action_date: '2016-06-20'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/502
+  gpo: https://api.congress.gov/v3/bill/114/sres/502/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/502/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2016-06-20'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4361-4362, S4371; text
+    as passed Senate: CR S4361-4362)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-20'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4361-4362, S4371; text as passed Senate: CR S4361-4362)'
+  type: Floor
+  chamber: null
+- date: '2016-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

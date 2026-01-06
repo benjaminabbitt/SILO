@@ -1,0 +1,126 @@
+bill_id: s2101-115
+congress: 115
+bill_type: s
+bill_number: 2101
+display_number: S. 2101
+title: USS Indianapolis Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-08'
+status: became_law
+latest_action: 'Became Public Law No: 115-338.'
+last_action_date: '2018-12-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 70
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2101
+  gpo: https://api.congress.gov/v3/bill/115/s/2101/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2101/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2018-12-20'
+  text: 'Became Public Law No: 115-338.'
+  type: President
+  chamber: null
+- date: '2018-12-20'
+  text: 'Became Public Law No: 115-338.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-12-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'On passage Passed without objection. (text: CR H10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Considered by unanimous consent. (consideration: CR H10157)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on Financial Services discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on Financial Services discharged.
+  type: Committee
+  chamber: null
+- date: '2018-12-12'
+  text: Mr. Barr asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2018-08-03'
+  text: Referred to the House Committee on Financial Services.
+  type: IntroReferral
+  chamber: null
+- date: '2018-08-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-08-01'
+  text: 'Passed Senate with amendments by Unanimous Consent. (text: CR S5560-5561)'
+  type: Floor
+  chamber: senate
+- date: '2018-08-01'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(text:
+    CR S5560-5561)'
+  type: Floor
+  chamber: null
+- date: '2018-08-01'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5560-5561)'
+  type: Floor
+  chamber: senate
+- date: '2018-08-01'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-08-01'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-11-08'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

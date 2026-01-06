@@ -1,0 +1,61 @@
+bill_id: sres257-114
+congress: 114
+bill_type: sres
+bill_number: 257
+display_number: S.Res. 257
+title: A resolution congratulating Captain Kristen Griest and First Lieutenant Shaye
+  Haver on their graduation from Ranger School.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-17'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-09-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/257
+  gpo: https://api.congress.gov/v3/bill/114/sres/257/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/257/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2015-09-21'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-09-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-09-21'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S6855)'
+  type: Discharge
+  chamber: senate
+- date: '2015-09-21'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S6855)'
+  type: Committee
+  chamber: null
+- date: '2015-09-17'
+  text: 'Referred to the Committee on Armed Services. (Sponsor introductory remarks
+    on measure: CR S6816; text of measure as introduced: CR S6816)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

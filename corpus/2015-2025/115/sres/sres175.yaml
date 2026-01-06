@@ -1,0 +1,47 @@
+bill_id: sres175-115
+congress: 115
+bill_type: sres
+bill_number: 175
+display_number: S.Res. 175
+title: A resolution recognizing the 100th anniversary of the commissioned officer
+  corps of the National Oceanic and Atmospheric Administration.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-22'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3073; text: CR S3072)'
+last_action_date: '2017-05-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/175
+  gpo: https://api.congress.gov/v3/bill/115/sres/175/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/175/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2017-05-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3073; text: CR S3072)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3073; text: CR S3072)'
+  type: Floor
+  chamber: null
+- date: '2017-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

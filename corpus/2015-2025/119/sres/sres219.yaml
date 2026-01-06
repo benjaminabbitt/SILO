@@ -1,0 +1,40 @@
+bill_id: sres219-119
+congress: 119
+bill_type: sres
+bill_number: 219
+display_number: S.Res. 219
+title: A resolution directing the Senate Legal Counsel to bring a civil action in
+  the name of the United States Senate to enforce the Foreign Emoluments Clause contained
+  in clause 8 of section 9 of article I of the Constitution of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-13'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text: CR S2898)'
+last_action_date: '2025-05-13'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/219
+  gpo: https://api.congress.gov/v3/bill/119/sres/219/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/219/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-05-13'
+  text: 'Referred to the Committee on Rules and Administration. (text: CR S2898)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

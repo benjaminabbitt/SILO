@@ -1,0 +1,59 @@
+bill_id: sres585-117
+congress: 117
+bill_type: sres
+bill_number: 585
+display_number: S.Res. 585
+title: A resolution honoring the life, achievements, and legacy of the Honorable Madeleine
+  K. Albright.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-07'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 4/7/2022 CR S2097)'
+last_action_date: '2022-04-26'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/585
+  gpo: https://api.congress.gov/v3/bill/117/sres/585/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-04-26'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 4/7/2022 CR S2097)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-26'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 4/7/2022 CR S2097)'
+  type: Floor
+  chamber: null
+- date: '2022-04-26'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2170)'
+  type: Discharge
+  chamber: senate
+- date: '2022-04-26'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-04-07'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2097)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,90 @@
+bill_id: s286-114
+congress: 114
+bill_type: s
+bill_number: 286
+display_number: S. 286
+title: Department of the Interior Tribal Self-Governance Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-28'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+last_action_date: '2015-08-04'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/286
+  gpo: https://api.congress.gov/v3/bill/114/s/286/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/286/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2015-08-04'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2015-07-22'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2015-07-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-07-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-07-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-07-07'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-07-07'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-07-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4802)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 102.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-22'
+  text: Committee on Indian Affairs. Reported by Senator Barrasso without amendment.
+    With written report No. 114-60.
+  type: Committee
+  chamber: senate
+- date: '2015-05-22'
+  text: Committee on Indian Affairs. Reported by Senator Barrasso without amendment.
+    With written report No. 114-60.
+  type: Committee
+  chamber: null
+- date: '2015-02-04'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-01-28'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory
+    remarks on measure: CR S591)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

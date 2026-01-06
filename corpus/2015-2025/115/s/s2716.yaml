@@ -1,0 +1,39 @@
+bill_id: s2716-115
+congress: 115
+bill_type: s
+bill_number: 2716
+display_number: S. 2716
+title: A bill to direct the Secretary of State to develop a strategy to regain observer
+  status for Taiwan in the World Health Organization, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2018-04-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2716
+  gpo: https://api.congress.gov/v3/bill/115/s/2716/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2716/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2018-04-19'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

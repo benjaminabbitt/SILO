@@ -1,0 +1,165 @@
+bill_id: s3905-117
+congress: 117
+bill_type: s
+bill_number: 3905
+display_number: S. 3905
+title: Preventing Organizational Conflicts of Interest in Federal Acquisition Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-23'
+status: became_law
+latest_action: 'Became Public Law No: 117-324.'
+last_action_date: '2022-12-27'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3905
+  gpo: https://api.congress.gov/v3/bill/117/s/3905/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3905/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-324.'
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-324.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'On passage Passed by the Yeas and Nays: 219 - 205 (Roll no. 524). (text:
+    CR H9837)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 219 -
+    205 (Roll no. 524).'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Considered as unfinished business. (consideration: CR H9840-9841)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 3905, the Chair
+    put the question on passage of the bill and by voice vote, announced that the
+    ayes had prevailed. Mr. Keller demanded the yeas and nays and the Chair postponed
+    further proceedings until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: DEBATE - The House proceeded with one hour of debate on S. 3905.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Rule provides for consideration of H.R. 1948, S. 3905 and S. 4003. Rule provides
+    for one hour of general debate each for H.R. 1948, S. 3905, S. 4003. Rule provides
+    for one hour of general debate on the Senate amendment to H.R. 1437. Rule provides
+    that H. Res. 1516 and H. Con. Res. 124 are adopted. Rule provides that the House
+    shall be considered to have taken from the Speaker's table H.R. 2617, with the
+    Senate amendments thereto, to have concurred in the Senate amendments numbered
+    1, 2, 3, and 5, and to have concurred in the Senate amendment numbered 4 with
+    an amendment consisting of the text of Rules Committee Print 117-73.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Considered under the provisions of rule H. Res. 1518. (consideration: CR
+    H9745-9752)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Rules Committee Resolution H. Res. 1518 Reported to House. Rule provides for
+    consideration of H.R. 1948, S. 3905 and S. 4003. Rule provides for one hour of
+    general debate each for H.R. 1948, S. 3905, S. 4003. Rule provides for one hour
+    of general debate on the Senate amendment to H.R. 1437. Rule provides that H.
+    Res. 1516 and H. Con. Res. 124 are adopted. Rule provides that the House shall
+    be considered to have taken from the Speaker's table H.R. 2617, with the Senate
+    amendments thereto, to have concurred in the Senate amendments numbered 1, 2,
+    3, and 5, and to have concurred in the Senate amendment numbered 4 with an amendment
+    consisting of the text of Rules Committee Print 117-73.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S3825-3826)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S3825-3826)'
+  type: Floor
+  chamber: null
+- date: '2022-08-01'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3825-3826)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-08-01'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-03-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

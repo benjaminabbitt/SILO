@@ -1,0 +1,77 @@
+bill_id: sconres46-116
+congress: 116
+bill_type: sconres
+bill_number: 46
+display_number: S.Con.Res. 46
+title: A concurrent resolution to correct the enrollment of S. 2330.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-23'
+status: died_in_committee
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2020-10-01'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/46
+  gpo: https://api.congress.gov/v3/bill/116/sconres/46/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/46/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-10-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'On agreeing to the resolution Agreed to without objection. (text: CR H5159)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Considered by unanimous consent. (consideration: CR H5159)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: Ms. Bass asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2020-09-24'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-09-24'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-09-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-09-23'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S5825; text: CR S5837)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-23'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-09-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

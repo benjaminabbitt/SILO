@@ -1,0 +1,40 @@
+bill_id: s1588-114
+congress: 114
+bill_type: s
+bill_number: 1588
+display_number: S. 1588
+title: Mental Health in Schools Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2015-06-16'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1588
+  gpo: https://api.congress.gov/v3/bill/114/s/1588/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1588/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Franken, Al [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: F000457
+actions:
+- date: '2015-06-16'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

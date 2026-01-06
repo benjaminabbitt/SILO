@@ -1,0 +1,42 @@
+bill_id: s2407-114
+congress: 114
+bill_type: s
+bill_number: 2407
+display_number: S. 2407
+title: A bill to posthumously award the Congressional Gold Medal to each of J. Christopher
+  Stevens, Glen Doherty, Tyrone Woods, and Sean Smith in recognition of their contributions
+  to the Nation.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (Sponsor introductory remarks on measure: CR S8725-8726)'
+last_action_date: '2015-12-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2407
+  gpo: https://api.congress.gov/v3/bill/114/s/2407/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2407/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2015-12-16'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (Sponsor introductory remarks on measure: CR S8725-8726)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

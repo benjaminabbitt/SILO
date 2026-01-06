@@ -1,0 +1,40 @@
+bill_id: s1367-114
+congress: 114
+bill_type: s
+bill_number: 1367
+display_number: S. 1367
+title: A bill to amend the Federal Home Loan Bank Act with respect to membership eligibility
+  of certain institutions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2015-05-18'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1367
+  gpo: https://api.congress.gov/v3/bill/114/s/1367/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2015-05-18'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s1982-117
+congress: 117
+bill_type: s
+bill_number: 1982
+display_number: S. 1982
+title: A bill to amend the Internal Revenue Code of 1986 for purposes of the tax on
+  private foundation excess business holdings to treat as outstanding any employee-owned
+  stock purchased by a business enterprise pursuant to certain employee stock ownership
+  retirement plans.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2021-06-09'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1982
+  gpo: https://api.congress.gov/v3/bill/117/s/1982/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1982/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2021-06-09'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

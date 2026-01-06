@@ -1,0 +1,38 @@
+bill_id: s485-115
+congress: 115
+bill_type: s
+bill_number: 485
+display_number: S. 485
+title: Stewardship End Result Contracting Improvement Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-01'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2017-03-01'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/485
+  gpo: https://api.congress.gov/v3/bill/115/s/485/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/485/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2017-03-01'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

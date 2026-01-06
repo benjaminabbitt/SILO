@@ -1,0 +1,39 @@
+bill_id: s3334-119
+congress: 119
+bill_type: s
+bill_number: 3334
+display_number: S. 3334
+title: A bill to prohibit reductions in the workforce at the Drug Enforcement Administration,
+  and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3334
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2025-12-03'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

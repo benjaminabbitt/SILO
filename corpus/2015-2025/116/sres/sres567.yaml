@@ -1,0 +1,71 @@
+bill_id: sres567-116
+congress: 116
+bill_type: sres
+bill_number: 567
+display_number: S.Res. 567
+title: A resolution commending career professionals at the Department of State for
+  their extensive efforts to repatriate United States citizens and legal permanent
+  residents during the COVID-19 pandemic.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-07'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S2922; text 05/07/2020 CR S2328-2329)'
+last_action_date: '2020-06-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/567
+  gpo: https://api.congress.gov/v3/bill/116/sres/567/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/567/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2020-06-11'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S2922; text 05/07/2020 CR S2328-2329)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S2922; text 05/07/2020
+    CR S2328-2329)'
+  type: Floor
+  chamber: null
+- date: '2020-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 474.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-05-07'
+  text: 'Referred to the Committee on Foreign Relations. (Sponsor introductory remarks
+    on measure: CR S2329)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

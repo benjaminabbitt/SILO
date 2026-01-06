@@ -1,0 +1,57 @@
+bill_id: sres247-119
+congress: 119
+bill_type: sres
+bill_number: 247
+display_number: S.Res. 247
+title: A resolution designating May 2025 as "National Wildfire Preparedness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2025-06-16'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/247
+  gpo: https://api.congress.gov/v3/bill/119/sres/247/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/247/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-06-16'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-06-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-16'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-06-16'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-05-22'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3120-3121)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

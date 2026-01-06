@@ -1,0 +1,50 @@
+bill_id: sres209-114
+congress: 114
+bill_type: sres
+bill_number: 209
+display_number: S.Res. 209
+title: A resolution designating the Ulysses S. Grant Association as the organization
+  to implement the bicentennial celebration of the birth of Ulysses S. Grant, Civil
+  War General and 2-term President of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-23'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4554; text as passed
+  Senate: CR S4549-4550)'
+last_action_date: '2015-06-23'
+summary: null
+policy_area: Social Sciences and History
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/209
+  gpo: https://api.congress.gov/v3/bill/114/sres/209/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/209/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2015-06-23'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4554; text as passed
+    Senate: CR S4549-4550)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-23'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4554; text as passed Senate: CR S4549-4550)'
+  type: Floor
+  chamber: null
+- date: '2015-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

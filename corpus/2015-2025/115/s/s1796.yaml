@@ -1,0 +1,38 @@
+bill_id: s1796-115
+congress: 115
+bill_type: s
+bill_number: 1796
+display_number: S. 1796
+title: Upholding America's Nuclear Commitments Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2017-09-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1796
+  gpo: https://api.congress.gov/v3/bill/115/s/1796/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1796/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2017-09-12'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

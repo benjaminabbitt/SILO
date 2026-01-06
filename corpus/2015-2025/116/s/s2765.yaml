@@ -1,0 +1,68 @@
+bill_id: s2765-116
+congress: 116
+bill_type: s
+bill_number: 2765
+display_number: S. 2765
+title: Bipartisan Congressional Budget Reform Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-31'
+status: died_on_floor
+latest_action: By Senator Enzi from Committee on the Budget filed written report.
+  Report No. 116-325. Additional views filed.
+last_action_date: '2020-12-15'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2765
+  gpo: https://api.congress.gov/v3/bill/116/s/2765/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2765/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2020-12-15'
+  text: By Senator Enzi from Committee on the Budget filed written report. Report
+    No. 116-325. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2020-12-15'
+  text: By Senator Enzi from Committee on the Budget filed written report. Report
+    No. 116-325. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2019-11-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 306.
+  type: Calendars
+  chamber: senate
+- date: '2019-11-13'
+  text: Committee on the Budget. Reported by Senator Enzi with an amendment in the
+    nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-11-13'
+  text: Committee on the Budget. Reported by Senator Enzi with an amendment in the
+    nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-11-06'
+  text: Committee on the Budget. Ordered to be reported with an amendment in the nature
+    of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-10-31'
+  text: Read twice and referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

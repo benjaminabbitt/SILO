@@ -1,0 +1,61 @@
+bill_id: s4573-117
+congress: 117
+bill_type: s
+bill_number: 4573
+display_number: S. 4573
+title: Electoral Count Reform and Presidential Transition Improvement Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-20'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 529.
+last_action_date: '2022-10-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4573
+  gpo: https://api.congress.gov/v3/bill/117/s/4573/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4573/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 529.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Rules and Administration. Reported by Senator Klobuchar under
+    authority of the order of the Senate of 10/14/2022 with an amendment in the nature
+    of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on Rules and Administration. Reported by Senator Klobuchar under
+    authority of the order of the Senate of 10/14/2022 with an amendment in the nature
+    of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-09-27'
+  text: Committee on Rules and Administration. Ordered to be reported with an amendment
+    favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-07-20'
+  text: 'Read twice and referred to the Committee on Rules and Administration. (Sponsor
+    introductory remarks on measure: CR S3545-3546)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

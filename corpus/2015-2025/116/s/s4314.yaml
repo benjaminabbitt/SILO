@@ -1,0 +1,38 @@
+bill_id: s4314-116
+congress: 116
+bill_type: s
+bill_number: 4314
+display_number: S. 4314
+title: RETAIN Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-23'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text: CR S4475-4476)'
+last_action_date: '2020-07-23'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4314
+  gpo: https://api.congress.gov/v3/bill/116/s/4314/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4314/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2020-07-23'
+  text: 'Read twice and referred to the Committee on Finance. (text: CR S4475-4476)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

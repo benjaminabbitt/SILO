@@ -1,0 +1,59 @@
+bill_id: sres72-116
+congress: 116
+bill_type: sres
+bill_number: 72
+display_number: S.Res. 72
+title: A resolution honoring the 100th anniversary of Fort Benning in Columbus, Georgia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-14'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 2/14/2019 S1387-1388)'
+last_action_date: '2019-03-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/72
+  gpo: https://api.congress.gov/v3/bill/116/sres/72/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/72/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2019-03-26'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 2/14/2019 S1387-1388)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-26'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 2/14/2019 S1387-1388)'
+  type: Floor
+  chamber: null
+- date: '2019-03-26'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S2000)'
+  type: Discharge
+  chamber: senate
+- date: '2019-03-26'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S2000)'
+  type: Committee
+  chamber: null
+- date: '2019-02-14'
+  text: Referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

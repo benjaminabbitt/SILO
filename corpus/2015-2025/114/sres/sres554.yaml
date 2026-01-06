@@ -1,0 +1,42 @@
+bill_id: sres554-114
+congress: 114
+bill_type: sres
+bill_number: 554
+display_number: S.Res. 554
+title: A resolution honoring the life of Jacob Wetterling and the efforts of Patty
+  Wetterling and the Wetterling family to find abducted children and support their
+  families.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S5673)'
+last_action_date: '2016-09-13'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/554
+  gpo: https://api.congress.gov/v3/bill/114/sres/554/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/554/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2016-09-13'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S5673)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

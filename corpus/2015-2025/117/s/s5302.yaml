@@ -1,0 +1,38 @@
+bill_id: s5302-117
+congress: 117
+bill_type: s
+bill_number: 5302
+display_number: S. 5302
+title: Health Savings Accounts For All Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-12-20'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5302
+  gpo: https://api.congress.gov/v3/bill/117/s/5302/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5302/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2022-12-20'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

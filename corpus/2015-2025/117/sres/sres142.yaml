@@ -1,0 +1,40 @@
+bill_id: sres142-117
+congress: 117
+bill_type: sres
+bill_number: 142
+display_number: S.Res. 142
+title: A resolution recognizing the importance of the United States-Japan relationship
+  to safeguarding global security, prosperity, and human rights and welcoming the
+  visit of Prime Minister Yoshihide Suga to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1835-1836)'
+last_action_date: '2021-03-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/142
+  gpo: https://api.congress.gov/v3/bill/117/sres/142/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/142/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-03-25'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1835-1836)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,45 @@
+bill_id: s3463-117
+congress: 117
+bill_type: s
+bill_number: 3463
+display_number: S. 3463
+title: COVID Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-10'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 243.
+last_action_date: '2022-01-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3463
+  gpo: https://api.congress.gov/v3/bill/117/s/3463/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3463/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2022-01-18'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 243.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

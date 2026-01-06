@@ -1,0 +1,81 @@
+bill_id: s215-115
+congress: 115
+bill_type: s
+bill_number: 215
+display_number: S. 215
+title: A bill to authorize the Federal Energy Regulatory Commission to issue an order
+  continuing a stay of a hydroelectric license for the Mahoney Lake hydroelectric
+  project in the State of Alaska, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-24'
+status: passed_senate
+latest_action: Referred to the House Committee on Energy and Commerce.
+last_action_date: '2018-07-03'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/215
+  gpo: https://api.congress.gov/v3/bill/115/s/215/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/215/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2018-07-03'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2018-07-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-06-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S4809; text: CR S4809)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S4809; text: CR S4809)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 96.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-77.
+  type: Committee
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-77.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-24'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

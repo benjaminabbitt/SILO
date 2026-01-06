@@ -1,0 +1,41 @@
+bill_id: sres792-117
+congress: 117
+bill_type: sres
+bill_number: 792
+display_number: S.Res. 792
+title: A resolution expressing support for the designation of November 2022 as "National
+  Alpha-1 Antitrypsin Deficiency Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S4973)'
+last_action_date: '2022-09-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/792
+  gpo: https://api.congress.gov/v3/bill/117/sres/792/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/792/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2022-09-22'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S4973)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

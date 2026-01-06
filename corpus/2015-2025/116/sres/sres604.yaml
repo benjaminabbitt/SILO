@@ -1,0 +1,42 @@
+bill_id: sres604-116
+congress: 116
+bill_type: sres
+bill_number: 604
+display_number: S.Res. 604
+title: A resolution expressing the sense of the Senate that the Senate should not
+  vote on the nomination of Michael Pack to be Chief Executive Officer of the United
+  States Agency for Global Media unless and until Michael Pack corrects his false
+  statements to the Committee on Foreign Relations of the Senate and the Internal
+  Revenue Service.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text: CR S2698-2699)'
+last_action_date: '2020-06-03'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/604
+  gpo: https://api.congress.gov/v3/bill/116/sres/604/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/604/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2020-06-03'
+  text: 'Referred to the Committee on Rules and Administration. (text: CR S2698-2699)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,68 @@
+bill_id: s1685-114
+congress: 114
+bill_type: s
+bill_number: 1685
+display_number: S. 1685
+title: Amateur Radio Parity Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-25'
+status: died_on_floor
+latest_action: By Senator Thune from Committee on Commerce, Science, and Transportation
+  filed written report. Report No. 114-400. Additional views filed.
+last_action_date: '2016-12-09'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1685
+  gpo: https://api.congress.gov/v3/bill/114/s/1685/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1685/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-12-09'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 114-400. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2016-12-09'
+  text: By Senator Thune from Committee on Commerce, Science, and Transportation filed
+    written report. Report No. 114-400. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2016-12-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 700.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-12-06'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-11-18'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-25'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

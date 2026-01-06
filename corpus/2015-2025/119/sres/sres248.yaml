@@ -1,0 +1,41 @@
+bill_id: sres248-119
+congress: 119
+bill_type: sres
+bill_number: 248
+display_number: S.Res. 248
+title: A resolution expressing the need for the Federal Government to establish a
+  national biodiversity strategy for protecting biodiversity for current and future
+  generations.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text:
+  CR S3121-3122)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/248
+  gpo: https://api.congress.gov/v3/bill/119/sres/248/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/248/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-05-22'
+  text: 'Referred to the Committee on Environment and Public Works. (text: CR S3121-3122)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

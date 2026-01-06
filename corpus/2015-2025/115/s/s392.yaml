@@ -1,0 +1,59 @@
+bill_id: s392-115
+congress: 115
+bill_type: s
+bill_number: 392
+display_number: S. 392
+title: 400 Years of African-American History Commission Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-15'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 81.
+last_action_date: '2017-05-16'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/392
+  gpo: https://api.congress.gov/v3/bill/115/s/392/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/392/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2017-05-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 81.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-16'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-63.
+  type: Committee
+  chamber: senate
+- date: '2017-05-16'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-63.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-15'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S1219)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

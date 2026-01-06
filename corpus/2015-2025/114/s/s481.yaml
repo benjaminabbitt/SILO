@@ -1,0 +1,59 @@
+bill_id: s481-114
+congress: 114
+bill_type: s
+bill_number: 481
+display_number: S. 481
+title: Improving Regulatory Transparency for New Medical Therapies Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-12'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 245.
+last_action_date: '2015-10-01'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/481
+  gpo: https://api.congress.gov/v3/bill/114/s/481/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/481/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2015-10-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 245.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-01'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-10-01'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-09-30'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-02-12'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

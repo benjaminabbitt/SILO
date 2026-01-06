@@ -1,0 +1,45 @@
+bill_id: s3350-119
+congress: 119
+bill_type: s
+bill_number: 3350
+display_number: S. 3350
+title: A bill to amend title XVIII of the Social Security Act to improve the way beneficiaries
+  are assigned under the Medicare shared savings program by also basing such assignment
+  on primary care services furnished by nurse practitioners, physician assistants,
+  and clinical nurse specialists.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text: CR S8512)'
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3350
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2025-12-04'
+  text: 'Read twice and referred to the Committee on Finance. (text: CR S8512)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

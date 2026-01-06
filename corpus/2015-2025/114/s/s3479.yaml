@@ -1,0 +1,40 @@
+bill_id: s3479-114
+congress: 114
+bill_type: s
+bill_number: 3479
+display_number: S. 3479
+title: A bill to amend the Internal Revenue Code of 1986 to allow unpopulated census
+  tracts that are contiguous to low-income communities to be treated as low-income
+  communities under the new markets tax credit.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-11-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2016-11-17'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3479
+  gpo: https://api.congress.gov/v3/bill/114/s/3479/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3479/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2016-11-17'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

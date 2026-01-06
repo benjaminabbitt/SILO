@@ -1,0 +1,61 @@
+bill_id: sres349-114
+congress: 114
+bill_type: sres
+bill_number: 349
+display_number: S.Res. 349
+title: A resolution congratulating the Farm Credit System on the celebration of its
+  100th anniversary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-28'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 58
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/349
+  gpo: https://api.congress.gov/v3/bill/114/sres/349/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/349/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Roberts, Pat [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: R000307
+actions:
+- date: '2016-07-14'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: 'Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous
+    Consent. (consideration: CR S5192)'
+  type: Discharge
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Senate Committee on Agriculture, Nutrition, and Forestry discharged by Unanimous
+    Consent.(consideration: CR S5192)'
+  type: Committee
+  chamber: null
+- date: '2016-01-28'
+  text: 'Referred to the Committee on Agriculture, Nutrition, and Forestry. (text
+    of measure as introduced: CR S347-348)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

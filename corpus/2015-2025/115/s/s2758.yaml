@@ -1,0 +1,59 @@
+bill_id: s2758-115
+congress: 115
+bill_type: s
+bill_number: 2758
+display_number: S. 2758
+title: A bill to amend title 36, United States Code, to provide for the display of
+  the National League of Families POW/MIA flag at the World War I Memorials.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-25'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2018-04-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2758
+  gpo: https://api.congress.gov/v3/bill/115/s/2758/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2758/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCaskill, Claire [D-MO]
+  party: D
+  state: MO
+  district: null
+  bioguide_id: M001170
+actions:
+- date: '2018-04-26'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-04-26'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-04-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-04-25'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S2442-2443;
+    text of measure as passed: CR S2441)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-25'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S2442-2443; text of measure as passed: CR S2441)'
+  type: Floor
+  chamber: null
+- date: '2018-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

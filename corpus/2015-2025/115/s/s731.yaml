@@ -1,0 +1,40 @@
+bill_id: s731-115
+congress: 115
+bill_type: s
+bill_number: 731
+display_number: S. 731
+title: Sacramento-San Joaquin Delta National Heritage Area Establishment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-27'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Energy and Natural Resources.
+  (Sponsor introductory remarks on measure: CR S1999-2000)'
+last_action_date: '2017-03-27'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/731
+  gpo: https://api.congress.gov/v3/bill/115/s/731/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/731/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2017-03-27'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S1999-2000)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

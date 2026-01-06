@@ -1,0 +1,40 @@
+bill_id: s728-115
+congress: 115
+bill_type: s
+bill_number: 728
+display_number: S. 728
+title: "RECLAIM Act of\r\n2017"
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-27'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Energy and Natural Resources.
+  (text of measure as introduced: CR S1997-1999)'
+last_action_date: '2017-03-27'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/728
+  gpo: https://api.congress.gov/v3/bill/115/s/728/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/728/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2017-03-27'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (text of measure as introduced: CR S1997-1999)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres701-115
+congress: 115
+bill_type: sres
+bill_number: 701
+display_number: S.Res. 701
+title: A resolution designating November 15, 2018, as "National GIS Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+  S7059-7060)'
+last_action_date: '2018-11-15'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/701
+  gpo: https://api.congress.gov/v3/bill/115/sres/701/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/701/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-11-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+    S7059-7060)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7062-7063; text: CR S7059-7060)'
+  type: Floor
+  chamber: null
+- date: '2018-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

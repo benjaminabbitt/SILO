@@ -1,0 +1,152 @@
+bill_id: s371-115
+congress: 115
+bill_type: s
+bill_number: 371
+display_number: S. 371
+title: Department of State Authorities Act, Fiscal Year 2017, Improvements Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-14'
+status: became_law
+latest_action: 'Became Public Law No: 115-94.'
+last_action_date: '2017-12-18'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/371
+  gpo: https://api.congress.gov/v3/bill/115/s/371/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/371/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2017-12-18'
+  text: 'Became Public Law No: 115-94.'
+  type: President
+  chamber: null
+- date: '2017-12-18'
+  text: 'Became Public Law No: 115-94.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-12-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-12-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-12-06'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-12-06'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-12-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-04'
+  text: Senate agreed to the House amendment to the Senate bill by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2017-12-04'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to the Senate bill by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2017-07-31'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2017-07-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'On passage Passed without objection. (text: CR H6558-6559)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H6558-6559)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Considered by unanimous consent. (consideration: CR H6558-6560)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Committee on Foreign Affairs discharged. (consideration: CR H6558)'
+  type: Discharge
+  chamber: null
+- date: '2017-07-28'
+  text: 'Committee on Foreign Affairs discharged.(consideration: CR H6558)'
+  type: Committee
+  chamber: null
+- date: '2017-07-28'
+  text: Mr. Royce (CA) asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: Ordered to be Reported (Amended) by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2017-05-25'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2017-05-02'
+  text: Referred to the House Committee on Foreign Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-01'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S2653-2654)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-01'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S2653-2654)'
+  type: Floor
+  chamber: null
+- date: '2017-05-01'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2017-05-01'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S2653-2654)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-01'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S2653-2654)'
+  type: Committee
+  chamber: null
+- date: '2017-02-14'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

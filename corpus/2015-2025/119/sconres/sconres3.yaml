@@ -1,0 +1,76 @@
+bill_id: sconres3-119
+congress: 119
+bill_type: sconres
+bill_number: 3
+display_number: S.Con.Res. 3
+title: A concurrent resolution authorizing the use of the rotunda of the Capitol for
+  the lying in state of the remains of the late James Earl Carter, Jr., 39th President
+  of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-03'
+status: introduced
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2025-01-03'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3
+  gpo: https://api.congress.gov/v3/bill/119/sconres/3/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sconres/3/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-01-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: On agreeing to the resolution Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.'
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Mrs. Fischbach asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Considered by unanimous consent.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-01-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S12; text: CR S12)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

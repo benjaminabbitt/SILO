@@ -1,0 +1,38 @@
+bill_id: s3392-114
+congress: 114
+bill_type: s
+bill_number: 3392
+display_number: S. 3392
+title: Local Coverage Determination Clarification Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3392
+  gpo: https://api.congress.gov/v3/bill/114/s/3392/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3392/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2016-09-22'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

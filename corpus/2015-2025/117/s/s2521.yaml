@@ -1,0 +1,99 @@
+bill_id: s2521-117
+congress: 117
+bill_type: s
+bill_number: 2521
+display_number: S. 2521
+title: SBIC Advisory Committee Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-28'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2521
+  gpo: https://api.congress.gov/v3/bill/117/s/2521/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2521/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2022-09-29'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed Senate with an amendment and an amendment to the Title by Voice Vote.
+    (text of amendment in the nature of a substitute: CR S5169-5170)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: The committee substitute withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-09-28'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5168)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-03'
+  text: By Senator Cardin from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 117-105. Minority views filed.
+  type: Floor
+  chamber: senate
+- date: '2022-05-03'
+  text: By Senator Cardin from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 117-105. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2022-02-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 280.
+  type: Calendars
+  chamber: senate
+- date: '2022-02-17'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute and an amendment to the title.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-02-17'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute and an amendment to the title.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-02-15'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-07-28'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

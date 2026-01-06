@@ -1,0 +1,41 @@
+bill_id: s5084-116
+congress: 116
+bill_type: s
+bill_number: 5084
+display_number: S. 5084
+title: A bill to increase transparency and access to group health plan and health
+  insurance issuer reporting, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-12-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5084
+  gpo: https://api.congress.gov/v3/bill/116/s/5084/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5084/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2020-12-21'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

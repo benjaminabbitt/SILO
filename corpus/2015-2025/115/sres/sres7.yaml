@@ -1,0 +1,47 @@
+bill_id: sres7-115
+congress: 115
+bill_type: sres
+bill_number: 7
+display_number: S.Res. 7
+title: A resolution to constitute the majority party's membership on certain committees
+  for the One Hundred Fifteenth Congress, or until their successors are chosen.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-05'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S106; text as passed Senate: CR S117)'
+last_action_date: '2017-01-05'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/7
+  gpo: https://api.congress.gov/v3/bill/115/sres/7/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/7/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2017-01-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S106; text as passed Senate: CR S117)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S106; text as passed
+    Senate: CR S117)'
+  type: Floor
+  chamber: null
+- date: '2017-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

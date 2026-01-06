@@ -1,0 +1,46 @@
+bill_id: s2610-114
+congress: 114
+bill_type: s
+bill_number: 2610
+display_number: S. 2610
+title: A bill to approve an agreement between the United States and the Republic of
+  Palau.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-01'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-426.'
+last_action_date: '2016-04-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2610
+  gpo: https://api.congress.gov/v3/bill/114/s/2610/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2610/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2016-04-05'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-426.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-01'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S1136-1137)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

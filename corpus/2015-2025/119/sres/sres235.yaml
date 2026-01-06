@@ -1,0 +1,45 @@
+bill_id: sres235-119
+congress: 119
+bill_type: sres
+bill_number: 235
+display_number: S.Res. 235
+title: A resolution designating May 17, 2025, as "Kids to Parks Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-19'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2966; text: CR S2974)'
+last_action_date: '2025-05-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/235
+  gpo: https://api.congress.gov/v3/bill/119/sres/235/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/235/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2025-05-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2966; text: CR S2974)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

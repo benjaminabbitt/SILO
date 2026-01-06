@@ -1,0 +1,256 @@
+bill_id: s2155-115
+congress: 115
+bill_type: s
+bill_number: 2155
+display_number: S. 2155
+title: Economic Growth, Regulatory Relief, and Consumer Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-16'
+status: became_law
+latest_action: 'Became Public Law No: 115-174.'
+last_action_date: '2018-05-24'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2155
+  gpo: https://api.congress.gov/v3/bill/115/s/2155/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2155/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2018-05-24'
+  text: 'Became Public Law No: 115-174.'
+  type: President
+  chamber: null
+- date: '2018-05-24'
+  text: 'Became Public Law No: 115-174.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-05-24'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-05-24'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-05-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-05-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-05-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'On passage Passed by the Yeas and Nays: 258 - 159 (Roll no. 216). (text:
+    CR H4320-4340)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 258 -
+    159 (Roll no. 216).(text: CR H4320-4340)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Considered as unfinished business. (consideration: CR H4367)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 2155, the Chair
+    put the question on passage and by voice vote announced that the ayes had prevailed.
+    Mr. Hensarling demanded the yeas and nays, and the Chair postponed further proceedings
+    on the question of passage until later in the legislative day.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: DEBATE - The House proceeded with one hour of debate on S. 2155.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: Rule provides for consideration of H.R. 5515, S. 204 and S. 2155. The resolution
+    provides for one hour of general debate on H.R. 5515, S. 204 and S. 2155. The
+    resolution provides for consideration of S. 2155 and S. 204 under a closed rule.
+    Also, the resolution provides for consideration of H.R. 5515 under a structured
+    rule and makes an amendment in the nature of a substitute consisting of the text
+    of Rules Committee Print 115-70 considered as adopted.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Considered under the provisions of rule H. Res. 905. (consideration: CR H4320-4349)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: Rule H. Res. 905 passed House.
+  type: Floor
+  chamber: null
+- date: '2018-05-21'
+  text: Rules Committee Resolution H. Res. 905 Reported to House. Rule provides for
+    consideration of H.R. 5515, S. 204 and S. 2155. The resolution provides for one
+    hour of general debate on H.R. 5515, S. 204 and S. 2155. The resolution provides
+    for consideration of S. 2155 and S. 204 under a closed rule. Also, the resolution
+    provides for consideration of H.R. 5515 under a structured rule and makes an amendment
+    in the nature of a substitute consisting of the text of Rules Committee Print
+    115-70 considered as adopted.
+  type: Floor
+  chamber: null
+- date: '2018-04-19'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-251.'
+  type: Committee
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-197.'
+  type: Committee
+  chamber: senate
+- date: '2018-03-15'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-03-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-03-15'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-03-14'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 67 - 31. Record Vote Number:
+    54.'
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    67 - 31. Record Vote Number: 54.'
+  type: Floor
+  chamber: null
+- date: '2018-03-14'
+  text: 'Motion to waive all applicable budgetary discipline with respect to the measure
+    agreed to in Senate by Yea-Nay Vote. 67 - 31. Record Vote Number: 53.'
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: 'Cloture on the measure invoked in Senate by Yea-Nay Vote. 67 - 31. Record
+    Vote Number: 52.'
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: Motion to waive all applicable budgetary discipline with respect to the measure
+    made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: Point of order against the measure raised in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: 'Considered by Senate. (consideration: CR S1696-1730)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-13'
+  text: 'Considered by Senate. (consideration: CR S1646-1684)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-12'
+  text: 'Considered by Senate. (consideration: CR S1619-1626)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-08'
+  text: 'Cloture motion on the measure presented in Senate. (text: CR S1565)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-08'
+  text: 'Considered by Senate. (consideration: CR S1529-1565)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-07'
+  text: The committee amendments withdrawn by Unanimous Consent. (CR S1446)
+  type: Floor
+  chamber: senate
+- date: '2018-03-07'
+  text: Measure laid before Senate by motion.
+  type: Floor
+  chamber: senate
+- date: '2018-03-07'
+  text: Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-03-07'
+  text: Motion to proceed to measure considered in Senate. (CR S1405)
+  type: Floor
+  chamber: senate
+- date: '2018-03-06'
+  text: 'Cloture on the motion to proceed to the measure invoked in Senate by Yea-Nay
+    Vote. 67 - 32. Record Vote Number: 48. (CR S1343)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-06'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S1343)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-01'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S1307)
+  type: Floor
+  chamber: senate
+- date: '2018-03-01'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S1307)
+  type: Floor
+  chamber: senate
+- date: '2018-03-01'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2018-01-30'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-161.'
+  type: Committee
+  chamber: senate
+- date: '2017-12-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 287.
+  type: Calendars
+  chamber: senate
+- date: '2017-12-18'
+  text: Committee on Banking, Housing, and Urban Affairs. Reported by Senator Crapo
+    with amendments. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-12-18'
+  text: Committee on Banking, Housing, and Urban Affairs. Reported by Senator Crapo
+    with amendments. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-12-05'
+  text: Committee on Banking, Housing, and Urban Affairs. Ordered to be reported with
+    amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-11-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

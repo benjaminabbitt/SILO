@@ -1,0 +1,69 @@
+bill_id: s4612-116
+congress: 116
+bill_type: s
+bill_number: 4612
+display_number: S. 4612
+title: Methamphetamine Response Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-17'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-11-17'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4612
+  gpo: https://api.congress.gov/v3/bill/116/s/4612/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4612/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2020-11-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S6716-6717)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S6716-6717)'
+  type: Floor
+  chamber: null
+- date: '2020-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6716-6717)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6716-6717)'
+  type: Committee
+  chamber: null
+- date: '2020-09-17'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

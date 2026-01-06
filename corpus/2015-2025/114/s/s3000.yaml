@@ -1,0 +1,97 @@
+bill_id: s3000-114
+congress: 114
+bill_type: s
+bill_number: 3000
+display_number: S. 3000
+title: Department of Defense Appropriations Act, 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 500.
+last_action_date: '2016-05-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3000
+  gpo: https://api.congress.gov/v3/bill/114/s/3000/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3000/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cochran, Thad [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: C000567
+actions:
+- date: '2016-05-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 500.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-26'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Cochran. With written report No. 114-263.
+  type: Committee
+  chamber: senate
+- date: '2016-05-26'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Cochran. With written report No. 114-263.
+  type: Committee
+  chamber: null
+- date: '2016-05-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-27'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-04-20'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-04-13'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-16'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-09'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-02'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-02-24'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate
+- date: '2016-02-10'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of Defense.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-653.'
+  type: Committee
+  chamber: senate

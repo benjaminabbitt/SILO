@@ -1,0 +1,38 @@
+bill_id: s4915-117
+congress: 117
+bill_type: s
+bill_number: 4915
+display_number: S. 4915
+title: Restoring Accountability in the Indian Health Service Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Indian Affairs.
+last_action_date: '2022-09-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4915
+  gpo: https://api.congress.gov/v3/bill/117/s/4915/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4915/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2022-09-21'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

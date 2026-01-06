@@ -1,0 +1,51 @@
+bill_id: sres19-115
+congress: 115
+bill_type: sres
+bill_number: 19
+display_number: S.Res. 19
+title: A resolution denouncing the deadly attack at Fort Lauderdale-Hollywood International
+  Airport, honoring the lives of the victims, offering condolences to their families,
+  friends, and all those affected, and commending the efforts of law enforcement and
+  emergency response personnel in responding to the incident.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-23'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S404; text as passed
+  Senate: CR S404)'
+last_action_date: '2017-01-23'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/19
+  gpo: https://api.congress.gov/v3/bill/115/sres/19/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/19/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2017-01-23'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S404; text as passed
+    Senate: CR S404)'
+  type: Floor
+  chamber: senate
+- date: '2017-01-23'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S404; text as passed Senate: CR S404)'
+  type: Floor
+  chamber: null
+- date: '2017-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

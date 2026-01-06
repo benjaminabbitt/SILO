@@ -1,0 +1,49 @@
+bill_id: sres458-114
+congress: 114
+bill_type: sres
+bill_number: 458
+display_number: S.Res. 458
+title: A resolution relative to the death of Robert F. Bennett, former Senator of
+  the State of Utah.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-09'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2645; text of measure
+  as introduced: CR S2630)'
+last_action_date: '2016-05-09'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/458
+  gpo: https://api.congress.gov/v3/bill/114/sres/458/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/458/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2016-05-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2645; text of measure
+    as introduced: CR S2630)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2645; text of measure as introduced: CR S2630)'
+  type: Floor
+  chamber: null
+- date: '2016-05-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

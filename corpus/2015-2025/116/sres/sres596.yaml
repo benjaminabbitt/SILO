@@ -1,0 +1,63 @@
+bill_id: sres596-116
+congress: 116
+bill_type: sres
+bill_number: 596
+display_number: S.Res. 596
+title: A resolution expressing the sense of the Senate that the Hong Kong national
+  security law proposed by the Government of the People's Republic of China would
+  violate the obligations of that government under the 1984 Sino-British Joint Declaration
+  and the Hong Kong Basic Law and calling upon all free nations of the world to stand
+  with the people of Hong Kong.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-21'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: 05/21/2020 CR S2606-2607)'
+last_action_date: '2020-06-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/596
+  gpo: https://api.congress.gov/v3/bill/116/sres/596/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/596/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2020-06-25'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: 05/21/2020 CR S2606-2607)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-25'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: 05/21/2020 CR S2606-2607)'
+  type: Floor
+  chamber: null
+- date: '2020-06-25'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S3285-3289)'
+  type: Discharge
+  chamber: senate
+- date: '2020-06-25'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S3285-3289)'
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

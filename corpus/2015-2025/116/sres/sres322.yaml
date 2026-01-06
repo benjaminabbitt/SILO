@@ -1,0 +1,62 @@
+bill_id: sres322-116
+congress: 116
+bill_type: sres
+bill_number: 322
+display_number: S.Res. 322
+title: A resolution expressing support for the designation of the week of September
+  22 through September 28, 2019, as Rail Safety Week in the United States, and supporting
+  the goals and ideals of Rail Safety Week to reduce rail-related accidents, fatalities,
+  and injuries.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-23'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 09/23/2019 CR S5631)'
+last_action_date: '2019-10-15'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/322
+  gpo: https://api.congress.gov/v3/bill/116/sres/322/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2019-10-15'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 09/23/2019 CR S5631)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 09/23/2019 CR S5631)'
+  type: Floor
+  chamber: null
+- date: '2019-10-15'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S5799)'
+  type: Discharge
+  chamber: senate
+- date: '2019-10-15'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S5799)'
+  type: Committee
+  chamber: null
+- date: '2019-09-23'
+  text: Referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: s823-114
+congress: 114
+bill_type: s
+bill_number: 823
+display_number: S. 823
+title: A bill to designate the facility of the United States Postal Service located
+  at 206 West Commercial Street in East Rochester, New York, as the "Officer Daryl
+  R. Pierson Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2015-03-19'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/823
+  gpo: https://api.congress.gov/v3/bill/114/s/823/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/823/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2015-03-19'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

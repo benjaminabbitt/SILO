@@ -1,0 +1,38 @@
+bill_id: s715-119
+congress: 119
+bill_type: s
+bill_number: 715
+display_number: S. 715
+title: No American Land for Communist China Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-25'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2025-02-25'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/715
+  gpo: https://api.congress.gov/v3/bill/119/s/715/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/715/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-02-25'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

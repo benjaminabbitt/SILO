@@ -1,0 +1,40 @@
+bill_id: sres798-116
+congress: 116
+bill_type: sres
+bill_number: 798
+display_number: S.Res. 798
+title: A resolution calling on the Government of Ethiopia and the Tigray People's
+  Liberation Front to cease all hostilities, protect the human rights of all Ethiopians,
+  and pursue a peaceful resolution of the conflict in the Tigray region of Ethiopia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-09'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S7330-7331)'
+last_action_date: '2020-12-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/798
+  gpo: https://api.congress.gov/v3/bill/116/sres/798/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/798/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2020-12-09'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7330-7331)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

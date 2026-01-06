@@ -1,0 +1,40 @@
+bill_id: s2358-115
+congress: 115
+bill_type: s
+bill_number: 2358
+display_number: S. 2358
+title: Women and Lung Cancer Research and Preventive Services Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2018-01-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2358
+  gpo: https://api.congress.gov/v3/bill/115/s/2358/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2358/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2018-01-30'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres649-115
+congress: 115
+bill_type: sres
+bill_number: 649
+display_number: S.Res. 649
+title: A resolution recognizing the contributions of American Viticultural Areas and
+  winegrowing regions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-25'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S6311; text: CR S6308)'
+last_action_date: '2018-09-25'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/649
+  gpo: https://api.congress.gov/v3/bill/115/sres/649/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/649/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2018-09-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S6311; text: CR S6308)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S6311;
+    text: CR S6308)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

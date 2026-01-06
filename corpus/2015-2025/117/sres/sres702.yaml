@@ -1,0 +1,40 @@
+bill_id: sres702-117
+congress: 117
+bill_type: sres
+bill_number: 702
+display_number: S.Res. 702
+title: A resolution condemning violence against journalists in Mexico and expressing
+  support for strengthening deterrent, protective, and accountability measures to
+  prevent violence against journalists and safeguard the freedom of the press in Mexico.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3241-3242)'
+last_action_date: '2022-07-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/702
+  gpo: https://api.congress.gov/v3/bill/117/sres/702/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/702/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-07-12'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3241-3242)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

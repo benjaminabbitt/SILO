@@ -1,0 +1,67 @@
+bill_id: sjres72-116
+congress: 116
+bill_type: sjres
+bill_number: 72
+display_number: S.J.Res. 72
+title: A joint resolution providing for the reappointment of Michael M. Lynton as
+  a citizen regent of the Board of Regents of the Smithsonian Institution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-11'
+status: passed_senate
+latest_action: Senate vitiated previous discharge from the Senate Committee on Rules
+  and Administration.
+last_action_date: '2020-05-21'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/72
+  gpo: https://api.congress.gov/v3/bill/116/sjres/72/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/72/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2020-05-21'
+  text: Senate vitiated previous discharge from the Senate Committee on Rules and
+    Administration.
+  type: Floor
+  chamber: senate
+- date: '2020-05-21'
+  text: Senate vitiated previous passage. (CR S2564)
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S2560)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S2560)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.
+    (consideration: CR S2559-2560)'
+  type: Discharge
+  chamber: senate
+- date: '2020-05-20'
+  text: Senate Committee on Rules and Administration discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-05-11'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

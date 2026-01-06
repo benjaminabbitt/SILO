@@ -1,0 +1,74 @@
+bill_id: sjres37-119
+congress: 119
+bill_type: sjres
+bill_number: 37
+display_number: S.J.Res. 37
+title: A joint resolution terminating the national emergency declared to impose duties
+  on articles imported from Canada.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-11'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-04-03'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/37
+  gpo: https://api.congress.gov/v3/bill/119/sjres/37/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sjres/37/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2025-04-03'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-04-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-04-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-04-02'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 51 - 48. Record Vote Number:
+    160.'
+  type: Floor
+  chamber: senate
+- date: '2025-04-02'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    51 - 48. Record Vote Number: 160.'
+  type: Floor
+  chamber: null
+- date: '2025-04-02'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2121-2137)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-02'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent. (consideration:
+    CR S2121)'
+  type: Discharge
+  chamber: senate
+- date: '2025-04-02'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-03-11'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

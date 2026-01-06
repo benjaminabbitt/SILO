@@ -1,0 +1,38 @@
+bill_id: s2642-119
+congress: 119
+bill_type: s
+bill_number: 2642
+display_number: S. 2642
+title: SEIZE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2025-08-01'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2642
+  gpo: https://api.congress.gov/v3/bill/119/s/2642/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2642/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Budd, Ted [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001305
+actions:
+- date: '2025-08-01'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

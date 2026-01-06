@@ -1,0 +1,49 @@
+bill_id: sres318-114
+congress: 114
+bill_type: sres
+bill_number: 318
+display_number: S.Res. 318
+title: A resolution to authorize deposition testimony and representation in Care One
+  Management LLC, et al. v. United Healthcare Workers East, SEIU 1199, et al.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-18'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8111; text as passed
+  Senate: CR S8082)'
+last_action_date: '2015-11-18'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/318
+  gpo: https://api.congress.gov/v3/bill/114/sres/318/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/318/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2015-11-18'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8111; text as passed
+    Senate: CR S8082)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S8111; text as passed Senate: CR S8082)'
+  type: Floor
+  chamber: null
+- date: '2015-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,65 @@
+bill_id: sres72-114
+congress: 114
+bill_type: sres
+bill_number: 72
+display_number: S.Res. 72
+title: A resolution expressing the sense of the Senate regarding the January 24, 2015,
+  attacks carried out by Russian-backed rebels on the civilian population in Mariupol,
+  Ukraine, and the provision of defensive lethal and non-lethal military assistance
+  to Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-10'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and with a preamble by Voice Vote. (text: CR S1831-1832)'
+last_action_date: '2015-03-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/72
+  gpo: https://api.congress.gov/v3/bill/114/sres/72/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/72/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-03-24'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and with a preamble by Voice Vote. (text: CR S1831-1832)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and with a preamble by Voice Vote.(text: CR S1831-1832)'
+  type: Floor
+  chamber: null
+- date: '2015-03-24'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1831-1832)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-24'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-03-24'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-02-10'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S903-904)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s302-114
+congress: 114
+bill_type: s
+bill_number: 302
+display_number: S. 302
+title: International Human Rights Defense Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-29'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor
+  introductory remarks on measure: CR S654-655)'
+last_action_date: '2015-01-29'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/302
+  gpo: https://api.congress.gov/v3/bill/114/s/302/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/302/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2015-01-29'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S654-655)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

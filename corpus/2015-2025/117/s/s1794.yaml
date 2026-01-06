@@ -1,0 +1,43 @@
+bill_id: s1794-117
+congress: 117
+bill_type: s
+bill_number: 1794
+display_number: S. 1794
+title: IG Testimonial Subpoena Authority Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-24'
+status: died_in_committee
+latest_action: Committee on Homeland Security and Governmental Affairs. Hearings held.
+last_action_date: '2021-10-21'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1794
+  gpo: https://api.congress.gov/v3/bill/117/s/1794/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1794/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2021-10-21'
+  text: Committee on Homeland Security and Governmental Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-05-24'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

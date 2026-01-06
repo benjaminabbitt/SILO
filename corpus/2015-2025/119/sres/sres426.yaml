@@ -1,0 +1,39 @@
+bill_id: sres426-119
+congress: 119
+bill_type: sres
+bill_number: 426
+display_number: S.Res. 426
+title: A resolution designating the week of October 5, 2025, through October 11, 2025,
+  as "Religious Education Week" to celebrate religious education in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-30'
+status: referred_to_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2025-09-30'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/426
+  gpo: https://api.congress.gov/v3/bill/119/sres/426/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/426/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2025-09-30'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

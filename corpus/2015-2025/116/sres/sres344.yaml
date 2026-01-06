@@ -1,0 +1,39 @@
+bill_id: sres344-116
+congress: 116
+bill_type: sres
+bill_number: 344
+display_number: S.Res. 344
+title: A resolution expressing support for a credible, inclusive, and transparent
+  presidential election in Afghanistan on September 28, 2019.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-26'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5752-5753)'
+last_action_date: '2019-09-26'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/344
+  gpo: https://api.congress.gov/v3/bill/116/sres/344/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/344/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2019-09-26'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5752-5753)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

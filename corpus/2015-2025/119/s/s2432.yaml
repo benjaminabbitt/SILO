@@ -1,0 +1,41 @@
+bill_id: s2432-119
+congress: 119
+bill_type: s
+bill_number: 2432
+display_number: S. 2432
+title: A bill to designate the facility of the United States Postal Service located
+  at 6444 San Fernando Road in Glendale, California, as the "Paul Ignatius Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-24'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-07-24'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2432
+  gpo: https://api.congress.gov/v3/bill/119/s/2432/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schiff, Adam B. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: S001150
+actions:
+- date: '2025-07-24'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

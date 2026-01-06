@@ -1,0 +1,41 @@
+bill_id: sres520-114
+congress: 114
+bill_type: sres
+bill_number: 520
+display_number: S.Res. 520
+title: A resolution reaffirming the strong relationship, both in defense and trade,
+  between the United States and the United Kingdom.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S4918)'
+last_action_date: '2016-07-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/520
+  gpo: https://api.congress.gov/v3/bill/114/sres/520/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/520/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2016-07-07'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S4918)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

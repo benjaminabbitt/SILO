@@ -1,0 +1,41 @@
+bill_id: sconres8-114
+congress: 114
+bill_type: sconres
+bill_number: 8
+display_number: S.Con.Res. 8
+title: A concurrent resolution expressing the sense of Congress that the United States
+  Postal Service should issue a commemorative stamp honoring the 50th anniversary
+  of the three civil rights marches from Selma, Alabama to Montgomery, Alabama that
+  took place over the course of several weeks in March 1965.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: died_in_committee
+latest_action: Referred to the Committee on Homeland Security and Governmental Affairs.
+last_action_date: '2015-03-04'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/8
+  gpo: https://api.congress.gov/v3/bill/114/sconres/8/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/8/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2015-03-04'
+  text: Referred to the Committee on Homeland Security and Governmental Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s5035-117
+congress: 117
+bill_type: s
+bill_number: 5035
+display_number: S. 5035
+title: Housing Survivors of Major Disasters Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5035
+  gpo: https://api.congress.gov/v3/bill/117/s/5035/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5035/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2022-09-29'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres41-119
+congress: 119
+bill_type: sres
+bill_number: 41
+display_number: S.Res. 41
+title: A resolution authorizing the Sergeant at Arms and Doorkeeper of the Senate
+  to conduct quarterly blood donation drives during the 119th Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-27'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S387-388; text: CR S398-399)'
+last_action_date: '2025-01-27'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/41
+  gpo: https://api.congress.gov/v3/bill/119/sres/41/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/41/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2025-01-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S387-388; text: CR S398-399)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

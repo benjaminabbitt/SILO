@@ -1,0 +1,41 @@
+bill_id: s5386-118
+congress: 118
+bill_type: s
+bill_number: 5386
+display_number: S. 5386
+title: Flood Mapping Modernization and Homeowner Empowerment Pilot Program Act of
+  2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-11-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (text: CR S6726-6728)'
+last_action_date: '2024-11-21'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5386
+  gpo: https://api.congress.gov/v3/bill/118/s/5386/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5386/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2024-11-21'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (text: CR S6726-6728)'
+  type: IntroReferral
+  chamber: senate
+- date: '2024-11-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s3135-114
+congress: 114
+bill_type: s
+bill_number: 3135
+display_number: S. 3135
+title: Taking Responsibility Using Secured Technologies Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2016-07-06'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3135
+  gpo: https://api.congress.gov/v3/bill/114/s/3135/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3135/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2016-07-06'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

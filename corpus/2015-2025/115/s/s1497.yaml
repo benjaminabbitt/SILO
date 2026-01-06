@@ -1,0 +1,42 @@
+bill_id: s1497-115
+congress: 115
+bill_type: s
+bill_number: 1497
+display_number: S. 1497
+title: Fairness For Breastfeeding Mothers Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-29'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S3861; text of measure as introduced:
+  CR S3861-3862)'
+last_action_date: '2017-06-29'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1497
+  gpo: https://api.congress.gov/v3/bill/115/s/1497/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1497/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2017-06-29'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S3861; text of measure as introduced:
+    CR S3861-3862)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

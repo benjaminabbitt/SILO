@@ -1,0 +1,61 @@
+bill_id: sres522-115
+congress: 115
+bill_type: sres
+bill_number: 522
+display_number: S.Res. 522
+title: A resolution designating the week of September 23 through September 29, 2018
+  as "Gold Star Families Remembrance Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-24'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-09-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/522
+  gpo: https://api.congress.gov/v3/bill/115/sres/522/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/522/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hyde-Smith, Cindy [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: H001079
+actions:
+- date: '2018-09-06'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-09-06'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-09-06'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6103)'
+  type: Discharge
+  chamber: senate
+- date: '2018-09-06'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6103)'
+  type: Committee
+  chamber: null
+- date: '2018-05-24'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2937)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,43 @@
+bill_id: s3371-119
+congress: 119
+bill_type: s
+bill_number: 3371
+display_number: S. 3371
+title: A bill to designate the Museum of the Blind People's Movement in Baltimore,
+  Maryland, as the "National Museum of the Blind People's Movement".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3371
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2025-12-04'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

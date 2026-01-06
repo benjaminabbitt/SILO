@@ -1,0 +1,61 @@
+bill_id: sres557-115
+congress: 115
+bill_type: sres
+bill_number: 557
+display_number: S.Res. 557
+title: A resolution expressing the sense of the Senate regarding the strategic importance
+  of NATO to the collective security of the transatlantic region and urging its member
+  states to work together at the upcoming summit to strengthen the alliance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 520.
+last_action_date: '2018-07-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/557
+  gpo: https://api.congress.gov/v3/bill/115/sres/557/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/557/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-07-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 520.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-17'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-07-17'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-07-11'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-06-27'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S4516-4517)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

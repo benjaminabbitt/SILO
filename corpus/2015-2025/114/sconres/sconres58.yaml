@@ -1,0 +1,42 @@
+bill_id: sconres58-114
+congress: 114
+bill_type: sconres
+bill_number: 58
+display_number: S.Con.Res. 58
+title: A concurrent resolution expressing the sense of Congress that rates for inmate
+  calling service should not exceed the affordable modified rate caps adopted by the
+  Federal Communications Commission.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced in Senate: CR S6842)'
+last_action_date: '2016-12-07'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/58
+  gpo: https://api.congress.gov/v3/bill/114/sconres/58/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/58/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2016-12-07'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced in Senate: CR S6842)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

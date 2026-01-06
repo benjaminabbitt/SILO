@@ -1,0 +1,69 @@
+bill_id: sres122-117
+congress: 117
+bill_type: sres
+bill_number: 122
+display_number: S.Res. 122
+title: A resolution reaffirming the importance of United States alliances and partnerships.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-18'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S2455; text: CR S2457-2459)'
+last_action_date: '2022-05-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/122
+  gpo: https://api.congress.gov/v3/bill/117/sres/122/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/122/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2022-05-11'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S2455; text: CR S2457-2459)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S2455; text: CR
+    S2457-2459)'
+  type: Floor
+  chamber: null
+- date: '2021-03-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 29.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-03-24'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-18'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1651-1653)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

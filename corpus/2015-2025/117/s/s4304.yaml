@@ -1,0 +1,38 @@
+bill_id: s4304-117
+congress: 117
+bill_type: s
+bill_number: 4304
+display_number: S. 4304
+title: Defending Freedom of Conscience for Cadets and Midshipmen Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2022-05-25'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4304
+  gpo: https://api.congress.gov/v3/bill/117/s/4304/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4304/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2022-05-25'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

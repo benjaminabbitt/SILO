@@ -1,0 +1,43 @@
+bill_id: sres157-114
+congress: 114
+bill_type: sres
+bill_number: 157
+display_number: S.Res. 157
+title: A resolution recognizing the economic, cultural, and political contributions
+  of the Southeast-Asian American community on the 40th anniversaries of the beginning
+  of Khmer Rouge control over Cambodia and the beginning of the Cambodian Genocide
+  and the end of the Vietnam War and the "Secret War" in the Kingdom of Laos.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2579)'
+last_action_date: '2015-04-30'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/157
+  gpo: https://api.congress.gov/v3/bill/114/sres/157/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/157/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2015-04-30'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2579)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

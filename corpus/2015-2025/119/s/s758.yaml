@@ -1,0 +1,40 @@
+bill_id: s758-119
+congress: 119
+bill_type: s
+bill_number: 758
+display_number: S. 758
+title: Apprenticeships to College Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-26'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-02-26'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/758
+  gpo: https://api.congress.gov/v3/bill/119/s/758/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/758/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-02-26'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

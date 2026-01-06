@@ -1,0 +1,44 @@
+bill_id: s2804-115
+congress: 115
+bill_type: s
+bill_number: 2804
+display_number: S. 2804
+title: Cultivating Resources, Opportunity, Prosperity, and Sustainability (CROPS)
+  for Indian Country Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-08'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported without amendment
+  favorably.
+last_action_date: '2018-05-16'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2804
+  gpo: https://api.congress.gov/v3/bill/115/s/2804/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2804/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2018-05-16'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-05-08'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

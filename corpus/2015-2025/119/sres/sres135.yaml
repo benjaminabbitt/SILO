@@ -1,0 +1,41 @@
+bill_id: sres135-119
+congress: 119
+bill_type: sres
+bill_number: 135
+display_number: S.Res. 135
+title: A resolution recognizing a century of broadcasting excellence from WOWO and
+  celebrating the radio station's 100th anniversary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-25'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S1837)'
+last_action_date: '2025-03-25'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/135
+  gpo: https://api.congress.gov/v3/bill/119/sres/135/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/135/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Banks, Jim [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001299
+actions:
+- date: '2025-03-25'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S1837)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

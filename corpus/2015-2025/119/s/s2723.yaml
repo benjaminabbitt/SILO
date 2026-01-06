@@ -1,0 +1,38 @@
+bill_id: s2723-119
+congress: 119
+bill_type: s
+bill_number: 2723
+display_number: S. 2723
+title: Treatment Court, Rehabilitation, and Recovery Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-09-04'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2723
+  gpo: https://api.congress.gov/v3/bill/119/s/2723/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2723/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-09-04'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

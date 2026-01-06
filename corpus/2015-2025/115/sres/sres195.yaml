@@ -1,0 +1,40 @@
+bill_id: sres195-115
+congress: 115
+bill_type: sres
+bill_number: 195
+display_number: S.Res. 195
+title: A resolution recognizing June 20, 2017, as "World Refugee Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (Sponsor introductory
+  remarks on measure: CR S3652-3653; text of measure as introduced: CR S3653-3654)'
+last_action_date: '2017-06-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/195
+  gpo: https://api.congress.gov/v3/bill/115/sres/195/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/195/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-06-20'
+  text: 'Referred to the Committee on Foreign Relations. (Sponsor introductory remarks
+    on measure: CR S3652-3653; text of measure as introduced: CR S3653-3654)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

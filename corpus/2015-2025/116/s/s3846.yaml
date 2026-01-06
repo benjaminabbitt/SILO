@@ -1,0 +1,58 @@
+bill_id: s3846-116
+congress: 116
+bill_type: s
+bill_number: 3846
+display_number: S. 3846
+title: COVID–19 Pandemic Moment of Silence Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-01'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2020-06-04'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3846
+  gpo: https://api.congress.gov/v3/bill/116/s/3846/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3846/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2020-06-04'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-06-04'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-06-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-01'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S2634; text:
+    CR S2634)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-01'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S2634; text: CR S2634)'
+  type: Floor
+  chamber: null
+- date: '2020-06-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

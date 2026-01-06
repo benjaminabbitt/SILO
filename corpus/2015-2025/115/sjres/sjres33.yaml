@@ -1,0 +1,42 @@
+bill_id: sjres33-115
+congress: 115
+bill_type: sjres
+bill_number: 33
+display_number: S.J.Res. 33
+title: A joint resolution disapproving the rule submitted by the Department of Labor
+  relating to savings arrangements established by qualified State political subdivisions
+  for non-governmental employees.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2017-03-06'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/33
+  gpo: https://api.congress.gov/v3/bill/115/sjres/33/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/33/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2017-03-06'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

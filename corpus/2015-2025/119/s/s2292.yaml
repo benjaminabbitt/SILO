@@ -1,0 +1,59 @@
+bill_id: s2292-119
+congress: 119
+bill_type: s
+bill_number: 2292
+display_number: S. 2292
+title: Over-the-Counter Monograph Drug User Fee Amendments
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-15'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 152.
+last_action_date: '2025-09-08'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2292
+  gpo: https://api.congress.gov/v3/bill/119/s/2292/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Banks, Jim [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001299
+actions:
+- date: '2025-09-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 152.
+  type: Calendars
+  chamber: senate
+- date: '2025-09-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-09-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Cassidy
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-07-30'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-07-15'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

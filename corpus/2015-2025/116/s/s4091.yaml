@@ -1,0 +1,98 @@
+bill_id: s4091-116
+congress: 116
+bill_type: s
+bill_number: 4091
+display_number: S. 4091
+title: Emergency Aid for Returning Americans Affected by Coronavirus Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-29'
+status: became_law
+latest_action: 'Became Public Law No: 116-148.'
+last_action_date: '2020-07-13'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4091
+  gpo: https://api.congress.gov/v3/bill/116/s/4091/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4091/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2020-07-13'
+  text: 'Became Public Law No: 116-148.'
+  type: President
+  chamber: null
+- date: '2020-07-13'
+  text: 'Became Public Law No: 116-148.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-13'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-07-13'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-01'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-06-29'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: 'On passage Passed without objection. (text: CR H2669)'
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H2669)'
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Mr. Gomez asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: 'Considered by unanimous consent. (consideration: CR H2669)'
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Voice Vote. (consideration: CR S3628; text: CR S3628)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-29'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Voice Vote.(consideration:
+    CR S3628; text: CR S3628)'
+  type: Floor
+  chamber: null
+- date: '2020-06-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

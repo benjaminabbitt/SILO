@@ -1,0 +1,472 @@
+bill_id: sconres11-114
+congress: 114
+bill_type: sconres
+bill_number: 11
+display_number: S.Con.Res. 11
+title: An original concurrent resolution setting forth the congressional budget for
+  the United States Government for fiscal year 2016 and setting forth the appropriate
+  budgetary levels for fiscal years 2017 through 2025.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-20'
+status: passed_house
+latest_action: Message on Senate action sent to the House.
+last_action_date: '2015-05-06'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/11
+  gpo: https://api.congress.gov/v3/bill/114/sconres/11/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/11/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2015-05-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-05'
+  text: 'Senate agreed to conference report by Yea-Nay Vote. 51 - 48. Record Vote
+    Number: 171.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-05-05'
+  text: 'Conference report agreed to in Senate: Senate agreed to conference report
+    by Yea-Nay Vote. 51 - 48. Record Vote Number: 171.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-05-05'
+  text: 'Conference report considered in Senate. (consideration: CR S2613-2625, S2625-2644)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-05-05'
+  text: 'Motion to proceed to consideration of the conference report to S. Con. Res.
+    11 agreed to in Senate by Yea-Nay Vote. 53 - 44. Record Vote Number: 170. (consideration:
+    CR S2613)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-04'
+  text: 'Conference papers: message on House action held at the desk in Senate.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-30'
+  text: Motions to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-30'
+  text: 'On agreeing to the conference report Agreed to by the Yeas and Nays: 226
+    - 197 (Roll no. 183). (consideration: CR H2702)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-30'
+  text: 'Conference report agreed to in House: On agreeing to the conference report
+    Agreed to by the Yeas and Nays: 226 - 197 (Roll no. 183).(consideration: CR H2702)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-30'
+  text: 'The House proceeded to consider the conference report H.Rept. 114-96 as unfinished
+    business. (consideration: CR H2702)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-30'
+  text: POSTPONED PROCEEDINGS - Pursuant to clause 8 rule 20 further proceedings on
+    the motion were postponed.
+  type: Floor
+  chamber: null
+- date: '2015-04-30'
+  text: Pursuant the clause 10 rule 20 the yeas and nays were ordered on the conference
+    report to accompany S.Con.Res. 11.
+  type: Floor
+  chamber: null
+- date: '2015-04-30'
+  text: 'The previous question was ordered pursuant to the rule. (consideration: CR
+    H2702)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-30'
+  text: DEBATE - The House proceeded with one hour of debate on the conference report
+    to accompany S. Con. Res. 11.
+  type: Floor
+  chamber: null
+- date: '2015-04-30'
+  text: 'Mr. Price, Tom brought up conference report H. Rept. 114-96 for consideration
+    under the provisions of H. Res. 231. (consideration: CR H2694-2702)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-29'
+  text: Rules Committee Resolution H. Res. 231 Reported to House. Resolution provides
+    for consideration of H.R. 1732, the conference report to accompany S. Con. Res.
+    11, and H.J. Res. 43.
+  type: Floor
+  chamber: null
+- date: '2015-04-29'
+  text: 'Conference papers: Senate report and manager''s statement held at the desk
+    in Senate.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-29'
+  text: 'Conference report H. Rept. 114-96 filed. (text of conference report: CR H2516-2574)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-29'
+  text: 'Conference report filed: Conference report H. Rept. 114-96 filed.(text of
+    conference report: CR H2516-2574)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-29'
+  text: Conferees agreed to file conference report.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-29'
+  text: 'Conference committee actions: Conferees agreed to file conference report.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-20'
+  text: Conference held.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-20'
+  text: 'Conference committee actions: Conference held.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Senate appointed conferee(s) Enzi; Grassley; Sessions; Crapo; Graham; Portman;
+    Toomey; Johnson; Ayotte; Wicker; Corker; Perdue; Sanders; Murray; Wyden; Stabenow;
+    Whitehouse; Warner; Merkley; Baldwin; Kaine; King. (consideration: CR S2212)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Stabenow to instruct Senate conferees (Medicare cuts) rejected
+    in Senate by Yea-Nay Vote. 45 - 52. Record Vote Number: 153. (consideration: CR
+    S2211-2212)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (for Senator Murray
+    (Eliminate Sequestration)) rejected in Senate by Voice Vote. (consideration: CR
+    S2211)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (for Senator Murray
+    (Paid Sick Leave)) agreed to in Senate by Voice Vote. (consideration: CR S2211)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Fischer to instruct Senate conferees (Paid Sick Leave)
+    agreed to in Senate by Voice Vote. (consideration: CR S2211)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Mikulski to instruct Senate conferees (Equal Pay) rejected
+    in Senate by Yea-Nay Vote. 44 - 53. Record Vote Number: 152. (consideration: CR
+    S2211)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Fischer to instruct Senate conferees (Equal Pay) agreed
+    to in Senate by Yea-Nay Vote. 57 - 40. Record Vote Number: 151. (consideration:
+    CR S2210)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Bennet to instruct Senate conferees (Climate Change) agreed
+    to in Senate by Voice Vote. (consideration: CR S2210)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Schatz to instruct Senate conferees (Same Sex Marriage
+    Benefits) agreed to in Senate by Voice Vote. (consideration: CR S2210)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (Social Security)
+    agreed to in Senate by Yea-Nay Vote. 84 - 13. Record Vote Number: 150. (consideration:
+    CR S2209-2210)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Warren to instruct Senate conferees (Student Loans) rejected
+    in Senate by Yea-Nay Vote. 45 - 52. Record Vote Number: 149. (consideration: CR
+    S2209)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Enzi to instruct Senate conferees (for Senator Burr (Student
+    Loans)) agreed to in Senate by Yea-Nay Vote. 97 - 0. Record Vote Number: 148.
+    (consideration: CR S2208-2209)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (Postal Plant Closures)
+    agreed to in Senate by Yea-Nay Vote. 85 - 11. Record Vote Number: 147. (consideration:
+    CR S2208)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Brown to instruct Senate conferees (Wall Street Banks)
+    agreed to in Senate by Yea-Nay Vote. 86 - 11. Record Vote Number: 146. (consideration:
+    CR S2208)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Fischer to instruct Senate conferees made in Senate. (consideration:
+    CR S2207; text: CR S2207)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Fischer to instruct Senate conferees made in Senate. (consideration:
+    CR S2207; text: CR S2207)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Stabenow to instruct Senate conferees made in Senate. (consideration:
+    CR S2206-2207; text: CR S2206)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (for Senator Murray)
+    made in Senate. (consideration: CR S2205; text: CR S2205)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees (for Senator Murray)
+    made in Senate. (consideration: CR S2205; text: CR S2205)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Bennet to instruct Senate conferees made in Senate. (consideration:
+    CR S2204-2205; text: CR S2205)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Mikulski to instruct Senate conferees made in Senate. (consideration:
+    CR S2204; text: CR S2204)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Enzi to instruct Senate conferees (for Senator Burr) made
+    in Senate. (consideration: CR S2203; text: CR S2203)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees made in Senate. (consideration:
+    CR S2202-2203; text: CR S2202)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Warren to instruct Senate conferees made in Senate. (consideration:
+    CR S2201; text: CR S2201)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Brown to instruct Senate conferees made in Senate. (consideration:
+    CR S2200-2201; text: CR S2200)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Schatz to instruct Senate conferees made in Senate. (consideration:
+    CR S2200; text: CR S2200)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Motion by Senator Sanders to instruct Senate conferees made in Senate. (consideration:
+    CR S2199; text: CR S2199)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Senate disagreed to House amendment, agreed to request for conference and
+    authorized the Presiding Officer to appoint conferees by Yea-Nay Vote. 54 - 43.
+    Record Vote Number: 145. (consideration: CR S2198)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S2193-2198, S2199-2201, S2201, S2202-2203, S2204-2212; text: CR S2193)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill and House requests a conference.'
+  type: Floor
+  chamber: senate
+- date: '2015-04-14'
+  text: 'The Speaker appointed conferees: Tom Price of Georgia, Rokita, Diaz-Balart,
+    Black, Moolenaar, Van Hollen, Yarmuth, and Moore. (consideration: CR H2198)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: 'On motion that the House instruct conferees Failed by the Yeas and Nays:
+    187 - 239 (Roll no. 153). (consideration: CR H2198)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the Van Hollen motion
+    to instruct conferees on S. Con. Res. 11, the Chair put the question on adoption
+    of the motion and by voice vote, announced that the noes had prevailed. Mr. Van
+    Hollen demanded the yeas and nays and the Chair postponed further proceedings
+    on the question of adoption of the motion to instruct until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: 'The previous question was ordered without objection. (consideration: CR H2197)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: DEBATE - The House proceeded with one hour of debate on the motion to instruct
+    conferees on S. Con. Res. 11. The instructions contained in the motion seek to
+    require the managers on the part of the House to (1) recede from disagreement
+    with the Senate with respect to sec. 363 of S. Con. Res. 11 (relating to the requirement
+    for earned paid sick time to address the health needs of workers and their families);
+    and (2) to recede from subsection (e)(3) of sec. 808 of the House Amendment (relating
+    to changing the current Medicare program, and replacing it with premium support
+    payments).
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: 'Mr. Van Hollen moved that the House instruct conferees. (consideration: CR
+    H2197-2198)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: 'On motion that the House insist upon its amendment, and request a conference
+    Agreed to by voice vote. (consideration: CR H2177)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: 'On ordering the previous question Agreed to by voice vote. (consideration:
+    CR H2171-2177)'
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: DEBATE - The House proceeded with one hour of debate on the Price, Tom motion
+    that the House insist on its amendment to S. Con. Res. 11 and request a conference
+    with the Senate.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: 'Mr. Price, Tom moved that the House insist upon its amendment, and request
+    a conference. (consideration: CR H2171)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-04-14'
+  text: Pursuant to the provisions of H. Res. 189, the Chair recognized Mr. Price,
+    Tom for a motion.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: On agreeing to the resolution, as amended Agreed to pursuant to H. Res. 189.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: 'Passed/agreed to in House: On agreeing to the resolution, as amended Agreed
+    to pursuant to H. Res. 189.'
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: The House struck all after the enacting clause and inserted in lieu thereof
+    the provisions of a similar measure H. Con. Res. 27. Agreed to pursuant to H.
+    Res. 189.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: Pursuant to the provisions of H. Res. 189, the House took S. Con. Res. 11
+    from the Speaker's table.
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: 'Considered under the provisions of rule H. Res. 189. (consideration: CR H2171-2178)'
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: Rule H. Res. 189 passed House.
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: 'Rules Committee Resolution H. Res. 189 Reported to House. Resolution provides
+    for consideration of 3 measures: H.R. 650; H.R. 685; and S. Con. Res. 11.'
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Resolution agreed to in Senate with amendments by Yea-Nay Vote. 52 - 46.
+    Record Vote Number: 135. (text: CR 4/13/2015 S2112-2139)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with amendments
+    by Yea-Nay Vote. 52 - 46. Record Vote Number: 135.(text: CR 4/13/2015 S2112-2139)'
+  type: Floor
+  chamber: null
+- date: '2015-03-26'
+  text: 'Considered by Senate. (consideration: CR S1960-2011, S2011-2022)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Considered by Senate. (consideration: CR S1835-1840, S1840-1886)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-24'
+  text: 'Considered by Senate. (consideration: CR S1740-1751, S1751-1774)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-23'
+  text: 'Measure laid before Senate by motion. (consideration: CR S1676-1703, S1704;
+    text of measure as reported in Senate: CR S1717-1729)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-23'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote. (consideration: CR S1676)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 31.
+  type: Calendars
+  chamber: senate
+- date: '2015-03-20'
+  text: Committee on the Budget. Original measure reported to Senate by Senator Enzi
+    under authority of the order of the Senate of 03/19/2015. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-03-20'
+  text: Committee on the Budget. Original measure reported to Senate by Senator Enzi
+    under authority of the order of the Senate of 03/19/2015. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-03-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

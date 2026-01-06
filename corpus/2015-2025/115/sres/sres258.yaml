@@ -1,0 +1,49 @@
+bill_id: sres258-115
+congress: 115
+bill_type: sres
+bill_number: 258
+display_number: S.Res. 258
+title: A resolution designating the week beginning September 10, 2017, as "National
+  Direct Support Professionals Recognition Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-14'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (Sponsor introductory remarks on measure:
+  CR S5748; consideration: CR S5747-5748; text: CR S5747-5748)'
+last_action_date: '2017-09-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/258
+  gpo: https://api.congress.gov/v3/bill/115/sres/258/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/258/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-09-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (Sponsor introductory remarks on measure:
+    CR S5748; consideration: CR S5747-5748; text: CR S5747-5748)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(Sponsor introductory
+    remarks on measure: CR S5748; consideration: CR S5747-5748; text: CR S5747-5748)'
+  type: Floor
+  chamber: null
+- date: '2017-09-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

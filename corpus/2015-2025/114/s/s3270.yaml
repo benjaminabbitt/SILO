@@ -1,0 +1,69 @@
+bill_id: s3270-114
+congress: 114
+bill_type: s
+bill_number: 3270
+display_number: S. 3270
+title: Elder Abuse Prevention and Prosecution Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_on_floor
+latest_action: By Senator Grassley from Committee on the Judiciary filed written report
+  under authority of the order of the Senate of 12/10/2016. Report No. 114-430.
+last_action_date: '2016-12-20'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3270
+  gpo: https://api.congress.gov/v3/bill/114/s/3270/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3270/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2016-12-20'
+  text: By Senator Grassley from Committee on the Judiciary filed written report under
+    authority of the order of the Senate of 12/10/2016. Report No. 114-430.
+  type: Floor
+  chamber: senate
+- date: '2016-12-20'
+  text: By Senator Grassley from Committee on the Judiciary filed written report under
+    authority of the order of the Senate of 12/10/2016. Report No. 114-430.
+  type: Committee
+  chamber: null
+- date: '2016-09-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 635.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-09-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-09-15'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S5169-5170)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

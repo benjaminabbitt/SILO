@@ -1,0 +1,45 @@
+bill_id: s804-116
+congress: 116
+bill_type: s
+bill_number: 804
+display_number: S. 804
+title: Empowering Rural Economies Through Alaska Native Sustainable Arts and Handicrafts
+  Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-14'
+status: died_on_floor
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  without amendment favorably.
+last_action_date: '2020-09-16'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/804
+  gpo: https://api.congress.gov/v3/bill/116/s/804/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/804/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2020-09-16'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-14'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

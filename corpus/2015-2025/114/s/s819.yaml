@@ -1,0 +1,53 @@
+bill_id: s819-114
+congress: 114
+bill_type: s
+bill_number: 819
+display_number: S. 819
+title: Export-Import Bank Reform and Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-19'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 114-95.'
+last_action_date: '2015-06-04'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/819
+  gpo: https://api.congress.gov/v3/bill/114/s/819/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/819/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kirk, Mark Steven [R-IL]
+  party: R
+  state: IL
+  district: null
+  bioguide_id: K000360
+actions:
+- date: '2015-06-04'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 114-95.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-02'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 114-108.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-19'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

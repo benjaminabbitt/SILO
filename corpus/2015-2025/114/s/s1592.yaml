@@ -1,0 +1,66 @@
+bill_id: s1592-114
+congress: 114
+bill_type: s
+bill_number: 1592
+display_number: S. 1592
+title: A bill to clarify the description of certain Federal land under the Northern
+  Arizona Land Exchange and Verde River Basin Partnership Act of 2005 to include additional
+  land in the Kaibab National Forest.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 331.
+last_action_date: '2015-12-16'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1592
+  gpo: https://api.congress.gov/v3/bill/114/s/1592/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1592/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2015-12-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 331.
+  type: Calendars
+  chamber: senate
+- date: '2015-12-16'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 114-186.
+  type: Committee
+  chamber: senate
+- date: '2015-12-16'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 114-186.
+  type: Committee
+  chamber: null
+- date: '2015-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-10-08'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 114-490.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-17'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S4251)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres270-116
+congress: 116
+bill_type: sres
+bill_number: 270
+display_number: S.Res. 270
+title: A resolution recognizing the 50th Anniversary of the Stonewall uprising.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-27'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S4649; text: CR S4637-4638)'
+last_action_date: '2019-06-27'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/270
+  gpo: https://api.congress.gov/v3/bill/116/sres/270/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/270/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2019-06-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S4649; text: CR S4637-4638)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S4649;
+    text: CR S4637-4638)'
+  type: Floor
+  chamber: null
+- date: '2019-06-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

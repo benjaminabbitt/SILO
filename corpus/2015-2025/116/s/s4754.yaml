@@ -1,0 +1,39 @@
+bill_id: s4754-116
+congress: 116
+bill_type: s
+bill_number: 4754
+display_number: S. 4754
+title: A bill to amend the Internal Revenue Code of 1986 to establish COVID Recovery
+  Bonds, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-09-29'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4754
+  gpo: https://api.congress.gov/v3/bill/116/s/4754/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4754/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2020-09-29'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

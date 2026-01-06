@@ -1,0 +1,121 @@
+bill_id: s2078-114
+congress: 114
+bill_type: s
+bill_number: 2078
+display_number: S. 2078
+title: United States Commission on International Religious Freedom Reauthorization
+  Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-24'
+status: became_law
+latest_action: 'Became Public Law No: 114-71.'
+last_action_date: '2015-10-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2078
+  gpo: https://api.congress.gov/v3/bill/114/s/2078/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2078/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2015-10-16'
+  text: 'Became Public Law No: 114-71.'
+  type: President
+  chamber: null
+- date: '2015-10-16'
+  text: 'Became Public Law No: 114-71.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-10-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-10-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-10-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-10-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-10-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H6808)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H6808)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2078.
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: 'Considered under suspension of the rules. (consideration: CR H6808-6811)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: Mr. Royce moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-10-01'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-10-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-10-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-09-30'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7051-7052; text as passed Senate: CR S7051-7052)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-30'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S7051-7052; text as passed Senate: CR S7051-7052)'
+  type: Floor
+  chamber: null
+- date: '2015-09-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 238.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-24'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-09-24'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-09-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

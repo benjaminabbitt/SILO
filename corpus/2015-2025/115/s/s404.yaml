@@ -1,0 +1,41 @@
+bill_id: s404-115
+congress: 115
+bill_type: s
+bill_number: 404
+display_number: S. 404
+title: A bill to amend the Federal Food, Drug, and Cosmetic Act to improve the process
+  for inspections of device establishments for granting export certifications.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2017-02-15'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/404
+  gpo: https://api.congress.gov/v3/bill/115/s/404/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/404/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2017-02-15'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

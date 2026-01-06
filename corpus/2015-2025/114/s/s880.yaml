@@ -1,0 +1,39 @@
+bill_id: s880-114
+congress: 114
+bill_type: s
+bill_number: 880
+display_number: S. 880
+title: Transit-Oriented Development Infrastructure Financing Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-26'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2015-03-26'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/880
+  gpo: https://api.congress.gov/v3/bill/114/s/880/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/880/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2015-03-26'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

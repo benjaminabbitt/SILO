@@ -1,0 +1,49 @@
+bill_id: sres292-117
+congress: 117
+bill_type: sres
+bill_number: 292
+display_number: S.Res. 292
+title: A resolution designating July 9, 2021, as "Collector Car Appreciation Day"
+  and recognizing that the collection and restoration of historic and classic cars
+  is an important part of preserving the technological achievements and cultural heritage
+  of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4796; text: CR S4785)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/292
+  gpo: https://api.congress.gov/v3/bill/117/sres/292/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2021-06-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4796; text: CR S4785)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4796; text: CR S4785)'
+  type: Floor
+  chamber: null
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

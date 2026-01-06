@@ -1,0 +1,69 @@
+bill_id: s2527-115
+congress: 115
+bill_type: s
+bill_number: 2527
+display_number: S. 2527
+title: Small Business Investment Opportunity Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-08'
+status: died_on_floor
+latest_action: By Senator Risch from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 115-272.
+last_action_date: '2018-06-07'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2527
+  gpo: https://api.congress.gov/v3/bill/115/s/2527/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2018-06-07'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-272.
+  type: Floor
+  chamber: senate
+- date: '2018-06-07'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-272.
+  type: Committee
+  chamber: null
+- date: '2018-03-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 353.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-03-08'
+  text: 'Read twice and referred to the Committee on Small Business and Entrepreneurship.
+    (Sponsor introductory remarks on measure: CR S1580-1581)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

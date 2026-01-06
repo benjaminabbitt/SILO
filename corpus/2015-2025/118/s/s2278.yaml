@@ -1,0 +1,61 @@
+bill_id: s2278-118
+congress: 118
+bill_type: s
+bill_number: 2278
+display_number: S. 2278
+title: Border Enforcement, Security, and Trade (BEST) Facilitation Act of 2023
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-07-12'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 652.
+last_action_date: '2024-12-02'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/2278
+  gpo: https://api.congress.gov/v3/bill/118/s/2278/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/2278/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2024-12-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 652.
+  type: Calendars
+  chamber: senate
+- date: '2024-12-02'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute and an amendment to the
+    title. With written report No. 118-251.
+  type: Committee
+  chamber: senate
+- date: '2024-12-02'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute and an amendment to the
+    title. With written report No. 118-251.
+  type: Committee
+  chamber: null
+- date: '2024-04-10'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2023-07-12'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: sjres6-116
+congress: 116
+bill_type: sjres
+bill_number: 6
+display_number: S.J.Res. 6
+title: A joint resolution removing the deadline for the ratification of the equal
+  rights amendment.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2019-01-25'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 48
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/6
+  gpo: https://api.congress.gov/v3/bill/116/sjres/6/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/6/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2019-01-25'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s1973-114
+congress: 114
+bill_type: s
+bill_number: 1973
+display_number: S. 1973
+title: A bill to amend the Internal Revenue Code of 1986 to expand the deduction for
+  interest on education loans, to extend and expand the deduction for qualified tuition
+  and related expenses, and eliminate the limitation on contributions to Coverdell
+  education savings accounts.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-08-05'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1973
+  gpo: https://api.congress.gov/v3/bill/114/s/1973/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1973/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2015-08-05'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

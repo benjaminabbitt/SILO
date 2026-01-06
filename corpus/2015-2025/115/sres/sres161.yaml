@@ -1,0 +1,42 @@
+bill_id: sres161-115
+congress: 115
+bill_type: sres
+bill_number: 161
+display_number: S.Res. 161
+title: A resolution expressing the sense of the Senate that defense laboratories are
+  on the cutting-edge of scientific and technological advancement, and supporting
+  the designation of May 18, 2017, as "Department of Defense Laboratory Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S2883)'
+last_action_date: '2017-05-10'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/161
+  gpo: https://api.congress.gov/v3/bill/115/sres/161/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/161/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2017-05-10'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S2883)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

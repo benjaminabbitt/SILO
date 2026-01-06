@@ -1,0 +1,132 @@
+bill_id: s3946-118
+congress: 118
+bill_type: s
+bill_number: 3946
+display_number: S. 3946
+title: A bill to designate the facility of the United States Postal Service located
+  at 1106 Main Street in Bastrop, Texas, as the "Sergeant Major Billy D. Waugh Post
+  Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-03-14'
+status: became_law
+latest_action: 'Became Public Law No: 118-201.'
+last_action_date: '2024-12-23'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/3946
+  gpo: https://api.congress.gov/v3/bill/118/s/3946/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/3946/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-201.'
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-201.'
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2024-12-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7215)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote. (text: CR H7215)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3946.
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H7215)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: Mr. Burlison moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2024-11-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-11-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-11-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-11-19'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6626; text: CR S6626)'
+  type: Floor
+  chamber: senate
+- date: '2024-11-19'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-08-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 452.
+  type: Calendars
+  chamber: senate
+- date: '2024-08-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-08-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-07-31'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-03-14'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

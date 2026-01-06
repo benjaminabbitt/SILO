@@ -1,0 +1,40 @@
+bill_id: s738-119
+congress: 119
+bill_type: s
+bill_number: 738
+display_number: S. 738
+title: Dangerous Viral Gain of Function Research Moratorium Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-26'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-02-26'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/738
+  gpo: https://api.congress.gov/v3/bill/119/s/738/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/738/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2025-02-26'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,60 @@
+bill_id: sres746-116
+congress: 116
+bill_type: sres
+bill_number: 746
+display_number: S.Res. 746
+title: A resolution designating the week of October 4 through October 10, 2020, as
+  "National Community Policing Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-05'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: CR 10/05/2020 S6039)'
+last_action_date: '2020-11-12'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/746
+  gpo: https://api.congress.gov/v3/bill/116/sres/746/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/746/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2020-11-12'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: CR 10/05/2020 S6039)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: CR 10/05/2020 S6039)'
+  type: Floor
+  chamber: null
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6679)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6679)'
+  type: Committee
+  chamber: null
+- date: '2020-10-05'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

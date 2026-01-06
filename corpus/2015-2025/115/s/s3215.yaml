@@ -1,0 +1,39 @@
+bill_id: s3215-115
+congress: 115
+bill_type: s
+bill_number: 3215
+display_number: S. 3215
+title: Bus Operator and Pedestrian Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2018-07-16'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3215
+  gpo: https://api.congress.gov/v3/bill/115/s/3215/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3215/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2018-07-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

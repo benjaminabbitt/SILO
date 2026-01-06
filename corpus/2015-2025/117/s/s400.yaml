@@ -1,0 +1,166 @@
+bill_id: s400-117
+congress: 117
+bill_type: s
+bill_number: 400
+display_number: S. 400
+title: William T. Coleman, Jr. and Norman Y. Mineta Department of Transportation Headquarters
+  Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-24'
+status: became_law
+latest_action: 'Became Public Law No: 117-117.'
+last_action_date: '2022-05-06'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/400
+  gpo: https://api.congress.gov/v3/bill/117/s/400/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/400/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2022-05-06'
+  text: 'Became Public Law No: 117-117.'
+  type: President
+  chamber: null
+- date: '2022-05-06'
+  text: 'Became Public Law No: 117-117.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-06'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-05-06'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-05-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-04-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-04-06'
+  text: 'Senate agreed to the House amendment to S.400 by Unanimous Consent. (consideration:
+    CR S2054)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2022-04-06'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S.400 by Unanimous Consent.(consideration: CR S2054)'
+  type: NotUsed
+  chamber: null
+- date: '2022-03-31'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2022-03-30'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 417 - 4, 1 Present (Roll no. 91). (text: CR
+    H3988)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 417 - 4, 1 Present
+    (Roll no. 91).(text: CR H3988)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'Considered as unfinished business. (consideration: CR H3996-3997)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 400.
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: 'Considered under suspension of the rules. (consideration: CR H3988-3989)'
+  type: Floor
+  chamber: null
+- date: '2022-03-30'
+  text: Mr. DeFazio moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2021-04-15'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-04-15'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-04-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-04-14'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S1950; text: CR S1950)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-14'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S1950; text: CR S1950)'
+  type: Floor
+  chamber: null
+- date: '2021-03-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 14.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Environment and Public Works. Reported by Senator Carper without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Environment and Public Works. Reported by Senator Carper without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-03-24'
+  text: Committee on Environment and Public Works. Committee consideration and Mark
+    Up Session held. Business Meeting printed. S. Hrg. 117-92.
+  type: Committee
+  chamber: senate
+- date: '2021-03-24'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-24'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

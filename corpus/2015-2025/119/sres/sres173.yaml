@@ -1,0 +1,38 @@
+bill_id: sres173-119
+congress: 119
+bill_type: sres
+bill_number: 173
+display_number: S.Res. 173
+title: A resolution supporting the goals and ideals of World Malaria Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-10'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2025-04-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/173
+  gpo: https://api.congress.gov/v3/bill/119/sres/173/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/173/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2025-04-10'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,45 @@
+bill_id: s2958-114
+congress: 114
+bill_type: s
+bill_number: 2958
+display_number: S. 2958
+title: A bill to establish a pilot program on partnership agreements to construct
+  new facilities for the Department of Veterans Affairs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-19'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-707.'
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2958
+  gpo: https://api.congress.gov/v3/bill/114/s/2958/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2958/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2016-05-19'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres246-119
+congress: 119
+bill_type: sres
+bill_number: 246
+display_number: S.Res. 246
+title: A resolution recognizing the significance of Jewish American Heritage Month
+  and calling on elected officials and civil society leaders to counter antisemitism.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3108-3109; text: CR
+  S3120)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/246
+  gpo: https://api.congress.gov/v3/bill/119/sres/246/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/246/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2025-05-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3108-3109; text: CR
+    S3120)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

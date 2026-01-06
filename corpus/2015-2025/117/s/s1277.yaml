@@ -1,0 +1,38 @@
+bill_id: s1277-117
+congress: 117
+bill_type: s
+bill_number: 1277
+display_number: S. 1277
+title: Lethal Means Safety Training Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2021-04-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1277
+  gpo: https://api.congress.gov/v3/bill/117/s/1277/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1277/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2021-04-21'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

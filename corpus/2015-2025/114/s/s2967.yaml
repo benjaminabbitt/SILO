@@ -1,0 +1,61 @@
+bill_id: s2967-114
+congress: 114
+bill_type: s
+bill_number: 2967
+display_number: S. 2967
+title: National Biodefense Strategy Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 577.
+last_action_date: '2016-08-30'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2967
+  gpo: https://api.congress.gov/v3/bill/114/s/2967/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2967/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2016-08-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 577.
+  type: Calendars
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson under authority of the order of the Senate of 07/14/2016 with amendments
+    and an amendment to the title. With written report No. 114-306.
+  type: Committee
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson under authority of the order of the Senate of 07/14/2016 with amendments
+    and an amendment to the title. With written report No. 114-306.
+  type: Committee
+  chamber: null
+- date: '2016-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-05-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

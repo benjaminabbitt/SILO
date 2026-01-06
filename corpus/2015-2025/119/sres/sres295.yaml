@@ -1,0 +1,46 @@
+bill_id: sres295-119
+congress: 119
+bill_type: sres
+bill_number: 295
+display_number: S.Res. 295
+title: A resolution supporting the designation of the week of June 23 through June
+  29, 2025, as "National Women's Sports Week" to celebrate the anniversary of the
+  enactment of title IX of the Education Amendments of 1972 and the growth of women's
+  sports.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-23'
+status: referred_to_committee
+latest_action: Star Print ordered on the resolution.
+last_action_date: '2025-06-24'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/295
+  gpo: https://api.congress.gov/v3/bill/119/sres/295/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/295/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-06-24'
+  text: Star Print ordered on the resolution.
+  type: Floor
+  chamber: senate
+- date: '2025-06-23'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S3494)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres113-114
+congress: 114
+bill_type: sres
+bill_number: 113
+display_number: S.Res. 113
+title: A resolution expressing the sense of the Senate that the Citizens' Stamp Advisory
+  Committee should recommend the issuance of, and the United States Postal Service
+  should issue, a commemorative stamp in honor of the holiday of Diwali.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S1894-1895)'
+last_action_date: '2015-03-25'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/113
+  gpo: https://api.congress.gov/v3/bill/114/sres/113/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/113/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warner, Mark R. [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: W000805
+actions:
+- date: '2015-03-25'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S1894-1895)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

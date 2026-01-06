@@ -1,0 +1,71 @@
+bill_id: s2781-114
+congress: 114
+bill_type: s
+bill_number: 2781
+display_number: S. 2781
+title: Federal Law Enforcement Training Centers Reform and Improvement Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-12'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2016-12-12'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2781
+  gpo: https://api.congress.gov/v3/bill/114/s/2781/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2781/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2016-12-12'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-12-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed Senate with amendments by Voice Vote. (text: CR S7105-7106)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Voice Vote.(text:
+    CR S7105-7106)'
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7104-7106)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2016-12-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2016-04-12'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

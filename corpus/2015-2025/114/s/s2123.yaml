@@ -1,0 +1,63 @@
+bill_id: s2123-114
+congress: 114
+bill_type: s
+bill_number: 2123
+display_number: S. 2123
+title: Sentencing Reform and Corrections Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-01'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 279.
+last_action_date: '2015-10-26'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 36
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2123
+  gpo: https://api.congress.gov/v3/bill/114/s/2123/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2123/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2015-10-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 279.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-10-26'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-10-22'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-10-19'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2015-10-01'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S7104)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sconres28-116
+congress: 116
+bill_type: sconres
+bill_number: 28
+display_number: S.Con.Res. 28
+title: A concurrent resolution congratulating the Portland Trail Blazers on the 50th
+  anniversary of their inaugural season.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S6096)'
+last_action_date: '2019-10-23'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/28
+  gpo: https://api.congress.gov/v3/bill/116/sconres/28/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/28/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2019-10-23'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S6096)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

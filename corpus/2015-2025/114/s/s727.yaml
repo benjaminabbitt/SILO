@@ -1,0 +1,38 @@
+bill_id: s727-114
+congress: 114
+bill_type: s
+bill_number: 727
+display_number: S. 727
+title: BTU Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-03-12'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/727
+  gpo: https://api.congress.gov/v3/bill/114/s/727/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/727/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2015-03-12'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

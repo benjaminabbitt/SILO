@@ -1,0 +1,102 @@
+bill_id: s1568-114
+congress: 114
+bill_type: s
+bill_number: 1568
+display_number: S. 1568
+title: A bill to extend the authorization to carry out the replacement of the existing
+  medical center of the Department of Veterans Affairs in Denver, Colorado, to authorize
+  transfers of amounts to carry out the replacement of such medical center, and for
+  other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-11'
+status: became_law
+latest_action: 'Became Public Law No: 114-25.'
+last_action_date: '2015-06-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1568
+  gpo: https://api.congress.gov/v3/bill/114/s/1568/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1568/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2015-06-15'
+  text: 'Became Public Law No: 114-25.'
+  type: President
+  chamber: null
+- date: '2015-06-15'
+  text: 'Became Public Law No: 114-25.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-06-15'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-06-15'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-06-15'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-06-15'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-06-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-06-12'
+  text: 'On passage Passed without objection. (text: CR H4337)'
+  type: Floor
+  chamber: null
+- date: '2015-06-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H4337)'
+  type: Floor
+  chamber: null
+- date: '2015-06-12'
+  text: 'Considered by unanimous consent. (consideration: CR H4336-4337)'
+  type: Floor
+  chamber: null
+- date: '2015-06-12'
+  text: Mr. Coffman asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2015-06-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-06-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-06-11'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S4116; text
+    as passed Senate: CR S4116)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-11'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S4116; text as passed Senate: CR S4116)'
+  type: Floor
+  chamber: null
+- date: '2015-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

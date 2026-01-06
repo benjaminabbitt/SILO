@@ -1,0 +1,40 @@
+bill_id: s2045-114
+congress: 114
+bill_type: s
+bill_number: 2045
+display_number: S. 2045
+title: Middle Class Health Benefits Tax Repeal Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-17'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text of measure
+  as introduced: CR 6/9/2016 S3723)'
+last_action_date: '2015-09-17'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2045
+  gpo: https://api.congress.gov/v3/bill/114/s/2045/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2045/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2015-09-17'
+  text: 'Read twice and referred to the Committee on Finance. (text of measure as
+    introduced: CR 6/9/2016 S3723)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

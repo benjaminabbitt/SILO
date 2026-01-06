@@ -1,0 +1,40 @@
+bill_id: sres474-114
+congress: 114
+bill_type: sres
+bill_number: 474
+display_number: S.Res. 474
+title: Steermark Accountability Resolution
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S3175)'
+last_action_date: '2016-05-25'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/474
+  gpo: https://api.congress.gov/v3/bill/114/sres/474/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/474/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2016-05-25'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S3175)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s2933-115
+congress: 115
+bill_type: s
+bill_number: 2933
+display_number: S. 2933
+title: ACCESS to Recordings Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-23'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S2879-2880)'
+last_action_date: '2018-05-23'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2933
+  gpo: https://api.congress.gov/v3/bill/115/s/2933/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2933/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2018-05-23'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S2879-2880)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

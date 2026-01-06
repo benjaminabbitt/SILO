@@ -1,0 +1,47 @@
+bill_id: sres19-119
+congress: 119
+bill_type: sres
+bill_number: 19
+display_number: S.Res. 19
+title: A resolution honoring the life and legacy of President Jimmy Carter and commending
+  President Jimmy Carter for his life-long career of public service, humanitarian
+  leadership, diplomacy, and courageous advocacy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-09'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S76; text: CR S81)'
+last_action_date: '2025-01-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 98
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/19
+  gpo: https://api.congress.gov/v3/bill/119/sres/19/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/19/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2025-01-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S76; text: CR S81)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

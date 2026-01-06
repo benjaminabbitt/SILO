@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "full-sail": {
+      "command": "uv",
+      "args": ["run", "python", "scripts/mcp_server.py"]
+    },
+    "mcp-tasks": {
+      "command": "/home/babbitt/.local/bin/mcp-tasks-wrapper",
+      "args": []
+    }
+  }
+}

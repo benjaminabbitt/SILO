@@ -1,0 +1,40 @@
+bill_id: s2120-115
+congress: 115
+bill_type: s
+bill_number: 2120
+display_number: S. 2120
+title: International Violence Against Women Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor
+  introductory remarks on measure: CR S7215)'
+last_action_date: '2017-11-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2120
+  gpo: https://api.congress.gov/v3/bill/115/s/2120/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2120/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2017-11-14'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S7215)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

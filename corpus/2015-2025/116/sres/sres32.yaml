@@ -1,0 +1,40 @@
+bill_id: sres32-116
+congress: 116
+bill_type: sres
+bill_number: 32
+display_number: S.Res. 32
+title: A resolution recognizing January 27, 2019, as the anniversary of the first
+  refugee and Muslim ban, and urging the President to demonstrate true leadership
+  on refugee resettlement.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S701)'
+last_action_date: '2019-01-28'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/32
+  gpo: https://api.congress.gov/v3/bill/116/sres/32/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/32/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2019-01-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S701)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

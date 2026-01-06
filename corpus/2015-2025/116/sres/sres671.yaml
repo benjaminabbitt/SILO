@@ -1,0 +1,41 @@
+bill_id: sres671-116
+congress: 116
+bill_type: sres
+bill_number: 671
+display_number: S.Res. 671
+title: A resolution recognizing, commemorating, and celebrating the 55th anniversary
+  of the enactment of the Voting Rights Act of 1965, and reaffirming the Senate's
+  commitment to ensuring the continued vitality of the Act and the protection of the
+  voting rights of all citizens of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S5286-5287)'
+last_action_date: '2020-08-06'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/671
+  gpo: https://api.congress.gov/v3/bill/116/sres/671/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/671/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-08-06'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S5286-5287)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

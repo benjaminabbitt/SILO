@@ -1,0 +1,44 @@
+bill_id: s3023-114
+congress: 114
+bill_type: s
+bill_number: 3023
+display_number: S. 3023
+title: The Arla Harrell Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-06'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-707.'
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3023
+  gpo: https://api.congress.gov/v3/bill/114/s/3023/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3023/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCaskill, Claire [D-MO]
+  party: D
+  state: MO
+  district: null
+  bioguide_id: M001170
+actions:
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2016-06-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

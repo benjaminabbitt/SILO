@@ -1,0 +1,39 @@
+bill_id: sres286-117
+congress: 117
+bill_type: sres
+bill_number: 286
+display_number: S.Res. 286
+title: A resolution urging the Biden Administration to work with Congress to ensure
+  that the United States military has sufficient resources.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S4782-4783)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/286
+  gpo: https://api.congress.gov/v3/bill/117/sres/286/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/286/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2021-06-24'
+  text: 'Referred to the Committee on Armed Services. (text: CR S4782-4783)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

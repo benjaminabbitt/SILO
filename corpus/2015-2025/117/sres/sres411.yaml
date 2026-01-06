@@ -1,0 +1,48 @@
+bill_id: sres411-117
+congress: 117
+bill_type: sres
+bill_number: 411
+display_number: S.Res. 411
+title: A resolution designating October 6, 2021, as "Energy Efficiency Day" in celebration
+  of the economic and environmental benefits that have been driven by private sector
+  innovation and Federal energy efficiency policies.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-07'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S6992-6993; text: CR S7003)'
+last_action_date: '2021-10-07'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/411
+  gpo: https://api.congress.gov/v3/bill/117/sres/411/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/411/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2021-10-07'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S6992-6993; text: CR S7003)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S6992-6993;
+    text: CR S7003)'
+  type: Floor
+  chamber: null
+- date: '2021-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

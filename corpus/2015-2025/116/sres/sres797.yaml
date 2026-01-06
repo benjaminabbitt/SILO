@@ -1,0 +1,48 @@
+bill_id: sres797-116
+congress: 116
+bill_type: sres
+bill_number: 797
+display_number: S.Res. 797
+title: A resolution honoring the life and achievements of former United States Senator
+  Paul Spyros Sarbanes and expressing condolences to the family of Paul Spyros Sarbanes
+  on his passing.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-08'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7271; text: CR S7283-7284)'
+last_action_date: '2020-12-08'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/797
+  gpo: https://api.congress.gov/v3/bill/116/sres/797/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/797/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2020-12-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7271; text: CR S7283-7284)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7271; text: CR S7283-7284)'
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

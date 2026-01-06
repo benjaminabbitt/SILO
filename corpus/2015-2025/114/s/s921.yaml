@@ -1,0 +1,58 @@
+bill_id: s921-114
+congress: 114
+bill_type: s
+bill_number: 921
+display_number: S. 921
+title: Delaware River Basin Conservation Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 548.
+last_action_date: '2016-07-07'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/921
+  gpo: https://api.congress.gov/v3/bill/114/s/921/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/921/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2016-07-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 548.
+  type: Calendars
+  chamber: senate
+- date: '2016-07-07'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-294.
+  type: Committee
+  chamber: senate
+- date: '2016-07-07'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-294.
+  type: Committee
+  chamber: null
+- date: '2016-05-18'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

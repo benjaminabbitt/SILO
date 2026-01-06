@@ -1,0 +1,75 @@
+bill_id: s2422-114
+congress: 114
+bill_type: s
+bill_number: 2422
+display_number: S. 2422
+title: Fiscal Year 2016 Department of Veterans Affairs Seismic Safety and Construction
+  Authorization Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-18'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Health.
+last_action_date: '2016-02-05'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2422
+  gpo: https://api.congress.gov/v3/bill/114/s/2422/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2422/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2016-02-05'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2016-01-25'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2016-01-25'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-01-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-01-20'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S139)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-20'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S139)'
+  type: Floor
+  chamber: null
+- date: '2016-01-20'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S139)'
+  type: Discharge
+  chamber: senate
+- date: '2016-01-20'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S139)'
+  type: Committee
+  chamber: null
+- date: '2015-12-18'
+  text: 'Read twice and referred to the Committee on Veterans'' Affairs. (Sponsor
+    introductory remarks on measure: CR S8885)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

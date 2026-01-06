@@ -1,0 +1,39 @@
+bill_id: sres453-116
+congress: 116
+bill_type: sres
+bill_number: 453
+display_number: S.Res. 453
+title: A resolution honoring the Employees of the Department of State and the United
+  States Agency for International Development, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S7030-7031)'
+last_action_date: '2019-12-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/453
+  gpo: https://api.congress.gov/v3/bill/116/sres/453/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/453/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-12-12'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7030-7031)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

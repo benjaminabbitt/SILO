@@ -1,0 +1,112 @@
+bill_id: s2614-114
+congress: 114
+bill_type: s
+bill_number: 2614
+display_number: S. 2614
+title: Kevin and Avonte's Law of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-01'
+status: passed_senate
+latest_action: By Senator Grassley from Committee on the Judiciary filed written report.
+  Report No. 114-397.
+last_action_date: '2016-12-09'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2614
+  gpo: https://api.congress.gov/v3/bill/114/s/2614/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2614/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2016-12-09'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 114-397.
+  type: Floor
+  chamber: senate
+- date: '2016-12-09'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 114-397.
+  type: Committee
+  chamber: null
+- date: '2016-07-27'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Education and the Workforce, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Education and the Workforce, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Education and the Workforce, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-07-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-07-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5185)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 423.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-14'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-14'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-14'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-01'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

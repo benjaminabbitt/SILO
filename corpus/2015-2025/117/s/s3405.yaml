@@ -1,0 +1,129 @@
+bill_id: s3405-117
+congress: 117
+bill_type: s
+bill_number: 3405
+display_number: S. 3405
+title: Low Power Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-15'
+status: became_law
+latest_action: 'Became Public Law No: 117-344.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3405
+  gpo: https://api.congress.gov/v3/bill/117/s/3405/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3405/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-344.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-344.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H10028)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3405.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered under suspension of the rules. (consideration: CR  H10028-10029)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Mr. Pallone moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-21'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S9724-9725; text: CR S9725)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 659.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-03-22'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-12-15'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

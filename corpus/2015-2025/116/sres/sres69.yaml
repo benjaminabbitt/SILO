@@ -1,0 +1,61 @@
+bill_id: sres69-116
+congress: 116
+bill_type: sres
+bill_number: 69
+display_number: S.Res. 69
+title: A resolution designating March 29, 2019, as "Vietnam Veterans Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-13'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S2098-2099)'
+last_action_date: '2019-03-28'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/69
+  gpo: https://api.congress.gov/v3/bill/116/sres/69/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/69/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2019-03-28'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S2098-2099)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S2098-2099)'
+  type: Floor
+  chamber: null
+- date: '2019-03-28'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2098-2099)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2019-03-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-02-13'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1329)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

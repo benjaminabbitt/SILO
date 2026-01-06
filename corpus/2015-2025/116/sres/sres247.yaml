@@ -1,0 +1,38 @@
+bill_id: sres247-116
+congress: 116
+bill_type: sres
+bill_number: 247
+display_number: S.Res. 247
+title: A resolution recognizing June 2019 as "LGBTQ Pride Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S3367-3368)'
+last_action_date: '2019-06-12'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 46
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/247
+  gpo: https://api.congress.gov/v3/bill/116/sres/247/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/247/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2019-06-12'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3367-3368)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

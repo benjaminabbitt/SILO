@@ -1,0 +1,73 @@
+bill_id: s1662-115
+congress: 115
+bill_type: s
+bill_number: 1662
+display_number: S. 1662
+title: Commerce, Justice, Science, and Related Agencies Appropriations Act, 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 186.
+last_action_date: '2017-07-27'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1662
+  gpo: https://api.congress.gov/v3/bill/115/s/1662/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1662/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shelby, Richard C. [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: S000320
+actions:
+- date: '2017-07-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 186.
+  type: Calendars
+  chamber: senate
+- date: '2017-07-27'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Shelby. With written report No. 115-139.
+  type: Committee
+  chamber: senate
+- date: '2017-07-27'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Shelby. With written report No. 115-139.
+  type: Committee
+  chamber: null
+- date: '2017-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-29'
+  text: 'Committee on Appropriations Senate Subcommittee on Commerce, Justice, Science,
+    and Related Agencies. Hearings held prior to introduction and/or referral. Hearings
+    printed: S.Hrg. 115-162.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-13'
+  text: 'Committee on Appropriations Senate Subcommittee on Commerce, Justice, Science,
+    and Related Agencies. Hearings held prior to introduction and/or referral. Hearings
+    printed: S.Hrg. 115-162.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-08'
+  text: 'Committee on Appropriations Senate Subcommittee on Commerce, Justice, Science,
+    and Related Agencies. Hearings held prior to introduction and/or referral. Hearings
+    printed: S.Hrg. 115-162.'
+  type: Committee
+  chamber: senate
+- date: '2017-04-04'
+  text: 'Committee on Appropriations Senate Subcommittee on Commerce, Justice, Science,
+    and Related Agencies. Hearings held prior to introduction and/or referral. Hearings
+    printed: S.Hrg. 115-162.'
+  type: Committee
+  chamber: senate

@@ -1,0 +1,41 @@
+bill_id: s2585-115
+congress: 115
+bill_type: s
+bill_number: 2585
+display_number: S. 2585
+title: A bill to amend the Water Resources Development Act of 2000 to permanently
+  extend the authority of the Secretary of the Army to accept and expend funds from
+  certain entities to process permits.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2018-03-21'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2585
+  gpo: https://api.congress.gov/v3/bill/115/s/2585/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Donnelly, Joe [D-IN]
+  party: D
+  state: IN
+  district: null
+  bioguide_id: D000607
+actions:
+- date: '2018-03-21'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

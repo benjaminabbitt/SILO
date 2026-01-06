@@ -1,0 +1,46 @@
+bill_id: s4619-117
+congress: 117
+bill_type: s
+bill_number: 4619
+display_number: S. 4619
+title: Fair Access to Financial Services Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-26'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-12-01'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4619
+  gpo: https://api.congress.gov/v3/bill/117/s/4619/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4619/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2022-12-01'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-09-22'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-07-26'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

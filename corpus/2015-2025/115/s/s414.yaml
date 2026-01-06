@@ -1,0 +1,63 @@
+bill_id: s414-115
+congress: 115
+bill_type: s
+bill_number: 414
+display_number: S. 414
+title: Pershing County Economic Development and Conservation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-16'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 708.
+last_action_date: '2018-12-04'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/414
+  gpo: https://api.congress.gov/v3/bill/115/s/414/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/414/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2018-12-04'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
+  type: Calendars
+  chamber: senate
+- date: '2018-12-04'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-409.
+  type: Committee
+  chamber: senate
+- date: '2018-12-04'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-409.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-02-07'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-502.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-16'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

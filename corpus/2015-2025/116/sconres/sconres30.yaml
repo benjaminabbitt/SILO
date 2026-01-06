@@ -1,0 +1,42 @@
+bill_id: sconres30-116
+congress: 116
+bill_type: sconres
+bill_number: 30
+display_number: S.Con.Res. 30
+title: A concurrent resolution recognizing the need to improve physical access to
+  many federally funded facilities for all people of the United States, particularly
+  individuals with disabilities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S7032-7033)'
+last_action_date: '2019-12-12'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/30
+  gpo: https://api.congress.gov/v3/bill/116/sconres/30/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/30/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2019-12-12'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S7032-7033)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

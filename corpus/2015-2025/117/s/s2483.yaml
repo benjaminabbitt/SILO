@@ -1,0 +1,62 @@
+bill_id: s2483-117
+congress: 117
+bill_type: s
+bill_number: 2483
+display_number: S. 2483
+title: Improving Cybersecurity of Small Businesses, Nonprofits, and Local Governments
+  Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 573.
+last_action_date: '2022-12-05'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2483
+  gpo: https://api.congress.gov/v3/bill/117/s/2483/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2483/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2022-12-05'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 573.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-05'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-217.
+  type: Committee
+  chamber: senate
+- date: '2022-12-05'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-217.
+  type: Committee
+  chamber: null
+- date: '2022-02-02'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-07-27'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

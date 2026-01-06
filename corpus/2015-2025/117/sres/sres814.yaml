@@ -1,0 +1,59 @@
+bill_id: sres814-117
+congress: 117
+bill_type: sres
+bill_number: 814
+display_number: S.Res. 814
+title: A resolution designating the week beginning on October 9, 2022, as "National
+  Wildlife Refuge Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-29'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S6704-6705; text: 9/29/2022 CR S5557)'
+last_action_date: '2022-11-15'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/814
+  gpo: https://api.congress.gov/v3/bill/117/sres/814/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/814/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2022-11-15'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S6704-6705; text: 9/29/2022 CR S5557)'
+  type: Floor
+  chamber: senate
+- date: '2022-11-15'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S6704-6705; text:
+    9/29/2022 CR S5557)'
+  type: Floor
+  chamber: null
+- date: '2022-11-15'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-11-15'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-09-29'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

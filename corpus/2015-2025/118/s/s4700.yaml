@@ -1,0 +1,61 @@
+bill_id: s4700-118
+congress: 118
+bill_type: s
+bill_number: 4700
+display_number: S. 4700
+title: Improving Federal Financial Management Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-07-11'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 708.
+last_action_date: '2024-12-17'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4700
+  gpo: https://api.congress.gov/v3/bill/118/s/4700/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4700/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2024-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
+  type: Calendars
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    118-302.
+  type: Committee
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    118-302.
+  type: Committee
+  chamber: null
+- date: '2024-09-18'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-07-11'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-07-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

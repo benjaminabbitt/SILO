@@ -1,0 +1,66 @@
+bill_id: s1577-114
+congress: 114
+bill_type: s
+bill_number: 1577
+display_number: S. 1577
+title: East Rosebud Wild and Scenic Rivers Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-15'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 581.
+last_action_date: '2016-08-30'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1577
+  gpo: https://api.congress.gov/v3/bill/114/s/1577/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1577/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2016-08-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 581.
+  type: Calendars
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski under
+    authority of the order of the Senate of 07/14/2016 with amendments. With written
+    report No. 114-309.
+  type: Committee
+  chamber: senate
+- date: '2016-08-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski under
+    authority of the order of the Senate of 07/14/2016 with amendments. With written
+    report No. 114-309.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-17'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 114-496.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-15'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S4140)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

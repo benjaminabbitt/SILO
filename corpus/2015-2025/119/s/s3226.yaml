@@ -1,0 +1,43 @@
+bill_id: s3226-119
+congress: 119
+bill_type: s
+bill_number: 3226
+display_number: S. 3226
+title: A bill to provide for the creation of the missing Armed Forces and civilian
+  personnel Records Collection at the National Archives, to require the expeditious
+  public transmission to the Archivist and public disclosure of missing Armed Forces
+  and civilian personnel records, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3226
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

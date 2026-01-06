@@ -1,0 +1,41 @@
+bill_id: s4354-116
+congress: 116
+bill_type: s
+bill_number: 4354
+display_number: S. 4354
+title: A bill to require the Secretary of Agriculture to make recourse loans available
+  to commercial processors of dairy products during the COVID-19 pandemic, and for
+  other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-29'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2020-07-29'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4354
+  gpo: https://api.congress.gov/v3/bill/116/s/4354/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4354/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2020-07-29'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

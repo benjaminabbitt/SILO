@@ -1,0 +1,48 @@
+bill_id: s1196-114
+congress: 114
+bill_type: s
+bill_number: 1196
+display_number: S. 1196
+title: Federal Land Access Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-05'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-65.'
+last_action_date: '2015-05-14'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1196
+  gpo: https://api.congress.gov/v3/bill/114/s/1196/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1196/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2015-05-14'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-65.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-05'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

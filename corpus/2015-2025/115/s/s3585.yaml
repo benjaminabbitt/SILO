@@ -1,0 +1,38 @@
+bill_id: s3585-115
+congress: 115
+bill_type: s
+bill_number: 3585
+display_number: S. 3585
+title: European Energy Security and Diversification Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-11'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2018-10-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3585
+  gpo: https://api.congress.gov/v3/bill/115/s/3585/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3585/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2018-10-11'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s2114-115
+congress: 115
+bill_type: s
+bill_number: 2114
+display_number: S. 2114
+title: Merrill's Marauders Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2017-11-09'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2114
+  gpo: https://api.congress.gov/v3/bill/115/s/2114/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2114/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2017-11-09'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

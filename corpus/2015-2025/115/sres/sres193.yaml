@@ -1,0 +1,49 @@
+bill_id: sres193-115
+congress: 115
+bill_type: sres
+bill_number: 193
+display_number: S.Res. 193
+title: A resolution commending the bravery of the United States Capitol Police, the
+  Police Department of Alexandria, Virginia, and all first responders who protected
+  Members of Congress, their staff, and others during the shooting on June 14, 2017,
+  at Eugene Simpson Stadium Park in the Del Ray neighborhood of Alexandria, Virginia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S3560-3561; text: CR S3559-3560)'
+last_action_date: '2017-06-15'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/193
+  gpo: https://api.congress.gov/v3/bill/115/sres/193/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/193/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2017-06-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S3560-3561; text: CR S3559-3560)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S3560-3561; text:
+    CR S3559-3560)'
+  type: Floor
+  chamber: null
+- date: '2017-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

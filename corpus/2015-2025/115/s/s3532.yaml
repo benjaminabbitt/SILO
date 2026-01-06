@@ -1,0 +1,46 @@
+bill_id: s3532-115
+congress: 115
+bill_type: s
+bill_number: 3532
+display_number: S. 3532
+title: A bill to authorize the United States Postal Service to provide certain nonpostal
+  property, products, and services on behalf of State, local, and tribal governments.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-28'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 622.
+last_action_date: '2018-10-04'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3532
+  gpo: https://api.congress.gov/v3/bill/115/s/3532/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3532/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-10-04'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 622.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-28'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

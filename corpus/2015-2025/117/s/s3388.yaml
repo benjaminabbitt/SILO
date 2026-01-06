@@ -1,0 +1,82 @@
+bill_id: s3388-117
+congress: 117
+bill_type: s
+bill_number: 3388
+display_number: S. 3388
+title: Veterans Benefits Improvement Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-14'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-12-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3388
+  gpo: https://api.congress.gov/v3/bill/117/s/3388/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3388/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-19'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S7326-7327)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-19'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-19'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7305)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 589.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-06'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-06'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-12-15'
+  text: Committee on Veterans' Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-12-14'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

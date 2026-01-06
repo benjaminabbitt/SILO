@@ -1,0 +1,38 @@
+bill_id: s4422-117
+congress: 117
+bill_type: s
+bill_number: 4422
+display_number: S. 4422
+title: Energy Efficiency for Affordable Housing Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-06-16'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4422
+  gpo: https://api.congress.gov/v3/bill/117/s/4422/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4422/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2022-06-16'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

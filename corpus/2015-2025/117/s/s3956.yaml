@@ -1,0 +1,39 @@
+bill_id: s3956-117
+congress: 117
+bill_type: s
+bill_number: 3956
+display_number: S. 3956
+title: WIPPES Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2022-03-30'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3956
+  gpo: https://api.congress.gov/v3/bill/117/s/3956/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3956/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2022-03-30'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

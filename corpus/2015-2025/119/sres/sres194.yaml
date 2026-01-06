@@ -1,0 +1,41 @@
+bill_id: sres194-119
+congress: 119
+bill_type: sres
+bill_number: 194
+display_number: S.Res. 194
+title: A resolution expressing support for the designation of the month of April 2025
+  as "Parkinson's Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-30'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S2719)'
+last_action_date: '2025-04-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/194
+  gpo: https://api.congress.gov/v3/bill/119/sres/194/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/194/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-04-30'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S2719)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

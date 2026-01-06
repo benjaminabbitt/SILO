@@ -1,0 +1,49 @@
+bill_id: sres190-115
+congress: 115
+bill_type: sres
+bill_number: 190
+display_number: S.Res. 190
+title: A resolution honoring the memory of the victims of the terrorist attack on
+  the Pulse Orlando nightclub one year ago.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-12'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3398-3399, S3410;
+  text: CR S3397-3398)'
+last_action_date: '2017-06-12'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/190
+  gpo: https://api.congress.gov/v3/bill/115/sres/190/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/190/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2017-06-12'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3398-3399, S3410; text:
+    CR S3397-3398)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-12'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3398-3399, S3410; text: CR S3397-3398)'
+  type: Floor
+  chamber: null
+- date: '2017-06-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

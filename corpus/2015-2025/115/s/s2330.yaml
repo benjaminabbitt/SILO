@@ -1,0 +1,38 @@
+bill_id: s2330-115
+congress: 115
+bill_type: s
+bill_number: 2330
+display_number: S. 2330
+title: Earmark Elimination Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2018-01-23'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2330
+  gpo: https://api.congress.gov/v3/bill/115/s/2330/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2330/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2018-01-23'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: sres98-116
+congress: 116
+bill_type: sres
+bill_number: 98
+display_number: S.Res. 98
+title: SFC Sean Cooley and SPC Christopher Horton Congressional Gold Star Family Fellowship
+  Program Resolution
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-06'
+status: died_in_committee
+latest_action: Referred to the Committee on Rules and Administration.
+last_action_date: '2019-03-06'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/98
+  gpo: https://api.congress.gov/v3/bill/116/sres/98/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/98/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2019-03-06'
+  text: Referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

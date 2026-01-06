@@ -1,0 +1,57 @@
+bill_id: sres106-119
+congress: 119
+bill_type: sres
+bill_number: 106
+display_number: S.Res. 106
+title: A resolution supporting the goals of International Women's Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-05'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 58.
+last_action_date: '2025-04-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/106
+  gpo: https://api.congress.gov/v3/bill/119/sres/106/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/106/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2025-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 58.
+  type: Calendars
+  chamber: senate
+- date: '2025-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-03-27'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-05'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1581-1583)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

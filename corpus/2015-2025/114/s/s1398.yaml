@@ -1,0 +1,48 @@
+bill_id: s1398-114
+congress: 114
+bill_type: s
+bill_number: 1398
+display_number: S. 1398
+title: Energy Title of America COMPETES Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-20'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-344.'
+last_action_date: '2015-06-09'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1398
+  gpo: https://api.congress.gov/v3/bill/114/s/1398/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1398/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2015-06-09'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-344.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-20'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

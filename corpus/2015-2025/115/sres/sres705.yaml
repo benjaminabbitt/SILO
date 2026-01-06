@@ -1,0 +1,49 @@
+bill_id: sres705-115
+congress: 115
+bill_type: sres
+bill_number: 705
+display_number: S.Res. 705
+title: A resolution designating December 3, 2018, as "National Phenylketonuria Awareness
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7099-7100; text: CR
+  S7091)'
+last_action_date: '2018-11-26'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/705
+  gpo: https://api.congress.gov/v3/bill/115/sres/705/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/705/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2018-11-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7099-7100; text: CR
+    S7091)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7099-7100; text: CR S7091)'
+  type: Floor
+  chamber: null
+- date: '2018-11-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

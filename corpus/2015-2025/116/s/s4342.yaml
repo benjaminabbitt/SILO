@@ -1,0 +1,40 @@
+bill_id: s4342-116
+congress: 116
+bill_type: s
+bill_number: 4342
+display_number: S. 4342
+title: National Child Abuse Help Hotline Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-28'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S4546-4547)'
+last_action_date: '2020-07-28'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4342
+  gpo: https://api.congress.gov/v3/bill/116/s/4342/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4342/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2020-07-28'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S4546-4547)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

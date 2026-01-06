@@ -1,0 +1,132 @@
+bill_id: s754-114
+congress: 114
+bill_type: s
+bill_number: 754
+display_number: S. 754
+title: An act to improve cybersecurity in the United States through enhanced sharing
+  of information about cybersecurity threats, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-17'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2015-10-28'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/754
+  gpo: https://api.congress.gov/v3/bill/114/s/754/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/754/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2015-10-28'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-10-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-10-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-10-27'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 74 - 21. Record Vote Number:
+    291. (text: CR S7522-7534)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-27'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    74 - 21. Record Vote Number: 291.(text: CR S7522-7534)'
+  type: Floor
+  chamber: null
+- date: '2015-10-27'
+  text: 'Cloture motion on the measure withdrawn by unanimous consent in Senate. (consideration:
+    CR S7520)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-27'
+  text: 'Considered by Senate. (consideration: CR S7498-7510, S7510-7522)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Considered by Senate. (consideration: CR S7430-7439, S7441-7445)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-21'
+  text: 'Considered by Senate. (consideration: CR S7374-7406, S7407-7408)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-20'
+  text: 'Cloture motion on the measure presented in Senate. (consideration: CR S7342;
+    text: CR S7342)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7332-7342)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Cloture motion on the motion to proceed to the measure withdrawn by unanimous
+    consent in Senate. (consideration: CR S6342)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-05'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S6329-6348,
+    S6350-6351; text: CR S5329)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-04'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S6256,
+    S6257-6262, S6263-6264, S6266-6267, S6271-6272, S6279)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-03'
+  text: 'Cloture motion on the motion to proceed to consideration of the measure presented
+    in Senate. (consideration: CR S6228; text: CR S6228)'
+  type: Floor
+  chamber: senate
+- date: '2015-08-03'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S6228)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-15'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 114-32. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2015-04-15'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 114-32. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2015-03-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 28.
+  type: Calendars
+  chamber: senate
+- date: '2015-03-17'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-03-17'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

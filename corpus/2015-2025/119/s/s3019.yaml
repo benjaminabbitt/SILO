@@ -1,0 +1,38 @@
+bill_id: s3019-119
+congress: 119
+bill_type: s
+bill_number: 3019
+display_number: S. 3019
+title: No Big Blockbuster Bailouts Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-21'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-10-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3019
+  gpo: https://api.congress.gov/v3/bill/119/s/3019/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3019/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Welch, Peter [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: W000800
+actions:
+- date: '2025-10-21'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

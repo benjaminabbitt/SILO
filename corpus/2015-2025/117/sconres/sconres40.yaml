@@ -1,0 +1,58 @@
+bill_id: sconres40-117
+congress: 117
+bill_type: sconres
+bill_number: 40
+display_number: S.Con.Res. 40
+title: A concurrent resolution welcoming the Prime Minister of Greece to the United
+  States for an address to a joint meeting of Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 415.
+last_action_date: '2022-06-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/40
+  gpo: https://api.congress.gov/v3/bill/117/sconres/40/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/40/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2022-06-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 415.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-06-09'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-17'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2550-2551)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

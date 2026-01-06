@@ -1,0 +1,42 @@
+bill_id: sres438-119
+congress: 119
+bill_type: sres
+bill_number: 438
+display_number: S.Res. 438
+title: A resolution condemning the brutal Hamas-led terrorist attack on the State
+  of Israel on October 7, 2023, and supporting an outcome that ensures the forever
+  survival of Israel, the complete denial of Hamas's ability to reconstitute in the
+  region, and the release of all the remaining hostages from the Gaza Strip, including
+  two United States citizens.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-07'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6982)'
+last_action_date: '2025-10-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 52
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/438
+  gpo: https://api.congress.gov/v3/bill/119/sres/438/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/438/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-10-07'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6982)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

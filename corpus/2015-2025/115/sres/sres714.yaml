@@ -1,0 +1,45 @@
+bill_id: sres714-115
+congress: 115
+bill_type: sres
+bill_number: 714
+display_number: S.Res. 714
+title: A resolution expressing the sense of the Senate that Crown Prince Mohammed
+  bin Salman bin Abd al Aziz Al Saud of Saudi Arabia be held accountable for contributing
+  to the humanitarian crisis in Yemen, preventing a resolution to the blockade of
+  Qatar, the jailing and torture of dissidents and activists inside the Kingdom of
+  Saudi Arabia, the use of force to intimidate rivals, and the abhorrent and unjustified
+  murder of journalist Jamal Khashoggi.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-05'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S7320-7321)'
+last_action_date: '2018-12-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/714
+  gpo: https://api.congress.gov/v3/bill/115/sres/714/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/714/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2018-12-05'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S7320-7321)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

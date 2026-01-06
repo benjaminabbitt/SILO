@@ -1,0 +1,50 @@
+bill_id: sres541-114
+congress: 114
+bill_type: sres
+bill_number: 541
+display_number: S.Res. 541
+title: A resolution recognizing the 100th anniversary of the establishment of Hawaii
+  Volcanoes National Park and Haleakala National Park in the State of Hawaii, and
+  designating August 1, 2016, as "Hawaii Volcanoes and Haleakala National Parks Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as
+  passed Senate: CR S5174)'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/541
+  gpo: https://api.congress.gov/v3/bill/114/sres/541/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/541/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2016-07-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as passed
+    Senate: CR S5174)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5193-5194; text as passed Senate: CR S5174)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

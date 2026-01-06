@@ -1,0 +1,61 @@
+bill_id: sjres17-117
+congress: 117
+bill_type: sjres
+bill_number: 17
+display_number: S.J.Res. 17
+title: A joint resolution requiring the advice and consent of the Senate or an Act
+  of Congress to suspend, terminate, or withdraw the United States from the North
+  Atlantic Treaty and authorizing related litigation, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-15'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 337.
+last_action_date: '2022-04-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/17
+  gpo: https://api.congress.gov/v3/bill/117/sjres/17/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/17/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2022-04-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 337.
+  type: Calendars
+  chamber: senate
+- date: '2022-04-06'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-04-06'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-03-29'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-15'
+  text: 'Read twice and referred to the Committee on Foreign Relations. (Sponsor introductory
+    remarks on measure: CR S1990-1991)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

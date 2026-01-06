@@ -1,0 +1,40 @@
+bill_id: s3394-115
+congress: 115
+bill_type: s
+bill_number: 3394
+display_number: S. 3394
+title: Comprehensive National Mercury Monitoring Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-28'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S5992-5993)'
+last_action_date: '2018-08-28'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3394
+  gpo: https://api.congress.gov/v3/bill/115/s/3394/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3394/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2018-08-28'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S5992-5993)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s2165-115
+congress: 115
+bill_type: s
+bill_number: 2165
+display_number: S. 2165
+title: Puerto Rico and Virgin Islands Equitable Rebuild Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-11-28'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2165
+  gpo: https://api.congress.gov/v3/bill/115/s/2165/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2165/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2017-11-28'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

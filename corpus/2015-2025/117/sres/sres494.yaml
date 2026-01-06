@@ -1,0 +1,39 @@
+bill_id: sres494-117
+congress: 117
+bill_type: sres
+bill_number: 494
+display_number: S.Res. 494
+title: A resolution memorializing the unborn by lowering the United States flag to
+  half-staff on the 22nd day of January each year.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S383)'
+last_action_date: '2022-01-20'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/494
+  gpo: https://api.congress.gov/v3/bill/117/sres/494/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/494/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-01-20'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S383)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

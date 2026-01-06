@@ -1,0 +1,63 @@
+bill_id: s1428-115
+congress: 115
+bill_type: s
+bill_number: 1428
+display_number: S. 1428
+title: Small Business Cyber Training Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-26'
+status: died_on_floor
+latest_action: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+  printed: S.Hrg. 115-300.'
+last_action_date: '2018-04-25'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1428
+  gpo: https://api.congress.gov/v3/bill/115/s/1428/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1428/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2018-04-25'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 115-300.'
+  type: Committee
+  chamber: senate
+- date: '2017-08-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 199.
+  type: Calendars
+  chamber: senate
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-08-02'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-26'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres357-117
+congress: 117
+bill_type: sres
+bill_number: 357
+display_number: S.Res. 357
+title: A resolution honoring Missourians who made the ultimate sacrifice in Afghanistan.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-14'
+status: died_in_committee
+latest_action: Star Print ordered on the resolution.
+last_action_date: '2021-10-04'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/357
+  gpo: https://api.congress.gov/v3/bill/117/sres/357/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/357/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2021-10-04'
+  text: Star Print ordered on the resolution.
+  type: Floor
+  chamber: senate
+- date: '2021-09-22'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S6630; text: 09/14/2021 CR S6503)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S6630; text: 09/14/2021
+    CR S6503)'
+  type: Floor
+  chamber: null
+- date: '2021-09-22'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-09-22'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-09-14'
+  text: Referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

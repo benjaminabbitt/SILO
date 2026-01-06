@@ -1,0 +1,39 @@
+bill_id: sres109-119
+congress: 119
+bill_type: sres
+bill_number: 109
+display_number: S.Res. 109
+title: A resolution expressing the sense of the Senate that Russian President Vladimir
+  Putin should immediately withdraw Russian forces from Ukraine.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-05'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1583)'
+last_action_date: '2025-03-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/109
+  gpo: https://api.congress.gov/v3/bill/119/sres/109/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/109/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2025-03-05'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1583)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

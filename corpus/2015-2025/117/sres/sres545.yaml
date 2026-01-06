@@ -1,0 +1,47 @@
+bill_id: sres545-117
+congress: 117
+bill_type: sres
+bill_number: 545
+display_number: S.Res. 545
+title: A resolution designating the week beginning March 13, 2022, as "National Tribal
+  Colleges and Universities Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-14'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1155; text: CR S1155)'
+last_action_date: '2022-03-14'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/545
+  gpo: https://api.congress.gov/v3/bill/117/sres/545/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/545/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2022-03-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1155; text: CR S1155)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1155; text: CR S1155)'
+  type: Floor
+  chamber: null
+- date: '2022-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

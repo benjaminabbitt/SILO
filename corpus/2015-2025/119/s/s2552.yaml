@@ -1,0 +1,39 @@
+bill_id: s2552-119
+congress: 119
+bill_type: s
+bill_number: 2552
+display_number: S. 2552
+title: PRC Broker-Dealers and Investment Advisers Moratorium Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-07-30'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2552
+  gpo: https://api.congress.gov/v3/bill/119/s/2552/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2552/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCormick, David [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: M001243
+actions:
+- date: '2025-07-30'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

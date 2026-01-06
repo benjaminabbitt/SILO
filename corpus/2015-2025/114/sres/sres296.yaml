@@ -1,0 +1,41 @@
+bill_id: sres296-114
+congress: 114
+bill_type: sres
+bill_number: 296
+display_number: S.Res. 296
+title: A resolution congratulating Army Reserve Major Lisa Jaster on her graduation
+  from the Army Ranger School.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-26'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S7492-7493)'
+last_action_date: '2015-10-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/296
+  gpo: https://api.congress.gov/v3/bill/114/sres/296/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/296/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-10-26'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S7492-7493)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

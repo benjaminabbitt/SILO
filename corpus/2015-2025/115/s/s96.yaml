@@ -1,0 +1,140 @@
+bill_id: s96-115
+congress: 115
+bill_type: s
+bill_number: 96
+display_number: S. 96
+title: Improving Rural Call Quality and Reliability Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-11'
+status: became_law
+latest_action: 'Became Public Law No: 115-129.'
+last_action_date: '2018-02-26'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/96
+  gpo: https://api.congress.gov/v3/bill/115/s/96/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/96/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-02-26'
+  text: 'Became Public Law No: 115-129.'
+  type: President
+  chamber: null
+- date: '2018-02-26'
+  text: 'Became Public Law No: 115-129.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-02-26'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-02-26'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-02-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-02-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-02-09'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-02-09'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H990-991)'
+  type: Floor
+  chamber: null
+- date: '2018-02-09'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H990-991)'
+  type: Floor
+  chamber: null
+- date: '2018-02-09'
+  text: 'Considered as unfinished business. (consideration: CR 2/8/2018 H1002)'
+  type: Floor
+  chamber: null
+- date: '2018-02-08'
+  text: At the conclusion of debate, the chair put the question on the motion to suspend
+    the rules. Mr. Lance objected to the vote on the grounds that a quorum was not
+    present. Further proceedings on the motion were postponed. The point of no quorum
+    was considered as withdrawn.
+  type: Floor
+  chamber: null
+- date: '2018-02-08'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 96.
+  type: Floor
+  chamber: null
+- date: '2018-02-08'
+  text: 'Considered under suspension of the rules. (consideration: CR H990-992)'
+  type: Floor
+  chamber: null
+- date: '2018-02-08'
+  text: Mr. Lance moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S4815-4816; text: CR S4815-4816)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S4815-4816; text: CR S4815-4816)'
+  type: Floor
+  chamber: null
+- date: '2017-03-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 19.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-21'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-6.
+  type: Committee
+  chamber: senate
+- date: '2017-03-21'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-6.
+  type: Committee
+  chamber: null
+- date: '2017-01-24'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-11'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

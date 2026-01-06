@@ -1,0 +1,59 @@
+bill_id: sres602-115
+congress: 115
+bill_type: sres
+bill_number: 602
+display_number: S.Res. 602
+title: A resolution supporting the agreement between Prime Minister Tsipras of Greece
+  and Prime Minister Zaev of Macedonia to resolve longstanding bilateral disputes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-01'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 610.
+last_action_date: '2018-10-01'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/602
+  gpo: https://api.congress.gov/v3/bill/115/sres/602/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/602/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2018-10-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 610.
+  type: Calendars
+  chamber: senate
+- date: '2018-10-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-10-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-09-26'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-08-01'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5586-5587)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

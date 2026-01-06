@@ -1,0 +1,58 @@
+bill_id: s5086-116
+congress: 116
+bill_type: s
+bill_number: 5086
+display_number: S. 5086
+title: Senate Shared Employee Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-01-01'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2021-01-03'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5086
+  gpo: https://api.congress.gov/v3/bill/116/s/5086/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5086/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-01-03'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-01-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-01-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-01-01'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S8005-8009;
+    text: CR S8005-8006)'
+  type: Floor
+  chamber: senate
+- date: '2021-01-01'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S8005-8009; text: CR S8005-8006)'
+  type: Floor
+  chamber: null
+- date: '2021-01-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

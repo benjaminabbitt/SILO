@@ -1,0 +1,43 @@
+bill_id: s2366-117
+congress: 117
+bill_type: s
+bill_number: 2366
+display_number: S. 2366
+title: A bill to direct the Joint Committee of Congress on the Library to replace
+  the bust of Roger Brooke Taney in the Old Supreme Court Chamber of the Capitol with
+  a bust of Thurgood Marshall to be obtained by the Joint Committee of Congress on
+  the Library and to remove certain statues from areas of the Capitol which are accessible
+  to the public, to remove all statues of individuals who voluntarily served the Confederate
+  States of America from display in the Capitol, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2021-07-15'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2366
+  gpo: https://api.congress.gov/v3/bill/117/s/2366/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2366/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2021-07-15'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

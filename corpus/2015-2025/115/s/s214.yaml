@@ -1,0 +1,58 @@
+bill_id: s214-115
+congress: 115
+bill_type: s
+bill_number: 214
+display_number: S. 214
+title: A bill to authorize the expansion of an existing hydroelectric project.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-24'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 141.
+last_action_date: '2017-06-13'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/214
+  gpo: https://api.congress.gov/v3/bill/115/s/214/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/214/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2017-06-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 141.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-13'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-105.
+  type: Committee
+  chamber: senate
+- date: '2017-06-13'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-105.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-24'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

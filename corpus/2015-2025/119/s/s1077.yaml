@@ -1,0 +1,57 @@
+bill_id: s1077-119
+congress: 119
+bill_type: s
+bill_number: 1077
+display_number: S. 1077
+title: District of Columbia Local Funds Act, 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-14'
+status: introduced
+latest_action: Held at the desk.
+last_action_date: '2025-03-18'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1077
+  gpo: https://api.congress.gov/v3/bill/119/s/1077/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1077/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2025-03-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-03-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-03-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-03-14'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Voice Vote. (consideration: CR S1772-1773; text: CR
+    S1772-1773)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-14'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2025-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

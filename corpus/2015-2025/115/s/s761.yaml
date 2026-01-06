@@ -1,0 +1,40 @@
+bill_id: s761-115
+congress: 115
+bill_type: s
+bill_number: 761
+display_number: S. 761
+title: Health Care Options Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-29'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S2100-2101)'
+last_action_date: '2017-03-29'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/761
+  gpo: https://api.congress.gov/v3/bill/115/s/761/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/761/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2017-03-29'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S2100-2101)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

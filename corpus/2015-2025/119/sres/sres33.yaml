@@ -1,0 +1,40 @@
+bill_id: sres33-119
+congress: 119
+bill_type: sres
+bill_number: 33
+display_number: S.Res. 33
+title: A resolution expressing support for the recognition of January as "Muslim-American
+  Heritage Month" and celebrating the heritage and culture of Muslim Americans in
+  the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S340-341)'
+last_action_date: '2025-01-23'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/33
+  gpo: https://api.congress.gov/v3/bill/119/sres/33/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/33/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2025-01-23'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S340-341)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

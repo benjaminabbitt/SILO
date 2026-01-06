@@ -1,0 +1,178 @@
+bill_id: s2577-114
+congress: 114
+bill_type: s
+bill_number: 2577
+display_number: S. 2577
+title: Justice for All Reauthorization Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-24'
+status: became_law
+latest_action: 'Became Public Law No: 114-324.'
+last_action_date: '2016-12-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2577
+  gpo: https://api.congress.gov/v3/bill/114/s/2577/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2577/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-324.'
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-324.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-07'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-07'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Senate agreed to the House amendment to the Senate bill by Unanimous Consent.
+    (consideration: CR S6679; text as Senate agreed to the House amendment: CR S6679)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-12-01'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to the Senate bill by Unanimous Consent.(consideration: CR S6679; text as Senate
+    agreed to the House amendment: CR S6679)'
+  type: NotUsed
+  chamber: null
+- date: '2016-11-30'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text of measure as passed: CR H6322-6326)'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text of measure as passed: CR H6322-6326)'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2577.
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: 'Considered under suspension of the rules. (consideration: CR H6322-6329)'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2016-06-20'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Financial Services, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-20'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Financial Services, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-20'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Financial Services, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-06-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Passed Senate with amendments by Voice Vote. (text: CR S4271-4275)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Voice Vote.(text:
+    CR S4271-4275)'
+  type: Floor
+  chamber: null
+- date: '2016-06-16'
+  text: The committee amendments agreed to by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-06-16'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4266-4277;
+    text of measure as reported in Senate: CR S4266-4270)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 463.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-05-12'
+  text: Committee on the Judiciary. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-02-24'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S996-999)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

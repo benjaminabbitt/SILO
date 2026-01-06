@@ -1,0 +1,46 @@
+bill_id: sres241-116
+congress: 116
+bill_type: sres
+bill_number: 241
+display_number: S.Res. 241
+title: A resolution designating May 2019 as "Older Americans Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-10'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S3297; text: CR S3292-3293)'
+last_action_date: '2019-06-10'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/241
+  gpo: https://api.congress.gov/v3/bill/116/sres/241/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/241/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2019-06-10'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S3297; text: CR S3292-3293)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-10'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S3297;
+    text: CR S3292-3293)'
+  type: Floor
+  chamber: null
+- date: '2019-06-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

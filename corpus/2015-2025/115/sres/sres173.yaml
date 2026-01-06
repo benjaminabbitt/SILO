@@ -1,0 +1,49 @@
+bill_id: sres173-115
+congress: 115
+bill_type: sres
+bill_number: 173
+display_number: S.Res. 173
+title: A resolution designating the week of May 15 through May 21, 2017, as "National
+  Police Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-18'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3048; text as passed
+  Senate: CR S3045-3046)'
+last_action_date: '2017-05-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 67
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/173
+  gpo: https://api.congress.gov/v3/bill/115/sres/173/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/173/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-05-18'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3048; text as passed
+    Senate: CR S3045-3046)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-18'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3048; text as passed Senate: CR S3045-3046)'
+  type: Floor
+  chamber: null
+- date: '2017-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

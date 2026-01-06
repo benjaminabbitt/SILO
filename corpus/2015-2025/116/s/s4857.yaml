@@ -1,0 +1,71 @@
+bill_id: s4857-116
+congress: 116
+bill_type: s
+bill_number: 4857
+display_number: S. 4857
+title: A bill to designate the facility of the United States Postal Service located
+  at 275 Penn Avenue in Salem, Ohio, as the "Howard Arthur Tibbs Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-23'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-12-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4857
+  gpo: https://api.congress.gov/v3/bill/116/s/4857/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4857/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2020-12-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-12-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-12-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-17'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S7644)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-17'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-12-17'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S7643-7644)'
+  type: Discharge
+  chamber: senate
+- date: '2020-12-17'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-10-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

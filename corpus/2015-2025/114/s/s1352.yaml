@@ -1,0 +1,99 @@
+bill_id: s1352-114
+congress: 114
+bill_type: s
+bill_number: 1352
+display_number: S. 1352
+title: Children of Fallen Heroes Scholarship Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-14'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Crime, Terrorism, Homeland Security,
+  and Investigations.
+last_action_date: '2016-05-17'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1352
+  gpo: https://api.congress.gov/v3/bill/114/s/1352/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1352/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2016-05-17'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2016-05-11'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Budget, and the Judiciary, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-11'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Budget, and the Judiciary, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-11'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Budget, and the Judiciary, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-11'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Budget, and the Judiciary, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-05-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-05-10'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S2673)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-10'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S2673)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S2673)'
+  type: Discharge
+  chamber: senate
+- date: '2016-05-10'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S2673)'
+  type: Committee
+  chamber: null
+- date: '2015-05-14'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

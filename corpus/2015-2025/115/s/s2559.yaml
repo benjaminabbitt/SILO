@@ -1,0 +1,154 @@
+bill_id: s2559-115
+congress: 115
+bill_type: s
+bill_number: 2559
+display_number: S. 2559
+title: Marrakesh Treaty Implementation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-15'
+status: became_law
+latest_action: 'Became Public Law No: 115-261.'
+last_action_date: '2018-10-09'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2559
+  gpo: https://api.congress.gov/v3/bill/115/s/2559/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2559/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2018-10-09'
+  text: 'Became Public Law No: 115-261.'
+  type: President
+  chamber: null
+- date: '2018-10-09'
+  text: 'Became Public Law No: 115-261.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-09'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-09'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-09-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-09-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'On passage Passed without objection. (text: CR H8838)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H8838)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Mr. Goodlatte asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Considered by unanimous consent. (consideration: CR H8838)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-09-25'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2018-07-03'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2018-07-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-06-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S4810-4811; text: CR S4810-4811)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S4810-4811; text: CR S4810-4811)'
+  type: Floor
+  chamber: null
+- date: '2018-06-06'
+  text: Star Print ordered on report 115-261.
+  type: Floor
+  chamber: senate
+- date: '2018-06-04'
+  text: An errata sheet on written report No. 115-261 was printed.
+  type: Floor
+  chamber: senate
+- date: '2018-06-04'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 115-261.
+  type: Floor
+  chamber: senate
+- date: '2018-06-04'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 115-261.
+  type: Committee
+  chamber: null
+- date: '2018-05-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 414.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-15'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-05-15'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-05-10'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-04-18'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2018-03-15'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S1766)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

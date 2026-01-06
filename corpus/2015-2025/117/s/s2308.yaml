@@ -1,0 +1,45 @@
+bill_id: s2308-117
+congress: 117
+bill_type: s
+bill_number: 2308
+display_number: S. 2308
+title: A bill to amend title 49, United States Code, to modify the threshold for small
+  start projects under the fixed guideway capital investment grant program, to allow
+  certain environmental review expenditures to count for purposes of non-Federal matches,
+  and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-12'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-07-12'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2308
+  gpo: https://api.congress.gov/v3/bill/117/s/2308/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2308/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2022-07-12'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-07-12'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

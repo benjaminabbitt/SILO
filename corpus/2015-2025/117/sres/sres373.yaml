@@ -1,0 +1,40 @@
+bill_id: sres373-117
+congress: 117
+bill_type: sres
+bill_number: 373
+display_number: S.Res. 373
+title: A resolution marking the 4-year anniversary of the devastation of Puerto Rico
+  and the United States Virgin Islands by Hurricane Maria.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text:
+  CR S6590)'
+last_action_date: '2021-09-21'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/373
+  gpo: https://api.congress.gov/v3/bill/117/sres/373/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/373/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-09-21'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text: CR S6590)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

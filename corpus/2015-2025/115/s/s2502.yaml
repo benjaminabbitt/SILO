@@ -1,0 +1,42 @@
+bill_id: s2502-115
+congress: 115
+bill_type: s
+bill_number: 2502
+display_number: S. 2502
+title: Protecting Communities and Preserving the Second Amendment Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-06'
+status: died_in_committee
+latest_action: Committee on the Judiciary. Hearings held.
+last_action_date: '2018-03-14'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2502
+  gpo: https://api.congress.gov/v3/bill/115/s/2502/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2502/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2018-03-14'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2018-03-06'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

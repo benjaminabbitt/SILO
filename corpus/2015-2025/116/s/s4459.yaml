@@ -1,0 +1,40 @@
+bill_id: s4459-116
+congress: 116
+bill_type: s
+bill_number: 4459
+display_number: S. 4459
+title: CARES Congressional Oversight Commission Diversity Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-08-05'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4459
+  gpo: https://api.congress.gov/v3/bill/116/s/4459/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4459/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2020-08-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

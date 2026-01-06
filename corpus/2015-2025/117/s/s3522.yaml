@@ -1,0 +1,139 @@
+bill_id: s3522-117
+congress: 117
+bill_type: s
+bill_number: 3522
+display_number: S. 3522
+title: Ukraine Democracy Defense Lend-Lease Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-19'
+status: became_law
+latest_action: 'Became Public Law No: 117-118.'
+last_action_date: '2022-05-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3522
+  gpo: https://api.congress.gov/v3/bill/117/s/3522/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3522/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2022-05-09'
+  text: 'Became Public Law No: 117-118.'
+  type: President
+  chamber: null
+- date: '2022-05-09'
+  text: 'Became Public Law No: 117-118.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-09'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-05-09'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-05-09'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-05-09'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-04-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: 'On passage Passed by the Yeas and Nays: 417 - 10 (Roll no. 141). (text: CR
+    H4595)'
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 417 -
+    10 (Roll no. 141).'
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: DEBATE - The House proceeded with one hour of debate on S. 3522.
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: Rule provides for consideration of S. 3522 with 1 hour of general debate.
+    The rule provides for consideration of S. 3522 under a closed rule. The rule provides
+    that H. Res. 1035 is adopted and amends H. Res. 188.
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: 'Considered under the provisions of rule H. Res. 1065. (consideration: CR
+    H4594-4601)'
+  type: Floor
+  chamber: null
+- date: '2022-04-28'
+  text: Rule H. Res. 1065 passed House.
+  type: Floor
+  chamber: null
+- date: '2022-04-27'
+  text: Rules Committee Resolution H. Res. 1065 Reported to House. Rule provides for
+    consideration of S. 3522 with 1 hour of general debate. The rule provides for
+    consideration of S. 3522 under a closed rule. The rule provides that H. Res. 1035
+    is adopted and amends H. Res. 188.
+  type: Floor
+  chamber: null
+- date: '2022-04-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-04-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-04-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-04-06'
+  text: 'Passed Senate with an amendment by Voice Vote. (text of amendment in the
+    nature of a substitute: CR S2052)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2022-04-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2052)'
+  type: Floor
+  chamber: senate
+- date: '2022-04-06'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-04-06'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-01-19'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

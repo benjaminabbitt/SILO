@@ -1,0 +1,67 @@
+bill_id: s3325-116
+congress: 116
+bill_type: s
+bill_number: 3325
+display_number: S. 3325
+title: PARENTS Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-24'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-12-09'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3325
+  gpo: https://api.congress.gov/v3/bill/116/s/3325/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3325/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2020-12-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-12-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-12-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-08'
+  text: 'Passed Senate without amendment by Voice Vote. (text: CR S7287)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-08'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent. (consideration:
+    CR S7287)'
+  type: Discharge
+  chamber: senate
+- date: '2020-12-08'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-02-24'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

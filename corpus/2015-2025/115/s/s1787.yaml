@@ -1,0 +1,73 @@
+bill_id: s1787-115
+congress: 115
+bill_type: s
+bill_number: 1787
+display_number: S. 1787
+title: National Geologic Mapping Act Reauthorization Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-11'
+status: died_on_floor
+latest_action: By Senator Murkowski from Committee on Energy and Natural Resources
+  filed written report. Report No. 115-404.
+last_action_date: '2018-12-04'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1787
+  gpo: https://api.congress.gov/v3/bill/115/s/1787/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1787/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2018-12-04'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-404.
+  type: Floor
+  chamber: senate
+- date: '2018-12-04'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-404.
+  type: Committee
+  chamber: null
+- date: '2018-11-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 691.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-10-02'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-08-22'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held. With printed Hearing: S.Hrg. 115-528.'
+  type: Committee
+  chamber: senate
+- date: '2017-09-11'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s2272-117
+congress: 117
+bill_type: s
+bill_number: 2272
+display_number: S. 2272
+title: Lead-Free Drinking Water for All Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S4779-4780)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2272
+  gpo: https://api.congress.gov/v3/bill/117/s/2272/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2272/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2021-06-24'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S4779-4780)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

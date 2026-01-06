@@ -1,0 +1,44 @@
+bill_id: sres386-114
+congress: 114
+bill_type: sres
+bill_number: 386
+display_number: S.Res. 386
+title: A resolution expressing the sense of the Senate that the United States should
+  establish a goal of more than 50 percent clean and carbon-free electricity by 2030
+  to avoid the worst impacts of climate change, grow the economy, increase shared
+  prosperity, improve public health, and preserve the national security of the United
+  States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced: CR S1281-1282)'
+last_action_date: '2016-03-03'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/386
+  gpo: https://api.congress.gov/v3/bill/114/sres/386/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/386/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2016-03-03'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced: CR S1281-1282)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: sres457-119
+congress: 119
+bill_type: sres
+bill_number: 457
+display_number: S.Res. 457
+title: A resolution designating the week beginning on October 19, 2025, as "Coal Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-20'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S7168)'
+last_action_date: '2025-10-20'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/457
+  gpo: https://api.congress.gov/v3/bill/119/sres/457/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/457/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-10-20'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S7168)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

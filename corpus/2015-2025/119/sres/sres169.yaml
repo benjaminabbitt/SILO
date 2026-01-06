@@ -1,0 +1,44 @@
+bill_id: sres169-119
+congress: 119
+bill_type: sres
+bill_number: 169
+display_number: S.Res. 169
+title: A resolution expressing support for the staff of public, school, academic,
+  and special libraries in the United States and the essential services those libraries
+  provide to communities, recognizing the need for funding commensurate with the broad
+  scope of social service and community supports provided by libraries, preserving
+  the right of all citizens of the United States to freely access information and
+  resources in their communities, supporting a strong union voice for library workers,
+  and defending the civil rights of library staff.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-10'
+status: referred_to_committee
+latest_action: Referred to the Committee on Health, Education, Labor, and Pensions.
+last_action_date: '2025-04-10'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/169
+  gpo: https://api.congress.gov/v3/bill/119/sres/169/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/169/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-04-10'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

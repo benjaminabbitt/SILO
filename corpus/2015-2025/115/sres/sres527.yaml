@@ -1,0 +1,42 @@
+bill_id: sres527-115
+congress: 115
+bill_type: sres
+bill_number: 527
+display_number: S.Res. 527
+title: A resolution congratulating the people of Georgia on the 100th anniversary
+  of its declaration of independence as a democratic republic and reaffirming the
+  strength of the relationship between the United States and Georgia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2939)'
+last_action_date: '2018-05-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/527
+  gpo: https://api.congress.gov/v3/bill/115/sres/527/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2018-05-24'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2939)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

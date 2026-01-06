@@ -1,0 +1,42 @@
+bill_id: s829-119
+congress: 119
+bill_type: s
+bill_number: 829
+display_number: S. 829
+title: A bill to designate the facility of the United States Postal Service located
+  at 840 Front Street in Casselton, North Dakota, as the "Commander Delbert Austin
+  Olson Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-03-04'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/829
+  gpo: https://api.congress.gov/v3/bill/119/s/829/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/829/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cramer, Kevin [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: C001096
+actions:
+- date: '2025-03-04'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

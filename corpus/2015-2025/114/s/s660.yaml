@@ -1,0 +1,40 @@
+bill_id: s660-114
+congress: 114
+bill_type: s
+bill_number: 660
+display_number: S. 660
+title: 21 st Century Worker Tax Cut Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S1306-1307)'
+last_action_date: '2015-03-04'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/660
+  gpo: https://api.congress.gov/v3/bill/114/s/660/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/660/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2015-03-04'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S1306-1307)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

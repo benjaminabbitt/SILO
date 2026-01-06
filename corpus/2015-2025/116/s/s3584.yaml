@@ -1,0 +1,40 @@
+bill_id: s3584-116
+congress: 116
+bill_type: s
+bill_number: 3584
+display_number: S. 3584
+title: COVID–19 Workers First Protection Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-03-25'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3584
+  gpo: https://api.congress.gov/v3/bill/116/s/3584/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3584/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2020-03-25'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

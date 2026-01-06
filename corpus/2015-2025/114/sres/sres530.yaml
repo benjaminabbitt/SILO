@@ -1,0 +1,42 @@
+bill_id: sres530-114
+congress: 114
+bill_type: sres
+bill_number: 530
+display_number: S.Res. 530
+title: A resolution supporting the termination of the Select Investigative Panel of
+  the Committee on Energy and Commerce of the House of Representatives established
+  pursuant to House Resolution 461, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S5086)'
+last_action_date: '2016-07-13'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/530
+  gpo: https://api.congress.gov/v3/bill/114/sres/530/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/530/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2016-07-13'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S5086)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

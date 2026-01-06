@@ -1,0 +1,74 @@
+bill_id: s1030-115
+congress: 115
+bill_type: s
+bill_number: 1030
+display_number: S. 1030
+title: A bill to require the Federal Energy Regulatory Commission to submit to Congress
+  a report on certain hydropower projects.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-03'
+status: died_on_floor
+latest_action: By Senator Murkowski from Committee on Energy and Natural Resources
+  filed written report. Report No. 115-310.
+last_action_date: '2018-07-31'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1030
+  gpo: https://api.congress.gov/v3/bill/115/s/1030/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1030/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2018-07-31'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-310.
+  type: Floor
+  chamber: senate
+- date: '2018-07-31'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-310.
+  type: Committee
+  chamber: null
+- date: '2018-07-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 535.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-05-17'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held. With printed Hearing: S.Hrg. 115-38.'
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

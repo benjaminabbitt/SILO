@@ -1,0 +1,42 @@
+bill_id: s4608-117
+congress: 117
+bill_type: s
+bill_number: 4608
+display_number: S. 4608
+title: Virtual Currency Tax Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-26'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-07-28'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4608
+  gpo: https://api.congress.gov/v3/bill/117/s/4608/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4608/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2022-07-28'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-07-26'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

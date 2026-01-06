@@ -1,0 +1,39 @@
+bill_id: s2260-119
+congress: 119
+bill_type: s
+bill_number: 2260
+display_number: S. 2260
+title: Border Water Quality Restoration and Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-10'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-07-10'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2260
+  gpo: https://api.congress.gov/v3/bill/119/s/2260/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2260/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-07-10'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

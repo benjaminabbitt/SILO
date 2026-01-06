@@ -1,0 +1,60 @@
+bill_id: sconres41-117
+congress: 117
+bill_type: sconres
+bill_number: 41
+display_number: S.Con.Res. 41
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2023 and setting forth the appropriate budgetary
+  levels for fiscal years 2024 through 2032.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-06'
+status: died_in_committee
+latest_action: 'Motion to proceed to consideration of measure rejected in Senate by
+  Yea-Nay Vote. 29 - 67. Record Vote Number: 228. (CR S2960)'
+last_action_date: '2022-06-15'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/41
+  gpo: https://api.congress.gov/v3/bill/117/sconres/41/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/41/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2022-06-15'
+  text: 'Motion to proceed to consideration of measure rejected in Senate by Yea-Nay
+    Vote. 29 - 67. Record Vote Number: 228. (CR S2960)'
+  type: Floor
+  chamber: senate
+- date: '2022-06-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 397.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-06'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Discharge
+  chamber: senate
+- date: '2022-06-06'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Committee
+  chamber: null
+- date: '2022-06-06'
+  text: Referred to the Committee on the Budget.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

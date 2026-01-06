@@ -1,0 +1,40 @@
+bill_id: sres250-117
+congress: 117
+bill_type: sres
+bill_number: 250
+display_number: S.Res. 250
+title: A resolution condemning the rise in anti-Semitism incidents globally since
+  terrorists in the Gaza Strip triggered several days of violence against Israel on
+  May 10, 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3903-3904)'
+last_action_date: '2021-05-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/250
+  gpo: https://api.congress.gov/v3/bill/117/sres/250/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/250/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2021-05-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3903-3904)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

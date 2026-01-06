@@ -1,0 +1,131 @@
+bill_id: s1828-117
+congress: 117
+bill_type: s
+bill_number: 1828
+display_number: S. 1828
+title: HAVANA Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-25'
+status: became_law
+latest_action: 'Became Public Law No: 117-46.'
+last_action_date: '2021-10-08'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1828
+  gpo: https://api.congress.gov/v3/bill/117/s/1828/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1828/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2021-10-08'
+  text: 'Became Public Law No: 117-46.'
+  type: President
+  chamber: null
+- date: '2021-10-08'
+  text: 'Became Public Law No: 117-46.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-10-08'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-10-08'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-09-27'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-09-27'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-09-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-09-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 427 - 0 (Roll no. 265). (text: 07/26/2021 CR H3854-3855)'
+  type: Floor
+  chamber: null
+- date: '2021-09-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 427 - 0 (Roll no. 265).(text:
+    07/26/2021 CR H3854-3855)'
+  type: Floor
+  chamber: null
+- date: '2021-09-21'
+  text: 'Considered as unfinished business. (consideration: CR H4576-4577)'
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1828.
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: 'Considered under suspension of the rules. (consideration: CR H3854-3857)'
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: Mr. Castro (TX) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-11'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-07'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S3963-3965)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-07'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S3963-3965)'
+  type: Floor
+  chamber: null
+- date: '2021-06-07'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S3963-3965)'
+  type: Discharge
+  chamber: senate
+- date: '2021-06-07'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.(consideration: CR S3963-3965)'
+  type: Committee
+  chamber: null
+- date: '2021-05-25'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

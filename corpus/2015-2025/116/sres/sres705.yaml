@@ -1,0 +1,49 @@
+bill_id: sres705-116
+congress: 116
+bill_type: sres
+bill_number: 705
+display_number: S.Res. 705
+title: A resolution proclaiming the week of September 21 through September 25, 2020,
+  to be "National Clean Energy Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-17'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5715-5716; text: CR
+  S5712)'
+last_action_date: '2020-09-17'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/705
+  gpo: https://api.congress.gov/v3/bill/116/sres/705/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/705/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2020-09-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5715-5716; text: CR
+    S5712)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5715-5716; text: CR S5712)'
+  type: Floor
+  chamber: null
+- date: '2020-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

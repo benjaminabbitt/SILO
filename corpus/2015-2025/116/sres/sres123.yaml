@@ -1,0 +1,68 @@
+bill_id: sres123-116
+congress: 116
+bill_type: sres
+bill_number: 123
+display_number: S.Res. 123
+title: A resolution supporting the North Atlantic Treaty Organization and recognizing
+  its 70 years of accomplishments.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-27'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment by Voice Vote. (consideration:
+  CR S2282)'
+last_action_date: '2019-04-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/123
+  gpo: https://api.congress.gov/v3/bill/116/sres/123/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/123/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2019-04-04'
+  text: 'Resolution agreed to in Senate without amendment by Voice Vote. (consideration:
+    CR S2282)'
+  type: Floor
+  chamber: senate
+- date: '2019-04-04'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Voice Vote.(consideration: CR S2282)'
+  type: Floor
+  chamber: null
+- date: '2019-04-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.
+  type: Calendars
+  chamber: senate
+- date: '2019-04-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-04-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-04-03'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-03-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2055)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

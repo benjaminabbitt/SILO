@@ -1,0 +1,47 @@
+bill_id: sres197-119
+congress: 119
+bill_type: sres
+bill_number: 197
+display_number: S.Res. 197
+title: A resolution commending and congratulating the University of Connecticut's
+  women's basketball team for winning the 2025 National Collegiate Athletic Association
+  Division I Women's Basketball National Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-01'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2741; text: CR S2740)'
+last_action_date: '2025-05-01'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/197
+  gpo: https://api.congress.gov/v3/bill/119/sres/197/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/197/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-05-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2741; text: CR S2740)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

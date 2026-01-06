@@ -1,0 +1,57 @@
+bill_id: s1425-117
+congress: 117
+bill_type: s
+bill_number: 1425
+display_number: S. 1425
+title: Stop STALLING Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 179.
+last_action_date: '2021-12-08'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1425
+  gpo: https://api.congress.gov/v3/bill/117/s/1425/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-12-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 179.
+  type: Calendars
+  chamber: senate
+- date: '2021-12-08'
+  text: Committee on the Judiciary. Reported by Senator Durbin without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-12-08'
+  text: Committee on the Judiciary. Reported by Senator Durbin without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-07-29'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-28'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sconres48-117
+congress: 117
+bill_type: sconres
+bill_number: 48
+display_number: S.Con.Res. 48
+title: A concurrent resolution recognizing the significance of equal pay and the disparity
+  in wages paid to men as compared to wages paid to Black women.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S5561-5562)'
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/48
+  gpo: https://api.congress.gov/v3/bill/117/sconres/48/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/48/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2022-09-29'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S5561-5562)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,201 @@
+bill_id: s2040-114
+congress: 114
+bill_type: s
+bill_number: 2040
+display_number: S. 2040
+title: Justice Against Sponsors of Terrorism Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-16'
+status: became_law
+latest_action: 'Became Public Law No: 114-222.'
+last_action_date: '2016-09-28'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2040
+  gpo: https://api.congress.gov/v3/bill/114/s/2040/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2040/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-09-28'
+  text: 'Became Public Law No: 114-222.'
+  type: President
+  chamber: null
+- date: '2016-09-28'
+  text: 'Became Public Law No: 114-222.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-09-28'
+  text: The Chair directed the Clerk to notify the Senate of the action of the House.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Two-thirds of the Members present having voted in the affirmative the bill
+    is passed, the Passed by the Yeas and Nays: (2/3 required): 348 - 77, 1 Present
+    (Roll no. 564).'
+  type: Veto
+  chamber: null
+- date: '2016-09-28'
+  text: 'Passed House over veto: Two-thirds of the Members present having voted in
+    the affirmative the bill is passed, the Passed by the Yeas and Nays: (2/3 required):
+    348 - 77, 1 Present (Roll no. 564).'
+  type: Veto
+  chamber: null
+- date: '2016-09-28'
+  text: 'The previous question was ordered pursuant the previous order. (consideration:
+    CR H6032)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: DEBATE - The House proceeded with one hour of debate on the question of passage
+    of S. 2040, the objections of the President to the contrary, notwithstanding.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'The Chair laid before the House the veto message from the President. (consideration:
+    CR H6023-6032; text of veto message: CR 6023-6024)'
+  type: Veto
+  chamber: null
+- date: '2016-09-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-09-28'
+  text: 'Passed Senate over veto by Yea-Nay Vote. 97 - 1. Record Vote Number: 148.'
+  type: Veto
+  chamber: senate
+- date: '2016-09-28'
+  text: 'Passed Senate over veto: Passed Senate over veto by Yea-Nay Vote. 97 - 1.
+    Record Vote Number: 148.'
+  type: Veto
+  chamber: null
+- date: '2016-09-28'
+  text: 'Veto Message considered in Senate. (consideration: CR S6166-6173)'
+  type: Veto
+  chamber: senate
+- date: '2016-09-26'
+  text: Veto message ordered held at the desk.
+  type: Floor
+  chamber: senate
+- date: '2016-09-23'
+  text: 'Vetoed by President. (text of veto message: CR 9/26/2016 S6071-6072)'
+  type: President
+  chamber: null
+- date: '2016-09-23'
+  text: 'Vetoed by President.(text of veto message: CR 9/26/2016 S6071-6072)'
+  type: President
+  chamber: null
+- date: '2016-09-23'
+  text: Veto message received in Senate.
+  type: Floor
+  chamber: senate
+- date: '2016-09-12'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-09-09'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-09'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5239-5240)'
+  type: Floor
+  chamber: null
+- date: '2016-09-09'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H5239-5240)'
+  type: Floor
+  chamber: null
+- date: '2016-09-09'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2040.
+  type: Floor
+  chamber: null
+- date: '2016-09-09'
+  text: 'Considered under suspension of the rules. (consideration: CR H5239-5244)'
+  type: Floor
+  chamber: null
+- date: '2016-09-09'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-09-07'
+  text: UNANIMOUS CONSENT - Mr. Sessions asked unanimous consent that it be in order
+    at any time on the legislative day of September 9, 2016, for the Speaker to entertain
+    motions that the House suspend the rules, as though under clause 1 of rule 15,
+    relating to S. 2040.
+  type: Floor
+  chamber: null
+- date: '2016-05-17'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2016-05-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-05-17'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2016-05-17'
+  text: 'The committee substitute withdrawn by Unanimous Consent. (consideration:
+    CR S2847)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-17'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2845-2848;
+    text of measure as reported in Senate: CR S2846-2847)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 362.
+  type: Calendars
+  chamber: senate
+- date: '2016-02-03'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-02-03'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-01-28'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-09-16'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S6701-6702)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

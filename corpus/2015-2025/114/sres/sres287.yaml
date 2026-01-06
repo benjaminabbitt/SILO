@@ -1,0 +1,62 @@
+bill_id: sres287-114
+congress: 114
+bill_type: sres
+bill_number: 287
+display_number: S.Res. 287
+title: A resolution condemning the senseless murder and wounding of 18 individuals
+  (sons, daughters, fathers, mothers, uncles, aunts, cousins, students, and teachers)
+  in Roseburg, Oregon, on October 1, 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-08'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-10-22'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/287
+  gpo: https://api.congress.gov/v3/bill/114/sres/287/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/287/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2015-10-22'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-10-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S7476)'
+  type: Discharge
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S7476)'
+  type: Committee
+  chamber: null
+- date: '2015-10-08'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7279)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

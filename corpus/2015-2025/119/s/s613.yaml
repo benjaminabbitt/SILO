@@ -1,0 +1,58 @@
+bill_id: s613-119
+congress: 119
+bill_type: s
+bill_number: 613
+display_number: S. 613
+title: Improving Flood and Agricultural Forecasts Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-18'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 194.
+last_action_date: '2025-10-21'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/613
+  gpo: https://api.congress.gov/v3/bill/119/s/613/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2025-10-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 194.
+  type: Calendars
+  chamber: senate
+- date: '2025-10-21'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    without amendment. With written report No. 119-83.
+  type: Committee
+  chamber: senate
+- date: '2025-10-21'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    without amendment. With written report No. 119-83.
+  type: Committee
+  chamber: null
+- date: '2025-03-12'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-02-18'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

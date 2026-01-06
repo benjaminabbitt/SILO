@@ -1,0 +1,57 @@
+bill_id: sres540-117
+congress: 117
+bill_type: sres
+bill_number: 540
+display_number: S.Res. 540
+title: A resolution supporting the goals of International Women's Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-08'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 410.
+last_action_date: '2022-06-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/540
+  gpo: https://api.congress.gov/v3/bill/117/sres/540/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/540/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2022-06-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 410.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on Foreign Relations. Reported by Senator Menendez without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-06-09'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-03-08'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1063-1064)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

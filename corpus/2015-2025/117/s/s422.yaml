@@ -1,0 +1,103 @@
+bill_id: s422-117
+congress: 117
+bill_type: s
+bill_number: 422
+display_number: S. 422
+title: Senate Shared Employee Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-24'
+status: became_law
+latest_action: 'Became Public Law No: 117-10.'
+last_action_date: '2021-04-23'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/422
+  gpo: https://api.congress.gov/v3/bill/117/s/422/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/422/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-04-23'
+  text: 'Became Public Law No: 117-10.'
+  type: President
+  chamber: null
+- date: '2021-04-23'
+  text: 'Became Public Law No: 117-10.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-04-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-04-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-04-22'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-04-22'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-04-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-04-16'
+  text: 'On passage Passed without objection. (text: CR H1873-1874)'
+  type: Floor
+  chamber: null
+- date: '2021-04-16'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H1873-1874)'
+  type: Floor
+  chamber: null
+- date: '2021-04-16'
+  text: Ms. Scanlon asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2021-04-16'
+  text: 'Considered by unanimous consent. (consideration: CR H1873-1874)'
+  type: Floor
+  chamber: null
+- date: '2021-03-01'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-03-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-03-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-02-24'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S868-869; text:
+    CR S868-869)'
+  type: Floor
+  chamber: senate
+- date: '2021-02-24'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S868-869; text: CR S868-869)'
+  type: Floor
+  chamber: null
+- date: '2021-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres417-114
+congress: 114
+bill_type: sres
+bill_number: 417
+display_number: S.Res. 417
+title: A resolution celebrating the 144th anniversary of Arbor Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-11'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1876; text as passed
+  Senate: CR S1855)'
+last_action_date: '2016-04-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/417
+  gpo: https://api.congress.gov/v3/bill/114/sres/417/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/417/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2016-04-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1876; text as passed
+    Senate: CR S1855)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1876; text as passed Senate: CR S1855)'
+  type: Floor
+  chamber: null
+- date: '2016-04-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

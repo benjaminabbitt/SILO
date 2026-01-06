@@ -1,0 +1,40 @@
+bill_id: s4102-116
+congress: 116
+bill_type: s
+bill_number: 4102
+display_number: S. 4102
+title: College Athlete Pandemic Safety Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-06-30'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4102
+  gpo: https://api.congress.gov/v3/bill/116/s/4102/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4102/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-06-30'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

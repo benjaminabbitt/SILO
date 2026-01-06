@@ -1,0 +1,62 @@
+bill_id: sres99-115
+congress: 115
+bill_type: sres
+bill_number: 99
+display_number: S.Res. 99
+title: A resolution recognizing the 11 African-American soldiers of the 333rd Field
+  Artillery Battalion who were massacred in Wereth, Belgium, during the Battle of
+  the Bulge in December 1944.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-27'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-10-16'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/99
+  gpo: https://api.congress.gov/v3/bill/115/sres/99/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/99/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2017-10-16'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-10-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-10-16'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S6409)'
+  type: Discharge
+  chamber: senate
+- date: '2017-10-16'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S6409)'
+  type: Committee
+  chamber: null
+- date: '2017-03-27'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S2000)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

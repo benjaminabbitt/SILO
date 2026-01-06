@@ -1,0 +1,74 @@
+bill_id: s1873-115
+congress: 115
+bill_type: s
+bill_number: 1873
+display_number: S. 1873
+title: Veteran PEER Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-27'
+status: passed_senate
+latest_action: Referred to the House Committee on Veterans' Affairs.
+last_action_date: '2018-01-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1873
+  gpo: https://api.congress.gov/v3/bill/115/s/1873/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1873/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2018-01-29'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-01-29'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2018-01-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-25'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-01-25'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2018-01-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S525-526)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-25'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-01-25'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-09-27'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

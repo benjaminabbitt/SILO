@@ -1,0 +1,40 @@
+bill_id: sconres18-114
+congress: 114
+bill_type: sconres
+bill_number: 18
+display_number: S.Con.Res. 18
+title: A concurrent resolution recongizing the daisy as the flower for military caregivers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Veterans'' Affairs. (text of measure
+  as introduced: CR S4348)'
+last_action_date: '2015-06-22'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/18
+  gpo: https://api.congress.gov/v3/bill/114/sconres/18/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/18/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2015-06-22'
+  text: 'Referred to the Committee on Veterans'' Affairs. (text of measure as introduced:
+    CR S4348)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

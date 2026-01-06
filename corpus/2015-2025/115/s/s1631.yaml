@@ -1,0 +1,53 @@
+bill_id: s1631-115
+congress: 115
+bill_type: s
+bill_number: 1631
+display_number: S. 1631
+title: Department of State Authorities Act, Fiscal Year 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-25'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 210.
+last_action_date: '2017-09-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1631
+  gpo: https://api.congress.gov/v3/bill/115/s/1631/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1631/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2017-09-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 210.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-06'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-09-06'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-07-25'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

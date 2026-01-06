@@ -1,0 +1,39 @@
+bill_id: sres83-119
+congress: 119
+bill_type: sres
+bill_number: 83
+display_number: S.Res. 83
+title: A resolution designating February 2025 as "Hawaiian Language Month" or "'Olelo
+  Hawai'i Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-19'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1042)'
+last_action_date: '2025-02-19'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/83
+  gpo: https://api.congress.gov/v3/bill/119/sres/83/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/83/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2025-02-19'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1042)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

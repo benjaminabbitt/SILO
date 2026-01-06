@@ -1,0 +1,46 @@
+bill_id: s1228-119
+congress: 119
+bill_type: s
+bill_number: 1228
+display_number: S. 1228
+title: A bill to amend the Public Lands Corps Act of 1993 to modify the cost-sharing
+  requirement for conservation projects carried out by a qualified youth or conservation
+  corps, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-01'
+status: referred_to_committee
+latest_action: Committee on Energy and Natural Resources Subcommittee on Public Lands,
+  Forests, and Mining. Hearings held.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1228
+  gpo: https://api.congress.gov/v3/bill/119/s/1228/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1228/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2025-12-02'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-04-01'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

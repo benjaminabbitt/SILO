@@ -1,0 +1,38 @@
+bill_id: sres129-116
+congress: 116
+bill_type: sres
+bill_number: 129
+display_number: S.Res. 129
+title: A resolution honoring the accomplishments and legacy of Cesar Estrada Chavez.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2092-2093)'
+last_action_date: '2019-03-28'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/129
+  gpo: https://api.congress.gov/v3/bill/116/sres/129/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/129/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-03-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2092-2093)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

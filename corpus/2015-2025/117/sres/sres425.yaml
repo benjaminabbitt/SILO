@@ -1,0 +1,41 @@
+bill_id: sres425-117
+congress: 117
+bill_type: sres
+bill_number: 425
+display_number: S.Res. 425
+title: A resolution recognizing the importance of protecting freedom of speech, thought,
+  and expression at institutions of higher education.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S7128-7129)'
+last_action_date: '2021-10-20'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/425
+  gpo: https://api.congress.gov/v3/bill/117/sres/425/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2021-10-20'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S7128-7129)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

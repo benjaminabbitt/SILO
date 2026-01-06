@@ -1,0 +1,64 @@
+bill_id: sres65-114
+congress: 114
+bill_type: sres
+bill_number: 65
+display_number: S.Res. 65
+title: A resolution supporting efforts to bring an end to violence perpetrated by
+  Boko Haram, and urging the Government of Nigeria to conduct transparent, peaceful,
+  and credible elections.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-04'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Voice Vote. (text: CR S1082-1083)'
+last_action_date: '2015-02-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/65
+  gpo: https://api.congress.gov/v3/bill/114/sres/65/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/65/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2015-02-24'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Voice Vote. (text: CR S1082-1083)'
+  type: Floor
+  chamber: senate
+- date: '2015-02-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Voice Vote.(text: CR S1082-1083)'
+  type: Floor
+  chamber: null
+- date: '2015-02-24'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1081-1083)'
+  type: Floor
+  chamber: senate
+- date: '2015-02-24'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-02-24'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-02-04'
+  text: 'Referred to the Committee on Foreign Relations. (Sponsor introductory remarks
+    on measure: CR S782; text of measure as introduced: CR S781-782)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s5478-118
+congress: 118
+bill_type: s
+bill_number: 5478
+display_number: S. 5478
+title: Support Our Educators Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-11'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2024-12-11'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5478
+  gpo: https://api.congress.gov/v3/bill/118/s/5478/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5478/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2024-12-11'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

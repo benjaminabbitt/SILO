@@ -1,0 +1,80 @@
+bill_id: s3948-116
+congress: 116
+bill_type: s
+bill_number: 3948
+display_number: S. 3948
+title: A bill to amend the Alyce Spotted Bear and Walter Soboleff Commission on Native
+  Children Act to extend the deadline for a report by the Alyce Spotted Bear and Walter
+  Soboleff Commission on Native Children, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-11'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-12-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3948
+  gpo: https://api.congress.gov/v3/bill/116/s/3948/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3948/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2020-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-20'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S7868;
+    text: CR S7868)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S7868; text: CR S7868)'
+  type: Floor
+  chamber: null
+- date: '2020-09-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 558.
+  type: Calendars
+  chamber: senate
+- date: '2020-09-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 116-271.
+  type: Committee
+  chamber: senate
+- date: '2020-09-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 116-271.
+  type: Committee
+  chamber: null
+- date: '2020-07-29'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-06-11'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

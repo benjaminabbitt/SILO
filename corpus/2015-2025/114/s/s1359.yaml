@@ -1,0 +1,148 @@
+bill_id: s1359-114
+congress: 114
+bill_type: s
+bill_number: 1359
+display_number: S. 1359
+title: E-Warranty Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-14'
+status: became_law
+latest_action: 'Became Public Law No: 114-51.'
+last_action_date: '2015-09-24'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1359
+  gpo: https://api.congress.gov/v3/bill/114/s/1359/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1359/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2015-09-24'
+  text: 'Became Public Law No: 114-51.'
+  type: President
+  chamber: null
+- date: '2015-09-24'
+  text: 'Became Public Law No: 114-51.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-09-24'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-09-24'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-09-15'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-09-15'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-09-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 388 - 2 (Roll no. 490). (text: CR H5804)'
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 388 - 2 (Roll no. 490).(text:
+    CR H5804)'
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: 'Considered as unfinished business. (consideration: CR H5805-5806)'
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1359.
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: 'Considered under suspension of the rules. (consideration: CR H5804-5805)'
+  type: Floor
+  chamber: null
+- date: '2015-09-08'
+  text: Mr. Burgess moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-07-17'
+  text: Referred to the Subcommittee on Commerce, Manufacturing, and Trade.
+  type: Committee
+  chamber: null
+- date: '2015-07-13'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2015-07-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-07-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-07-09'
+  text: 'Passed Senate with amendments by Unanimous Consent. (consideration: CR S4983-4984;
+    text as passed Senate: CR S4983-4984)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-09'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(consideration:
+    CR S4983-4984; text as passed Senate: CR S4983-4984)'
+  type: Floor
+  chamber: null
+- date: '2015-07-09'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2015-07-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 142.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 114-77.
+  type: Committee
+  chamber: senate
+- date: '2015-07-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 114-77.
+  type: Committee
+  chamber: null
+- date: '2015-05-20'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-05-14'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

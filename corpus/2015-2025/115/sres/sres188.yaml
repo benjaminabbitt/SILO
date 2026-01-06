@@ -1,0 +1,51 @@
+bill_id: sres188-115
+congress: 115
+bill_type: sres
+bill_number: 188
+display_number: S.Res. 188
+title: A resolution condemning the recent terrorist attacks in the United Kingdom,
+  the Philippines, Indonesia, Egypt, Iraq, Australia, and Iran and offering thoughts
+  and prayers and sincere condolences to all of the victims, their families, and the
+  people of their countries.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-08'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3375; text as passed
+  Senate: CR S3365-3366)'
+last_action_date: '2017-06-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/188
+  gpo: https://api.congress.gov/v3/bill/115/sres/188/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/188/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2017-06-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3375; text as passed
+    Senate: CR S3365-3366)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3375; text as passed Senate: CR S3365-3366)'
+  type: Floor
+  chamber: null
+- date: '2017-06-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

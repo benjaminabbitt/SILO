@@ -1,0 +1,170 @@
+bill_id: s1170-114
+congress: 114
+bill_type: s
+bill_number: 1170
+display_number: S. 1170
+title: Breast Cancer Research Stamp Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: became_law
+latest_action: 'Became Public Law No: 114-99.'
+last_action_date: '2015-12-11'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1170
+  gpo: https://api.congress.gov/v3/bill/114/s/1170/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1170/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-12-11'
+  text: 'Became Public Law No: 114-99.'
+  type: President
+  chamber: null
+- date: '2015-12-11'
+  text: 'Became Public Law No: 114-99.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-12-11'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-12-11'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-12-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-12-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-12-01'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 422 - 1 (Roll no. 648). (consideration: CR H8678-8679; text:
+    CR 11/30/2015 H8433-8435)'
+  type: Floor
+  chamber: null
+- date: '2015-12-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-12-01'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 422 - 1 (Roll no. 648).(consideration:
+    CR H8678-8679; text: CR 11/30/2015 H8433-8435)'
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1170.
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: 'Considered under suspension of the rules. (consideration: CR H8433-8435)'
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: Mr. Chaffetz moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-11-23'
+  text: Referred to the Subcommittee on Military Personnel.
+  type: Committee
+  chamber: null
+- date: '2015-09-25'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2015-09-24'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committees on Energy and Commerce, and Armed Services, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-24'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committees on Energy and Commerce, and Armed Services, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-24'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committees on Energy and Commerce, and Armed Services, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-24'
+  text: Referred to the Committee on Oversight and Government Reform, and in addition
+    to the Committees on Energy and Commerce, and Armed Services, for a period to
+    be subsequently determined by the Speaker, in each case for consideration of such
+    provisions as fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-09-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-09-24'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-09-22'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6906-6907; text as passed Senate: CR S6907)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-22'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S6906-6907; text as passed Senate: CR S6907)'
+  type: Floor
+  chamber: null
+- date: '2015-09-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 233.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 114-144.
+  type: Committee
+  chamber: senate
+- date: '2015-09-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 114-144.
+  type: Committee
+  chamber: null
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (Sponsor introductory remarks on measure: CR S2578)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

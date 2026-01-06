@@ -1,0 +1,57 @@
+bill_id: s977-117
+congress: 117
+bill_type: s
+bill_number: 977
+display_number: S. 977
+title: NOPEC
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-25'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 542.
+last_action_date: '2022-10-18'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/977
+  gpo: https://api.congress.gov/v3/bill/117/s/977/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/977/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2022-10-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 542.
+  type: Calendars
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on the Judiciary. Reported by Senator Durbin under authority of
+    the order of the Senate of 10/14/2022 without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-10-18'
+  text: Committee on the Judiciary. Reported by Senator Durbin under authority of
+    the order of the Senate of 10/14/2022 without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-05'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-25'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

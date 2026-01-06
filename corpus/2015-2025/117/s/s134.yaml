@@ -1,0 +1,39 @@
+bill_id: s134-117
+congress: 117
+bill_type: s
+bill_number: 134
+display_number: S. 134
+title: A bill to direct the Secretary of Veterans Affairs to carry out a retraining
+  assistance program for unemployed veterans, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-01-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2021-01-28'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/134
+  gpo: https://api.congress.gov/v3/bill/117/s/134/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/134/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2021-01-28'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

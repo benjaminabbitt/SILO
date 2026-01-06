@@ -1,0 +1,103 @@
+bill_id: s734-117
+congress: 117
+bill_type: s
+bill_number: 734
+display_number: S. 734
+title: Jenna Quinn Law
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-11'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-08-05'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/734
+  gpo: https://api.congress.gov/v3/bill/117/s/734/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/734/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2022-08-05'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-08-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-08-03'
+  text: Passed Senate with amendments by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-08-03'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-08-03'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3904)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-03'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-08-03'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2022-08-03'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-08-03'
+  text: Senate vitiated previous discharge from the Senate Committee on Health, Labor,
+    Education, and Pensions.
+  type: Floor
+  chamber: senate
+- date: '2022-08-03'
+  text: Senate vitiated previous passage.
+  type: Floor
+  chamber: senate
+- date: '2022-08-02'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2022-08-02'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3857)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-02'
+  text: Senate discharged from the Senate Committee on Health, Education, Labor, and
+    Pensions by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2021-03-11'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,155 @@
+bill_id: s1511-117
+congress: 117
+bill_type: s
+bill_number: 1511
+display_number: S. 1511
+title: Protecting America’s First Responders Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: became_law
+latest_action: 'Became Public Law No: 117-61.'
+last_action_date: '2021-11-18'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1511
+  gpo: https://api.congress.gov/v3/bill/117/s/1511/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1511/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2021-11-18'
+  text: 'Became Public Law No: 117-61.'
+  type: President
+  chamber: null
+- date: '2021-11-18'
+  text: 'Became Public Law No: 117-61.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-11-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-11-16'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-11-16'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-11-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-11-04'
+  text: 'Senate agreed to the House amendment to S. 1511 by Unanimous Consent. (consideration:
+    CR S8054)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2021-11-04'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1511 by Unanimous Consent.(consideration: CR S8054)'
+  type: NotUsed
+  chamber: null
+- date: '2021-10-28'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2021-10-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 420 - 3 (Roll no. 338). (text: CR H5948-5950)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 420 - 3 (Roll no. 338).(text:
+    CR H5948-5950)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Considered as unfinished business. (consideration: CR H5954)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1511.
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: 'Considered under suspension of the rules. (consideration: CR H5948-5953)'
+  type: Floor
+  chamber: null
+- date: '2021-10-27'
+  text: Ms. Jackson Lee moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2021-06-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-10'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S4499-4501)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-10'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S4499-4501)'
+  type: Floor
+  chamber: null
+- date: '2021-06-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4499-4501)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-06-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-05-13'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-29'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,62 @@
+bill_id: s3282-114
+congress: 114
+bill_type: s
+bill_number: 3282
+display_number: S. 3282
+title: National Sea Grant College Program Amendments Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2016-07-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3282
+  gpo: https://api.congress.gov/v3/bill/114/s/3282/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3282/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-07-19'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2016-07-18'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2016-07-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-07-15'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Voice Vote. (consideration: CR S5182-5183; text as
+    passed Senate: CR S5182-5183)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Voice Vote.(consideration:
+    CR S5182-5183; text as passed Senate: CR S5182-5183)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

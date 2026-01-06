@@ -1,0 +1,39 @@
+bill_id: s2425-115
+congress: 115
+bill_type: s
+bill_number: 2425
+display_number: S. 2425
+title: A bill to amend the Internal Revenue Code of 1986 to repeal the Internal Revenue
+  Service's private debt collection program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2018-02-14'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2425
+  gpo: https://api.congress.gov/v3/bill/115/s/2425/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2018-02-14'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

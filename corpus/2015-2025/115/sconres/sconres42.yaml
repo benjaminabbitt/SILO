@@ -1,0 +1,42 @@
+bill_id: sconres42-115
+congress: 115
+bill_type: sconres
+bill_number: 42
+display_number: S.Con.Res. 42
+title: A concurrent resolution supporting America's clean car standards and defending
+  State authority under the Clean Air Act to protect their citizens from harmful air
+  pollution.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-01'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text of
+  measure as introduced: CR S5588)'
+last_action_date: '2018-08-01'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 35
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/42
+  gpo: https://api.congress.gov/v3/bill/115/sconres/42/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/42/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2018-08-01'
+  text: 'Referred to the Committee on Environment and Public Works. (text of measure
+    as introduced: CR S5588)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

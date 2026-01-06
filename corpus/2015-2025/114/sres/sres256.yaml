@@ -1,0 +1,48 @@
+bill_id: sres256-114
+congress: 114
+bill_type: sres
+bill_number: 256
+display_number: S.Res. 256
+title: A resolution designating September 2015 as "School Bus Safety Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6660; text as passed
+  Senate: CR S6658)'
+last_action_date: '2015-09-15'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/256
+  gpo: https://api.congress.gov/v3/bill/114/sres/256/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/256/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2015-09-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6660; text as passed
+    Senate: CR S6658)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6660; text as passed Senate: CR S6658)'
+  type: Floor
+  chamber: null
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

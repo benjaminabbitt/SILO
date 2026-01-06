@@ -1,0 +1,69 @@
+bill_id: s917-115
+congress: 115
+bill_type: s
+bill_number: 917
+display_number: S. 917
+title: Silver Star Service Banner Day Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-24'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2017-05-26'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/917
+  gpo: https://api.congress.gov/v3/bill/115/s/917/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/917/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2017-05-26'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-05-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-26'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S3227)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S3227)'
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3226-3227)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S3226-3227)'
+  type: Committee
+  chamber: null
+- date: '2017-04-24'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

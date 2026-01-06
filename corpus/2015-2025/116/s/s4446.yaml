@@ -1,0 +1,38 @@
+bill_id: s4446-116
+congress: 116
+bill_type: s
+bill_number: 4446
+display_number: S. 4446
+title: Tribal Business Access to PPP Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+last_action_date: '2020-08-05'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4446
+  gpo: https://api.congress.gov/v3/bill/116/s/4446/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4446/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Bennet, Michael F. [D-CO]
+  party: D
+  state: CO
+  district: null
+  bioguide_id: B001267
+actions:
+- date: '2020-08-05'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

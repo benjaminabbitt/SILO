@@ -1,0 +1,65 @@
+bill_id: sres625-116
+congress: 116
+bill_type: sres
+bill_number: 625
+display_number: S.Res. 625
+title: A resolution affirming the benefits of "Buying American".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-17'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and an amended preamble by Voice Vote. (text: CR S7899)'
+last_action_date: '2020-12-21'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/625
+  gpo: https://api.congress.gov/v3/bill/116/sres/625/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/625/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2020-12-21'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and an amended preamble by Voice Vote. (text: CR S7899)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and an amended preamble by Voice Vote.(text: CR
+    S7899)'
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7898-7900)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-21'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-12-21'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2020-06-17'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S3065-3066)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

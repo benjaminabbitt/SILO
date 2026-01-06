@@ -1,0 +1,40 @@
+bill_id: sres127-119
+congress: 119
+bill_type: sres
+bill_number: 127
+display_number: S.Res. 127
+title: A resolution honoring the 108th anniversary of Selfridge Air National Guard
+  Base and the contributions of Selfridge Air National Guard Base to the Armed Forces
+  and national security of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-14'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S1781)'
+last_action_date: '2025-03-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/127
+  gpo: https://api.congress.gov/v3/bill/119/sres/127/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/127/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2025-03-14'
+  text: 'Referred to the Committee on Armed Services. (text: CR S1781)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

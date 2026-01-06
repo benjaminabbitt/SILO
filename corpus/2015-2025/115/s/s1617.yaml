@@ -1,0 +1,125 @@
+bill_id: s1617-115
+congress: 115
+bill_type: s
+bill_number: 1617
+display_number: S. 1617
+title: Javier Vega, Jr. Memorial Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-24'
+status: became_law
+latest_action: 'Became Public Law No: 115-81.'
+last_action_date: '2017-11-02'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1617
+  gpo: https://api.congress.gov/v3/bill/115/s/1617/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1617/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-81.'
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-81.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-10-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-10-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-10-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7900)'
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H7900)'
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1617.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: 'Considered under suspension of the rules. (consideration: CR H7900-7901)'
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: Mr. Barletta moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-08-07'
+  text: Referred to the Subcommittee on Economic Development, Public Buildings and
+    Emergency Management.
+  type: Committee
+  chamber: null
+- date: '2017-08-04'
+  text: Referred to the House Committee on Transportation and Infrastructure.
+  type: IntroReferral
+  chamber: null
+- date: '2017-08-04'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S4894)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S4894)'
+  type: Floor
+  chamber: null
+- date: '2017-08-03'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S4894)'
+  type: Discharge
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.(consideration: CR S4894)'
+  type: Committee
+  chamber: null
+- date: '2017-07-24'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (text of measure as introduced: CR S4137)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

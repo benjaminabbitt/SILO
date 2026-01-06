@@ -1,0 +1,167 @@
+bill_id: s1595-115
+congress: 115
+bill_type: s
+bill_number: 1595
+display_number: S. 1595
+title: Hizballah International Financing Prevention Amendments Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-20'
+status: became_law
+latest_action: 'Became Public Law No: 115-272.'
+last_action_date: '2018-10-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 39
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1595
+  gpo: https://api.congress.gov/v3/bill/115/s/1595/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1595/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2018-10-25'
+  text: 'Became Public Law No: 115-272.'
+  type: President
+  chamber: null
+- date: '2018-10-25'
+  text: 'Became Public Law No: 115-272.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-25'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-25'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-10-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-10-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: Senate agreed to the House amendment to S. 1595 by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-10-11'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1595 by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2018-10-11'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6880)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-28'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-09-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H8872-8876)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H8872-8876)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1595.
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: 'Considered under suspension of the rules. (consideration: CR H8872-8878)'
+  type: Floor
+  chamber: null
+- date: '2018-09-25'
+  text: Ms. Ros-Lehtinen moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2017-10-12'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, and Financial Services, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-10-12'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, and Financial Services, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-10-12'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, and Financial Services, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-10-10'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6375)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S6375)'
+  type: Floor
+  chamber: null
+- date: '2017-10-05'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-10-05'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-07-20'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

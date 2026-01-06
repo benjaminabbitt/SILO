@@ -1,0 +1,47 @@
+bill_id: sres48-119
+congress: 119
+bill_type: sres
+bill_number: 48
+display_number: S.Res. 48
+title: A resolution congratulating The Ohio State University football team for winning
+  the 2025 College Football Playoff National Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-30'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S526-527; text: CR
+  S525)'
+last_action_date: '2025-01-30'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/48
+  gpo: https://api.congress.gov/v3/bill/119/sres/48/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/48/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moreno, Bernie [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: M001242
+actions:
+- date: '2025-01-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S526-527; text: CR S525)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

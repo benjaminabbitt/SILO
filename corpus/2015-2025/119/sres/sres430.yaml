@@ -1,0 +1,42 @@
+bill_id: sres430-119
+congress: 119
+bill_type: sres
+bill_number: 430
+display_number: S.Res. 430
+title: A resolution designating October 4, 2025, as "National Energy Appreciation
+  Day" to celebrate the people who work to power the United States and the economy
+  of the United States and to build awareness of the important role that the energy
+  producers of the United States play in reducing poverty, strengthening national
+  security, and improving the quality of life for people around the world.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-03'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S6934-6935)'
+last_action_date: '2025-10-03'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/430
+  gpo: https://api.congress.gov/v3/bill/119/sres/430/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/430/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-10-03'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S6934-6935)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

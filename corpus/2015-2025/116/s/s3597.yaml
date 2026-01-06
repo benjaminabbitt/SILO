@@ -1,0 +1,38 @@
+bill_id: s3597-116
+congress: 116
+bill_type: s
+bill_number: 3597
+display_number: S. 3597
+title: A bill to appropriate funds for the SPR Petroleum Account.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Appropriations.
+last_action_date: '2020-05-04'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3597
+  gpo: https://api.congress.gov/v3/bill/116/s/3597/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3597/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2020-05-04'
+  text: Read twice and referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

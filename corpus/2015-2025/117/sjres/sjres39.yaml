@@ -1,0 +1,78 @@
+bill_id: sjres39-117
+congress: 117
+bill_type: sjres
+bill_number: 39
+display_number: S.J.Res. 39
+title: A joint resolution providing for congressional disapproval under chapter 8
+  of title 5, United States Code, of the rule submitted by the Department of Health
+  and Human Services relating to "Vaccine and Mask Requirements To Mitigate the Spread
+  of COVID-19 in Head Start Programs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-14'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-05-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/39
+  gpo: https://api.congress.gov/v3/bill/117/sjres/39/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/39/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-05-06'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-05-06'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-05-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-05-03'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 55 - 41. Record Vote Number:
+    147. (text: CR S2265-2266)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    55 - 41. Record Vote Number: 147.'
+  type: Floor
+  chamber: null
+- date: '2022-05-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 360.
+  type: Calendars
+  chamber: senate
+- date: '2022-05-03'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged, by
+    petition, pursuant to 5 U.S.C. 802(c). (consideration: CR S2259-2266)'
+  type: Discharge
+  chamber: senate
+- date: '2022-05-03'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged, by
+    petition, pursuant to 5 U.S.C. 802(c).
+  type: Committee
+  chamber: null
+- date: '2022-02-14'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

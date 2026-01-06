@@ -1,0 +1,158 @@
+bill_id: s2845-114
+congress: 114
+bill_type: s
+bill_number: 2845
+display_number: S. 2845
+title: Venezuela Defense of Human Rights and Civil Society Extension Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-25'
+status: became_law
+latest_action: 'Became Public Law No: 114-194.'
+last_action_date: '2016-07-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2845
+  gpo: https://api.congress.gov/v3/bill/114/s/2845/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2845/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2016-07-15'
+  text: 'Became Public Law No: 114-194.'
+  type: President
+  chamber: null
+- date: '2016-07-15'
+  text: 'Became Public Law No: 114-194.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-15'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-07-15'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-07-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-07-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-07-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-07-06'
+  text: 'On passage Passed without objection. (text: CR H4334)'
+  type: Floor
+  chamber: null
+- date: '2016-07-06'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H4334)'
+  type: Floor
+  chamber: null
+- date: '2016-07-06'
+  text: 'Considered by unanimous consent. (consideration: CR H4334)'
+  type: Floor
+  chamber: null
+- date: '2016-07-06'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2016-07-06'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2016-07-06'
+  text: Committee on Foreign Affairs discharged.
+  type: Discharge
+  chamber: null
+- date: '2016-07-06'
+  text: Committee on Foreign Affairs discharged.
+  type: Committee
+  chamber: null
+- date: '2016-07-06'
+  text: Ms. Ros-Lehtinen asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2016-04-29'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committee
+    on the Judiciary, for a period to be subsequently determined by the Speaker, in
+    each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-29'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committee
+    on the Judiciary, for a period to be subsequently determined by the Speaker, in
+    each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-29'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committee
+    on the Judiciary, for a period to be subsequently determined by the Speaker, in
+    each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-04-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S2577; text of measure as reported in Senate: CR S2577; text as passed Senate:
+    CR S2577)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S2577; text of measure as reported in Senate: CR S2577;
+    text as passed Senate: CR S2577)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 445.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-04-25'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

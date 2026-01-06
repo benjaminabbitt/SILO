@@ -1,0 +1,41 @@
+bill_id: sconres32-115
+congress: 115
+bill_type: sconres
+bill_number: 32
+display_number: S.Con.Res. 32
+title: A concurrent resolution affirming the importance of religious freedom as a
+  fundamental human right that is essential to a free society and protected for all
+  people of the United States under the Constitution of the United States, and recognizing
+  the 232nd anniversary of the enactment of the Virginia Statute for Religious Freedom.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-16'
+status: died_in_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2018-01-16'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/32
+  gpo: https://api.congress.gov/v3/bill/115/sconres/32/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/32/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-01-16'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

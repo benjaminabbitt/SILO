@@ -1,0 +1,43 @@
+bill_id: s3937-116
+congress: 116
+bill_type: s
+bill_number: 3937
+display_number: S. 3937
+title: Special Diabetes Programs for Indians Reauthorization Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-10'
+status: died_in_committee
+latest_action: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg.
+  116-359.'
+last_action_date: '2020-09-23'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3937
+  gpo: https://api.congress.gov/v3/bill/116/s/3937/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3937/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McSally, Martha [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M001197
+actions:
+- date: '2020-09-23'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 116-359.'
+  type: Committee
+  chamber: senate
+- date: '2020-06-10'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

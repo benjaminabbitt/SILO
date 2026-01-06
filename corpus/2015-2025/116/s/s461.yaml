@@ -1,0 +1,148 @@
+bill_id: s461-116
+congress: 116
+bill_type: s
+bill_number: 461
+display_number: S. 461
+title: HBCU PARTNERS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-12'
+status: became_law
+latest_action: 'Became Public Law No: 116-270.'
+last_action_date: '2020-12-31'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/461
+  gpo: https://api.congress.gov/v3/bill/116/s/461/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/461/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-270.'
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-270.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-11'
+  text: 'Senate agreed to the House amendment to S. 461 by Voice Vote. (consideration:
+    CR S7450)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-12-11'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 461 by Voice Vote.(consideration: CR S7450)'
+  type: NotUsed
+  chamber: null
+- date: '2020-12-08'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2020-12-07'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 388 - 6 (Roll no. 237). (text: CR H6878-6879)'
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 388 - 6 (Roll no. 237).(text:
+    CR H6878-6879)'
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: 'Considered as unfinished business. (consideration: CR H6883-6884)'
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 461.
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: 'Considered under suspension of the rules. (consideration: CR H6877-6880)'
+  type: Floor
+  chamber: null
+- date: '2020-12-07'
+  text: Ms. Adams moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2019-02-13'
+  text: Referred to the Committee on Oversight and Reform, and in addition to the
+    Committee on Education and Labor, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-02-13'
+  text: Referred to the Committee on Oversight and Reform, and in addition to the
+    Committee on Education and Labor, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-02-13'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-02-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-02-12'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Voice Vote. (consideration: CR S1281-1282; text: CR
+    S1281-1282)'
+  type: Floor
+  chamber: senate
+- date: '2019-02-12'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Voice Vote.(consideration:
+    CR S1281-1282; text: CR S1281-1282)'
+  type: Floor
+  chamber: null
+- date: '2019-02-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

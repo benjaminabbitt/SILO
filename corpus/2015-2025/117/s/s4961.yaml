@@ -1,0 +1,39 @@
+bill_id: s4961-117
+congress: 117
+bill_type: s
+bill_number: 4961
+display_number: S. 4961
+title: A bill to provide limits on the reduction of Internal Revenue Service user
+  fees.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-09-27'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4961
+  gpo: https://api.congress.gov/v3/bill/117/s/4961/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4961/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2022-09-27'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,66 @@
+bill_id: sconres36-115
+congress: 115
+bill_type: sconres
+bill_number: 36
+display_number: S.Con.Res. 36
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2019 and setting forth the appropriate budgetary
+  levels for fiscal years 2020 through 2028.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-18'
+status: died_in_committee
+latest_action: 'Motion to proceed to consideration of measure rejected in Senate by
+  Yea-Nay Vote. 21 - 76. Record Vote Number: 99.'
+last_action_date: '2018-05-17'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/36
+  gpo: https://api.congress.gov/v3/bill/115/sconres/36/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/36/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2018-05-17'
+  text: 'Motion to proceed to consideration of measure rejected in Senate by Yea-Nay
+    Vote. 21 - 76. Record Vote Number: 99.'
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S2736-2748)'
+  type: Floor
+  chamber: senate
+- date: '2018-04-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 384.
+  type: Calendars
+  chamber: senate
+- date: '2018-04-18'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Discharge
+  chamber: senate
+- date: '2018-04-18'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Committee
+  chamber: null
+- date: '2018-04-18'
+  text: 'Referred to the Committee on the Budget. (text of measure as introduced:
+    CR S2268-2274)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

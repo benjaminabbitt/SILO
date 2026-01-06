@@ -1,0 +1,58 @@
+bill_id: s3564-117
+congress: 117
+bill_type: s
+bill_number: 3564
+display_number: S. 3564
+title: Veteran Entrepreneurship Training Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-02'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 392.
+last_action_date: '2022-05-25'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3564
+  gpo: https://api.congress.gov/v3/bill/117/s/3564/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3564/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2022-05-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 392.
+  type: Calendars
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-05-25'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Cardin
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-18'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-02-02'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,174 @@
+bill_id: s1635-114
+congress: 114
+bill_type: s
+bill_number: 1635
+display_number: S. 1635
+title: Department of State Authorities Act, Fiscal Year 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-18'
+status: became_law
+latest_action: 'Became Public Law No: 114-323.'
+last_action_date: '2016-12-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1635
+  gpo: https://api.congress.gov/v3/bill/114/s/1635/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1635/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-323.'
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-323.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: Pursuant to the provisions of H. Con. Res. 181, enrollment corrections on
+    S. 1635 have been made.
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: Senate agreed to the House amendment to S. 1635 by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1635 by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2016-12-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7167)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-06'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-12-05'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 374 - 16 (Roll no. 603). (text: CR H7160-7172)'
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 374 - 16 (Roll no.
+    603).(text: CR H7160-7172)'
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: 'Considered as unfinished business. (consideration: CR H7177-7178)'
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1635.
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H7160-7175)'
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: Mr. Royce moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2016-05-26'
+  text: Ordered to be Reported in the Nature of a Substitute (Amended) by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2016-05-26'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2016-05-19'
+  text: Referred to the House Committee on Foreign Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-29'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-04-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-04-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: 'Passed Senate with amendments by Unanimous Consent. (text: CR S2578-2595)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(text:
+    CR S2578-2595)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2577-2595)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 123.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-18'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-06-18'
+  text: Committee on Foreign Relations. Original measure reported to Senate by Senator
+    Corker. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

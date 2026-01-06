@@ -1,0 +1,61 @@
+bill_id: sres160-116
+congress: 116
+bill_type: sres
+bill_number: 160
+display_number: S.Res. 160
+title: A resolution recognizing the contributions of defense laboratories to the technological
+  dominance of the United States Armed Forces and supporting the designation of April
+  25, 2019, as "Department of Defense Laboratory Day 2019".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-11'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 4/11/2019 S2439-2440)'
+last_action_date: '2019-05-02'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/160
+  gpo: https://api.congress.gov/v3/bill/116/sres/160/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/160/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Jones, Doug [D-AL]
+  party: D
+  state: AL
+  district: null
+  bioguide_id: J000300
+actions:
+- date: '2019-05-02'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 4/11/2019 S2439-2440)'
+  type: Floor
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 4/11/2019 S2439-2440)'
+  type: Floor
+  chamber: null
+- date: '2019-05-02'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S2623)'
+  type: Discharge
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S2623)'
+  type: Committee
+  chamber: null
+- date: '2019-04-11'
+  text: Referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

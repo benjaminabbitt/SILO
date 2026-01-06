@@ -1,0 +1,43 @@
+bill_id: s2067-119
+congress: 119
+bill_type: s
+bill_number: 2067
+display_number: S. 2067
+title: Rescissions Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-12'
+status: introduced
+latest_action: Star Print ordered on the bill.
+last_action_date: '2025-09-02'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2067
+  gpo: https://api.congress.gov/v3/bill/119/s/2067/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2067/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-09-02'
+  text: Star Print ordered on the bill.
+  type: Floor
+  chamber: senate
+- date: '2025-06-12'
+  text: Read twice and referred jointly to the Committees on Appropriations; the Budget
+    pursuant to the order of 1/30/1975 as amended by the order of 4/11/1986.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

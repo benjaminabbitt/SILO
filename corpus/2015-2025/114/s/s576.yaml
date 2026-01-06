@@ -1,0 +1,48 @@
+bill_id: s576-114
+congress: 114
+bill_type: s
+bill_number: 576
+display_number: S. 576
+title: Encouraging Employee Ownership Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs Subcommittee on Securities,
+  Insurance, and Investment. Hearings held. With printed Hearing: S.Hrg. 114-16.'
+last_action_date: '2015-03-24'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/576
+  gpo: https://api.congress.gov/v3/bill/114/s/576/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/576/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2015-03-24'
+  text: 'Committee on Banking, Housing, and Urban Affairs Subcommittee on Securities,
+    Insurance, and Investment. Hearings held. With printed Hearing: S.Hrg. 114-16.'
+  type: Committee
+  chamber: senate
+- date: '2015-02-26'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

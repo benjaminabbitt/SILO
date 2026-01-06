@@ -1,0 +1,43 @@
+bill_id: s3337-119
+congress: 119
+bill_type: s
+bill_number: 3337
+display_number: S. 3337
+title: A bill to amend the Older Americans Act of 1965 to require the Assistant Secretary
+  for Aging to award grants to States, Indian tribes, and tribal organizations to
+  create or implement Multisector Plans for Aging and Aging with a Disability, and
+  for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3337
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2025-12-03'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

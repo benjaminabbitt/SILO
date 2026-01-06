@@ -1,0 +1,57 @@
+bill_id: s1097-119
+congress: 119
+bill_type: s
+bill_number: 1097
+display_number: S. 1097
+title: Interagency Patent Coordination and Improvement Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-24'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 41.
+last_action_date: '2025-04-10'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1097
+  gpo: https://api.congress.gov/v3/bill/119/s/1097/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1097/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-04-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 41.
+  type: Calendars
+  chamber: senate
+- date: '2025-04-10'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-04-10'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-04-03'
+  text: Committee on the Judiciary. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-24'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S1804-1805)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

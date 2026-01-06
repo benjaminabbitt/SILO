@@ -1,0 +1,41 @@
+bill_id: sres287-117
+congress: 117
+bill_type: sres
+bill_number: 287
+display_number: S.Res. 287
+title: A resolution expressing the sense of the Senate that the United States must
+  continue to demonstrate leadership to achieve significant reforms to the rules of
+  the World Trade Organization in order to promote the advancement of truly developing
+  countries.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Finance. (text: CR S4783)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/287
+  gpo: https://api.congress.gov/v3/bill/117/sres/287/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/287/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2021-06-24'
+  text: 'Referred to the Committee on Finance. (text: CR S4783)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres470-114
+congress: 114
+bill_type: sres
+bill_number: 470
+display_number: S.Res. 470
+title: A resolution recognizing the 100th anniversary of the Portland Cement Association,
+  the national organization for the cement manufacturing and concrete industry.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S2978)'
+last_action_date: '2016-05-18'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/470
+  gpo: https://api.congress.gov/v3/bill/114/sres/470/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/470/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2016-05-18'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2978)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: s3657-115
+congress: 115
+bill_type: s
+bill_number: 3657
+display_number: S. 3657
+title: Traumatic Brain Injury Program Reauthorization Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 697.
+last_action_date: '2018-11-29'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3657
+  gpo: https://api.congress.gov/v3/bill/115/s/3657/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3657/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-11-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 697.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-11-29'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-11-26'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S7089-7090)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

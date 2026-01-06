@@ -1,0 +1,135 @@
+bill_id: s292-115
+congress: 115
+bill_type: s
+bill_number: 292
+display_number: S. 292
+title: Childhood Cancer STAR Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-02'
+status: became_law
+latest_action: 'Became Public Law No: 115-180.'
+last_action_date: '2018-06-05'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 55
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/292
+  gpo: https://api.congress.gov/v3/bill/115/s/292/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2018-06-05'
+  text: 'Became Public Law No: 115-180.'
+  type: President
+  chamber: null
+- date: '2018-06-05'
+  text: 'Became Public Law No: 115-180.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-06-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-06-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-05-24'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-05-24'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-05-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H4350-4352)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H4350-4352)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 292.
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Considered under suspension of the rules. (consideration: CR H4349-4355)'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: Mr. Burgess moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-03-30'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2018-03-26'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-03-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S1975-1977; text of measure as reported in Senate: CR S1975-1977)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-22'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S1975-1977; text of measure as reported in Senate:
+    CR S1975-1977)'
+  type: Floor
+  chamber: null
+- date: '2018-03-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 342.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-12'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-12'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-02-28'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-02'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S659)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

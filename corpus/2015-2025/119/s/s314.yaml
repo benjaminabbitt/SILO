@@ -1,0 +1,61 @@
+bill_id: s314-119
+congress: 119
+bill_type: s
+bill_number: 314
+display_number: S. 314
+title: Hotel Fees Transparency Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-29'
+status: reported_by_committee
+latest_action: Star Print ordered on the reported bill.
+last_action_date: '2025-05-14'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/314
+  gpo: https://api.congress.gov/v3/bill/119/s/314/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/314/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-05-14'
+  text: Star Print ordered on the reported bill.
+  type: Floor
+  chamber: senate
+- date: '2025-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 49.
+  type: Calendars
+  chamber: senate
+- date: '2025-04-28'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with an amendment. With written report No. 119-15.
+  type: Committee
+  chamber: senate
+- date: '2025-04-28'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cruz
+    with an amendment. With written report No. 119-15.
+  type: Committee
+  chamber: null
+- date: '2025-02-05'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-29'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

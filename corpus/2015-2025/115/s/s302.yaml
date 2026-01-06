@@ -1,0 +1,79 @@
+bill_id: s302-115
+congress: 115
+bill_type: s
+bill_number: 302
+display_number: S. 302
+title: John P. Smith Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-03'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2017-11-30'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/302
+  gpo: https://api.congress.gov/v3/bill/115/s/302/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/302/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2017-11-30'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-11-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-11-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7490-7491; text: CR S7490-7491)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S7490-7491; text: CR S7490-7491)'
+  type: Floor
+  chamber: null
+- date: '2017-04-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 33.
+  type: Calendars
+  chamber: senate
+- date: '2017-04-06'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-27.
+  type: Committee
+  chamber: senate
+- date: '2017-04-06'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-27.
+  type: Committee
+  chamber: null
+- date: '2017-02-08'
+  text: Committee on Indian Affairs. Ordered to be reported favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-03'
+  text: 'Read twice and referred to the Committee on Indian Affairs. (Sponsor introductory
+    remarks on measure: CR S680-681)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

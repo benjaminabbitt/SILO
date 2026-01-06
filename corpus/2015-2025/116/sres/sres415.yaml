@@ -1,0 +1,62 @@
+bill_id: sres415-116
+congress: 116
+bill_type: sres
+bill_number: 415
+display_number: S.Res. 415
+title: A resolution expressing the sense of the Senate that the United States Postal
+  Service should issue a commemorative postage stamp series honoring women veterans
+  of the Armed Forces and that the Citizens' Stamp Advisory Committee should recommend
+  to the Postmaster General that such a stamp series be issued.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-07'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 11/07/2019 S6482)'
+last_action_date: '2019-11-14'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/415
+  gpo: https://api.congress.gov/v3/bill/116/sres/415/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/415/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2019-11-14'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 11/07/2019 S6482)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 11/07/2019 S6482)'
+  type: Floor
+  chamber: null
+- date: '2019-11-14'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S6614)'
+  type: Discharge
+  chamber: senate
+- date: '2019-11-14'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.(consideration: CR S6614)'
+  type: Committee
+  chamber: null
+- date: '2019-11-07'
+  text: Referred to the Committee on Homeland Security and Governmental Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

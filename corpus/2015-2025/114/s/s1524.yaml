@@ -1,0 +1,39 @@
+bill_id: s1524-114
+congress: 114
+bill_type: s
+bill_number: 1524
+display_number: S. 1524
+title: Concrete Masonry Products Research, Education, and Promotion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-08'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2015-06-08'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1524
+  gpo: https://api.congress.gov/v3/bill/114/s/1524/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1524/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2015-06-08'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

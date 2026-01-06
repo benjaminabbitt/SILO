@@ -1,0 +1,40 @@
+bill_id: s3316-119
+congress: 119
+bill_type: s
+bill_number: 3316
+display_number: S. 3316
+title: A bill to establish the Waterway Permit Section 404 Assignment program, and
+  for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3316
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Husted, Jon [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: H001104
+actions:
+- date: '2025-12-03'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

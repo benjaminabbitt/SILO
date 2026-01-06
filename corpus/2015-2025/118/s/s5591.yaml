@@ -1,0 +1,38 @@
+bill_id: s5591-118
+congress: 118
+bill_type: s
+bill_number: 5591
+display_number: S. 5591
+title: Holcombe Rucker Park National Commemorative Site Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2024-12-18'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5591
+  gpo: https://api.congress.gov/v3/bill/118/s/5591/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5591/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2024-12-18'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

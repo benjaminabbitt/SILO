@@ -1,0 +1,49 @@
+bill_id: s2313-115
+congress: 115
+bill_type: s
+bill_number: 2313
+display_number: S. 2313
+title: Defending Elections from Threats by Establishing Redlines Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-16'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-376.'
+last_action_date: '2018-09-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2313
+  gpo: https://api.congress.gov/v3/bill/115/s/2313/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2313/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2018-09-06'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-376.'
+  type: Committee
+  chamber: senate
+- date: '2018-08-21'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-371.'
+  type: Committee
+  chamber: senate
+- date: '2018-01-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

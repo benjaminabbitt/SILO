@@ -1,0 +1,44 @@
+bill_id: s3254-114
+congress: 114
+bill_type: s
+bill_number: 3254
+display_number: S. 3254
+title: Spearfish Canyon and Bismarck Lake Land Exchange Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-509.'
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3254
+  gpo: https://api.congress.gov/v3/bill/114/s/3254/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3254/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-09-22'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-509.'
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

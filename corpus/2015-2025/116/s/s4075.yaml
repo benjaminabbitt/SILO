@@ -1,0 +1,118 @@
+bill_id: s4075-116
+congress: 116
+bill_type: s
+bill_number: 4075
+display_number: S. 4075
+title: RLF Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-25'
+status: became_law
+latest_action: 'Became Public Law No: 116-192.'
+last_action_date: '2020-10-30'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4075
+  gpo: https://api.congress.gov/v3/bill/116/s/4075/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4075/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2020-10-30'
+  text: 'Became Public Law No: 116-192.'
+  type: President
+  chamber: null
+- date: '2020-10-30'
+  text: 'Became Public Law No: 116-192.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-10-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-10-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5189-5190)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 4075.
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: 'Considered under suspension of the rules. (consideration: CR H5189-5190)'
+  type: Floor
+  chamber: null
+- date: '2020-10-01'
+  text: Mr. Carbajal moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-08-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-08-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-08-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S5346)'
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S5346)'
+  type: Floor
+  chamber: null
+- date: '2020-08-06'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent. (consideration: CR S5346)'
+  type: Discharge
+  chamber: senate
+- date: '2020-08-06'
+  text: Senate Committee on Environment and Public Works discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-06-25'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,44 @@
+bill_id: s602-114
+congress: 114
+bill_type: s
+bill_number: 602
+display_number: S. 602
+title: GI Bill Fairness Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-182.'
+last_action_date: '2015-05-13'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/602
+  gpo: https://api.congress.gov/v3/bill/114/s/602/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/602/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2015-05-13'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-182.'
+  type: Committee
+  chamber: senate
+- date: '2015-02-26'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

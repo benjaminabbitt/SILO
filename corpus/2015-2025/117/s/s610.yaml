@@ -1,0 +1,242 @@
+bill_id: s610-117
+congress: 117
+bill_type: s
+bill_number: 610
+display_number: S. 610
+title: Protecting Medicare and American Farmers from Sequester Cuts Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-04'
+status: became_law
+latest_action: 'Became Public Law No: 117-71.'
+last_action_date: '2021-12-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/610
+  gpo: https://api.congress.gov/v3/bill/117/s/610/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/610/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2021-12-10'
+  text: 'Became Public Law No: 117-71.'
+  type: President
+  chamber: null
+- date: '2021-12-10'
+  text: 'Became Public Law No: 117-71.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-12-10'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-12-10'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-12-10'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-12-10'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-12-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-12-09'
+  text: 'Senate agreed to the House amendment to S. 610 by Yea-Nay Vote. 59 - 35.
+    Record Vote Number: 491. (consideration: CR S9081)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2021-12-09'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 610 by Yea-Nay Vote. 59 - 35. Record Vote Number: 491.(consideration: CR
+    S9081)'
+  type: NotUsed
+  chamber: null
+- date: '2021-12-09'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 610 with
+    an amendment (SA 4871) withdrawn in Senate by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2021-12-09'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 610 with instructions to report back forthwith with the
+    following amendment (SA 4873) fell when cloture invoked on the motion to concur
+    in the House amendment to S. 610 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-12-09'
+  text: 'Cloture on the motion to concur in the House amendment to S. 610 invoked
+    in Senate by Yea-Nay Vote. 64 - 36. Record Vote Number: 490. (CR S9057)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-09'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S9053)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 610 with instructions to report back forthwith with the
+    following amendment (SA 4873) made in Senate. (CR S8956)
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 610 with
+    an amendment (SA 4871) made in Senate. (CR S8956)
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Cloture motion on the motion to concur in the House amendment to S. 610 presented
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 610 made
+    in Senate. (CR S8956)
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2021-12-07'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'On passage Passed by the Yeas and Nays: 222 - 212 (Roll no. 404). (text:
+    CR H6929-6930)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 222 -
+    212 (Roll no. 404).(text: CR H6929-6930)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Considered as unfinished business. (consideration: CR H7222-7223)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 610, the Chair put
+    the question on passage of S. 610 and by voice vote, announced that the ayes had
+    prevailed. Mr. Brady demanded the yeas and nays and the Chair postponed further
+    proceedings on on S. 610 until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: DEBATE - The House proceeded with one hour of debate on S. 610.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: Rule provides for consideration of H.R. 5314, S. 1605 and S. 610 with 1 hour
+    of general debate. Previous question shall be considered as ordered without intervening
+    motions except motion to recommit. Measure will be considered read. Specified
+    amendments are in order. Rule makes in order for the Speaker may entertain motions
+    offered by the Majority Leader or a designee that the House suspend the rules
+    as though under clause 1 of rule XV with respect to multiple measures that were
+    the object of motions to suspend the rules on certain legislative days.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: 'Considered under the provisions of rule H. Res. 838. (consideration: CR H6920-6927,
+    H6927-6933)'
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: Rule H. Res. 838 passed House.
+  type: Floor
+  chamber: null
+- date: '2021-12-07'
+  text: Rules Committee Resolution H. Res. 838 Reported to House. Rule provides for
+    consideration of H.R. 5314, S. 1605 and S. 610 with 1 hour of general debate.
+    Previous question shall be considered as ordered without intervening motions except
+    motion to recommit. Measure will be considered read. Specified amendments are
+    in order. Rule makes in order for the Speaker may entertain motions offered by
+    the Majority Leader or a designee that the House suspend the rules as though under
+    clause 1 of rule XV with respect to multiple measures that were the object of
+    motions to suspend the rules on certain legislative days.
+  type: Floor
+  chamber: null
+- date: '2021-08-10'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-08-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-08-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Passed Senate with an amendment by Voice Vote. (text: CR S5986-5987)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(text:
+    CR S5986-5987)'
+  type: Floor
+  chamber: null
+- date: '2021-08-06'
+  text: The committee substitute as amended agreed to by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5985-5987;
+    text: CR S5985-5986)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 69.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-06-08'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-05-25'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-04'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

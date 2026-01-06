@@ -1,0 +1,42 @@
+bill_id: s2300-117
+congress: 117
+bill_type: s
+bill_number: 2300
+display_number: S. 2300
+title: Restoring Communities Left Behind Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-07-21'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2300
+  gpo: https://api.congress.gov/v3/bill/117/s/2300/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2300/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-07-21'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-06-24'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

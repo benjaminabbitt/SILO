@@ -1,0 +1,75 @@
+bill_id: s1857-115
+congress: 115
+bill_type: s
+bill_number: 1857
+display_number: S. 1857
+title: A bill to establish a compliance deadline of May 15, 2023, for Step 2 emissions
+  standards for new residential wood heaters, new residential hydronic heaters, and
+  forced-air furnaces.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-26'
+status: died_on_floor
+latest_action: By Senator Barrasso from Committee on Environment and Public Works
+  filed written report. Report No. 115-422. Minority views filed.
+last_action_date: '2018-12-06'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1857
+  gpo: https://api.congress.gov/v3/bill/115/s/1857/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1857/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2018-12-06'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 115-422. Minority views filed.
+  type: Floor
+  chamber: senate
+- date: '2018-12-06'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 115-422. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2018-09-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 579.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-11-14'
+  text: 'Committee on Environment and Public Works Senate Subcommittee on Clean Air
+    and Nuclear Safety. Hearings held. With printed Hearing: S.Hrg. 115-127.'
+  type: Committee
+  chamber: senate
+- date: '2017-09-26'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

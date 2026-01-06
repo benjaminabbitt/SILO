@@ -1,0 +1,253 @@
+bill_id: s612-114
+congress: 114
+bill_type: s
+bill_number: 612
+display_number: S. 612
+title: WIIN Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-27'
+status: became_law
+latest_action: 'Became Public Law No: 114-322.'
+last_action_date: '2016-12-16'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/612
+  gpo: https://api.congress.gov/v3/bill/114/s/612/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/612/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-322.'
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: 'Became Public Law No: 114-322.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: Pursuant to the provisions of H. Con. Res. 183, enrollment corrections on
+    S. 612 have been made.
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: 'Senate agreed to House amendment to S. 612 by Yea-Nay Vote. 78 - 21. Record
+    Vote Number: 163. (consideration: CR S7004)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to House amendment
+    to S. 612 by Yea-Nay Vote. 78 - 21. Record Vote Number: 163.(consideration: CR
+    S7004)'
+  type: NotUsed
+  chamber: null
+- date: '2016-12-10'
+  text: 'Motion by Senator McConnell to concur in the House amendment to S. 612 with
+    an amendment (SA 5144) withdrawn in Senate. (consideration: CR S7004)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Motion by Senator McConnell to refer to Senate Committee on Environment and
+    Public Works the House message to accompany S. 612 with instructions to report
+    back forthwith with the following amendment (SA 5146) fell when cloture invoked
+    on the motion to concur in the House amendment to S. 612 in Senate. (consideration:
+    CR S7004)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Cloture on the motion to concur in the House amendment to S. 612 invoked
+    in Senate by Yea-Nay Vote. 69 - 30. Record Vote Number: 162. (consideration: CR
+    S7004; text: CR S7004)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-09'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6995-6998, S7000-7004)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Motion by Senator McConnell to refer to Senate Committee on Environment and
+    Public Works the House message to accompany S. 612 with instructions to report
+    back forthwith with the following amendment (SA 5146) made in Senate. (consideration:
+    CR S6883; text: CR S6883)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Motion by Senator McConnell to concur in the House amendment to S. 612 with
+    an amendment (SA 5144) made in Senate. (consideration: CR S6882-6883; text: CR
+    S6882)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Cloture motion on the motion to concur in the House amendment to S. 612 presented
+    in Senate. (consideration: CR S6882; text: CR S6882)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Motion by Senator McConnell to concur in the House amendment to S. 612 made
+    in Senate. (consideration: CR S6882)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6882-6898)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-12-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'On passage Passed by recorded vote: 360 - 61 (Roll no. 622). (text: CR H7413-7484)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 360 - 61 (Roll
+    no. 622).(text: CR H7413-7484)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'On motion to recommit with instructions Failed by the Yeas and Nays: 184
+    - 236 (Roll no. 621).'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'Considered as unfinished business. (consideration: CR H7526-7527)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the motion to recommit
+    with instructions, the Chair put the question on the motion and by voice vote
+    announced that the ayes had prevailed. Mr. Doyle demanded the yeas and nays and
+    pursuant to the order of the House of December 8, 2016, the Chair postponed further
+    proceedings on the motion to recommit with instructions until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'The previous question on the motion to recommit with instructions was ordered
+    pursuant to the rule. (consideration: CR H7497)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: DEBATE - The House proceeded with ten minutes of debate on the motion to recommit
+    with instructions. The instructions contained in the motion seek to require the
+    bill to be reported back to the House with an amendment to strike the temporary
+    Buy American requirement for iron and steel products used in drinking water projects
+    and replace it with a permanent Buy American requirement.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'Mr. Doyle, Michael F. moved to recommit with instructions to the Committee
+    on Energy and Commerce. (consideration: CR H7497: text: CR H7497)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: DEBATE - The House proceeded with one hour of debate on S. 612.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: The rule provides for consideration of the Senate Amendment to H.R. 2028 and
+    consideration of S. 612. S. 612 will be considered under a closed rule. The resolution
+    provides for one hour of general debate on both bills. The resolution also provides
+    for a motion to recommit with or without instructions on S. 612.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: 'Considered under the provisions of rule H. Res. 949. (consideration: CR H7413-7498)'
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: ORDER OF PROCEDURE - Mr. Shuster asked unanimous consent that the question
+    of adopting a motion to recommit on S. 612 be subject to postponement as though
+    under clause 8 of rule 20. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-05-26'
+  text: Referred to the Subcommittee on Economic Development, Public Buildings and
+    Emergency Management.
+  type: Committee
+  chamber: null
+- date: '2015-05-22'
+  text: Referred to the House Committee on Transportation and Infrastructure.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3249; text as passed Senate: CR S3249)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3249; text as passed Senate: CR S3249)'
+  type: Floor
+  chamber: null
+- date: '2015-05-04'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 65.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-04'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-05-04'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-04-29'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-02-27'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

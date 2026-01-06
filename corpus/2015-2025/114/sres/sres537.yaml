@@ -1,0 +1,63 @@
+bill_id: sres537-114
+congress: 114
+bill_type: sres
+bill_number: 537
+display_number: S.Res. 537
+title: A resolution expressing profound concern about the ongoing political, economic,
+  social and humanitarian crisis in Venezuela, urging the release of political prisoners,
+  and calling for respect of constitutional and democratic processes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 708.
+last_action_date: '2016-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/537
+  gpo: https://api.congress.gov/v3/bill/114/sres/537/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/537/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2016-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 708.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-12-06'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Referred to the Committee on Foreign Relations. (Sponsor introductory remarks
+    on measure: CR S5172-5173)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

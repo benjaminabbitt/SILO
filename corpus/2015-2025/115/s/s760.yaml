@@ -1,0 +1,59 @@
+bill_id: s760-115
+congress: 115
+bill_type: s
+bill_number: 760
+display_number: S. 760
+title: OPEN Government Data Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-29'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 180.
+last_action_date: '2017-07-24'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/760
+  gpo: https://api.congress.gov/v3/bill/115/s/760/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/760/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2017-07-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 180.
+  type: Calendars
+  chamber: senate
+- date: '2017-07-24'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-134.
+  type: Committee
+  chamber: senate
+- date: '2017-07-24'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-134.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-29'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

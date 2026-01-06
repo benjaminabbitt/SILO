@@ -1,0 +1,57 @@
+bill_id: s5543-118
+congress: 118
+bill_type: s
+bill_number: 5543
+display_number: S. 5543
+title: Fair Credit for American Hostages Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-16'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2024-12-17'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5543
+  gpo: https://api.congress.gov/v3/bill/118/s/5543/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5543/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2024-12-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-16'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S7057; text:
+    CR S7057)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-16'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

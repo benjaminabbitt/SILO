@@ -1,0 +1,38 @@
+bill_id: s2274-119
+congress: 119
+bill_type: s
+bill_number: 2274
+display_number: S. 2274
+title: Constitutional Citizenship Clarification Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-15'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-07-15'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2274
+  gpo: https://api.congress.gov/v3/bill/119/s/2274/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2274/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2025-07-15'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

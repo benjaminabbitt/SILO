@@ -1,0 +1,59 @@
+bill_id: sres6-115
+congress: 115
+bill_type: sres
+bill_number: 6
+display_number: S.Res. 6
+title: A resolution objecting to United Nations Security Council Resolution 2334 and
+  to all efforts that undermine direct negotiations between Israel and the Palestinians
+  for a secure and peaceful settlement.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 3.
+last_action_date: '2017-01-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 78
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/6
+  gpo: https://api.congress.gov/v3/bill/115/sres/6/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/6/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2017-01-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 3.
+  type: Calendars
+  chamber: senate
+- date: '2017-01-12'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-01-12'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-04'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

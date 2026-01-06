@@ -1,0 +1,45 @@
+bill_id: s1697-114
+congress: 114
+bill_type: s
+bill_number: 1697
+display_number: S. 1697
+title: Small Business Healthcare Relief Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-25'
+status: died_in_committee
+latest_action: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+  printed: S.Hrg. 114-675.'
+last_action_date: '2016-05-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1697
+  gpo: https://api.congress.gov/v3/bill/114/s/1697/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1697/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2016-05-18'
+  text: 'Committee on Small Business and Entrepreneurship. Hearings held. Hearings
+    printed: S.Hrg. 114-675.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-25'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S4652)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres372-116
+congress: 116
+bill_type: sres
+bill_number: 372
+display_number: S.Res. 372
+title: A resolution expressing the sense of the Senate that the Federal Government
+  should establish a national goal of conserving at least 30 percent of the land and
+  ocean of the United States by 2030.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text:
+  CR S5976-5977)'
+last_action_date: '2019-10-22'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/372
+  gpo: https://api.congress.gov/v3/bill/116/sres/372/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/372/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2019-10-22'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text: CR S5976-5977)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

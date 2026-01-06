@@ -1,0 +1,38 @@
+bill_id: s2822-119
+congress: 119
+bill_type: s
+bill_number: 2822
+display_number: S. 2822
+title: Register America to Vote Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-16'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2025-09-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2822
+  gpo: https://api.congress.gov/v3/bill/119/s/2822/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2822/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-09-16'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

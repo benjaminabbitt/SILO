@@ -1,0 +1,48 @@
+bill_id: sres202-119
+congress: 119
+bill_type: sres
+bill_number: 202
+display_number: S.Res. 202
+title: A resolution recognizing the significance of "Community College Month" in April
+  2025 as a celebration of the more than 1,000 community colleges throughout the United
+  States that support access to higher education, workforce training, and more, and
+  broadly sustain and advance the economic prosperity of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-05'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758-2759)'
+last_action_date: '2025-05-05'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/202
+  gpo: https://api.congress.gov/v3/bill/119/sres/202/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/202/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-05-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2753; text: CR S2758-2759)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

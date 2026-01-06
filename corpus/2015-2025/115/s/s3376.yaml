@@ -1,0 +1,44 @@
+bill_id: s3376-115
+congress: 115
+bill_type: s
+bill_number: 3376
+display_number: S. 3376
+title: Advancing Grid Storage Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-23'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on Energy.
+  Hearings held. With printed Hearing: S.Hrg. 115-534.'
+last_action_date: '2018-11-29'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3376
+  gpo: https://api.congress.gov/v3/bill/115/s/3376/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3376/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2018-11-29'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Energy. Hearings
+    held. With printed Hearing: S.Hrg. 115-534.'
+  type: Committee
+  chamber: senate
+- date: '2018-08-23'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

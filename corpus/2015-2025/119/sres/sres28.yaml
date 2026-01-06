@@ -1,0 +1,38 @@
+bill_id: sres28-119
+congress: 119
+bill_type: sres
+bill_number: 28
+display_number: S.Res. 28
+title: A resolution honoring the service of women in combat roles in the Armed Forces.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-16'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S232)'
+last_action_date: '2025-01-16'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/28
+  gpo: https://api.congress.gov/v3/bill/119/sres/28/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/28/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2025-01-16'
+  text: 'Referred to the Committee on Armed Services. (text: CR S232)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

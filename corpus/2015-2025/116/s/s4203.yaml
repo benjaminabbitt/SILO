@@ -1,0 +1,38 @@
+bill_id: s4203-116
+congress: 116
+bill_type: s
+bill_number: 4203
+display_number: S. 4203
+title: American Infrastructure Bonds Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4203
+  gpo: https://api.congress.gov/v3/bill/116/s/4203/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4203/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-07-02'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

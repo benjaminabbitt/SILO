@@ -1,0 +1,59 @@
+bill_id: sres418-119
+congress: 119
+bill_type: sres
+bill_number: 418
+display_number: S.Res. 418
+title: A resolution expressing support for the designation of the week of September
+  20 through September 27, 2025, as "National Estuaries Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-19'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 9/19/2025 S6795-6796)'
+last_action_date: '2025-09-29'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/418
+  gpo: https://api.congress.gov/v3/bill/119/sres/418/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/418/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2025-09-29'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 9/19/2025 S6795-6796)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-09-29'
+  text: 'Senate Committee on Environment and Public Works discharged by Unanimous
+    Consent. (consideration: CR S6844)'
+  type: Discharge
+  chamber: senate
+- date: '2025-09-29'
+  text: Senate Committee on Environment and Public Works discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-09-19'
+  text: Referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

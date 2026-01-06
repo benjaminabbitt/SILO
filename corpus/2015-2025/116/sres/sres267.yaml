@@ -1,0 +1,61 @@
+bill_id: sres267-116
+congress: 116
+bill_type: sres
+bill_number: 267
+display_number: S.Res. 267
+title: A resolution recognizing the September 11th National Memorial Trail as an important
+  trail and greenway all individuals should enjoy in honor of the heroes of September
+  11th.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-27'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 06/27/2019 S4635-4636)'
+last_action_date: '2019-09-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/267
+  gpo: https://api.congress.gov/v3/bill/116/sres/267/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/267/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2019-09-11'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 06/27/2019 S4635-4636)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 06/27/2019 S4635-4636)'
+  type: Floor
+  chamber: null
+- date: '2019-09-11'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent. (consideration: CR S5452)'
+  type: Discharge
+  chamber: senate
+- date: '2019-09-11'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent.(consideration: CR S5452)'
+  type: Committee
+  chamber: null
+- date: '2019-06-27'
+  text: Referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

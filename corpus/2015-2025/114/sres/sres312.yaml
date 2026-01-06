@@ -1,0 +1,43 @@
+bill_id: sres312-114
+congress: 114
+bill_type: sres
+bill_number: 312
+display_number: S.Res. 312
+title: A resolution designating the week beginning November 8, 2015, as "National
+  Pregnancy Center Week" to recognize the vital role that community-supported pregnancy
+  centers (also known as pregnancy care and pregnancy resource centers) play in saving
+  lives and serving women and men faced with difficult pregnancy decisions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S7917)'
+last_action_date: '2015-11-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/312
+  gpo: https://api.congress.gov/v3/bill/114/sres/312/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/312/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2015-11-10'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7917)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

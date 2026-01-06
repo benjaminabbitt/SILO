@@ -1,0 +1,57 @@
+bill_id: s1061-117
+congress: 117
+bill_type: s
+bill_number: 1061
+display_number: S. 1061
+title: Israel Relations Normalization Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-25'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 95.
+last_action_date: '2021-06-24'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 72
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1061
+  gpo: https://api.congress.gov/v3/bill/117/s/1061/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1061/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2021-06-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 95.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-06-24'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-06-24'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-25'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

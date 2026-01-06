@@ -1,0 +1,91 @@
+bill_id: s3455-116
+congress: 116
+bill_type: s
+bill_number: 3455
+display_number: S. 3455
+title: No TikTok on Government Devices Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-12'
+status: passed_senate
+latest_action: By Senator Johnson from Committee on Homeland Security and Governmental
+  Affairs filed written report. Report No. 116-250.
+last_action_date: '2020-08-10'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3455
+  gpo: https://api.congress.gov/v3/bill/116/s/3455/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3455/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2020-08-10'
+  text: By Senator Johnson from Committee on Homeland Security and Governmental Affairs
+    filed written report. Report No. 116-250.
+  type: Floor
+  chamber: senate
+- date: '2020-08-10'
+  text: By Senator Johnson from Committee on Homeland Security and Governmental Affairs
+    filed written report. Report No. 116-250.
+  type: Committee
+  chamber: null
+- date: '2020-08-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-08-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-08-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S5236-5237; text: CR S5237)'
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-08-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 507.
+  type: Calendars
+  chamber: senate
+- date: '2020-08-06'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-08-06'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-07-22'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-03-12'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

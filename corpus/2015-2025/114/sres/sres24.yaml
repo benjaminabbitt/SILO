@@ -1,0 +1,48 @@
+bill_id: sres24-114
+congress: 114
+bill_type: sres
+bill_number: 24
+display_number: S.Res. 24
+title: A resolution recognizing the 150th anniversary of Bowie State University.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-08'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S118; text as passed
+  Senate: CR S108-109)'
+last_action_date: '2015-01-08'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/24
+  gpo: https://api.congress.gov/v3/bill/114/sres/24/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/24/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-01-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S118; text as passed
+    Senate: CR S108-109)'
+  type: Floor
+  chamber: senate
+- date: '2015-01-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S118; text as passed Senate: CR S108-109)'
+  type: Floor
+  chamber: null
+- date: '2015-01-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

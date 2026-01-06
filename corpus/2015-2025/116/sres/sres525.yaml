@@ -1,0 +1,72 @@
+bill_id: sres525-116
+congress: 116
+bill_type: sres
+bill_number: 525
+display_number: S.Res. 525
+title: A resolution expressing the sense of the Senate that the United States should
+  continue to support the people of Nicaragua in their peaceful efforts to promote
+  the restoration of democracy and the defense of human rights, and use the tools
+  under United States law to increase political and economic pressure on the government
+  of Daniel Ortega.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-02'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with amendments and an amended preamble
+  by Unanimous Consent. (consideration: CR S3017-3019; text: CR S3018-3019)'
+last_action_date: '2020-06-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/525
+  gpo: https://api.congress.gov/v3/bill/116/sres/525/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/525/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2020-06-16'
+  text: 'Resolution agreed to in Senate with amendments and an amended preamble by
+    Unanimous Consent. (consideration: CR S3017-3019; text: CR S3018-3019)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with amendments
+    and an amended preamble by Unanimous Consent.(consideration: CR S3017-3019; text:
+    CR S3018-3019)'
+  type: Floor
+  chamber: null
+- date: '2020-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 471.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with amendments
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with amendments
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-03-02'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1259-1260)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

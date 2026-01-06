@@ -1,0 +1,58 @@
+bill_id: s590-117
+congress: 117
+bill_type: s
+bill_number: 590
+display_number: S. 590
+title: CONFUCIUS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-04'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2021-03-08'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/590
+  gpo: https://api.congress.gov/v3/bill/117/s/590/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/590/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2021-03-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-03-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-03-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-03-04'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S1043; text:
+    CR S1043)'
+  type: Floor
+  chamber: senate
+- date: '2021-03-04'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S1043; text: CR S1043)'
+  type: Floor
+  chamber: null
+- date: '2021-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

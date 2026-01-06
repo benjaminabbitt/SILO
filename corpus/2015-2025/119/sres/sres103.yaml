@@ -1,0 +1,39 @@
+bill_id: sres103-119
+congress: 119
+bill_type: sres
+bill_number: 103
+display_number: S.Res. 103
+title: A resolution condemning the rejection by the United States of a United Nations
+  resolution condemning the illegal invasion of Ukraine by the Russian Federation.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1433)'
+last_action_date: '2025-02-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/103
+  gpo: https://api.congress.gov/v3/bill/119/sres/103/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/103/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gallego, Ruben [D-AZ]
+  party: D
+  state: AZ
+  district: null
+  bioguide_id: G000574
+actions:
+- date: '2025-02-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1433)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

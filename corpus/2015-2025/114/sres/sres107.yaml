@@ -1,0 +1,42 @@
+bill_id: sres107-114
+congress: 114
+bill_type: sres
+bill_number: 107
+display_number: S.Res. 107
+title: A resolution recognizing the 70th anniversary of White Sands Missile Range
+  in New Mexico and commemorating the unique place in history, and national security
+  importance, of the range.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+  CR S1729-1730)'
+last_action_date: '2015-03-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/107
+  gpo: https://api.congress.gov/v3/bill/114/sres/107/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/107/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2015-03-23'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S1729-1730)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres153-119
+congress: 119
+bill_type: sres
+bill_number: 153
+display_number: S.Res. 153
+title: A resolution designating March 27, 2025, as "National Women in Agriculture
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-01'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2099; text: CR S2099)'
+last_action_date: '2025-04-01'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 52
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/153
+  gpo: https://api.congress.gov/v3/bill/119/sres/153/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/153/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2025-04-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2099; text: CR S2099)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-04-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

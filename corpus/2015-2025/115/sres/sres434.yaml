@@ -1,0 +1,61 @@
+bill_id: sres434-115
+congress: 115
+bill_type: sres
+bill_number: 434
+display_number: S.Res. 434
+title: A resolution recognizing the contributions of AmeriCorps members and alumni
+  to the lives of the people of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-14'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-03-20'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 33
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/434
+  gpo: https://api.congress.gov/v3/bill/115/sres/434/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/434/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2018-03-20'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-03-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-03-20'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S1847)'
+  type: Discharge
+  chamber: senate
+- date: '2018-03-20'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S1847)'
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S1736-1737)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

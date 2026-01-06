@@ -1,0 +1,40 @@
+bill_id: s1534-119
+congress: 119
+bill_type: s
+bill_number: 1534
+display_number: S. 1534
+title: Women and Underrepresented Minorities in STEM Booster Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-04-30'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1534
+  gpo: https://api.congress.gov/v3/bill/119/s/1534/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1534/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-04-30'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

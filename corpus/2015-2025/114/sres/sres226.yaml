@@ -1,0 +1,43 @@
+bill_id: sres226-114
+congress: 114
+bill_type: sres
+bill_number: 226
+display_number: S.Res. 226
+title: A resolution expressing the sense of the Senate that the street between the
+  intersections of 16th Street, Northwest and Fuller Street, Northwest and 16th Street,
+  Northwest and Euclid Street, Northwest in Washington, District of Columbia, should
+  be designated as "Oswaldo Payá Way".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S5214)'
+last_action_date: '2015-07-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/226
+  gpo: https://api.congress.gov/v3/bill/114/sres/226/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/226/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2015-07-21'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S5214)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

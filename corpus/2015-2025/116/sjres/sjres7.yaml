@@ -1,0 +1,186 @@
+bill_id: sjres7-116
+congress: 116
+bill_type: sjres
+bill_number: 7
+display_number: S.J.Res. 7
+title: A joint resolution to direct the removal of United States Armed Forces from
+  hostilities in the Republic of Yemen that have not been authorized by Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-30'
+status: passed_senate
+latest_action: 'Failed of passage in Senate over veto by Yea-Nay Vote. 53 - 45. Record
+  Vote Number: 94.'
+last_action_date: '2019-05-02'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/7
+  gpo: https://api.congress.gov/v3/bill/116/sjres/7/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/7/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2019-05-02'
+  text: 'Failed of passage in Senate over veto by Yea-Nay Vote. 53 - 45. Record Vote
+    Number: 94.'
+  type: Veto
+  chamber: senate
+- date: '2019-05-02'
+  text: 'Failed of passage in Senate over veto: Failed of passage in Senate over veto
+    by Yea-Nay Vote. 53 - 45. Record Vote Number: 94.'
+  type: Veto
+  chamber: null
+- date: '2019-05-02'
+  text: Veto Message considered in Senate.
+  type: Veto
+  chamber: senate
+- date: '2019-04-29'
+  text: Veto message received in Senate. Ordered held at the desk.
+  type: Veto
+  chamber: senate
+- date: '2019-04-16'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2019-04-16'
+  text: Vetoed by President.
+  type: President
+  chamber: null
+- date: '2019-04-16'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2019-04-16'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2019-04-04'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'On passage Passed by recorded vote: 247 - 175, 1 Present (Roll no. 153).
+    (text: CR H3075-3076)'
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 247 - 175,
+    1 Present (Roll no. 153).(text: CR H3075-3076)'
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'On motion to commit with instructions Failed by recorded vote: 194 - 228,
+    1 Present (Roll no. 152).'
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: The previous question on the motion to commit with instructions was ordered
+    without objection.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the McCaul motion
+    to commit with instructions. The instructions contained in the motion seek to
+    report to the House an amendment adding a new paragraph after section 1 pertaining
+    to the national security interest of the United States to condemn and oppose the
+    Global Boycott, Divestment, and Sanctions Movement targeting Israel, including
+    efforts to target United States companies that are engaged in commercial activities
+    that are legal under United States law.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'Mr. McCaul moved to commit with instructions to the Committee on Foreign
+    Affairs. (text: CR H3081)'
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'Pursuant to clause 1(c) of rule 19, the House resumed consideration of S.J.Res.
+    7. (consideration: CR H3081-3083)'
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S.J. Res 7, the Chair
+    postponed proceedings pursuant to clause 1(c) of rule 19.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: DEBATE - The House proceeded with one hour of debate on S.J. Res. 7.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: Rule provides for consideration of S.J. Res. 7 and H. Res. 271. Rule provides
+    for the previous question to be considered as ordered without intervening motions
+    for both measures except for one hour of debate; one motion to recommit S.J. Res.
+    7 is allowed. It shall be in order at any time on the legislative day of April
+    4, 2019 for the Speaker to entertain motions that the House suspend the rules.
+  type: Floor
+  chamber: null
+- date: '2019-04-04'
+  text: 'Considered under the provisions of rule H. Res. 274. (consideration: CR H3075-3080)'
+  type: Floor
+  chamber: null
+- date: '2019-04-01'
+  text: Rules Committee Resolution H. Res. 274 Reported to House. Rule provides for
+    consideration of S.J. Res. 7 and H. Res. 271. Rule provides for the previous question
+    to be considered as ordered without intervening motions for both measures except
+    for one hour of debate; one motion to recommit S.J. Res. 7 is allowed. It shall
+    be in order at any time on the legislative day of April 4, 2019 for the Speaker
+    to entertain motions that the House suspend the rules.
+  type: Floor
+  chamber: null
+- date: '2019-03-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2019-03-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-03-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-03-13'
+  text: 'Passed Senate with amendments by Yea-Nay Vote. 54 - 46. Record Vote Number:
+    48. (text: CR S1835-1836)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-13'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Yea-Nay Vote.
+    54 - 46. Record Vote Number: 48.(text: CR S1835-1836)'
+  type: Floor
+  chamber: null
+- date: '2019-03-13'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1829-1836)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-13'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2019-03-13'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-01-30'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

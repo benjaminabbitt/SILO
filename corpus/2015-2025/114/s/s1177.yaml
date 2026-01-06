@@ -1,0 +1,344 @@
+bill_id: s1177-114
+congress: 114
+bill_type: s
+bill_number: 1177
+display_number: S. 1177
+title: Every Student Succeeds Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: passed_both
+latest_action: By Senator Alexander from Committee on Health, Education, Labor, and
+  Pensions filed written report. Report No. 114-231. Additional views filed.
+last_action_date: '2016-03-17'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1177
+  gpo: https://api.congress.gov/v3/bill/114/s/1177/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1177/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2016-03-17'
+  text: By Senator Alexander from Committee on Health, Education, Labor, and Pensions
+    filed written report. Report No. 114-231. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: By Senator Alexander from Committee on Health, Education, Labor, and Pensions
+    filed written report. Report No. 114-231. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2015-12-10'
+  text: 'Became Public Law No: 114-95.'
+  type: President
+  chamber: null
+- date: '2015-12-10'
+  text: 'Became Public Law No: 114-95.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-12-10'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-12-10'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-12-09'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-12-09'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-12-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-12-09'
+  text: 'Senate agreed to conference report by Yea-Nay Vote. 85 - 12. Record Vote
+    Number: 334.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-12-09'
+  text: 'Conference report agreed to in Senate: Senate agreed to conference report
+    by Yea-Nay Vote. 85 - 12. Record Vote Number: 334.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-09'
+  text: 'Conference report considered in Senate. (consideration: CR S8509-8513)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-12-08'
+  text: 'Cloture on the conference report to accompany S.1177 invoked in Senate by
+    Yea-Nay Vote. 84 - 12. Record Vote Number: 333. (consideration: CR S8453; text:
+    CR S8453)'
+  type: Floor
+  chamber: senate
+- date: '2015-12-08'
+  text: 'Conference report considered in Senate. (consideration: CR S8447-8457, S8457-8479)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-12-03'
+  text: 'Cloture motion on the conference report to accompany S. 1177 presented in
+    Senate. (consideration: CR S8425-8426; text: CR S8425-8426)'
+  type: Floor
+  chamber: senate
+- date: '2015-12-03'
+  text: 'Conference report considered in Senate. (consideration: CR S8425-8426)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-12-03'
+  text: 'Conference papers: message on House action held at the desk in Senate.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-12-02'
+  text: Motions to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-02'
+  text: 'On agreeing to the conference report Agreed to by the Yeas and Nays: 359
+    - 64 (Roll No. 665).'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-02'
+  text: 'Conference report agreed to in House: On agreeing to the conference report
+    Agreed to by the Yeas and Nays: 359 - 64 (Roll No. 665).'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-02'
+  text: 'Considered as unfinished business. (consideration: CR H8951-8952)'
+  type: Floor
+  chamber: null
+- date: '2015-12-02'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the conference report
+    to accompany S. 1177, the Chair put the question on adoption of the conference
+    report and by voice vote, announced that the ayes had prevailed. Mr. Kline demanded
+    the yeas and nays and the Chair postponed further proceedings on the question
+    of adoption of the conference report until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2015-12-02'
+  text: 'The previous question was ordered pursuant to the rule. (consideration: CR
+    H8894)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-02'
+  text: DEBATE - The House proceeded with one hour of debate on the conference report
+    to accompany S. 1177.
+  type: Floor
+  chamber: null
+- date: '2015-12-02'
+  text: 'Mr. Kline brought up conference report H. Rept. 114-354 for consideration
+    under the provisions of H. Res. 542. (consideration: CR H8884-8894)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-12-02'
+  text: Rule H. Res. 542 passed House.
+  type: Floor
+  chamber: null
+- date: '2015-12-01'
+  text: Rules Committee Resolution H. Res. 542 Reported to House. Resolution provides
+    for further amendment consideration of H.R. 8 and also provides for consideration
+    of the conference report to accompany S. 1177.
+  type: Floor
+  chamber: null
+- date: '2015-12-01'
+  text: 'Conference papers: Senate report and manager''s statement held at the desk
+    in Senate.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-11-30'
+  text: 'Conference report H. Rept. 114-354 filed. (text of conference report: CR
+    H8444-8634)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-30'
+  text: 'Conference report filed: Conference report H. Rept. 114-354 filed.(text of
+    conference report: CR H8444-8634)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-19'
+  text: Conferees agreed to file conference report.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Conference committee actions: Conferees agreed to file conference report.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-18'
+  text: Conference held.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Conference committee actions: Conference held.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Senate appointed conferees: Alexander, Enzi, Burr, Isakson, Paul, Collins,
+    Murkowski, Kirk, Scott, Hatch, Roberts, Cassidy, Murray, Mikulski, Sanders, Casey,
+    Franken, Bennet, Whitehouse, Baldwin, Murphy, Warren. (consideration: CR S8034)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: Senate disagrees to the House amendment to the Senate bill, agrees to the
+    request for conference, and authorizes the Presiding Officer to appoint conferees.
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: Motion to disagree to the House amendment to the Senate bill, agree to the
+    request for conference, and authorize the Presiding Officer to appoint conferees
+    agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Cloture on the motion to disagree to the House amendment to the Senate bill,
+    agree to the request for conference, and authorize the Presiding Officer to appoint
+    conferees invoked in Senate by Yea-Nay Vote. 91 - 6. Record Vote Number: 308.
+    (consideration: CR S8033-8034; text: CR S8033)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Cloture motion on the motion to disagree to the House amendment to the Senate
+    bill, agree to the request for conference, and authorize the Presiding Officer
+    to appoint conferees presented in Senate. (consideration: CR S8029-8030; text:
+    CR S8030)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Motion to disagree to the House amendment to the Senate bill, agree to the
+    request for conference, and authorize the Presiding Officer to appoint conferees
+    made in Senate. (consideration: CR S8029)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S8029-8034)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill and House requests a conference.'
+  type: Floor
+  chamber: senate
+- date: '2015-11-17'
+  text: 'The Speaker appointed conferees: Kline, Foxx, Roe of Tennessee, Thompson
+    of Pennsylvania, Guthrie, Rokita, Messer, Grothman, Russell, Curbelo of Florida,
+    Scott of Virginia, Davis of California, Fudge, Polis, Wilson of Florida, Bonamici,
+    and Clark of Massachusetts. (consideration: CR H8272)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-17'
+  text: On motion that the House insist upon its amendment, and request a conference
+    Agreed to by voice vote.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-17'
+  text: 'Mr. Kline moved that the House insist upon its amendment, and request a conference.
+    (consideration: CR H8271-8272)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2015-11-17'
+  text: Pursuant to the provisions of H. Res. 526, S. 1177 is considered passed House
+    as amended.
+  type: Floor
+  chamber: null
+- date: '2015-11-17'
+  text: 'Passed/agreed to in House: Pursuant to the provisions of H. Res. 526, S.
+    1177 is considered passed House as amended.'
+  type: Floor
+  chamber: null
+- date: '2015-07-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-07-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-07-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-07-16'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 81 - 17. Record Vote Number:
+    249.'
+  type: Floor
+  chamber: senate
+- date: '2015-07-16'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    81 - 17. Record Vote Number: 249.'
+  type: Floor
+  chamber: null
+- date: '2015-07-16'
+  text: 'Cloture on the measure invoked in Senate by Yea-Nay Vote. 79 - 18. Record
+    Vote Number: 248. (consideration: CR S5149; text; CR S5149)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-16'
+  text: 'Considered by Senate. (consideration: CR S5134-5150)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-15'
+  text: 'Considered by Senate. (consideration: CR S5092-5125)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-14'
+  text: 'Considered by Senate. (consideration: CR S5023-5035, S5035-5057, S5058-5059)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-13'
+  text: 'Cloture motion on the measure presented in Senate. (consideration: CR S5002;
+    text: CR S5002)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-13'
+  text: 'Considered by Senate. (consideration: CR S4994-5002)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-09'
+  text: 'Considered by Senate. (consideration: CR S4904-4915, S4920-4926)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-08'
+  text: 'Considered by Senate. (consideration: CR S4806-4816, S4816-4831)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4661-4677)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Placed on Senate Legislative Calendar under General Orders. Calendar No.
+    63. (Sponsor introductory remarks on measure: CR S2165-2166)'
+  type: Calendars
+  chamber: senate
+- date: '2015-04-30'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

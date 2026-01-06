@@ -1,0 +1,107 @@
+bill_id: sconres13-116
+congress: 116
+bill_type: sconres
+bill_number: 13
+display_number: S.Con.Res. 13
+title: A concurrent resolution reaffirming the United States commitment to Taiwan
+  and to the implementation of the Taiwan Relations Act.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-04'
+status: died_in_committee
+latest_action: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
+last_action_date: '2019-05-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/13
+  gpo: https://api.congress.gov/v3/bill/116/sconres/13/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/13/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2019-05-20'
+  text: Referred to the Subcommittee on Crime, Terrorism, and Homeland Security.
+  type: Committee
+  chamber: null
+- date: '2019-05-20'
+  text: Referred to the Subcommittee on Immigration and Citizenship.
+  type: Committee
+  chamber: null
+- date: '2019-05-13'
+  text: Referred to the Subcommittee on Border Security, Facilitation, and Operations.
+  type: Committee
+  chamber: null
+- date: '2019-05-02'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, Homeland Security, and Ways and Means, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-05-02'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, Homeland Security, and Ways and Means, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-05-02'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, Homeland Security, and Ways and Means, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-05-02'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committees
+    on the Judiciary, Homeland Security, and Ways and Means, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2019-05-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-05-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-04-30'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 4/4/2019 S2280-2281)'
+  type: Floor
+  chamber: senate
+- date: '2019-04-30'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 4/4/2019 S2280-2281)'
+  type: Floor
+  chamber: null
+- date: '2019-04-30'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S2525)'
+  type: Discharge
+  chamber: senate
+- date: '2019-04-30'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S2525)'
+  type: Committee
+  chamber: null
+- date: '2019-04-04'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

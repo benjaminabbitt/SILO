@@ -1,0 +1,40 @@
+bill_id: sres195-116
+congress: 116
+bill_type: sres
+bill_number: 195
+display_number: S.Res. 195
+title: A resolution opposing the lifting of sanctions imposed with respect to Iran
+  without addressing Iran's nuclear program, ballistic missile development, support
+  for terrorism, and other destabilizing activities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-08'
+status: died_in_committee
+latest_action: Referred to the Committee on Foreign Relations.
+last_action_date: '2019-05-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/195
+  gpo: https://api.congress.gov/v3/bill/116/sres/195/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/195/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2019-05-08'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

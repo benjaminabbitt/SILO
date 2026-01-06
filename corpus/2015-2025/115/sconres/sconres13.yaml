@@ -1,0 +1,42 @@
+bill_id: sconres13-115
+congress: 115
+bill_type: sconres
+bill_number: 13
+display_number: S.Con.Res. 13
+title: A concurrent resolution calling upon the President to issue a proclamation
+  recognizing the abiding importance of the Helsinki Final Act and its relevance to
+  the national security of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-26'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2563)'
+last_action_date: '2017-04-26'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/13
+  gpo: https://api.congress.gov/v3/bill/115/sconres/13/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/13/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2017-04-26'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2563)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

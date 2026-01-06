@@ -1,0 +1,154 @@
+bill_id: s2152-115
+congress: 115
+bill_type: s
+bill_number: 2152
+display_number: S. 2152
+title: Amy, Vicky, and Andy Child Pornography Victim Assistance Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-16'
+status: became_law
+latest_action: 'Became Public Law No: 115-299.'
+last_action_date: '2018-12-07'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2152
+  gpo: https://api.congress.gov/v3/bill/115/s/2152/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2152/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-12-07'
+  text: 'Became Public Law No: 115-299.'
+  type: President
+  chamber: null
+- date: '2018-12-07'
+  text: 'Became Public Law No: 115-299.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-11-26'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-11-26'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-11-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Senate agreed to the House amendment to S. 2152 by Unanimous Consent. (consideration:
+    CR S7065-7066)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 2152 by Unanimous Consent.(consideration: CR S7065-7066)'
+  type: NotUsed
+  chamber: null
+- date: '2018-10-01'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-09-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: On passage Passed without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: 'Considered by unanimous consent. (consideration: CR H9369-9373; text of measure
+    as introduced: CR H9369-9371)'
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Mr. Marino asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-09-28'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2018-01-25'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2018-01-25'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-25'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-01-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-23'
+  text: 'Passed Senate with amendments by Unanimous Consent. (consideration: CR S471-475;
+    text: CR S473-475)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-23'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent.(consideration:
+    CR S471-475; text: CR S473-475)'
+  type: Floor
+  chamber: null
+- date: '2018-01-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 293.
+  type: Calendars
+  chamber: senate
+- date: '2018-01-16'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-01-16'
+  text: Committee on the Judiciary. Reported by Senator Grassley with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-01-11'
+  text: Committee on the Judiciary. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-11-16'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

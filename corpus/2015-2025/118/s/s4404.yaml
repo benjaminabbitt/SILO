@@ -1,0 +1,82 @@
+bill_id: s4404-118
+congress: 118
+bill_type: s
+bill_number: 4404
+display_number: S. 4404
+title: A bill to designate the facility of the United States Postal Service located
+  at 840 Front Street in Casselton, North Dakota, as the "Commander Delbert Austin
+  Olson Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-05-23'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2024-12-20'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4404
+  gpo: https://api.congress.gov/v3/bill/118/s/4404/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4404/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cramer, Kevin [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: C001096
+actions:
+- date: '2024-12-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-19'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7199; text: CR S7199)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-19'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-09-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 532.
+  type: Calendars
+  chamber: senate
+- date: '2024-09-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-09-25'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-09-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-05-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

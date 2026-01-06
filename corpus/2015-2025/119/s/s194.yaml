@@ -1,0 +1,38 @@
+bill_id: s194-119
+congress: 119
+bill_type: s
+bill_number: 194
+display_number: S. 194
+title: HITS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-22'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-01-22'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/194
+  gpo: https://api.congress.gov/v3/bill/119/s/194/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/194/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-01-22'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

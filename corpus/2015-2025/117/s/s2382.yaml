@@ -1,0 +1,67 @@
+bill_id: s2382-117
+congress: 117
+bill_type: s
+bill_number: 2382
+display_number: S. 2382
+title: A bill to authorize the National Cyber Director to accept details from other
+  elements of the Federal Government on nonreimbursable basis, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-19'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2021-07-26'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2382
+  gpo: https://api.congress.gov/v3/bill/117/s/2382/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2382/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2021-07-26'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-07-26'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-07-22'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5057; text: CR S5057-5058)'
+  type: Floor
+  chamber: senate
+- date: '2021-07-22'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S5057; text: CR S5057-5058)'
+  type: Floor
+  chamber: null
+- date: '2021-07-20'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 105.
+  type: Calendars
+  chamber: senate
+- date: '2021-07-19'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2021-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

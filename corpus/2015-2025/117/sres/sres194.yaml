@@ -1,0 +1,61 @@
+bill_id: sres194-117
+congress: 117
+bill_type: sres
+bill_number: 194
+display_number: S.Res. 194
+title: A resolution celebrating the 149th anniversary of Arbor Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Voice Vote. (text: CR S3314)'
+last_action_date: '2021-05-20'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/194
+  gpo: https://api.congress.gov/v3/bill/117/sres/194/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/194/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2021-05-20'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Voice Vote. (text: CR S3314)'
+  type: Floor
+  chamber: senate
+- date: '2021-05-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Voice Vote.(text: CR S3314)'
+  type: Floor
+  chamber: null
+- date: '2021-05-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3314)'
+  type: Floor
+  chamber: senate
+- date: '2021-05-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-05-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2021-04-29'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2367)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

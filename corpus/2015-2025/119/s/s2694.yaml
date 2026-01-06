@@ -1,0 +1,39 @@
+bill_id: s2694-119
+congress: 119
+bill_type: s
+bill_number: 2694
+display_number: S. 2694
+title: Agriculture and National Security Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-09-03'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2694
+  gpo: https://api.congress.gov/v3/bill/119/s/2694/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2694/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-09-03'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

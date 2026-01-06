@@ -1,0 +1,62 @@
+bill_id: sres322-117
+congress: 117
+bill_type: sres
+bill_number: 322
+display_number: S.Res. 322
+title: A resolution reaffirming the alliance between the United States and Bulgaria,
+  congratulating Bulgaria on its July 11, 2021 parliamentary elections, and calling
+  for continued progress in Bulgaria towards combating corruption, respecting the
+  freedom of the press, and protecting minority rights.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 608.
+last_action_date: '2022-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/322
+  gpo: https://api.congress.gov/v3/bill/117/sres/322/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2022-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 608.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-07-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5107-5108)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sres35-119
+congress: 119
+bill_type: sres
+bill_number: 35
+display_number: S.Res. 35
+title: A resolution honoring the 100th anniversary of Nellie Tayloe Ross becoming
+  the first female elected as the Governor of a State in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-24'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S372)'
+last_action_date: '2025-01-24'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/35
+  gpo: https://api.congress.gov/v3/bill/119/sres/35/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/35/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-01-24'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S372)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

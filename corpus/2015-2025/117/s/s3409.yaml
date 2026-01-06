@@ -1,0 +1,42 @@
+bill_id: s3409-117
+congress: 117
+bill_type: s
+bill_number: 3409
+display_number: S. 3409
+title: A bill to amend the Economic Growth, Regulatory Relief, and Consumer Protection
+  Act to require the appropriate Federal banking agencies to develop a Community Bank
+  Leverage Ratio that is between 8 percent and 8.5 percent for calendar years 2022,
+  2023, and 2024, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2021-12-15'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3409
+  gpo: https://api.congress.gov/v3/bill/117/s/3409/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3409/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2021-12-15'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

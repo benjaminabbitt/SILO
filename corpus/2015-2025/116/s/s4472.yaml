@@ -1,0 +1,58 @@
+bill_id: s4472-116
+congress: 116
+bill_type: s
+bill_number: 4472
+display_number: S. 4472
+title: Ensuring Network Security Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-06'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 640.
+last_action_date: '2020-12-15'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4472
+  gpo: https://api.congress.gov/v3/bill/116/s/4472/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4472/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2020-12-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 640.
+  type: Calendars
+  chamber: senate
+- date: '2020-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-11-18'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-08-06'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

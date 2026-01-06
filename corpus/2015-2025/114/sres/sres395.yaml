@@ -1,0 +1,49 @@
+bill_id: sres395-114
+congress: 114
+bill_type: sres
+bill_number: 395
+display_number: S.Res. 395
+title: A resolution supporting the designation of March 2016, as "National Colorectal
+  Cancer Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-09'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1393; text as passed
+  Senate: CR S1389)'
+last_action_date: '2016-03-09'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/395
+  gpo: https://api.congress.gov/v3/bill/114/sres/395/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/395/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2016-03-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1393; text as passed
+    Senate: CR S1389)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1393; text as passed Senate: CR S1389)'
+  type: Floor
+  chamber: null
+- date: '2016-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

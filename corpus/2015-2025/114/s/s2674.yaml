@@ -1,0 +1,40 @@
+bill_id: s2674-114
+congress: 114
+bill_type: s
+bill_number: 2674
+display_number: S. 2674
+title: Lead in Drinking Water Disaster Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Homeland Security and
+  Governmental Affairs. (Sponsor introductory remarks on measure: CR S1464-1465)'
+last_action_date: '2016-03-14'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2674
+  gpo: https://api.congress.gov/v3/bill/114/s/2674/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2674/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boxer, Barbara [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: B000711
+actions:
+- date: '2016-03-14'
+  text: 'Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs. (Sponsor introductory remarks on measure: CR S1464-1465)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

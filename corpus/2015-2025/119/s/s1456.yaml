@@ -1,0 +1,38 @@
+bill_id: s1456-119
+congress: 119
+bill_type: s
+bill_number: 1456
+display_number: S. 1456
+title: Military Installation Retail Security Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-10'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2025-04-10'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1456
+  gpo: https://api.congress.gov/v3/bill/119/s/1456/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1456/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Budd, Ted [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001305
+actions:
+- date: '2025-04-10'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

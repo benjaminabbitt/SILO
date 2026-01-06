@@ -1,0 +1,47 @@
+bill_id: sres530-117
+congress: 117
+bill_type: sres
+bill_number: 530
+display_number: S.Res. 530
+title: A resolution designating March 4, 2022, as "National Speech and Debate Education
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-02'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S959; text: CR S953)'
+last_action_date: '2022-03-02'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/530
+  gpo: https://api.congress.gov/v3/bill/117/sres/530/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/530/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2022-03-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S959; text: CR S953)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S959; text: CR S953)'
+  type: Floor
+  chamber: null
+- date: '2022-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

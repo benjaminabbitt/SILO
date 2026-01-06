@@ -1,0 +1,60 @@
+bill_id: sres248-117
+congress: 117
+bill_type: sres
+bill_number: 248
+display_number: S.Res. 248
+title: A resolution recognizing and celebrating the 225th anniversary of the entry
+  of the State of Tennessee into the United States as the 16th State.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-27'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 05/27/2021 S3902-3903)'
+last_action_date: '2021-06-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/248
+  gpo: https://api.congress.gov/v3/bill/117/sres/248/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/248/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hagerty, Bill [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: H000601
+actions:
+- date: '2021-06-16'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 05/27/2021 S3902-3903)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 05/27/2021 S3902-3903)'
+  type: Floor
+  chamber: null
+- date: '2021-06-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4597)'
+  type: Discharge
+  chamber: senate
+- date: '2021-06-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4597)'
+  type: Committee
+  chamber: null
+- date: '2021-05-27'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

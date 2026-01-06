@@ -1,0 +1,38 @@
+bill_id: sres161-116
+congress: 116
+bill_type: sres
+bill_number: 161
+display_number: S.Res. 161
+title: A resolution supporting the goals and ideals of World Malaria Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S2440-2441)'
+last_action_date: '2019-04-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/161
+  gpo: https://api.congress.gov/v3/bill/116/sres/161/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/161/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2019-04-11'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2440-2441)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

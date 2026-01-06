@@ -1,0 +1,47 @@
+bill_id: sres743-115
+congress: 115
+bill_type: sres
+bill_number: 743
+display_number: S.Res. 743
+title: A resolution congratulating the International Association of Fire Fighters
+  on the 100th anniversary of its founding.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-22'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8036)'
+last_action_date: '2018-12-22'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/743
+  gpo: https://api.congress.gov/v3/bill/115/sres/743/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/743/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2018-12-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8036)'
+  type: Floor
+  chamber: senate
+- date: '2018-12-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S8036)'
+  type: Floor
+  chamber: null
+- date: '2018-12-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

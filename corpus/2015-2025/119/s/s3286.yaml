@@ -1,0 +1,40 @@
+bill_id: s3286-119
+congress: 119
+bill_type: s
+bill_number: 3286
+display_number: S. 3286
+title: A bill to amend title 38, United States Code, to improve processes relating
+  to appeals of decisions regarding claims for benefits under the laws administered
+  by the Secretary of Veterans Affairs, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-12-01'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3286
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-12-01'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres421-119
+congress: 119
+bill_type: sres
+bill_number: 421
+display_number: S.Res. 421
+title: A resolution urging the executive branch and leaders of the G7 and the European
+  Union to seize sovereign assets of the Russian Federation under the jurisdiction
+  of members of the G7 and disburse such assets to Ukraine in tranches of not less
+  than $10,000,000,000 United States dollars per month until expended.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-29'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6839-6840)'
+last_action_date: '2025-09-29'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/421
+  gpo: https://api.congress.gov/v3/bill/119/sres/421/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/421/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2025-09-29'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6839-6840)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

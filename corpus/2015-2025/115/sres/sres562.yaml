@@ -1,0 +1,61 @@
+bill_id: sres562-115
+congress: 115
+bill_type: sres
+bill_number: 562
+display_number: S.Res. 562
+title: A resolution expressing the sense of the Senate that the Treaty on the Non-Proliferation
+  of Nuclear Weapons (NPT) continues to make an invaluable contribution to United
+  States and international security, 50 years after it opened for signature on July
+  1, 1968.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 700.
+last_action_date: '2018-11-29'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/562
+  gpo: https://api.congress.gov/v3/bill/115/sres/562/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/562/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-11-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 700.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-11-29'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-11-28'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S4743)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

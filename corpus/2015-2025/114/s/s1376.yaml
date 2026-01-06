@@ -1,0 +1,128 @@
+bill_id: s1376-114
+congress: 114
+bill_type: s
+bill_number: 1376
+display_number: S. 1376
+title: National Defense Authorization Act for Fiscal Year 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-19'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 88.
+last_action_date: '2015-05-19'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1376
+  gpo: https://api.congress.gov/v3/bill/114/s/1376/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1376/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2015-05-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 88.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-19'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    McCain. With written report No. 114-49. Additional views filed.
+  type: Committee
+  chamber: senate
+- date: '2015-05-19'
+  text: Committee on Armed Services. Original measure reported to Senate by Senator
+    McCain. With written report No. 114-49. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2015-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-29'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. Hearings printed:
+    S.Hrg. 114-204, pt. 3.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Committee on Armed Services Senate Subcommittee on Emerging Threats and Capabilities.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-204, pt. 5.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Committee on Armed Services Senate Subcommittee on Airland. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 4.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. Hearings printed:
+    S.Hrg. 114-204, pt. 3.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Committee on Armed Services Senate Subcommittee on Airland. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 4.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-18'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-11'
+  text: 'Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. Hearings printed:
+    S.Hrg. 114-204, pt. 3.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-11'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate

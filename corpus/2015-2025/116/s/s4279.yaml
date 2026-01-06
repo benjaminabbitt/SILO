@@ -1,0 +1,40 @@
+bill_id: s4279-116
+congress: 116
+bill_type: s
+bill_number: 4279
+display_number: S. 4279
+title: REIGN Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-07-22'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4279
+  gpo: https://api.congress.gov/v3/bill/116/s/4279/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4279/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-07-22'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

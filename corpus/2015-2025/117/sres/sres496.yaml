@@ -1,0 +1,66 @@
+bill_id: sres496-117
+congress: 117
+bill_type: sres
+bill_number: 496
+display_number: S.Res. 496
+title: A resolution congratulating the University of Georgia Bulldogs football team
+  for winning the 2022 National Collegiate Athletic Association College Football Playoff
+  National Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-20'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and with a preamble
+  by Unanimous Consent. (text: CR S455-456)'
+last_action_date: '2022-02-01'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/496
+  gpo: https://api.congress.gov/v3/bill/117/sres/496/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/496/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ossoff, Jon [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: O000174
+actions:
+- date: '2022-02-01'
+  text: 'Resolution agreed to in Senate with an amendment and with a preamble by Unanimous
+    Consent. (text: CR S455-456)'
+  type: Floor
+  chamber: senate
+- date: '2022-02-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and with a preamble by Unanimous Consent.(text: CR S455-456)'
+  type: Floor
+  chamber: null
+- date: '2022-02-01'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S455)'
+  type: Floor
+  chamber: senate
+- date: '2022-02-01'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-02-01'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2022-01-20'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    S384)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

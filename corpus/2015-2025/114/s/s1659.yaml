@@ -1,0 +1,40 @@
+bill_id: s1659-114
+congress: 114
+bill_type: s
+bill_number: 1659
+display_number: S. 1659
+title: Voting Rights Advancement Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-24'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S4604-4606)'
+last_action_date: '2015-06-24'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 45
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1659
+  gpo: https://api.congress.gov/v3/bill/114/s/1659/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1659/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2015-06-24'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S4604-4606)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

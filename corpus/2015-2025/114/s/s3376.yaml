@@ -1,0 +1,40 @@
+bill_id: s3376-114
+congress: 114
+bill_type: s
+bill_number: 3376
+display_number: S. 3376
+title: A bill to ensure the integrity of laws enacted to prevent the use of financial
+  instruments for funding or operating online casinos are not undermined by legal
+  opinions not carrying the force of law issued by Federal Government lawyers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2016-09-21'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3376
+  gpo: https://api.congress.gov/v3/bill/114/s/3376/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3376/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2016-09-21'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sres654-115
+congress: 115
+bill_type: sres
+bill_number: 654
+display_number: S.Res. 654
+title: A resolution supporting the goals and ideals of National Retirement Security
+  Week, including raising public awareness of the various tax-preferred retirement
+  vehicles, increasing personal financial literacy, and engaging the people of the
+  United States on the keys to success in achieving and maintaining retirement security
+  throughout their lifetimes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6349; text: CR S6347)'
+last_action_date: '2018-09-26'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/654
+  gpo: https://api.congress.gov/v3/bill/115/sres/654/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/654/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Enzi, Michael B. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: E000285
+actions:
+- date: '2018-09-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6349; text: CR S6347)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6349; text: CR S6347)'
+  type: Floor
+  chamber: null
+- date: '2018-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s3932-117
+congress: 117
+bill_type: s
+bill_number: 3932
+display_number: S. 3932
+title: Downeast Maine National Heritage Area Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2022-03-28'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3932
+  gpo: https://api.congress.gov/v3/bill/117/s/3932/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3932/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. King, Angus S., Jr. [I-ME]
+  party: I
+  state: ME
+  district: null
+  bioguide_id: K000383
+actions:
+- date: '2022-03-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

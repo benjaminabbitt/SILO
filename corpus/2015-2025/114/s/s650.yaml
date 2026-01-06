@@ -1,0 +1,58 @@
+bill_id: s650-114
+congress: 114
+bill_type: s
+bill_number: 650
+display_number: S. 650
+title: Railroad Safety and Positive Train Control Extension Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 641.
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/650
+  gpo: https://api.congress.gov/v3/bill/114/s/650/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/650/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2016-09-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 641.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-22'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-09-22'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-03-25'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-03-04'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

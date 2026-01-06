@@ -1,0 +1,47 @@
+bill_id: sres228-119
+congress: 119
+bill_type: sres
+bill_number: 228
+display_number: S.Res. 228
+title: A resolution supporting May 2, 2025, as "National Space Day" in recognition
+  of the significant positive impact the aerospace community has and will continue
+  to have on the United States of America.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-14'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2934; text: CR S2931)'
+last_action_date: '2025-05-14'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/228
+  gpo: https://api.congress.gov/v3/bill/119/sres/228/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/228/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-05-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2934; text: CR S2931)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

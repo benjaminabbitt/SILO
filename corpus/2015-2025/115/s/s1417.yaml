@@ -1,0 +1,76 @@
+bill_id: s1417-115
+congress: 115
+bill_type: s
+bill_number: 1417
+display_number: S. 1417
+title: Sage-Grouse and Mule Deer Habitat Conservation and Restoration Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: passed_senate
+latest_action: Referred to the House Committee on Natural Resources.
+last_action_date: '2018-09-07'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1417
+  gpo: https://api.congress.gov/v3/bill/115/s/1417/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1417/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-09-07'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-09-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-06'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-09-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-09-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6102-6103)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-06'
+  text: Senate Committee on Environment and Public Works discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-09-06'
+  text: Senate Committee on Environment and Public Works discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-09-27'
+  text: 'Committee on Environment and Public Works. Hearings held. Hearings printed:
+    S.Hrg. 115-112.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-22'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

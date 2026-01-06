@@ -1,0 +1,80 @@
+bill_id: s4851-118
+congress: 118
+bill_type: s
+bill_number: 4851
+display_number: S. 4851
+title: Scarper Ridge Golden Gate National Recreation Area Boundary Adjustment Act
+  of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-07-30'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2024-12-20'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4851
+  gpo: https://api.congress.gov/v3/bill/118/s/4851/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4851/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2024-12-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-19'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7218; text: CR S7220)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-19'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-11-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 632.
+  type: Calendars
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-07-30'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

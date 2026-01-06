@@ -1,0 +1,38 @@
+bill_id: sres32-119
+congress: 119
+bill_type: sres
+bill_number: 32
+display_number: S.Res. 32
+title: A resolution designating January 23, 2025, as "Maternal Health Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S339-340)'
+last_action_date: '2025-01-23'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/32
+  gpo: https://api.congress.gov/v3/bill/119/sres/32/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/32/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2025-01-23'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S339-340)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

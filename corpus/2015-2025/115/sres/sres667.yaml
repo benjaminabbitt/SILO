@@ -1,0 +1,42 @@
+bill_id: sres667-115
+congress: 115
+bill_type: sres
+bill_number: 667
+display_number: S.Res. 667
+title: A resolution condemning persecution of religious minorities in the People's
+  Republic of China and any actions that limit their free expression and practice
+  of faith.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S6543-6544)'
+last_action_date: '2018-10-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/667
+  gpo: https://api.congress.gov/v3/bill/115/sres/667/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/667/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2018-10-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6543-6544)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

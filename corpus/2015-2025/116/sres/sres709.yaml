@@ -1,0 +1,41 @@
+bill_id: sres709-116
+congress: 116
+bill_type: sres
+bill_number: 709
+display_number: S.Res. 709
+title: A resolution expressing the sense of the Senate that the August 13, 2020, and
+  September 11, 2020, announcements of the establishment of full diplomatic relations
+  between the State of Israel and the United Arab Emirates and the State of Israel
+  and the Kingdom of Bahrain are historic achievements.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5713-5714)'
+last_action_date: '2020-09-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 95
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/709
+  gpo: https://api.congress.gov/v3/bill/116/sres/709/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/709/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Graham, Lindsey [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: G000359
+actions:
+- date: '2020-09-17'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5713-5714)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

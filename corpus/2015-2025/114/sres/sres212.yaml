@@ -1,0 +1,50 @@
+bill_id: sres212-114
+congress: 114
+bill_type: sres
+bill_number: 212
+display_number: S.Res. 212
+title: A resolution condemning the attack on Emanuel African Methodist Episcopal Church
+  in Charleston, South Carolina, and expressing encouragement and prayers for all
+  affected by this evil assault.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-24'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4582-4583; text as
+  passed Senate: CR S4607)'
+last_action_date: '2015-06-24'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/212
+  gpo: https://api.congress.gov/v3/bill/114/sres/212/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/212/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2015-06-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4582-4583; text as passed
+    Senate: CR S4607)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4582-4583; text as passed Senate: CR S4607)'
+  type: Floor
+  chamber: null
+- date: '2015-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

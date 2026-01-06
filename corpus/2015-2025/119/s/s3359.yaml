@@ -1,0 +1,46 @@
+bill_id: s3359-119
+congress: 119
+bill_type: s
+bill_number: 3359
+display_number: S. 3359
+title: A bill to increase rates of college completion and reduce college costs by
+  accelerating time to degree, aligning secondary and postsecondary education, and
+  improving postsecondary credit transfer.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3359
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Hassan, Margaret Wood [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: H001076
+actions:
+- date: '2025-12-04'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

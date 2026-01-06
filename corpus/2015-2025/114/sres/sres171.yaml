@@ -1,0 +1,51 @@
+bill_id: sres171-114
+congress: 114
+bill_type: sres
+bill_number: 171
+display_number: S.Res. 171
+title: A resolution congratulating the students, parents, teachers, and administrators
+  of charter schools across the United States for making ongoing contributions to
+  education, and supporting the ideals and goals of the 16th annual National Charter
+  Schools Week, to be held May 3 through May 9, 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-06'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2697; text as passed
+  Senate: CR S2692-2693)'
+last_action_date: '2015-05-06'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/171
+  gpo: https://api.congress.gov/v3/bill/114/sres/171/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/171/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2015-05-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2697; text as passed
+    Senate: CR S2692-2693)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2697; text as passed Senate: CR S2692-2693)'
+  type: Floor
+  chamber: null
+- date: '2015-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

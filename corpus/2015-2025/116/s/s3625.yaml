@@ -1,0 +1,38 @@
+bill_id: s3625-116
+congress: 116
+bill_type: s
+bill_number: 3625
+display_number: S. 3625
+title: Timely Mental Health for Foster Youth Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-05-06'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3625
+  gpo: https://api.congress.gov/v3/bill/116/s/3625/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3625/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2020-05-06'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

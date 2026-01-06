@@ -1,0 +1,40 @@
+bill_id: s507-119
+congress: 119
+bill_type: s
+bill_number: 507
+display_number: S. 507
+title: Promoting Precision Agriculture Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-11'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry. (text: CR S861-862)'
+last_action_date: '2025-02-11'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/507
+  gpo: https://api.congress.gov/v3/bill/119/s/507/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/507/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2025-02-11'
+  text: 'Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+    (text: CR S861-862)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

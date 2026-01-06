@@ -1,0 +1,38 @@
+bill_id: s5205-117
+congress: 117
+bill_type: s
+bill_number: 5205
+display_number: S. 5205
+title: Abandoned Well Remediation Research and Development Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2022-12-07'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5205
+  gpo: https://api.congress.gov/v3/bill/117/s/5205/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5205/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lujan, Ben Ray [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: L000570
+actions:
+- date: '2022-12-07'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

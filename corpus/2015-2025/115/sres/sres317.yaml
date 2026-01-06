@@ -1,0 +1,47 @@
+bill_id: sres317-115
+congress: 115
+bill_type: sres
+bill_number: 317
+display_number: S.Res. 317
+title: A resolution celebrating the 40th anniversary of the Senate Black Legislative
+  Staff Caucus and its achievements in the Senate.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-31'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6931; text: CR S6930)'
+last_action_date: '2017-10-31'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/317
+  gpo: https://api.congress.gov/v3/bill/115/sres/317/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/317/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2017-10-31'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6931; text: CR S6930)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-31'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6931; text: CR S6930)'
+  type: Floor
+  chamber: null
+- date: '2017-10-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

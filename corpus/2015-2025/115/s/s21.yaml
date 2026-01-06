@@ -1,0 +1,59 @@
+bill_id: s21-115
+congress: 115
+bill_type: s
+bill_number: 21
+display_number: S. 21
+title: Regulations from the Executive in Need of Scrutiny Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 239.
+last_action_date: '2017-10-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 39
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/21
+  gpo: https://api.congress.gov/v3/bill/115/s/21/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/21/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2017-10-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 239.
+  type: Calendars
+  chamber: senate
+- date: '2017-10-16'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-169. Minority views filed.
+  type: Committee
+  chamber: senate
+- date: '2017-10-16'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-169. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-04'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

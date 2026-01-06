@@ -1,0 +1,128 @@
+bill_id: s2030-115
+congress: 115
+bill_type: s
+bill_number: 2030
+display_number: S. 2030
+title: Ceiling Fan Energy Conservation Harmonization Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-30'
+status: became_law
+latest_action: 'Became Public Law No: 115-161.'
+last_action_date: '2018-04-03'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2030
+  gpo: https://api.congress.gov/v3/bill/115/s/2030/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2030/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2018-04-03'
+  text: 'Became Public Law No: 115-161.'
+  type: President
+  chamber: null
+- date: '2018-04-03'
+  text: 'Became Public Law No: 115-161.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-04-03'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-04-03'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-03-22'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-03-22'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-03-19'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1659)'
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1659)'
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2030.
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: 'Considered under suspension of the rules. (consideration: CR H1659-1661)'
+  type: Floor
+  chamber: null
+- date: '2018-03-19'
+  text: Mr. Upton moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Referred to the Subcommittee on Energy.
+  type: Committee
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S8277-8278)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S8277-8278)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent. (consideration: CR S8277)'
+  type: Discharge
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent.(consideration: CR S8277)'
+  type: Committee
+  chamber: null
+- date: '2017-12-05'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on Energy.
+    Hearings held. With printed Hearing: S.Hrg. 115-493.'
+  type: Committee
+  chamber: senate
+- date: '2017-10-30'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

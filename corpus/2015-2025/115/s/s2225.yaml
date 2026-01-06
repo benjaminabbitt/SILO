@@ -1,0 +1,44 @@
+bill_id: s2225-115
+congress: 115
+bill_type: s
+bill_number: 2225
+display_number: S. 2225
+title: Blue Ridge National Heritage Area Reauthorization Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-13'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources Subcommittee on National
+  Parks. Hearings held. With printed Hearing: S.Hrg. 115-504.'
+last_action_date: '2018-02-14'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2225
+  gpo: https://api.congress.gov/v3/bill/115/s/2225/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2225/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2018-02-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on National Parks.
+    Hearings held. With printed Hearing: S.Hrg. 115-504.'
+  type: Committee
+  chamber: senate
+- date: '2017-12-13'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sjres42-115
+congress: 115
+bill_type: sjres
+bill_number: 42
+display_number: S.J.Res. 42
+title: A joint resolution relating to the disapproval of the proposed export to the
+  Government of the Kingdom of Saudi Arabia of certain defense articles.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-25'
+status: died_in_committee
+latest_action: 'Motion to discharge Senate Committee on Foreign Relations rejected
+  by Yea-Nay Vote. 47 - 53. Record Vote Number: 143. (consideration: CR S3428)'
+last_action_date: '2017-06-13'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/42
+  gpo: https://api.congress.gov/v3/bill/115/sjres/42/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/42/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2017-06-13'
+  text: 'Motion to discharge Senate Committee on Foreign Relations rejected by Yea-Nay
+    Vote. 47 - 53. Record Vote Number: 143. (consideration: CR S3428)'
+  type: Discharge
+  chamber: senate
+- date: '2017-06-13'
+  text: 'Motion to discharge Senate Committee on Foreign Relations made. (consideration:
+    CR S3416-3428)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-25'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

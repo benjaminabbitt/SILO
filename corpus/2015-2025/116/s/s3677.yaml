@@ -1,0 +1,42 @@
+bill_id: s3677-116
+congress: 116
+bill_type: s
+bill_number: 3677
+display_number: S. 3677
+title: A bill to require the Occupational Safety and Health Administration to promulgate
+  an emergency temporary standard to protect employees from occupational exposure
+  to SARS-CoV-2, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-11'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-05-11'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 37
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3677
+  gpo: https://api.congress.gov/v3/bill/116/s/3677/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3677/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2020-05-11'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

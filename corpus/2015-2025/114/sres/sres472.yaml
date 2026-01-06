@@ -1,0 +1,41 @@
+bill_id: sres472-114
+congress: 114
+bill_type: sres
+bill_number: 472
+display_number: S.Res. 472
+title: A resolution expressing the sense of the Senate that a carbon tax would be
+  detrimental to the economy of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Finance. (text of measure as introduced:
+  CR S3102-3103)'
+last_action_date: '2016-05-24'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/472
+  gpo: https://api.congress.gov/v3/bill/114/sres/472/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/472/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2016-05-24'
+  text: 'Referred to the Committee on Finance. (text of measure as introduced: CR
+    S3102-3103)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,73 @@
+bill_id: sres260-116
+congress: 116
+bill_type: sres
+bill_number: 260
+display_number: S.Res. 260
+title: A resolution recognizing the importance of sustained United States leadership
+  to accelerating global progress against maternal and child malnutrition and supporting
+  the commitment of the United States Agency for International Development to reducing
+  global malnutrition through the Multi-Sectoral Nutrition Strategy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-24'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and an amended preamble by Unanimous Consent. (consideration: CR S198-199)'
+last_action_date: '2020-01-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 41
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/260
+  gpo: https://api.congress.gov/v3/bill/116/sres/260/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/260/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2020-01-14'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and an amended preamble by Unanimous Consent. (consideration: CR S198-199)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and an amended preamble by Unanimous Consent.(consideration:
+    CR S198-199)'
+  type: Floor
+  chamber: null
+- date: '2019-12-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 379.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-18'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-18'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-11'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-06-24'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S4460)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

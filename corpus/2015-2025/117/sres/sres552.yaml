@@ -1,0 +1,63 @@
+bill_id: sres552-117
+congress: 117
+bill_type: sres
+bill_number: 552
+display_number: S.Res. 552
+title: A resolution designating March 2022 as "Irish-American Heritage Month" and
+  honoring the significance of Irish Americans in the history and progress of the
+  United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-17'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S2407)'
+last_action_date: '2022-05-10'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/552
+  gpo: https://api.congress.gov/v3/bill/117/sres/552/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/552/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2022-05-10'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S2407)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-10'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S2407)'
+  type: Floor
+  chamber: null
+- date: '2022-05-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2406-2407)'
+  type: Floor
+  chamber: senate
+- date: '2022-05-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-05-10'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-03-17'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1256)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

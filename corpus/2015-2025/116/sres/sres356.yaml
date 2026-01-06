@@ -1,0 +1,61 @@
+bill_id: sres356-116
+congress: 116
+bill_type: sres
+bill_number: 356
+display_number: S.Res. 356
+title: A resolution designating September 4, 2019, as "National Polycystic Kidney
+  Disease Awareness Day", and raising awareness and understanding of polycystic kidney
+  disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-26'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 9/26/2019 CR S5757)'
+last_action_date: '2019-10-16'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/356
+  gpo: https://api.congress.gov/v3/bill/116/sres/356/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/356/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2019-10-16'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 9/26/2019 CR S5757)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 9/26/2019 CR S5757)'
+  type: Floor
+  chamber: null
+- date: '2019-10-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S5852-5853)'
+  type: Discharge
+  chamber: senate
+- date: '2019-10-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S5852-5853)'
+  type: Committee
+  chamber: null
+- date: '2019-09-26'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

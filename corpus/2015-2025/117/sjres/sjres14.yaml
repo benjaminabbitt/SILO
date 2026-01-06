@@ -1,0 +1,157 @@
+bill_id: sjres14-117
+congress: 117
+bill_type: sjres
+bill_number: 14
+display_number: S.J.Res. 14
+title: 'A joint resolution providing for congressional disapproval under chapter 8
+  of title 5, United States Code, of the rule submitted by the Environmental Protection
+  Agency relating to "Oil and Natural Gas Sector: Emission Standards for New, Reconstructed,
+  and Modified Sources Review".'
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-25'
+status: became_law
+latest_action: 'Became Public Law No: 117-23.'
+last_action_date: '2021-06-30'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/117/sjres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2021-06-30'
+  text: 'Became Public Law No: 117-23.'
+  type: President
+  chamber: null
+- date: '2021-06-30'
+  text: 'Became Public Law No: 117-23.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-06-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-06-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-06-30'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-06-30'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-06-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: 'On passage Passed by the Yeas and Nays: 229 - 191 (Roll no. 185). (text:
+    CR H3139)'
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 229 -
+    191 (Roll no. 185).(text: CR H3139)'
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: DEBATE - The House proceeded with one hour of debate on S.J. Res. 14.
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: The resolution provides for 1 hour of debate, orders the previous question,
+    and allows a motion to recommit for each measure. Provides that H. Res. 485 is
+    adopted. Provides that anytime through the legislative day of June 25, 2021, the
+    Speaker may entertain motions offered by the Majority Leader or his designee that
+    the House suspend the rules with respect to multiple measures that were the object
+    of motions to suspend the rules on the legislative days of June 22 or 23, and
+    on which the yeas and nays were ordered and further proceedings postponed.
+  type: Floor
+  chamber: null
+- date: '2021-06-25'
+  text: 'Considered under the provisions of rule H. Res. 486. (consideration: CR H3139-3148)'
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: Rules Committee Resolution H. Res. 486 Reported to House. The resolution provides
+    for 1 hour of debate, orders the previous question, and allows a motion to recommit
+    for each measure. Provides that H. Res. 485 is adopted. Provides that anytime
+    through the legislative day of June 25, 2021, the Speaker may entertain motions
+    offered by the Majority Leader or his designee that the House suspend the rules
+    with respect to multiple measures that were the object of motions to suspend the
+    rules on the legislative days of June 22 or 23, and on which the yeas and nays
+    were ordered and further proceedings postponed.
+  type: Floor
+  chamber: null
+- date: '2021-04-30'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-04-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-04-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-04-28'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 52 - 42. Record Vote Number:
+    175. (text: CR S2284)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-28'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    52 - 42. Record Vote Number: 175.(text: CR S2284)'
+  type: Floor
+  chamber: null
+- date: '2021-04-28'
+  text: 'Measure laid before Senate by motion. (consideration: CR S2282-2284)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-28'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Voice
+    Vote. (consideration: CR S2257-2266)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 48.
+  type: Calendars
+  chamber: senate
+- date: '2021-04-26'
+  text: Senate Committee on Environment and Public Works discharged by petition pursuant
+    to 5 U.S.C. 802(c).
+  type: Discharge
+  chamber: senate
+- date: '2021-04-26'
+  text: Senate Committee on Environment and Public Works discharged by petition pursuant
+    to 5 U.S.C. 802(c).
+  type: Committee
+  chamber: null
+- date: '2021-03-25'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,44 @@
+bill_id: s613-117
+congress: 117
+bill_type: s
+bill_number: 613
+display_number: S. 613
+title: PAWS for Veterans Therapy Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-05'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 117-231.'
+last_action_date: '2021-06-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/613
+  gpo: https://api.congress.gov/v3/bill/117/s/613/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2021-06-23'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    117-231.'
+  type: Committee
+  chamber: senate
+- date: '2021-03-05'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

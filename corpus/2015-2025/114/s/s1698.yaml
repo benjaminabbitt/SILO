@@ -1,0 +1,137 @@
+bill_id: s1698-114
+congress: 114
+bill_type: s
+bill_number: 1698
+display_number: S. 1698
+title: Treatment of Certain Payments in Eugenics Compensation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-25'
+status: became_law
+latest_action: 'Became Public Law No: 114-241.'
+last_action_date: '2016-10-07'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1698
+  gpo: https://api.congress.gov/v3/bill/114/s/1698/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1698/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-241.'
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-241.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-09-29'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-09-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5949)'
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H5949)'
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1698.
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'Considered under suspension of the rules. (consideration: CR H5949-5950)'
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: Mr. McHenry moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-02-09'
+  text: Placed on the Union Calendar, Calendar No. 319.
+  type: Calendars
+  chamber: null
+- date: '2016-02-09'
+  text: Reported by the Committee on Oversight and Government Reform. H. Rept. 114-418.
+  type: Committee
+  chamber: null
+- date: '2016-02-09'
+  text: Reported by the Committee on Oversight and Government Reform. H. Rept. 114-418.
+  type: Committee
+  chamber: null
+- date: '2015-12-09'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-12-09'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-11-30'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-30'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S8195; text as passed Senate: CR S8195)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-30'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S8195; text as passed Senate: CR S8195)'
+  type: Floor
+  chamber: null
+- date: '2015-07-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 139.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-25'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Sponsor introductory remarks on measure:
+    CR S4652-4653)'
+  type: Calendars
+  chamber: senate
+- date: '2015-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

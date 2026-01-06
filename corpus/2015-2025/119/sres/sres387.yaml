@@ -1,0 +1,46 @@
+bill_id: sres387-119
+congress: 119
+bill_type: sres
+bill_number: 387
+display_number: S.Res. 387
+title: A resolution expressing support for the designation of the week of September
+  11 through September 17, 2025, as "Patriot Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-15'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6623; text: CR S6602)'
+last_action_date: '2025-09-15'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/387
+  gpo: https://api.congress.gov/v3/bill/119/sres/387/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/387/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2025-09-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6623; text: CR S6602)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

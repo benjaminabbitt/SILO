@@ -1,0 +1,62 @@
+bill_id: sres275-114
+congress: 114
+bill_type: sres
+bill_number: 275
+display_number: S.Res. 275
+title: A resolution calling on Congress, schools, and State and local educational
+  agencies to recognize the significant educational implications of dyslexia that
+  must be addressed and designating October 2015 as "National Dyslexia Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-01'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-10-07'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/275
+  gpo: https://api.congress.gov/v3/bill/114/sres/275/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/275/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2015-10-07'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-10-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-10-07'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S7224)'
+  type: Discharge
+  chamber: senate
+- date: '2015-10-07'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S7224)'
+  type: Committee
+  chamber: null
+- date: '2015-10-01'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7106)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

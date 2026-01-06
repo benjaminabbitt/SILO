@@ -1,0 +1,60 @@
+bill_id: s2184-117
+congress: 117
+bill_type: s
+bill_number: 2184
+display_number: S. 2184
+title: A bill to amend the Sarbanes-Oxley Act of 2002 to institute a trading prohibition
+  for certain issuers that retain public accounting firms that have not been subject
+  to inspection by the Public Company Accounting Oversight Board, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-22'
+status: died_in_committee
+latest_action: Held at the desk.
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2184
+  gpo: https://api.congress.gov/v3/bill/117/s/2184/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2184/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2021-06-24'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-06-24'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-06-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-06-22'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S4692; text:
+    CR S4692)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-22'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S4692; text: CR S4692)'
+  type: Floor
+  chamber: null
+- date: '2021-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

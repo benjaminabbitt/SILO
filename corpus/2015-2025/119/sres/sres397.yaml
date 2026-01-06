@@ -1,0 +1,41 @@
+bill_id: sres397-119
+congress: 119
+bill_type: sres
+bill_number: 397
+display_number: S.Res. 397
+title: A resolution expressing support for the designation of September as "Dystonia
+  Awareness Month" to promote public awareness and understanding of dystonia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-17'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S6697)'
+last_action_date: '2025-09-17'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/397
+  gpo: https://api.congress.gov/v3/bill/119/sres/397/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/397/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Banks, Jim [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001299
+actions:
+- date: '2025-09-17'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S6697)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s903-115
+congress: 115
+bill_type: s
+bill_number: 903
+display_number: S. 903
+title: A bill to amend the Caregivers and Veterans Omnibus Health Services Act of
+  2010 to extend and expand the pilot program on the use of community-based organizations
+  and local and State government entities to ensure that veterans receive care and
+  benefits for which they are eligible and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2017-04-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/903
+  gpo: https://api.congress.gov/v3/bill/115/s/903/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/903/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2017-04-07'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

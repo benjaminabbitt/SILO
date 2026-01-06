@@ -1,0 +1,45 @@
+bill_id: sconres48-114
+congress: 114
+bill_type: sconres
+bill_number: 48
+display_number: S.Con.Res. 48
+title: A concurrent resolution expressing the sense of Congress that the Italian Supreme
+  Court of Cassation should domesticate and recognize judgments issued by United States
+  courts on behalf of United States victims of terrorism, and that the Italian Ministry
+  of Foreign Affairs should cease its political interference with Italy's independent
+  judiciary, which it carries out in the interests of state sponsors of terrorism
+  such as the Islamic Republic of Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S5177)'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/48
+  gpo: https://api.congress.gov/v3/bill/114/sconres/48/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/48/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2016-07-14'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5177)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

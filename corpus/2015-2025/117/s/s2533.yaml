@@ -1,0 +1,142 @@
+bill_id: s2533-117
+congress: 117
+bill_type: s
+bill_number: 2533
+display_number: S. 2533
+title: Making Advances in Mammography and Medical Options for Veterans Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-29'
+status: became_law
+latest_action: 'Became Public Law No: 117-135.'
+last_action_date: '2022-06-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2533
+  gpo: https://api.congress.gov/v3/bill/117/s/2533/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2533/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2022-06-07'
+  text: 'Became Public Law No: 117-135.'
+  type: President
+  chamber: null
+- date: '2022-06-07'
+  text: 'Became Public Law No: 117-135.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-06-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-06-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-06-06'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-06-06'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-05-18'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 419 - 0 (Roll no. 227). (text: CR H5113-5114)'
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 419 - 0 (Roll no. 227).'
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: 'Considered as unfinished business. (consideration: CR H5170-5171)'
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2533.
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: 'Considered under suspension of the rules. (consideration: CR H5112-5115)'
+  type: Floor
+  chamber: null
+- date: '2022-05-18'
+  text: Mr. Takano moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-03-24'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-03-24'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-03-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-03-23'
+  text: 'Passed Senate with an amendment by Voice Vote. (consideration: CR S1754-1756;
+    text: CR S1754)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-23'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(consideration:
+    CR S1754-1756; text: CR S1754)'
+  type: Floor
+  chamber: null
+- date: '2022-03-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 303.
+  type: Calendars
+  chamber: senate
+- date: '2022-03-10'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-03-10'
+  text: Committee on Veterans' Affairs. Reported by Senator Tester with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-12-15'
+  text: Committee on Veterans' Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-20'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-07-29'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

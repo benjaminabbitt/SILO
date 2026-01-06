@@ -1,0 +1,41 @@
+bill_id: sconres9-119
+congress: 119
+bill_type: sconres
+bill_number: 9
+display_number: S.Con.Res. 9
+title: A concurrent resolution expressing support for the recognition of March 10,
+  2025, as "Abortion Provider Appreciation Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-10'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S1633-1634)'
+last_action_date: '2025-03-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/9
+  gpo: https://api.congress.gov/v3/bill/119/sconres/9/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sconres/9/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-03-10'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S1633-1634)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

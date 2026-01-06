@@ -1,0 +1,40 @@
+bill_id: s2459-114
+congress: 114
+bill_type: s
+bill_number: 2459
+display_number: S. 2459
+title: Federal Prisons Accountability Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text of
+  measure as introduced: CR S161)'
+last_action_date: '2016-01-21'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2459
+  gpo: https://api.congress.gov/v3/bill/114/s/2459/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2459/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2016-01-21'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S161)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

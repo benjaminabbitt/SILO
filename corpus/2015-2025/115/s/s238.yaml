@@ -1,0 +1,40 @@
+bill_id: s238-115
+congress: 115
+bill_type: s
+bill_number: 238
+display_number: S. 238
+title: A bill to authorize the President to award the Medal of Honor to James Megellas,
+  formerly of Fond du Lac, Wisconsin, and currently of Colleyville, Texas, for acts
+  of valor on January 28th, 1945, during the Battle of the Bulge in World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-30'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-01-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/238
+  gpo: https://api.congress.gov/v3/bill/115/s/238/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/238/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2017-01-30'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

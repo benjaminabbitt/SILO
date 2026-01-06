@@ -1,0 +1,41 @@
+bill_id: sres778-116
+congress: 116
+bill_type: sres
+bill_number: 778
+display_number: S.Res. 778
+title: A resolution recognizing Interscholastic Athletic Administrators' Day on December
+  15, 2020.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S7079-7080)'
+last_action_date: '2020-11-18'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/778
+  gpo: https://api.congress.gov/v3/bill/116/sres/778/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/778/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2020-11-18'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S7079-7080)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: sres367-115
+congress: 115
+bill_type: sres
+bill_number: 367
+display_number: S.Res. 367
+title: A resolution condemning the Government of Iran for its violence against demonstrators
+  and calling for peaceful resolution to the concerns of the citizens of Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S47)'
+last_action_date: '2018-01-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/367
+  gpo: https://api.congress.gov/v3/bill/115/sres/367/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2018-01-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S47)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres593-115
+congress: 115
+bill_type: sres
+bill_number: 593
+display_number: S.Res. 593
+title: A resolution honoring the life and legacy of Grace Hopper, professor, inventor,
+  entrepreneur, business leader, and Rear Admiral of the Navy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-25'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5390; text: CR S5373)'
+last_action_date: '2018-07-25'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/593
+  gpo: https://api.congress.gov/v3/bill/115/sres/593/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/593/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2018-07-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5390; text: CR S5373)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5390; text: CR S5373)'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

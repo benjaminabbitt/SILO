@@ -1,0 +1,39 @@
+bill_id: s2229-115
+congress: 115
+bill_type: s
+bill_number: 2229
+display_number: S. 2229
+title: Coastal Communities Ocean Acidification Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2017-12-14'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2229
+  gpo: https://api.congress.gov/v3/bill/115/s/2229/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2229/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2017-12-14'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

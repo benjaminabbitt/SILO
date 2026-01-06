@@ -1,0 +1,60 @@
+bill_id: sres730-117
+congress: 117
+bill_type: sres
+bill_number: 730
+display_number: S.Res. 730
+title: A resolution remembering the 30th anniversary of the bombing of the Embassy
+  of Israel in Buenos Aires on March 17, 1992, the 28th anniversary of the bombing
+  of the Argentine-Israeli Mutual Association building in Buenos Aires on July 18,
+  1994, and recommitting to efforts to uphold justice for the victims of the attacks.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 611.
+last_action_date: '2022-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/730
+  gpo: https://api.congress.gov/v3/bill/117/sres/730/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/730/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2022-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 611.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-12-07'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-07-28'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3788)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

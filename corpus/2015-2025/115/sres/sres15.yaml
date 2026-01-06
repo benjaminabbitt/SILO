@@ -1,0 +1,41 @@
+bill_id: sres15-115
+congress: 115
+bill_type: sres
+bill_number: 15
+display_number: S.Res. 15
+title: A resolution expressing the sense of the Senate that the Mexico City policy
+  should be permanently established.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S362)'
+last_action_date: '2017-01-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/15
+  gpo: https://api.congress.gov/v3/bill/115/sres/15/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/15/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2017-01-20'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S362)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

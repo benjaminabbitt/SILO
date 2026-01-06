@@ -1,0 +1,41 @@
+bill_id: s3292-119
+congress: 119
+bill_type: s
+bill_number: 3292
+display_number: S. 3292
+title: A bill to support research about the impact of digital communication platforms
+  on society by providing privacy-protected, secure pathways for independent research
+  on data held by large internet companies.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-12-01'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3292
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2025-12-01'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

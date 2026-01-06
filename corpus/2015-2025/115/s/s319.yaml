@@ -1,0 +1,38 @@
+bill_id: s319-115
+congress: 115
+bill_type: s
+bill_number: 319
+display_number: S. 319
+title: Helping Veterans Exposed to Burn Pits Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2017-02-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/319
+  gpo: https://api.congress.gov/v3/bill/115/s/319/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/319/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2017-02-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

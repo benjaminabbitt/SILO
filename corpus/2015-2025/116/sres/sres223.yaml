@@ -1,0 +1,48 @@
+bill_id: sres223-116
+congress: 116
+bill_type: sres
+bill_number: 223
+display_number: S.Res. 223
+title: A resolution expressing support for the designation of May 17, 2019, as "DIPG
+  Pediatric Brain Cancer Awareness Day" to raise awareness of and encourage research
+  on diffuse intrinsic pontine glioma tumors and pediatric cancers in general.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-23'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S3127; text: CR S3117)'
+last_action_date: '2019-05-23'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/223
+  gpo: https://api.congress.gov/v3/bill/116/sres/223/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/223/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2019-05-23'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S3127; text: CR S3117)'
+  type: Floor
+  chamber: senate
+- date: '2019-05-23'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S3127;
+    text: CR S3117)'
+  type: Floor
+  chamber: null
+- date: '2019-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

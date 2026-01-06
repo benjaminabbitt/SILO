@@ -1,0 +1,38 @@
+bill_id: s3214-119
+congress: 119
+bill_type: s
+bill_number: 3214
+display_number: S. 3214
+title: A bill to require a background check for every firearm sale.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 45
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3214
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

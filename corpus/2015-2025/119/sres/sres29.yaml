@@ -1,0 +1,52 @@
+bill_id: sres29-119
+congress: 119
+bill_type: sres
+bill_number: 29
+display_number: S.Res. 29
+title: An original resolution expressing the sense of the Senate that the President
+  of the United States possesses legal authority under existing law to take immediate
+  and necessary action to secure the southwest border of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-21'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 5.
+last_action_date: '2025-01-21'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/29
+  gpo: https://api.congress.gov/v3/bill/119/sres/29/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/29/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2025-01-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 5.
+  type: Calendars
+  chamber: senate
+- date: '2025-01-21'
+  text: 'Committee on Homeland Security and Governmental Affairs. Original measure
+    reported to Senate by Senator Paul with a preamble. Without written report. (text:
+    CR S281-282)'
+  type: Committee
+  chamber: senate
+- date: '2025-01-21'
+  text: Committee on Homeland Security and Governmental Affairs. Original measure
+    reported to Senate by Senator Paul with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

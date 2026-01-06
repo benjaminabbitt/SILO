@@ -1,0 +1,38 @@
+bill_id: s3177-119
+congress: 119
+bill_type: s
+bill_number: 3177
+display_number: S. 3177
+title: Citizen Ballot Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-18'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2025-11-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3177
+  gpo: https://api.congress.gov/v3/bill/119/s/3177/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3177/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Britt, Katie Boyd [R-AL]
+  party: R
+  state: AL
+  district: null
+  bioguide_id: B001319
+actions:
+- date: '2025-11-18'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

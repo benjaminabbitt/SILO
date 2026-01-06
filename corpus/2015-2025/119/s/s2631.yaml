@@ -1,0 +1,39 @@
+bill_id: s2631-119
+congress: 119
+bill_type: s
+bill_number: 2631
+display_number: S. 2631
+title: Saving NIST’s Workforce Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-31'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-07-31'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2631
+  gpo: https://api.congress.gov/v3/bill/119/s/2631/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2631/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2025-07-31'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: sres311-119
+congress: 119
+bill_type: sres
+bill_number: 311
+display_number: S.Res. 311
+title: A resolution expressing the sense of the Senate that the Parliamentarian of
+  the Senate should serve not more than 1 term of 6 years.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-26'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text: CR S3567)'
+last_action_date: '2025-06-26'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/311
+  gpo: https://api.congress.gov/v3/bill/119/sres/311/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/311/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2025-06-26'
+  text: 'Referred to the Committee on Rules and Administration. (text: CR S3567)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

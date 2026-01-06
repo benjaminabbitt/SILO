@@ -1,0 +1,119 @@
+bill_id: s2683-114
+congress: 114
+bill_type: s
+bill_number: 2683
+display_number: S. 2683
+title: Federal Aviation Administration Veteran Transition Improvement Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-15'
+status: became_law
+latest_action: 'Became Public Law No: 114-242.'
+last_action_date: '2016-10-07'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2683
+  gpo: https://api.congress.gov/v3/bill/114/s/2683/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2683/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-242.'
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: 'Became Public Law No: 114-242.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-10-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-09-29'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-09-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'On passage Passed without objection. (text: CR H5946)'
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H5946)'
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: Mr. LoBiondo asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2016-09-27'
+  text: 'Considered by unanimous consent. (consideration: CR H5946)'
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-09-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S6064)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-22'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S6064)'
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6064)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-22'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2016-09-22'
+  text: Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2016-03-15'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

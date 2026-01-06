@@ -1,0 +1,39 @@
+bill_id: s2830-114
+congress: 114
+bill_type: s
+bill_number: 2830
+display_number: S. 2830
+title: Lead Testing in School and Child Care Drinking Water Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2016-04-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2830
+  gpo: https://api.congress.gov/v3/bill/114/s/2830/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2830/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2016-04-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

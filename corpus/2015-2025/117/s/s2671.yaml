@@ -1,0 +1,45 @@
+bill_id: s2671-117
+congress: 117
+bill_type: s
+bill_number: 2671
+display_number: S. 2671
+title: DISCLOSE Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-06'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 120.
+last_action_date: '2021-08-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2671
+  gpo: https://api.congress.gov/v3/bill/117/s/2671/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2671/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2021-08-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 120.
+  type: Calendars
+  chamber: senate
+- date: '2021-08-06'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (text: CR S5946-5951)'
+  type: Calendars
+  chamber: senate
+- date: '2021-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

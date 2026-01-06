@@ -1,0 +1,73 @@
+bill_id: s3100-114
+congress: 114
+bill_type: s
+bill_number: 3100
+display_number: S. 3100
+title: Stop Dangerous Sanctuary Cities Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-27'
+status: died_in_committee
+latest_action: 'Cloture on the motion to proceed to the measure not invoked in Senate
+  by Yea-Nay Vote. 53 - 44. Record Vote Number: 119. (consideration: CR S4798-4799;
+  text: CR S4799)'
+last_action_date: '2016-07-06'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3100
+  gpo: https://api.congress.gov/v3/bill/114/s/3100/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3100/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2016-07-06'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 53 - 44. Record Vote Number: 119. (consideration: CR S4798-4799;
+    text: CR S4799)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-06'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S4779-4794;
+    text: CR S4779)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion to proceed to consideration of measure withdrawn in Senate. (consideration:
+    CR S4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S4702; text: CR S4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S4702; text: CR S4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-28'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 531.
+  type: Calendars
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Sponsor introductory remarks on measure:
+    CR S4583-4585)'
+  type: Calendars
+  chamber: senate
+- date: '2016-06-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

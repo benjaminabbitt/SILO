@@ -1,0 +1,48 @@
+bill_id: sres379-114
+congress: 114
+bill_type: sres
+bill_number: 379
+display_number: S.Res. 379
+title: A resolution celebrating Black History Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-29'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1101; text as passed
+  Senate: CR S1088-1089)'
+last_action_date: '2016-02-29'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 45
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/379
+  gpo: https://api.congress.gov/v3/bill/114/sres/379/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/379/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2016-02-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1101; text as passed
+    Senate: CR S1088-1089)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1101; text as passed Senate: CR S1088-1089)'
+  type: Floor
+  chamber: null
+- date: '2016-02-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

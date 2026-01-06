@@ -1,0 +1,38 @@
+bill_id: s1989-114
+congress: 114
+bill_type: s
+bill_number: 1989
+display_number: S. 1989
+title: Primary Care Enhancement Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-08-05'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1989
+  gpo: https://api.congress.gov/v3/bill/114/s/1989/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1989/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2015-08-05'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

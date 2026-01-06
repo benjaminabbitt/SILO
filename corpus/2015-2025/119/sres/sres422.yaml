@@ -1,0 +1,61 @@
+bill_id: sres422-119
+congress: 119
+bill_type: sres
+bill_number: 422
+display_number: S.Res. 422
+title: A resolution recognizing the seriousness of polycystic ovary syndrome (PCOS)
+  and expressing support for the designation of September 2025 as "PCOS Awareness
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-30'
+status: referred_to_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2025-10-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/422
+  gpo: https://api.congress.gov/v3/bill/119/sres/422/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/422/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2025-10-06'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-06'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-10-06'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2025-09-30'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

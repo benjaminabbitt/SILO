@@ -1,0 +1,38 @@
+bill_id: sres441-115
+congress: 115
+bill_type: sres
+bill_number: 441
+display_number: S.Res. 441
+title: A resolution honoring the accomplishments and legacy of Cesar Estrada Chavez.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1950-1951)'
+last_action_date: '2018-03-22'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/441
+  gpo: https://api.congress.gov/v3/bill/115/sres/441/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/441/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2018-03-22'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1950-1951)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

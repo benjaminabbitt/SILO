@@ -1,0 +1,63 @@
+bill_id: sconres24-116
+congress: 116
+bill_type: sconres
+bill_number: 24
+display_number: S.Con.Res. 24
+title: A concurrent resolution recognizing the 50th anniversary of the Food and Nutrition
+  Service of the Department of Agriculture.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-31'
+status: died_in_committee
+latest_action: Referred to the Subcommittee on Nutrition, Oversight, and Department
+  Operations.
+last_action_date: '2019-08-09'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/24
+  gpo: https://api.congress.gov/v3/bill/116/sconres/24/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/24/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Roberts, Pat [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: R000307
+actions:
+- date: '2019-08-09'
+  text: Referred to the Subcommittee on Nutrition, Oversight, and Department Operations.
+  type: Committee
+  chamber: null
+- date: '2019-08-02'
+  text: Referred to the House Committee on Agriculture.
+  type: IntroReferral
+  chamber: null
+- date: '2019-08-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-08-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-07-31'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5275; text: CR S5260)'
+  type: Floor
+  chamber: senate
+- date: '2019-07-31'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5275;
+    text: CR S5260)'
+  type: Floor
+  chamber: null
+- date: '2019-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

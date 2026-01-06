@@ -1,0 +1,41 @@
+bill_id: sres374-119
+congress: 119
+bill_type: sres
+bill_number: 374
+display_number: S.Res. 374
+title: A resolution expressing the sense of the Senate that Secretary of Health and
+  Human Services Robert Fitzgerald Kennedy Jr. does not have the confidence of the
+  Senate or of the American people to faithfully carry out the duties of his office
+  and should be removed from his position.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-04'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Finance. (text: CR S6330-6333)'
+last_action_date: '2025-09-04'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/374
+  gpo: https://api.congress.gov/v3/bill/119/sres/374/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/374/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alsobrooks, Angela D. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: A000382
+actions:
+- date: '2025-09-04'
+  text: 'Referred to the Committee on Finance. (text: CR S6330-6333)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,79 @@
+bill_id: s2110-119
+congress: 119
+bill_type: s
+bill_number: 2110
+display_number: S. 2110
+title: REUSE Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-18'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-11-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2110
+  gpo: https://api.congress.gov/v3/bill/119/s/2110/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2110/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-11-20'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-11-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-11-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-11-20'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S8398; text: CR S8398)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-20'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 225.
+  type: Calendars
+  chamber: senate
+- date: '2025-10-29'
+  text: Committee on Environment and Public Works. Reported by Senator Capito without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-10-29'
+  text: Committee on Environment and Public Works. Reported by Senator Capito without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-10-29'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-06-18'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

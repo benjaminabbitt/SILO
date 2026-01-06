@@ -1,0 +1,40 @@
+bill_id: s3362-117
+congress: 117
+bill_type: s
+bill_number: 3362
+display_number: S. 3362
+title: Improving Coordination for Healthy Moms Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2021-12-09'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3362
+  gpo: https://api.congress.gov/v3/bill/117/s/3362/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3362/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warnock, Raphael G. [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: W000790
+actions:
+- date: '2021-12-09'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

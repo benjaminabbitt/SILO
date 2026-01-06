@@ -1,0 +1,47 @@
+bill_id: sres230-116
+congress: 116
+bill_type: sres
+bill_number: 230
+display_number: S.Res. 230
+title: A resolution recognizing the significant milestone of Senior Corps volunteers
+  serving 50,000,000 hours in 2018.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-04'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S3221; text: CR S3220-3221)'
+last_action_date: '2019-06-04'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/230
+  gpo: https://api.congress.gov/v3/bill/116/sres/230/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/230/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2019-06-04'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S3221; text: CR S3220-3221)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-04'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S3221;
+    text: CR S3220-3221)'
+  type: Floor
+  chamber: null
+- date: '2019-06-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

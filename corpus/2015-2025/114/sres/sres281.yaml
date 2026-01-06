@@ -1,0 +1,51 @@
+bill_id: sres281-114
+congress: 114
+bill_type: sres
+bill_number: 281
+display_number: S.Res. 281
+title: A resolution designating the week of October 5 through October 9, 2015, as
+  "National Health Information Technology Week" to recognize the value of health information
+  technology in transforming and improving the healthcare system for all people in
+  the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-07'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S7225; text as passed Senate:
+  CR S7222)'
+last_action_date: '2015-10-07'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/281
+  gpo: https://api.congress.gov/v3/bill/114/sres/281/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/281/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2015-10-07'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S7225; text as passed Senate:
+    CR S7222)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-07'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S7225;
+    text as passed Senate: CR S7222)'
+  type: Floor
+  chamber: null
+- date: '2015-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

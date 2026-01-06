@@ -1,0 +1,57 @@
+bill_id: s419-119
+congress: 119
+bill_type: s
+bill_number: 419
+display_number: S. 419
+title: Reauthorizing Support and Treatment for Officers in Crisis Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-05'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 79.
+last_action_date: '2025-05-20'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/419
+  gpo: https://api.congress.gov/v3/bill/119/s/419/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/419/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2025-05-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 79.
+  type: Calendars
+  chamber: senate
+- date: '2025-05-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-05-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-05-15'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-02-05'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

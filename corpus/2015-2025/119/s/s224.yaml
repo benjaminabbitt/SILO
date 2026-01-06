@@ -1,0 +1,38 @@
+bill_id: s224-119
+congress: 119
+bill_type: s
+bill_number: 224
+display_number: S. 224
+title: Promoting Domestic Energy Production Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-01-23'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/224
+  gpo: https://api.congress.gov/v3/bill/119/s/224/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/224/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2025-01-23'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

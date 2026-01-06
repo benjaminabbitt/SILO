@@ -1,0 +1,43 @@
+bill_id: sres566-115
+congress: 115
+bill_type: sres
+bill_number: 566
+display_number: S.Res. 566
+title: A resolution expressing the sense of the Senate that the President of the United
+  States must immediately establish an interagency Office for Locating and Reuniting
+  Children with Parents in order to protect separated children from suffering additional
+  trauma resulting from the "Zero Tolerance" policy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S4745)'
+last_action_date: '2018-06-28'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/566
+  gpo: https://api.congress.gov/v3/bill/115/sres/566/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/566/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-06-28'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S4745)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

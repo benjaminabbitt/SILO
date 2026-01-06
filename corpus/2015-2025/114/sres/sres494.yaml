@@ -1,0 +1,52 @@
+bill_id: sres494-114
+congress: 114
+bill_type: sres
+bill_number: 494
+display_number: S.Res. 494
+title: A resolution designating September 2016 as "National Child Awareness Month"
+  to promote awareness of charities benefiting children and youth-serving organizations
+  throughout the United States and recognizing the efforts made by those charities
+  and organizations on behalf of children and youth as critical contributions to the
+  future of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3870-3871; text as
+  passed Senate: CR S3863-3864)'
+last_action_date: '2016-06-14'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/494
+  gpo: https://api.congress.gov/v3/bill/114/sres/494/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/494/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2016-06-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3870-3871; text as passed
+    Senate: CR S3863-3864)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3870-3871; text as passed Senate: CR S3863-3864)'
+  type: Floor
+  chamber: null
+- date: '2016-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

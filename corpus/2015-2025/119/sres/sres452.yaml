@@ -1,0 +1,46 @@
+bill_id: sres452-119
+congress: 119
+bill_type: sres
+bill_number: 452
+display_number: S.Res. 452
+title: A resolution designating the week beginning October 19, 2025, as "National
+  Character Counts Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-15'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7141; text: CR S7140-7141)'
+last_action_date: '2025-10-15'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/452
+  gpo: https://api.congress.gov/v3/bill/119/sres/452/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/452/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-10-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7141; text: CR S7140-7141)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

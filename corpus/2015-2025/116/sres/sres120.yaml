@@ -1,0 +1,39 @@
+bill_id: sres120-116
+congress: 116
+bill_type: sres
+bill_number: 120
+display_number: S.Res. 120
+title: A resolution opposing efforts to delegitimize the State of Israel and the Global
+  Boycott, Divestment, and Sanctions Movement targeting Israel.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-25'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1942)'
+last_action_date: '2019-03-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 69
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/120
+  gpo: https://api.congress.gov/v3/bill/116/sres/120/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/120/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2019-03-25'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1942)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

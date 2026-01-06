@@ -1,0 +1,59 @@
+bill_id: sres634-115
+congress: 115
+bill_type: sres
+bill_number: 634
+display_number: S.Res. 634
+title: A resolution commemorating the 70th anniversary of the Berlin Airlift and honoring
+  the veterans of Operation Vittles.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 611.
+last_action_date: '2018-10-01'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/634
+  gpo: https://api.congress.gov/v3/bill/115/sres/634/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/634/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2018-10-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 611.
+  type: Calendars
+  chamber: senate
+- date: '2018-10-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-10-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-09-26'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-09-18'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6233)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

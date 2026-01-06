@@ -1,0 +1,45 @@
+bill_id: s963-117
+congress: 117
+bill_type: s
+bill_number: 963
+display_number: S. 963
+title: Domestic Terrorism and Hate Crimes Prevention Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-24'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 30.
+last_action_date: '2021-03-25'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/963
+  gpo: https://api.congress.gov/v3/bill/117/s/963/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/963/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2021-03-25'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 30.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (text: CR S1771-1773)'
+  type: Calendars
+  chamber: senate
+- date: '2021-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

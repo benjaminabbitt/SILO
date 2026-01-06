@@ -1,0 +1,58 @@
+bill_id: s3654-115
+congress: 115
+bill_type: s
+bill_number: 3654
+display_number: S. 3654
+title: U.S. Agency for Global Media Reform Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-15'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 684.
+last_action_date: '2018-11-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3654
+  gpo: https://api.congress.gov/v3/bill/115/s/3654/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3654/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2018-11-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 684.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-11-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-11-28'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-11-15'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

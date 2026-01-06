@@ -1,0 +1,49 @@
+bill_id: s906-114
+congress: 114
+bill_type: s
+bill_number: 906
+display_number: S. 906
+title: Cider Investment and Development through Excise Tax Reduction (CIDER) Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 40.
+last_action_date: '2015-04-14'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/906
+  gpo: https://api.congress.gov/v3/bill/114/s/906/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/906/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2015-04-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 40.
+  type: Calendars
+  chamber: senate
+- date: '2015-04-14'
+  text: Committee on Finance. Original measure reported to Senate by Senator Hatch.
+    With written report No. 114-17.
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: Committee on Finance. Original measure reported to Senate by Senator Hatch.
+    With written report No. 114-17.
+  type: Committee
+  chamber: null
+- date: '2015-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

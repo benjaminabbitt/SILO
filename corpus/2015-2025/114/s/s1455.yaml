@@ -1,0 +1,59 @@
+bill_id: s1455-114
+congress: 114
+bill_type: s
+bill_number: 1455
+display_number: S. 1455
+title: TREAT Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-22'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 441.
+last_action_date: '2016-04-27'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1455
+  gpo: https://api.congress.gov/v3/bill/114/s/1455/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1455/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2016-04-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 441.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-27'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-27'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-03-16'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-05-22'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

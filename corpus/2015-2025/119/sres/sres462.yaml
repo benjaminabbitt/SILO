@@ -1,0 +1,39 @@
+bill_id: sres462-119
+congress: 119
+bill_type: sres
+bill_number: 462
+display_number: S.Res. 462
+title: A resolution recognizing Nobel Prize winner Maria Corina Machado and reaffirming
+  support for democracy in Venezuela.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-22'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S7700)'
+last_action_date: '2025-10-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/462
+  gpo: https://api.congress.gov/v3/bill/119/sres/462/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/462/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-10-22'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7700)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

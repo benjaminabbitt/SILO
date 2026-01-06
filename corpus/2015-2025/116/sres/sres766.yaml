@@ -1,0 +1,60 @@
+bill_id: sres766-116
+congress: 116
+bill_type: sres
+bill_number: 766
+display_number: S.Res. 766
+title: A resolution honoring the individuals fighting and the individuals who have
+  fallen responding to wildland fires during the ongoing 2020 wildfire season.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-26'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: CR 10/26/2020 S6602)'
+last_action_date: '2020-11-12'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/766
+  gpo: https://api.congress.gov/v3/bill/116/sres/766/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/766/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-11-12'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: CR 10/26/2020 S6602)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: CR 10/26/2020 S6602)'
+  type: Floor
+  chamber: null
+- date: '2020-11-12'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent. (consideration: CR S6679)'
+  type: Discharge
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.(consideration: CR S6679)'
+  type: Committee
+  chamber: null
+- date: '2020-10-26'
+  text: Referred to the Committee on Homeland Security and Governmental Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

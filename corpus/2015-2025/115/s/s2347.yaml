@@ -1,0 +1,44 @@
+bill_id: s2347-115
+congress: 115
+bill_type: s
+bill_number: 2347
+display_number: S. 2347
+title: Encouraging Public Offerings Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-25'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-354.'
+last_action_date: '2018-06-26'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2347
+  gpo: https://api.congress.gov/v3/bill/115/s/2347/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2347/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2018-06-26'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-354.'
+  type: Committee
+  chamber: senate
+- date: '2018-01-25'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

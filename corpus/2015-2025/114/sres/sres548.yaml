@@ -1,0 +1,49 @@
+bill_id: sres548-114
+congress: 114
+bill_type: sres
+bill_number: 548
+display_number: S.Res. 548
+title: A resolution celebrating the 40th anniversary of the National Aeronautics and
+  Space Administration's Viking Mission Landing on the surface of Mars.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as
+  passed Senate: CR S5176-5177)'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/548
+  gpo: https://api.congress.gov/v3/bill/114/sres/548/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/548/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-07-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as passed
+    Senate: CR S5176-5177)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5193-5194; text as passed Senate: CR S5176-5177)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

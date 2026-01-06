@@ -1,0 +1,46 @@
+bill_id: s4244-117
+congress: 117
+bill_type: s
+bill_number: 4244
+display_number: S. 4244
+title: Alan Reinstein Ban Asbestos Now Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-18'
+status: died_in_committee
+latest_action: 'Committee on Environment and Public Works Subcommittee on Chemical
+  Safety, Waste Management, Environmental Justice, and Regulatory Oversight. Hearings
+  held. With printed Hearing: S.Hrg. 117-472.'
+last_action_date: '2022-06-09'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4244
+  gpo: https://api.congress.gov/v3/bill/117/s/4244/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4244/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2022-06-09'
+  text: 'Committee on Environment and Public Works Subcommittee on Chemical Safety,
+    Waste Management, Environmental Justice, and Regulatory Oversight. Hearings held.
+    With printed Hearing: S.Hrg. 117-472.'
+  type: Committee
+  chamber: senate
+- date: '2022-05-18'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

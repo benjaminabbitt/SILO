@@ -1,0 +1,46 @@
+bill_id: s3971-117
+congress: 117
+bill_type: s
+bill_number: 3971
+display_number: S. 3971
+title: A bill to amend the America's Water Infrastructure Act of 2018 to modify a
+  provision relating to cost-sharing requirements applicable to certain Bureau of
+  Reclamation dams and dikes, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-31'
+status: died_in_committee
+latest_action: Committee on Energy and Natural Resources Subcommittee on Water and
+  Power. Hearings held.
+last_action_date: '2022-05-25'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3971
+  gpo: https://api.congress.gov/v3/bill/117/s/3971/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3971/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2022-05-25'
+  text: Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-03-31'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

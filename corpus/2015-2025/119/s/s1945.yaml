@@ -1,0 +1,38 @@
+bill_id: s1945-119
+congress: 119
+bill_type: s
+bill_number: 1945
+display_number: S. 1945
+title: Energy Choice Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-06-04'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1945
+  gpo: https://api.congress.gov/v3/bill/119/s/1945/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1945/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Justice, James C. [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: J000312
+actions:
+- date: '2025-06-04'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

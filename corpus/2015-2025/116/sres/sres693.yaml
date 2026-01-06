@@ -1,0 +1,41 @@
+bill_id: sres693-116
+congress: 116
+bill_type: sres
+bill_number: 693
+display_number: S.Res. 693
+title: A resolution recognizing the duty of the Federal Government to implement an
+  agenda to Transform, Heal, and Renew by Investing in a Vibrant Economy ("THRIVE").
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S5612-5613)'
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/693
+  gpo: https://api.congress.gov/v3/bill/116/sres/693/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/693/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2020-09-15'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S5612-5613)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s4836-117
+congress: 117
+bill_type: s
+bill_number: 4836
+display_number: S. 4836
+title: Prioritizing Disaster Relief Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-13'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-09-13'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4836
+  gpo: https://api.congress.gov/v3/bill/117/s/4836/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4836/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2022-09-13'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

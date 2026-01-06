@@ -1,0 +1,40 @@
+bill_id: s5070-117
+congress: 117
+bill_type: s
+bill_number: 5070
+display_number: S. 5070
+title: Relief for Farmers Hit with PFAS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-10-11'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry. (Sponsor introductory remarks on measure: CR S6471-6472)'
+last_action_date: '2022-10-11'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5070
+  gpo: https://api.congress.gov/v3/bill/117/s/5070/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5070/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2022-10-11'
+  text: 'Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+    (Sponsor introductory remarks on measure: CR S6471-6472)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-10-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

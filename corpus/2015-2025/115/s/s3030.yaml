@@ -1,0 +1,38 @@
+bill_id: s3030-115
+congress: 115
+bill_type: s
+bill_number: 3030
+display_number: S. 3030
+title: Tribal School Federal Insurance Parity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Indian Affairs.
+last_action_date: '2018-06-07'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3030
+  gpo: https://api.congress.gov/v3/bill/115/s/3030/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3030/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-06-07'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres142-119
+congress: 119
+bill_type: sres
+bill_number: 142
+display_number: S.Res. 142
+title: A resolution recognizing the heritage, culture, and contributions of American
+  Indian, Alaska Native, and Native Hawaiian women in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-26'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1864; text: CR S1876-1877)'
+last_action_date: '2025-03-26'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 33
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/142
+  gpo: https://api.congress.gov/v3/bill/119/sres/142/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/142/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2025-03-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1864; text: CR S1876-1877)'
+  type: Floor
+  chamber: senate
+- date: '2025-03-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

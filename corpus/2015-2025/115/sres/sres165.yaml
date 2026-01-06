@@ -1,0 +1,50 @@
+bill_id: sres165-115
+congress: 115
+bill_type: sres
+bill_number: 165
+display_number: S.Res. 165
+title: A resolution celebrating April 30 through May 6, 2017, as "National Small Business
+  Week" and commending the entrepreneurial spirit of small businesses owners in the
+  United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-16'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2968; text as passed
+  Senate: CR S2968)'
+last_action_date: '2017-05-16'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/165
+  gpo: https://api.congress.gov/v3/bill/115/sres/165/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/165/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2017-05-16'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2968; text as passed
+    Senate: CR S2968)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-16'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2968; text as passed Senate: CR S2968)'
+  type: Floor
+  chamber: null
+- date: '2017-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

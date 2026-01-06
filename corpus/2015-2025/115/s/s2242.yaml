@@ -1,0 +1,58 @@
+bill_id: s2242-115
+congress: 115
+bill_type: s
+bill_number: 2242
+display_number: S. 2242
+title: COASTAL Implementation Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 637.
+last_action_date: '2018-11-13'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2242
+  gpo: https://api.congress.gov/v3/bill/115/s/2242/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2242/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-11-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 637.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-347.
+  type: Committee
+  chamber: senate
+- date: '2018-11-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-347.
+  type: Committee
+  chamber: null
+- date: '2018-08-01'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-12-18'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

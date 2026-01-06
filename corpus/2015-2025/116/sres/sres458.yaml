@@ -1,0 +1,62 @@
+bill_id: sres458-116
+congress: 116
+bill_type: sres
+bill_number: 458
+display_number: S.Res. 458
+title: A resolution calling for the global repeal of blasphemy, heresy, and apostasy
+  laws.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-19'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (text: CR S7851-7852)'
+last_action_date: '2020-12-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/458
+  gpo: https://api.congress.gov/v3/bill/116/sres/458/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/458/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2020-12-19'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (text: CR S7851-7852)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-19'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(text: CR S7851-7852)'
+  type: Floor
+  chamber: null
+- date: '2020-12-19'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7850-7852)'
+  type: Floor
+  chamber: senate
+- date: '2020-12-19'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-12-19'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-12-19'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7213)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

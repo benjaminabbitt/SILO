@@ -1,0 +1,77 @@
+bill_id: sjres74-116
+congress: 116
+bill_type: sjres
+bill_number: 74
+display_number: S.J.Res. 74
+title: A joint resolution requesting the Secretary of the Interior to authorize a
+  unique and 1-time arrangement for certain displays on Mount Rushmore National Memorial
+  relating to the centennial of the ratification of the 19th Amendment to the Constitution
+  of the United States during the period beginning August 18, 2020, and ending on
+  September 30, 2020.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-21'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2020-08-14'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/74
+  gpo: https://api.congress.gov/v3/bill/116/sjres/74/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/74/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2020-08-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-08-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-08-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed Senate with an amendment and with a preamble by Unanimous Consent.
+    (text: CR S5354-5355)'
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and with a preamble
+    by Unanimous Consent.(text: CR S5354-5355)'
+  type: Floor
+  chamber: null
+- date: '2020-08-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5354-5355)'
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-08-06'
+  text: Senate Committee on Energy and Natural Resources discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (text: CR S2604-2605)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

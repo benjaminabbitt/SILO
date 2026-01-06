@@ -1,0 +1,39 @@
+bill_id: sjres23-115
+congress: 115
+bill_type: sjres
+bill_number: 23
+display_number: S.J.Res. 23
+title: A joint resolution disapproving the rule submitted by the Department of Labor
+  relating to drug testing of unemployment compensation applicants.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-02-16'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/23
+  gpo: https://api.congress.gov/v3/bill/115/sjres/23/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/23/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2017-02-16'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

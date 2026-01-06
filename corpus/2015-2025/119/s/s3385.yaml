@@ -1,0 +1,46 @@
+bill_id: s3385-119
+congress: 119
+bill_type: s
+bill_number: 3385
+display_number: S. 3385
+title: Lower Health Care Costs Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-08'
+status: introduced
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 284.
+last_action_date: '2025-12-08'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3385
+  gpo: https://api.congress.gov/v3/bill/119/s/3385/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3385/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2025-12-08'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 284.
+  type: Calendars
+  chamber: senate
+- date: '2025-12-08'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Legislative Day December 4, 2025). (text:
+    CR S8530-8531)'
+  type: Calendars
+  chamber: senate
+- date: '2025-12-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

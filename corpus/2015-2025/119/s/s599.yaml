@@ -1,0 +1,42 @@
+bill_id: s599-119
+congress: 119
+bill_type: s
+bill_number: 599
+display_number: S. 599
+title: DRIVE Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-13'
+status: referred_to_committee
+latest_action: Committee on Veterans' Affairs. Hearings held.
+last_action_date: '2025-05-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/599
+  gpo: https://api.congress.gov/v3/bill/119/s/599/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/599/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Welch, Peter [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: W000800
+actions:
+- date: '2025-05-21'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-02-13'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

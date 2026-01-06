@@ -1,0 +1,46 @@
+bill_id: s272-114
+congress: 114
+bill_type: s
+bill_number: 272
+display_number: S. 272
+title: Department of Homeland Security Appropriations Act, 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-27'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 7.
+last_action_date: '2015-01-28'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/272
+  gpo: https://api.congress.gov/v3/bill/114/s/272/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/272/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2015-01-28'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 7.
+  type: Calendars
+  chamber: senate
+- date: '2015-01-27'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Sponsor introductory remarks on measure:
+    CR S872-891)'
+  type: Calendars
+  chamber: senate
+- date: '2015-01-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

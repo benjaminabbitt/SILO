@@ -1,0 +1,60 @@
+bill_id: s3153-115
+congress: 115
+bill_type: s
+bill_number: 3153
+display_number: S. 3153
+title: Matthew Young Pollard Intelligence Authorization Act for Fiscal Years 2018
+  and 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-28'
+status: died_on_floor
+latest_action: By Senator Burr from Select Committee on Intelligence filed written
+  report. Report No. 115-298. Additional views filed.
+last_action_date: '2018-07-11'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3153
+  gpo: https://api.congress.gov/v3/bill/115/s/3153/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3153/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2018-07-11'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 115-298. Additional views filed.
+  type: Floor
+  chamber: senate
+- date: '2018-07-11'
+  text: By Senator Burr from Select Committee on Intelligence filed written report.
+    Report No. 115-298. Additional views filed.
+  type: Committee
+  chamber: null
+- date: '2018-06-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 494.
+  type: Calendars
+  chamber: senate
+- date: '2018-06-28'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-06-28'
+  text: Select Committee on Intelligence. Original measure reported to Senate by Senator
+    Burr. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s375-115
+congress: 115
+bill_type: s
+bill_number: 375
+display_number: S. 375
+title: A bill to amend the Endangered Species Act of 1973 to establish a procedure
+  for approval of certain settlements.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (text of measure as introduced: CR S1162)'
+last_action_date: '2017-02-14'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/375
+  gpo: https://api.congress.gov/v3/bill/115/s/375/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/375/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2017-02-14'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text of measure as introduced: CR S1162)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

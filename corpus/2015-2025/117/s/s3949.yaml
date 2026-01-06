@@ -1,0 +1,122 @@
+bill_id: s3949-117
+congress: 117
+bill_type: s
+bill_number: 3949
+display_number: S. 3949
+title: Trafficking Victims Prevention and Protection Reauthorization Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-29'
+status: became_law
+latest_action: 'Became Public Law No: 117-348.'
+last_action_date: '2023-01-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3949
+  gpo: https://api.congress.gov/v3/bill/117/s/3949/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3949/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-348.'
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: 'Became Public Law No: 117-348.'
+  type: BecameLaw
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2023-01-05'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H10013-10017)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H10013-10017)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3949.
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: 'Considered under suspension of the rules. (consideration: CR H10013-10018)'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: Mr. Nadler moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S9661-9665)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S9661-9665)'
+  type: Floor
+  chamber: null
+- date: '2022-12-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S9613)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-12-20'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-03-29'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

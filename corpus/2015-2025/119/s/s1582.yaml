@@ -1,0 +1,256 @@
+bill_id: s1582-119
+congress: 119
+bill_type: s
+bill_number: 1582
+display_number: S. 1582
+title: GENIUS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-01'
+status: became_law
+latest_action: 'Became Public Law No: 119-27.'
+last_action_date: '2025-07-18'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1582
+  gpo: https://api.congress.gov/v3/bill/119/s/1582/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1582/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hagerty, Bill [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: H000601
+actions:
+- date: '2025-07-18'
+  text: 'Became Public Law No: 119-27.'
+  type: President
+  chamber: null
+- date: '2025-07-18'
+  text: 'Became Public Law No: 119-27.'
+  type: BecameLaw
+  chamber: null
+- date: '2025-07-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2025-07-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2025-07-17'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2025-07-17'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: 'On passage Passed by the Yeas and Nays: 308 - 122 (Roll no. 200). (text:
+    CR H3405-3418)'
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 308 -
+    122 (Roll no. 200).'
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: 'Considered as unfinished business. (consideration: CR H3449-3450)'
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 1582, the Chair
+    put the question on passage of the bill and by voice vote, announced that the
+    ayes had prevailed. Ms. Waters demanded the yeas and nays and the Chair postponed
+    further proceedings until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: DEBATE - The House proceeded with one hour of debate on S. 1582.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: Rule provides for consideration of H.R. 4016, H.R. 3633, H.R. 1919 and S.
+    1582. The resolution provides for consideration of H.R. 4016 and H.R. 3633 under
+    a structured rule, and H.R. 1919 and S. 1582 under a closed rule, with one hour
+    of general debate on each bill. The resolution provides for a motion to recommit
+    on H.R. 4016, H.R. 3633, and H.R. 1919, and a motion to commit on S. 1582.
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: 'Considered under the provisions of rule H. Res. 580. (consideration: CR H3405-3427)'
+  type: Floor
+  chamber: null
+- date: '2025-07-16'
+  text: Rule H. Res. 580 passed House.
+  type: Floor
+  chamber: null
+- date: '2025-07-15'
+  text: Rules Committee Resolution H. Res. 580 Reported to House. Rule provides for
+    consideration of H.R. 4016, H.R. 3633, H.R. 1919 and S. 1582. The resolution provides
+    for consideration of H.R. 4016 and H.R. 3633 under a structured rule, and H.R.
+    1919 and S. 1582 under a closed rule, with one hour of general debate on each
+    bill. The resolution provides for a motion to recommit on H.R. 4016, H.R. 3633,
+    and H.R. 1919, and a motion to commit on S. 1582.
+  type: Floor
+  chamber: null
+- date: '2025-06-23'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-06-23'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-06-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-06-17'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 68 - 30. Record Vote Number:
+    318. (text: CR S3419-3432)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-17'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    68 - 30. Record Vote Number: 318.'
+  type: Floor
+  chamber: null
+- date: '2025-06-17'
+  text: 'Considered by Senate. (consideration: CR S3418-3432)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-12'
+  text: 'Cloture on the bill, as amended invoked in Senate by Yea-Nay Vote. 67 - 27.
+    Record Vote Number: 312.'
+  type: Floor
+  chamber: senate
+- date: '2025-06-12'
+  text: 'Considered by Senate. (consideration: CR S3366-3367)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-11'
+  text: Motion by Senator Thune to commit to Senate Committee on Banking, Housing,
+    and Urban Affairs with instructions to report back forthwith with the following
+    amendment (SA 2312) fell when cloture was invoked on amendment SA 2307 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-06-11'
+  text: 'Considered by Senate. (consideration: CR S3335-3336)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-09'
+  text: Motion by Senator Thune to commit to Senate Committee on Banking, Housing,
+    and Urban Affairs with instructions to report back forthwith with the following
+    amendment (SA 2312) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-06-09'
+  text: Cloture motion on the bill presented in Senate. (CR S3276)
+  type: Floor
+  chamber: senate
+- date: '2025-06-09'
+  text: 'Considered by Senate. (consideration: CR S3275-3277)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-02'
+  text: 'Considered by Senate. (consideration: CR S3155-3156)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-21'
+  text: 'Measure laid before Senate by motion. (consideration: CR S3025)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-21'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay
+    Vote. 69 - 31. Record Vote Number: 263.'
+  type: Floor
+  chamber: senate
+- date: '2025-05-21'
+  text: Motion to proceed to measure considered in Senate. (CR S3017)
+  type: Floor
+  chamber: senate
+- date: '2025-05-20'
+  text: Motion to proceed to measure considered in Senate. (CR S2983)
+  type: Floor
+  chamber: senate
+- date: '2025-05-19'
+  text: Motion by Senator Thune to reconsider the vote by which cloture on the motion
+    to proceed to the measure was not invoked (Record Vote No. 240) rendered moot
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-05-19'
+  text: Cloture motion on the motion to proceed rendered moot in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-05-19'
+  text: 'Second cloture motion on the motion to proceed invoked in Senate by Yea-Nay
+    Vote. 66 - 32. Record Vote Number: 262. (CR S2965)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-15'
+  text: Second cloture motion on the motion to proceed presented in Senate. (CR S2947)
+  type: Floor
+  chamber: senate
+- date: '2025-05-15'
+  text: Motion to proceed to consideration of measure made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-05-12'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S2847)
+  type: Floor
+  chamber: senate
+- date: '2025-05-08'
+  text: Motion by Senator Thune to reconsider the vote by which cloture on the motion
+    to proceed to the measure was not invoked (Record Vote No. 240) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2025-05-08'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 48 - 49. Record Vote Number: 240. (CR S2823)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-08'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S2814)
+  type: Floor
+  chamber: senate
+- date: '2025-05-06'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S2772)
+  type: Floor
+  chamber: senate
+- date: '2025-05-06'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S2772)
+  type: Floor
+  chamber: senate
+- date: '2025-05-05'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 66.
+  type: Calendars
+  chamber: senate
+- date: '2025-05-01'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2025-05-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

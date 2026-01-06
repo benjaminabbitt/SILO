@@ -1,0 +1,41 @@
+bill_id: s202-114
+congress: 114
+bill_type: s
+bill_number: 202
+display_number: S. 202
+title: A bill to provide for a technical change to the Medicare long-term care hospital
+  moratorium exception.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text of measure
+  as introduced: CR S349)'
+last_action_date: '2015-01-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/202
+  gpo: https://api.congress.gov/v3/bill/114/s/202/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/202/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2015-01-21'
+  text: 'Read twice and referred to the Committee on Finance. (text of measure as
+    introduced: CR S349)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

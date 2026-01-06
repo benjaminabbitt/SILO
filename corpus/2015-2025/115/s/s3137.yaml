@@ -1,0 +1,59 @@
+bill_id: s3137-115
+congress: 115
+bill_type: s
+bill_number: 3137
+display_number: S. 3137
+title: Reforming Government Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 667.
+last_action_date: '2018-11-26'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3137
+  gpo: https://api.congress.gov/v3/bill/115/s/3137/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3137/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2018-11-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 667.
+  type: Calendars
+  chamber: senate
+- date: '2018-11-26'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-381.
+  type: Committee
+  chamber: senate
+- date: '2018-11-26'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 115-381.
+  type: Committee
+  chamber: null
+- date: '2018-09-26'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-06-26'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

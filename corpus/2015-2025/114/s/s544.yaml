@@ -1,0 +1,58 @@
+bill_id: s544-114
+congress: 114
+bill_type: s
+bill_number: 544
+display_number: S. 544
+title: Secret Science Reform Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-24'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 124.
+last_action_date: '2015-06-22'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/544
+  gpo: https://api.congress.gov/v3/bill/114/s/544/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/544/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2015-06-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 124.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-22'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe with
+    an amendment. With written report No. 114-69. Minority views filed.
+  type: Committee
+  chamber: senate
+- date: '2015-06-22'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe with
+    an amendment. With written report No. 114-69. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2015-04-28'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-02-24'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

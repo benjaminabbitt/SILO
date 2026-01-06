@@ -1,0 +1,68 @@
+bill_id: s307-119
+congress: 119
+bill_type: s
+bill_number: 307
+display_number: S. 307
+title: Prison Staff Safety Enhancement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-29'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-05-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/307
+  gpo: https://api.congress.gov/v3/bill/119/s/307/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/307/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-05-05'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-05-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-05-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-04-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S2643; text: CR S2643)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent. (consideration: CR S2643: 2; text: CR S2643)'
+  type: Floor
+  chamber: null
+- date: '2025-04-29'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-04-29'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-01-29'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

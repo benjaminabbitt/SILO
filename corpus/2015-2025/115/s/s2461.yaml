@@ -1,0 +1,68 @@
+bill_id: s2461-115
+congress: 115
+bill_type: s
+bill_number: 2461
+display_number: S. 2461
+title: Blocking Regulatory Interference from Closing Kilns Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-27'
+status: died_on_floor
+latest_action: By Senator Barrasso from Committee on Environment and Public Works
+  filed written report. Report No. 115-407. Minority views filed.
+last_action_date: '2018-12-04'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2461
+  gpo: https://api.congress.gov/v3/bill/115/s/2461/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2461/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2018-12-04'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 115-407. Minority views filed.
+  type: Floor
+  chamber: senate
+- date: '2018-12-04'
+  text: By Senator Barrasso from Committee on Environment and Public Works filed written
+    report. Report No. 115-407. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2018-09-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 577.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-09-18'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-02-27'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

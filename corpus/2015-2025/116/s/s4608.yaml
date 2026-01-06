@@ -1,0 +1,40 @@
+bill_id: s4608-116
+congress: 116
+bill_type: s
+bill_number: 4608
+display_number: S. 4608
+title: Military Spouse Licensing Relief Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-17'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Armed Services. (Sponsor
+  introductory remarks on measure: CR S5708-5709)'
+last_action_date: '2020-09-17'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4608
+  gpo: https://api.congress.gov/v3/bill/116/s/4608/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4608/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2020-09-17'
+  text: 'Read twice and referred to the Committee on Armed Services. (Sponsor introductory
+    remarks on measure: CR S5708-5709)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

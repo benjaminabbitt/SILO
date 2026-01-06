@@ -1,0 +1,44 @@
+bill_id: s2663-114
+congress: 114
+bill_type: s
+bill_number: 2663
+display_number: S. 2663
+title: Reforming CFPB Indirect Auto Financing Guidance Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-10'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 114-520.'
+last_action_date: '2016-04-07'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2663
+  gpo: https://api.congress.gov/v3/bill/114/s/2663/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2663/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2016-04-07'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 114-520.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-10'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

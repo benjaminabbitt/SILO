@@ -1,0 +1,38 @@
+bill_id: s3714-117
+congress: 117
+bill_type: s
+bill_number: 3714
+display_number: S. 3714
+title: American Energy Independence Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2022-02-28'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3714
+  gpo: https://api.congress.gov/v3/bill/117/s/3714/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3714/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2022-02-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

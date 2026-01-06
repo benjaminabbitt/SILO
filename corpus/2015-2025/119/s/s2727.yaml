@@ -1,0 +1,41 @@
+bill_id: s2727-119
+congress: 119
+bill_type: s
+bill_number: 2727
+display_number: S. 2727
+title: A bill to amend the Food, Agriculture, Conservation, and Trade Act of 1990
+  to authorize grants for eligible institutions to carry out agriculture workforce
+  training programs, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-09-04'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2727
+  gpo: https://api.congress.gov/v3/bill/119/s/2727/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2727/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2025-09-04'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

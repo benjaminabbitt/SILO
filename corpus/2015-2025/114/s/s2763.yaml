@@ -1,0 +1,75 @@
+bill_id: s2763-114
+congress: 114
+bill_type: s
+bill_number: 2763
+display_number: S. 2763
+title: Holocaust Expropriated Art Recovery Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-07'
+status: died_on_floor
+latest_action: By Senator Grassley from Committee on the Judiciary filed written report.
+  Report No. 114-394.
+last_action_date: '2016-12-06'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2763
+  gpo: https://api.congress.gov/v3/bill/114/s/2763/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2763/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2016-12-06'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 114-394.
+  type: Floor
+  chamber: senate
+- date: '2016-12-06'
+  text: By Senator Grassley from Committee on the Judiciary filed written report.
+    Report No. 114-394.
+  type: Committee
+  chamber: null
+- date: '2016-09-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 654.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-29'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-09-29'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-09-15'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-06-07'
+  text: Committee on the Judiciary Subcommittee on Constitution. Hearings held with
+    the Committee on the Judiciary Subcommittee on Oversight, Agency Action, Federal
+    Rights and Federal Courts.
+  type: Committee
+  chamber: senate
+- date: '2016-04-07'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S1812-1813)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

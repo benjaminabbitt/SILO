@@ -1,0 +1,40 @@
+bill_id: s2321-115
+congress: 115
+bill_type: s
+bill_number: 2321
+display_number: S. 2321
+title: Transition Team Ethics Improvement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2018-01-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2321
+  gpo: https://api.congress.gov/v3/bill/115/s/2321/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2321/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2018-01-18'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

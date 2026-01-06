@@ -1,0 +1,44 @@
+bill_id: s2666-119
+congress: 119
+bill_type: s
+bill_number: 2666
+display_number: S. 2666
+title: Foreign Robocall Elimination Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-01'
+status: reported_by_committee
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  with an amendment in the nature of a substitute favorably.
+last_action_date: '2025-10-21'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2666
+  gpo: https://api.congress.gov/v3/bill/119/s/2666/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2666/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Budd, Ted [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001305
+actions:
+- date: '2025-10-21'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-08-01'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

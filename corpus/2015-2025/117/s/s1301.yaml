@@ -1,0 +1,302 @@
+bill_id: s1301-117
+congress: 117
+bill_type: s
+bill_number: 1301
+display_number: S. 1301
+title: Promoting Physical Activity for Americans Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-22'
+status: became_law
+latest_action: 'Became Public Law No: 117-50.'
+last_action_date: '2021-10-14'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1301
+  gpo: https://api.congress.gov/v3/bill/117/s/1301/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1301/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2021-10-14'
+  text: 'Became Public Law No: 117-50.'
+  type: President
+  chamber: null
+- date: '2021-10-14'
+  text: 'Became Public Law No: 117-50.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-10-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-10-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-10-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-10-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-10-12'
+  text: Pursuant to the provisions of H. Res. 716, House agreed to Senate amendment
+    to House amendment
+  type: Floor
+  chamber: null
+- date: '2021-10-12'
+  text: 'Resolving differences -- House actions: Pursuant to the provisions of H.
+    Res. 716, House agreed to Senate amendment to House amendment'
+  type: NotUsed
+  chamber: null
+- date: '2021-10-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Second cloture motion on the motion to concur in the House amendment to S.1301
+    rendered moot in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Senate concurred in the House amendment to S.1301 with an amendment (SA 3847)
+    by Yea-Nay Vote. 50 - 48. Record Vote Number: 412. (text of amendment in the nature
+    of a substitute: CR S6993-6994)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Resolving differences -- Senate actions: Senate concurred in the House amendment
+    to S.1301 with an amendment (SA 3847) by Yea-Nay Vote. 50 - 48. Record Vote Number:
+    412.(text of amendment in the nature of a substitute: CR S6993-6994)'
+  type: NotUsed
+  chamber: null
+- date: '2021-10-07'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 1301 with instructions to report back forthwith with the
+    following amendment (SA 3849) fell when cloture was invoked on the motion to concur
+    in the House amendment to S. 1301 with an amendment (SA 3847) in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Cloture on the motion to concur in the House amendment to S. 1301 with an
+    amendment (SA 3847) invoked in Senate by Yea-Nay Vote. 61 - 38. Record Vote Number:
+    411.'
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 1301 with instructions to report back forthwith with the
+    following amendment (SA 3849) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Second cloture motion on the motion to concur in the House amendment to S.
+    1301 presented in Senate. (CR S6953-6964)
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Cloture motion on the motion to concur in the House amendment to S. 1301 with
+    an amendment (SA 3847) presented in Senate. (CR S6953)
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1301 with
+    an amendment (SA 3847) made in Senate. (CR S6953)
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Motion to table the motion to concur in the House amendment to S. 1301 with
+    an amendment (SA 3835) agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 1301 with instructions to report back forthwith with the
+    following amendment (SA 3837) tabled in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: Cloture motion on the motion to concur in the House amendment to S. 1301 withdrawn
+    by unanimous consent in Senate. (CR S6953)
+  type: Floor
+  chamber: senate
+- date: '2021-10-07'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6953-6954, S6975-6990)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-04'
+  text: Cloture motion on the motion to concur in the House amendment to S. 1301 presented
+    in Senate. (CR S6882)
+  type: Floor
+  chamber: senate
+- date: '2021-10-04'
+  text: Considered by Senate (Message from the House considered).
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: Motion by Senator Schumer to refer to Senate Committee on Finance the House
+    message to accompany S. 1301 with instructions to report back forthwith with the
+    following amendment (SA 3837) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1301 with
+    an amendment (SA 3835) made in Senate. (CR S6832)
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: Motion by Senator Schumer to concur in the House amendment to S. 1301 made
+    in Senate. (CR S6832)
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: 'Measure laid before Senate by motion. (consideration: CR S6832-6833)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-30'
+  text: 'Motion to proceed to consideration of the House message to accompany S. 1301
+    agreed to in Senate by Yea-Nay Vote. 50 - 43. Record Vote Number: 402.'
+  type: Floor
+  chamber: senate
+- date: '2021-09-29'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2021-09-29'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'On passage Passed by the Yeas and Nays: 219 - 212 (Roll no. 310). (text:
+    CR H5526)'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 219 -
+    212 (Roll no. 310).(text: CR H5526)'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'On motion to commit Failed by the Yeas and Nays: 211 - 219 (Roll no. 309).'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'Considered as unfinished business. (consideration: CR H5547-5549)'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: UNFINISHED BUSINESS - The Chair announced that the unfinished business was
+    the question on the motion to commit S. 1301, which was debated earlier and on
+    which further proceedings had been postponed.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 1301, the Chair
+    put the question on the motion to commit and by voice vote announced the noes
+    had prevailed. Mr. Brady demanded the yeas and nays and the Chair postponed further
+    proceedings until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: The previous question on the motion to commit was ordered pursuant to clause
+    2(b) of rule XIX.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'Mr. Brady moved to commit to the Committee on Ways and Means. (text: CR H5534)'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: DEBATE - The House proceeded with one hour of debate on S. 1301.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: Rule provides for consideration of S. 1301 with 1 hour of general debate.
+    Previous question shall be considered as ordered without intervening motions.
+    Measure will be considered read. A specified amendment is in order.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: 'Considered under the provisions of rule H. Res. 688. (consideration: CR H5526-5534)'
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: Rule H. Res. 688 passed House.
+  type: Floor
+  chamber: null
+- date: '2021-09-29'
+  text: Rules Committee Resolution H. Res. 688 Reported to House. Rule provides for
+    consideration of S. 1301 with 1 hour of general debate. Previous question shall
+    be considered as ordered without intervening motions. Measure will be considered
+    read. A specified amendment is in order.
+  type: Floor
+  chamber: null
+- date: '2021-08-03'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-08-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-07-30'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S5224;
+    text: CR S5224)'
+  type: Floor
+  chamber: senate
+- date: '2021-07-30'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S5224; text: CR S5224)'
+  type: Floor
+  chamber: null
+- date: '2021-06-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 75.
+  type: Calendars
+  chamber: senate
+- date: '2021-06-14'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-06-14'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Murray
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-05-25'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-04-22'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

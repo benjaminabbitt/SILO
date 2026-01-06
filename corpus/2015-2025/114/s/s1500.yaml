@@ -1,0 +1,58 @@
+bill_id: s1500-114
+congress: 114
+bill_type: s
+bill_number: 1500
+display_number: S. 1500
+title: Sensible Environmental Protection Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-03'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 284.
+last_action_date: '2015-10-29'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1500
+  gpo: https://api.congress.gov/v3/bill/114/s/1500/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1500/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2015-10-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 284.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-29'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-160. Minority views filed.
+  type: Committee
+  chamber: senate
+- date: '2015-10-29'
+  text: Committee on Environment and Public Works. Reported by Senator Inhofe without
+    amendment. With written report No. 114-160. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2015-08-05'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-03'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

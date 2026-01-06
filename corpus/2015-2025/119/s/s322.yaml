@@ -1,0 +1,40 @@
+bill_id: s322-119
+congress: 119
+bill_type: s
+bill_number: 322
+display_number: S. 322
+title: Improving Atmospheric River Forecasts Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-29'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S484-485)'
+last_action_date: '2025-01-29'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/322
+  gpo: https://api.congress.gov/v3/bill/119/s/322/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-01-29'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S484-485)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

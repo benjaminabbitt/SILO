@@ -1,0 +1,43 @@
+bill_id: sres691-117
+congress: 117
+bill_type: sres
+bill_number: 691
+display_number: S.Res. 691
+title: A resolution affirming, commemorating, and celebrating the 50th anniversary
+  of the enactment of title IX, applauding the increase in educational opportunities
+  available to all individuals, regardless of sex or gender, and recognizing the tremendous
+  amount of work left to be done to further increase those opportunities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S3164-3165)'
+last_action_date: '2022-06-23'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 36
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/691
+  gpo: https://api.congress.gov/v3/bill/117/sres/691/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/691/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2022-06-23'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S3164-3165)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

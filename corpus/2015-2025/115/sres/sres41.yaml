@@ -1,0 +1,49 @@
+bill_id: sres41-115
+congress: 115
+bill_type: sres
+bill_number: 41
+display_number: S.Res. 41
+title: A resolution raising awareness and encouraging the prevention of stalking by
+  designating January 2017 as "National Stalking Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-01'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S604; text as passed
+  Senate: CR S603-604)'
+last_action_date: '2017-02-01'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/41
+  gpo: https://api.congress.gov/v3/bill/115/sres/41/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/41/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2017-02-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S604; text as passed
+    Senate: CR S603-604)'
+  type: Floor
+  chamber: senate
+- date: '2017-02-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S604; text as passed Senate: CR S603-604)'
+  type: Floor
+  chamber: null
+- date: '2017-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

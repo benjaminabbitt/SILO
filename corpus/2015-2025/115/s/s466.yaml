@@ -1,0 +1,109 @@
+bill_id: s466-115
+congress: 115
+bill_type: s
+bill_number: 466
+display_number: S. 466
+title: A bill to clarify the description of certain Federal land under the Northern
+  Arizona Land Exchange and Verde River Basin Partnership Act of 2005 to include additional
+  land in the Kaibab National Forest.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-28'
+status: passed_senate
+latest_action: Placed on the Union Calendar, Calendar No. 469.
+last_action_date: '2018-03-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/466
+  gpo: https://api.congress.gov/v3/bill/115/s/466/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/466/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2018-03-22'
+  text: Placed on the Union Calendar, Calendar No. 469.
+  type: Calendars
+  chamber: null
+- date: '2018-03-22'
+  text: Reported (Amended) by the Committee on Natural Resources. H. Rept. 115-615.
+  type: Committee
+  chamber: null
+- date: '2018-03-22'
+  text: Reported (Amended) by the Committee on Natural Resources. H. Rept. 115-615.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Ordered to be Reported (Amended) by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Subcommittee on Federal Lands Discharged.
+  type: Committee
+  chamber: null
+- date: '2018-01-02'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2017-12-22'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S8267-8269;
+    text: CR S8269)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S8267-8269; text: CR S8269)'
+  type: Floor
+  chamber: null
+- date: '2017-05-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 55.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-41.
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-41.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sres104-116
+congress: 116
+bill_type: sres
+bill_number: 104
+display_number: S.Res. 104
+title: A resolution calling on the Government of Iran to fulfill repeated promises
+  of assistance in the case of Robert Levinson, the longest held United States civilian
+  in our Nation's history.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1797)'
+last_action_date: '2019-03-12'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/104
+  gpo: https://api.congress.gov/v3/bill/116/sres/104/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/104/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2019-03-12'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1797)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

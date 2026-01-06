@@ -1,0 +1,38 @@
+bill_id: s4312-117
+congress: 117
+bill_type: s
+bill_number: 4312
+display_number: S. 4312
+title: Police and Fire Health Care Protection Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-05-25'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4312
+  gpo: https://api.congress.gov/v3/bill/117/s/4312/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4312/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2022-05-25'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,92 @@
+bill_id: s597-115
+congress: 115
+bill_type: s
+bill_number: 597
+display_number: S. 597
+title: Children of Fallen Heroes Scholarship Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-09'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Crime, Terrorism, Homeland Security,
+  and Investigations.
+last_action_date: '2017-09-21'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/597
+  gpo: https://api.congress.gov/v3/bill/115/s/597/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/597/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2017-09-21'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2017-09-07'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Judiciary, and the Budget, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-09-07'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Judiciary, and the Budget, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-09-07'
+  text: Referred to the Committee on Education and the Workforce, and in addition
+    to the Committees on the Judiciary, and the Budget, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-09-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-07'
+  text: 'Passed Senate without amendment by Voice Vote. (text: CR S5077-5078)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-07'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(text:
+    CR S5077-5078)'
+  type: Floor
+  chamber: null
+- date: '2017-09-07'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S5077-5078)'
+  type: Discharge
+  chamber: senate
+- date: '2017-09-07'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S5077-5078)'
+  type: Committee
+  chamber: null
+- date: '2017-03-09'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

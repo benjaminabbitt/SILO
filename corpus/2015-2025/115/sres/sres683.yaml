@@ -1,0 +1,47 @@
+bill_id: sres683-115
+congress: 115
+bill_type: sres
+bill_number: 683
+display_number: S.Res. 683
+title: A resolution recognizing and commemorating the bicentennial of the State of
+  Illinois.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-11'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6881; text: CR S6825-6826)'
+last_action_date: '2018-10-11'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/683
+  gpo: https://api.congress.gov/v3/bill/115/sres/683/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/683/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2018-10-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6881; text: CR S6825-6826)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6881; text: CR S6825-6826)'
+  type: Floor
+  chamber: null
+- date: '2018-10-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

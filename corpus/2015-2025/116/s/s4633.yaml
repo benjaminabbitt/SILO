@@ -1,0 +1,39 @@
+bill_id: s4633-116
+congress: 116
+bill_type: s
+bill_number: 4633
+display_number: S. 4633
+title: Emergency Assistance for Rural Water Systems Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2020-09-21'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4633
+  gpo: https://api.congress.gov/v3/bill/116/s/4633/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4633/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2020-09-21'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

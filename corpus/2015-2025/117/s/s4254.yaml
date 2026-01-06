@@ -1,0 +1,80 @@
+bill_id: s4254-117
+congress: 117
+bill_type: s
+bill_number: 4254
+display_number: S. 4254
+title: Disclosing Foreign Influence in Lobbying Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-18'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-09-30'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4254
+  gpo: https://api.congress.gov/v3/bill/117/s/4254/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4254/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2022-09-30'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6049-6050; text: CR S6050)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 491.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-20'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-150.
+  type: Committee
+  chamber: senate
+- date: '2022-09-20'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-150.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-18'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

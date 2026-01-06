@@ -1,0 +1,39 @@
+bill_id: sres429-116
+congress: 116
+bill_type: sres
+bill_number: 429
+display_number: S.Res. 429
+title: A resolution recognizing the importance of the Civil Rights Act of 1866 and
+  the laws derived from the Civil Rights Act of 1866.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-18'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S6628)'
+last_action_date: '2019-11-18'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/429
+  gpo: https://api.congress.gov/v3/bill/116/sres/429/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/429/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2019-11-18'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S6628)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: s2210-114
+congress: 114
+bill_type: s
+bill_number: 2210
+display_number: S. 2210
+title: Veteran PEER Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-27'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-707.'
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2210
+  gpo: https://api.congress.gov/v3/bill/114/s/2210/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2210/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2015-10-27'
+  text: 'Read twice and referred to the Committee on Veterans'' Affairs. (Sponsor
+    introductory remarks on measure: CR S7547-7548, S7548-7549; text of measure as
+    introduced: CR S7548)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

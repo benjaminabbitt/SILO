@@ -1,0 +1,47 @@
+bill_id: sres290-116
+congress: 116
+bill_type: sres
+bill_number: 290
+display_number: S.Res. 290
+title: A resolution celebrating 50 years of environmental progress in the Cuyahoga
+  River Valley and Lake Erie.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-29'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5149; text: CR S5149)'
+last_action_date: '2019-07-29'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/290
+  gpo: https://api.congress.gov/v3/bill/116/sres/290/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/290/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2019-07-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5149; text: CR S5149)'
+  type: Floor
+  chamber: senate
+- date: '2019-07-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5149;
+    text: CR S5149)'
+  type: Floor
+  chamber: null
+- date: '2019-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,61 @@
+bill_id: sres95-115
+congress: 115
+bill_type: sres
+bill_number: 95
+display_number: S.Res. 95
+title: A resolution designating March 22, 2017, as "National Rehabilitation Counselors
+  Appreciation Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-23'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-03-28'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/95
+  gpo: https://api.congress.gov/v3/bill/115/sres/95/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/95/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2017-03-28'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-03-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-03-28'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2051)'
+  type: Discharge
+  chamber: senate
+- date: '2017-03-28'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2051)'
+  type: Committee
+  chamber: null
+- date: '2017-03-23'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1978-1979)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

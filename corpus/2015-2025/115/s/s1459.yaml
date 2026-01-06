@@ -1,0 +1,65 @@
+bill_id: s1459-115
+congress: 115
+bill_type: s
+bill_number: 1459
+display_number: S. 1459
+title: Fort Sumter and Fort Moultrie National Historical Park Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 509.
+last_action_date: '2018-07-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1459
+  gpo: https://api.congress.gov/v3/bill/115/s/1459/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1459/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2018-07-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 509.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-11'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 115-295.
+  type: Committee
+  chamber: senate
+- date: '2018-07-11'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute and an amendment to the title. With
+    written report No. 115-295.
+  type: Committee
+  chamber: null
+- date: '2018-05-17'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-07-19'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 115-417.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

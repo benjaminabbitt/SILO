@@ -1,0 +1,62 @@
+bill_id: sres97-114
+congress: 114
+bill_type: sres
+bill_number: 97
+display_number: S.Res. 97
+title: A resolution supporting the goals of International Women's Day.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-04'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (text: CR S2657-2658)'
+last_action_date: '2015-05-05'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/97
+  gpo: https://api.congress.gov/v3/bill/114/sres/97/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/97/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2015-05-05'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (text: CR S2657-2658)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-05'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(text: CR S2657-2658)'
+  type: Floor
+  chamber: null
+- date: '2015-05-05'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2656-2658)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-05'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-05-05'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-03-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1308-1309)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: s171-119
+congress: 119
+bill_type: s
+bill_number: 171
+display_number: S. 171
+title: A bill to remove the lesser prairie-chicken from the lists of threatened species
+  and endangered species published pursuant to the Endangered Species Act of 1973,
+  to amend that Act to exclude the lesser prairie-chicken from the authority of that
+  Act, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-21'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-01-21'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/171
+  gpo: https://api.congress.gov/v3/bill/119/s/171/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/171/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2025-01-21'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

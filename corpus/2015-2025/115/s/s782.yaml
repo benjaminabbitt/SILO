@@ -1,0 +1,164 @@
+bill_id: s782-115
+congress: 115
+bill_type: s
+bill_number: 782
+display_number: S. 782
+title: PROTECT Our Children Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-30'
+status: became_law
+latest_action: 'Became Public Law No: 115-82.'
+last_action_date: '2017-11-02'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/782
+  gpo: https://api.congress.gov/v3/bill/115/s/782/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/782/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-82.'
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-82.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-11-02'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-11-02'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-10-27'
+  text: Pursuant to the provisions of S. Con. Res. 28, enrollment corrections on S.
+    782 have been made.
+  type: Floor
+  chamber: null
+- date: '2017-10-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-10-26'
+  text: 'Senate agreed to the House amendment to the Senate bill by Unanimous Consent.
+    (consideration: CR S6859)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2017-10-26'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to the Senate bill by Unanimous Consent.(consideration: CR S6859)'
+  type: NotUsed
+  chamber: null
+- date: '2017-10-04'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2017-10-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 417 - 3 (Roll no. 550). (text: CR H7706)'
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 417 - 3 (Roll no. 550).(text:
+    CR H7706)'
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: 'Considered as unfinished business. (consideration: CR H7728)'
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 782.
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: 'Considered under suspension of the rules. (consideration: CR H7706-7709)'
+  type: Floor
+  chamber: null
+- date: '2017-10-03'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2017-06-20'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-06-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-06-15'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3547-3548; text: CR S3548)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-15'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3547-3548; text: CR S3548)'
+  type: Floor
+  chamber: null
+- date: '2017-06-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 122.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-06-08'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-06-08'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-30'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S2154)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

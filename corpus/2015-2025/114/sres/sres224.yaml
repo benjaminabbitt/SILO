@@ -1,0 +1,43 @@
+bill_id: sres224-114
+congress: 114
+bill_type: sres
+bill_number: 224
+display_number: S.Res. 224
+title: A resolution expressing the sense of the Senate that the area between the intersections
+  of International Drive, Northwest and Van Ness Street, Northwest and International
+  Drive, Northwest and International Place, Northwest in Washington, District of Columbia,
+  should be designated as "Liu Xiaobo Plaza".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text of measure as introduced: CR S5213)'
+last_action_date: '2015-07-21'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/224
+  gpo: https://api.congress.gov/v3/bill/114/sres/224/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/224/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2015-07-21'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text of measure as introduced: CR S5213)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

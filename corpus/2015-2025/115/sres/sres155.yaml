@@ -1,0 +1,42 @@
+bill_id: sres155-115
+congress: 115
+bill_type: sres
+bill_number: 155
+display_number: S.Res. 155
+title: A resolution expressing the sense of the Senate that the United States should
+  work in cooperation with the international community and continue to exercise global
+  leadership to address the causes and effects of climate change, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2776-2777)'
+last_action_date: '2017-05-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/155
+  gpo: https://api.congress.gov/v3/bill/115/sres/155/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/155/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-05-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2776-2777)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

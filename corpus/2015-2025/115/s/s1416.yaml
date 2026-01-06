@@ -1,0 +1,39 @@
+bill_id: s1416-115
+congress: 115
+bill_type: s
+bill_number: 1416
+display_number: S. 1416
+title: A bill to amend title 28, United States Code, to redefine the eastern and middle
+  judicial districts of North Carolina.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2017-06-22'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1416
+  gpo: https://api.congress.gov/v3/bill/115/s/1416/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1416/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2017-06-22'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

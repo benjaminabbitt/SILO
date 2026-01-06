@@ -1,0 +1,39 @@
+bill_id: s5017-116
+congress: 116
+bill_type: s
+bill_number: 5017
+display_number: S. 5017
+title: HEMP Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2020-12-15'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5017
+  gpo: https://api.congress.gov/v3/bill/116/s/5017/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5017/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2020-12-15'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

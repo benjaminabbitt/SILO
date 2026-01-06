@@ -1,0 +1,39 @@
+bill_id: s626-119
+congress: 119
+bill_type: s
+bill_number: 626
+display_number: S. 626
+title: SOCIAL MEDIA Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-02-19'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/626
+  gpo: https://api.congress.gov/v3/bill/119/s/626/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/626/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-02-19'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

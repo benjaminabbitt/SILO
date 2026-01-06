@@ -1,0 +1,45 @@
+bill_id: sres416-119
+congress: 119
+bill_type: sres
+bill_number: 416
+display_number: S.Res. 416
+title: A resolution expressing support for the designation of September 2025 as "Sickle
+  Cell Disease Awareness Month" in order to educate communities across the United
+  States about sickle cell disease and the need for research, early detection methods,
+  effective treatments, and preventative care programs with respect to complications
+  from sickle cell disease and conditions related to sickle cell disease.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-19'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6795)'
+last_action_date: '2025-09-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/416
+  gpo: https://api.congress.gov/v3/bill/119/sres/416/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/416/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2025-09-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6798; text: CR S6795)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null

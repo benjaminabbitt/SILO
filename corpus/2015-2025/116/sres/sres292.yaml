@@ -1,0 +1,41 @@
+bill_id: sres292-116
+congress: 116
+bill_type: sres
+bill_number: 292
+display_number: S.Res. 292
+title: A resolution calling on the Government of Cameroon and armed separatist groups
+  to respect the human rights of all Cameroonian citizens, to end all violence, and
+  to pursue an inclusive dialogue to resolve the conflict in the Northwest and Southwest
+  regions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S5201-5202)'
+last_action_date: '2019-07-30'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/292
+  gpo: https://api.congress.gov/v3/bill/116/sres/292/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2019-07-30'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5201-5202)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

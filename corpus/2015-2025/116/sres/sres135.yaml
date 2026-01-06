@@ -1,0 +1,72 @@
+bill_id: sres135-116
+congress: 116
+bill_type: sres
+bill_number: 135
+display_number: S.Res. 135
+title: A resolution expressing the gratitude and appreciation of the Senate for the
+  acts of heroism and valor by the members of the United States Armed Forces who participated
+  in the June 6, 1944, amphibious landing at Normandy, France, and commending those
+  individuals for leadership and bravery in an operation that helped bring an end
+  to World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-02'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S3199-3200; text: CR S3199-3200)'
+last_action_date: '2019-06-04'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 47
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/135
+  gpo: https://api.congress.gov/v3/bill/116/sres/135/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/135/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2019-06-04'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S3199-3200; text: CR S3199-3200)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-04'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S3199-3200; text:
+    CR S3199-3200)'
+  type: Floor
+  chamber: null
+- date: '2019-05-23'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 98.
+  type: Calendars
+  chamber: senate
+- date: '2019-05-23'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-05-23'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-05-22'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-04-02'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2193)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

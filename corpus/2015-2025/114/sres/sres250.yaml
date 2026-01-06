@@ -1,0 +1,49 @@
+bill_id: sres250-114
+congress: 114
+bill_type: sres
+bill_number: 250
+display_number: S.Res. 250
+title: A resolution relative to the death of Richard Schultz Schweiker, former United
+  States Senator for the Commonwealth of Pennsylvania.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-09'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6540; text as passed
+  Senate: CR S6537-6538)'
+last_action_date: '2015-09-09'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/250
+  gpo: https://api.congress.gov/v3/bill/114/sres/250/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/250/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2015-09-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6540; text as passed
+    Senate: CR S6537-6538)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6540; text as passed Senate: CR S6537-6538)'
+  type: Floor
+  chamber: null
+- date: '2015-09-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

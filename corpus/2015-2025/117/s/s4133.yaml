@@ -1,0 +1,39 @@
+bill_id: s4133-117
+congress: 117
+bill_type: s
+bill_number: 4133
+display_number: S. 4133
+title: Expedited Disability Insurance Payments for Terminally Ill Individuals Act
+  of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-05-04'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4133
+  gpo: https://api.congress.gov/v3/bill/117/s/4133/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4133/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2022-05-04'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

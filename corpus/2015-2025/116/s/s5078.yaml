@@ -1,0 +1,40 @@
+bill_id: s5078-116
+congress: 116
+bill_type: s
+bill_number: 5078
+display_number: S. 5078
+title: A bill to amend the CARES Act to extend the temporary relief from troubled
+  debt restructurings.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2020-12-21'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5078
+  gpo: https://api.congress.gov/v3/bill/116/s/5078/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5078/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2020-12-21'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s3616-116
+congress: 116
+bill_type: s
+bill_number: 3616
+display_number: S. 3616
+title: A bill to amend title 38, United States Code, to provide for the inclusion
+  of certain emblems on headstones and markers furnished for veterans by the Secretary
+  of Veterans Affairs, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-06'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2020-05-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3616
+  gpo: https://api.congress.gov/v3/bill/116/s/3616/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3616/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2020-05-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

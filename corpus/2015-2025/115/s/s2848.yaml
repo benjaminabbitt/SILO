@@ -1,0 +1,58 @@
+bill_id: s2848-115
+congress: 115
+bill_type: s
+bill_number: 2848
+display_number: S. 2848
+title: Fighting Opioid Abuse in Transportation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-15'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 491.
+last_action_date: '2018-06-27'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2848
+  gpo: https://api.congress.gov/v3/bill/115/s/2848/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2848/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2018-06-27'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 491.
+  type: Calendars
+  chamber: senate
+- date: '2018-06-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-286.
+  type: Committee
+  chamber: senate
+- date: '2018-06-27'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 115-286.
+  type: Committee
+  chamber: null
+- date: '2018-05-22'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-05-15'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

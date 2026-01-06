@@ -1,0 +1,64 @@
+bill_id: s1007-114
+congress: 114
+bill_type: s
+bill_number: 1007
+display_number: S. 1007
+title: A bill to amend the Dayton Aviation Heritage Preservation Act of 1992 to rename
+  a site of the Dayton Aviation Heritage National Historical Park.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-20'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 621.
+last_action_date: '2016-09-08'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1007
+  gpo: https://api.congress.gov/v3/bill/114/s/1007/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1007/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2016-09-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 621.
+  type: Calendars
+  chamber: senate
+- date: '2016-09-08'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment and an amendment to the title. With written report No. 114-346.
+  type: Committee
+  chamber: senate
+- date: '2016-09-08'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment and an amendment to the title. With written report No. 114-346.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-06-15'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 114-502.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-20'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

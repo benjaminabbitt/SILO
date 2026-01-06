@@ -1,0 +1,43 @@
+bill_id: sres391-115
+congress: 115
+bill_type: sres
+bill_number: 391
+display_number: S.Res. 391
+title: A resolution calling for the immediate extradition or rendering to the United
+  States of convicted felons William Morales, Joanne Chesimard, and all other fugitives
+  from justice who are receiving safe harbor in Cuba in order to escape prosecution
+  or confinement for criminal offenses committed in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-05'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S614)'
+last_action_date: '2018-02-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/391
+  gpo: https://api.congress.gov/v3/bill/115/sres/391/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/391/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2018-02-05'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S614)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

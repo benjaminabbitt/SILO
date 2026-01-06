@@ -1,0 +1,38 @@
+bill_id: s885-114
+congress: 114
+bill_type: s
+bill_number: 885
+display_number: S. 885
+title: National POW/MIA Remembrance Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-26'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2015-03-26'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/885
+  gpo: https://api.congress.gov/v3/bill/114/s/885/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/885/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2015-03-26'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

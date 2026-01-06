@@ -1,0 +1,39 @@
+bill_id: s2536-115
+congress: 115
+bill_type: s
+bill_number: 2536
+display_number: S. 2536
+title: Sunshine State Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2018-03-12'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2536
+  gpo: https://api.congress.gov/v3/bill/115/s/2536/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2536/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2018-03-12'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

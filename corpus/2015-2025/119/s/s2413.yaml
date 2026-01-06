@@ -1,0 +1,38 @@
+bill_id: s2413-119
+congress: 119
+bill_type: s
+bill_number: 2413
+display_number: S. 2413
+title: Justice for Victims of Illegal Alien Murders Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-23'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-07-23'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2413
+  gpo: https://api.congress.gov/v3/bill/119/s/2413/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2413/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-07-23'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

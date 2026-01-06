@@ -1,0 +1,40 @@
+bill_id: s3313-119
+congress: 119
+bill_type: s
+bill_number: 3313
+display_number: S. 3313
+title: A bill to require the Secretary of the Interior to issue a right-of-way for
+  an emergency exit on certain National Park Service land in the State of Virginia,
+  and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-02'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3313
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2025-12-02'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

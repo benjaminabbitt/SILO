@@ -1,0 +1,40 @@
+bill_id: s2330-119
+congress: 119
+bill_type: s
+bill_number: 2330
+display_number: S. 2330
+title: Preparing And Retaining All (PARA) Educators Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-17'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-07-17'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2330
+  gpo: https://api.congress.gov/v3/bill/119/s/2330/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2330/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-07-17'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s4657-116
+congress: 116
+bill_type: s
+bill_number: 4657
+display_number: S. 4657
+title: A bill to direct the Secretary of Veterans Affairs to designate one week each
+  year as "Buddy Check Week" for the purpose of outreach and education concerning
+  peer wellness checks for veterans, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-23'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2020-09-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4657
+  gpo: https://api.congress.gov/v3/bill/116/s/4657/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4657/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2020-09-23'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

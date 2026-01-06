@@ -1,0 +1,40 @@
+bill_id: sres22-116
+congress: 116
+bill_type: sres
+bill_number: 22
+display_number: S.Res. 22
+title: A resolution condemning the terrorist attack in Nairobi, Kenya on January 15,
+  2019, and offering sincere condolences to all of the victims, their families and
+  friends, and the people of Kenya.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-17'
+status: died_in_committee
+latest_action: Referred to the Committee on Foreign Relations.
+last_action_date: '2019-01-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/22
+  gpo: https://api.congress.gov/v3/bill/116/sres/22/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/22/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2019-01-17'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

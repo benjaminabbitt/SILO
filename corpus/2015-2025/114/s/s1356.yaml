@@ -1,0 +1,217 @@
+bill_id: s1356-114
+congress: 114
+bill_type: s
+bill_number: 1356
+display_number: S. 1356
+title: National Defense Authorization Act for Fiscal Year 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-14'
+status: became_law
+latest_action: 'Became Public Law No: 114-92.'
+last_action_date: '2015-11-25'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1356
+  gpo: https://api.congress.gov/v3/bill/114/s/1356/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1356/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-11-25'
+  text: 'Became Public Law No: 114-92.'
+  type: President
+  chamber: null
+- date: '2015-11-25'
+  text: 'Became Public Law No: 114-92.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-11-25'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-11-25'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-11-17'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-11-17'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-11-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Senate agreed to the House amendment to the Senate bill (S. 1356) by Yea-Nay
+    Vote. 91 - 3. Record Vote Number: 301. (text as Senate agree to the House amendment:
+    CR S7875)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2015-11-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to the Senate bill (S. 1356) by Yea-Nay Vote. 91 - 3. Record Vote Number: 301.(text
+    as Senate agree to the House amendment: CR S7875)'
+  type: NotUsed
+  chamber: null
+- date: '2015-11-10'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7875-7878)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-05'
+  text: Pursuant to the provisions of H. Con. Res. 90, enrollment corrections on S.
+    1356 have been made.
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2015-11-05'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 370 - 58 (Roll no. 618). (text: CR H7747-8123)'
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 370 - 58 (Roll no.
+    618).(text: CR H7747-8123)'
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1356.
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H7747-8129)'
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: Mr. Thornberry moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S2946; text
+    as passed Senate: CR S2946)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-14'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S2946; text as passed Senate: CR S2946)'
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-29'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-22'
+  text: 'Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. Hearings printed:
+    S.Hrg. 114-204, pt. 3.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-15'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Committee on Armed Services Senate Subcommittee on Emerging Threats and Capabilities.
+    Hearings held prior to introduction and/or referral. Hearings printed: S.Hrg.
+    114-204, pt. 5.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Committee on Armed Services Senate Subcommittee on Airland. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 4.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. Hearings printed:
+    S.Hrg. 114-204, pt. 3.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-25'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-19'
+  text: 'Committee on Armed Services Senate Subcommittee on Airland. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 4.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-18'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-11'
+  text: Committee on Armed Services Senate Subcommittee on Readiness and Management
+    Support. Hearings held prior to introduction and/or referral. 114-204, pt. 3.
+  type: Committee
+  chamber: senate
+- date: '2015-03-11'
+  text: 'Committee on Armed Services Senate Subcommittee on SeaPower. Hearings held
+    prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204, pt. 2.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Committee on Armed Services Senate Subcommittee on Strategic Forces. Hearings
+    held prior to introduction and/or referral. Hearings printed: S.Hrg. 114-204,
+    pt. 7.'
+  type: Committee
+  chamber: senate

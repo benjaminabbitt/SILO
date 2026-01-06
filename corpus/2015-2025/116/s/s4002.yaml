@@ -1,0 +1,40 @@
+bill_id: s4002-116
+congress: 116
+bill_type: s
+bill_number: 4002
+display_number: S. 4002
+title: Servicemember Student Loan Affordability Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-18'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Veterans'' Affairs. (text:
+  CR S3104)'
+last_action_date: '2020-06-18'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4002
+  gpo: https://api.congress.gov/v3/bill/116/s/4002/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4002/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2020-06-18'
+  text: 'Read twice and referred to the Committee on Veterans'' Affairs. (text: CR
+    S3104)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

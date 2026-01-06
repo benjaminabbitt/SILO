@@ -1,0 +1,39 @@
+bill_id: s3687-117
+congress: 117
+bill_type: s
+bill_number: 3687
+display_number: S. 3687
+title: Made in America Manufacturing Communities Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2022-02-17'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3687
+  gpo: https://api.congress.gov/v3/bill/117/s/3687/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3687/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2022-02-17'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

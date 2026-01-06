@@ -1,0 +1,39 @@
+bill_id: sres536-116
+congress: 116
+bill_type: sres
+bill_number: 536
+display_number: S.Res. 536
+title: A resolution recognizing the Baltic States of Estonia, Latvia, and Lithuania
+  on the 30th anniversary of the restoration of their independence.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-09'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1627)'
+last_action_date: '2020-03-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/536
+  gpo: https://api.congress.gov/v3/bill/116/sres/536/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/536/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2020-03-09'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1627)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

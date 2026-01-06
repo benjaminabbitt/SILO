@@ -1,0 +1,38 @@
+bill_id: sres136-119
+congress: 119
+bill_type: sres
+bill_number: 136
+display_number: S.Res. 136
+title: A resolution affirming the rule of law and the legitimacy of judicial review.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-25'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1837-1838)'
+last_action_date: '2025-03-25'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/136
+  gpo: https://api.congress.gov/v3/bill/119/sres/136/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/136/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-03-25'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1837-1838)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

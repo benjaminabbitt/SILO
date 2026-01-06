@@ -1,0 +1,42 @@
+bill_id: sres215-119
+congress: 119
+bill_type: sres
+bill_number: 215
+display_number: S.Res. 215
+title: A resolution expressing support for the designation of the week of May 12,
+  2025, through May 16, 2025 as "Veterans Affairs Research Week" to celebrate the
+  research, innovation, and significant contributions of the Department of Veterans
+  Affairs to improving the lives of countless veterans, people in the United States,
+  and individuals around the world.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-12'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Veterans'' Affairs. (text: CR S2864)'
+last_action_date: '2025-05-12'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/215
+  gpo: https://api.congress.gov/v3/bill/119/sres/215/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/215/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2025-05-12'
+  text: 'Referred to the Committee on Veterans'' Affairs. (text: CR S2864)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

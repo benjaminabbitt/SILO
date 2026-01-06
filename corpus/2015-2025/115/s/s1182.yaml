@@ -1,0 +1,203 @@
+bill_id: s1182-115
+congress: 115
+bill_type: s
+bill_number: 1182
+display_number: S. 1182
+title: National Flood Insurance Program Extension Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-18'
+status: became_law
+latest_action: 'Became Public Law No: 115-225.'
+last_action_date: '2018-07-31'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 76
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1182
+  gpo: https://api.congress.gov/v3/bill/115/s/1182/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1182/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Young, Todd [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: Y000064
+actions:
+- date: '2018-07-31'
+  text: 'Became Public Law No: 115-225.'
+  type: President
+  chamber: null
+- date: '2018-07-31'
+  text: 'Became Public Law No: 115-225.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-07-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-07-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-07-31'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-07-31'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-07-31'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-07-31'
+  text: 'Senate agreed to the House amendments to S. 1182 by Yea-Nay Vote. 86 - 12.
+    Record Vote Number: 173.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-07-31'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendments
+    to S. 1182 by Yea-Nay Vote. 86 - 12. Record Vote Number: 173.'
+  type: NotUsed
+  chamber: null
+- date: '2018-07-31'
+  text: Motion by Senator McConnell to concur in the House amendment to the text of
+    S. 1182 with an amendment (SA 3628) withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-31'
+  text: Motion by Senator McConnell to refer to Senate Committee on Banking, Housing,
+    and Urban Affairs the House message to accompany S. 1182 with instructions to
+    report back forthwith with the following amendment (SA 3630) withdrawn in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-31'
+  text: Cloture motion on the motion to concur in the House amendments to S.1182 withdrawn
+    by unanimous consent in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-31'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S5468)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-26'
+  text: Motion by Senator McConnell to refer to Senate Committee on Banking, Housing,
+    and Urban Affairs the House message to accompany S. 1182 with instructions to
+    report back forthwith with the following amendment (SA 3630) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-26'
+  text: Motion by Senator McConnell to concur in the House amendment to the text of
+    S. 1182 with an amendment (SA 3628) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-26'
+  text: Cloture motion on the motion to concur in the House amendments to S. 1182
+    presented in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-26'
+  text: Motion by Senator McConnell to concur in the House amendments to S. 1182 made
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-07-26'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5411-5412)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-25'
+  text: 'Message on House action received in Senate and at desk: House amendments
+    to Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-07-25'
+  text: The title of the measure was amended. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 366 - 52 (Roll no. 373).'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 366 - 52 (Roll no.
+    373).'
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: 'Considered as unfinished business. (consideration: CR H7199)'
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1182.
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: 'Considered under suspension of the rules. (consideration: CR H7125-7130;
+    text: CR H7125)'
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: Mr. Hensarling moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-08-04'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2017-08-03'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4892-4893)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-03'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-08-03'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-05-18'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

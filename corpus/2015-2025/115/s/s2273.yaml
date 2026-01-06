@@ -1,0 +1,105 @@
+bill_id: s2273-115
+congress: 115
+bill_type: s
+bill_number: 2273
+display_number: S. 2273
+title: A bill to extend the period during which vessels that are shorter than 79 feet
+  in length and fishing vessels are not required to have a permit for discharges incidental
+  to the normal operation of the vessel.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-21'
+status: became_law
+latest_action: 'Became Public Law No: 115-100.'
+last_action_date: '2018-01-03'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2273
+  gpo: https://api.congress.gov/v3/bill/115/s/2273/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2273/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2018-01-03'
+  text: 'Became Public Law No: 115-100.'
+  type: President
+  chamber: null
+- date: '2018-01-03'
+  text: 'Became Public Law No: 115-100.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-03'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-01-03'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-01-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-12-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: On passage Passed without objection.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Considered by unanimous consent.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Mr. Culberson asked unanimous consent to take from the Speaker's table and
+    consider.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S8278; text:
+    CR S8278)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S8278; text: CR S8278)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s1414-114
+congress: 114
+bill_type: s
+bill_number: 1414
+display_number: S. 1414
+title: Rhode Island Fishermen's Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S3240)'
+last_action_date: '2015-05-21'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1414
+  gpo: https://api.congress.gov/v3/bill/114/s/1414/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1414/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2015-05-21'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S3240)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,58 @@
+bill_id: s1008-118
+congress: 118
+bill_type: s
+bill_number: 1008
+display_number: S. 1008
+title: Setting Consumer Standards for Lithium-Ion Batteries Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-03-28'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 718.
+last_action_date: '2024-12-17'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/1008
+  gpo: https://api.congress.gov/v3/bill/118/s/1008/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/1008/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2024-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 718.
+  type: Calendars
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-12-17'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-07-31'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2023-03-28'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2023-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

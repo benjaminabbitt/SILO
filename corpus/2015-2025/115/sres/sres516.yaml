@@ -1,0 +1,47 @@
+bill_id: sres516-115
+congress: 115
+bill_type: sres
+bill_number: 516
+display_number: S.Res. 516
+title: A resolution designating the week of May 1 through May 7, 2018, as "National
+  Physical Education and Sport Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-17'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3778; text: CR S2775-2776)'
+last_action_date: '2018-05-17'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/516
+  gpo: https://api.congress.gov/v3/bill/115/sres/516/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/516/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-05-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3778; text: CR S2775-2776)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3778; text: CR S2775-2776)'
+  type: Floor
+  chamber: null
+- date: '2018-05-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

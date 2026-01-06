@@ -1,0 +1,43 @@
+bill_id: sconres23-114
+congress: 114
+bill_type: sconres
+bill_number: 23
+display_number: S.Con.Res. 23
+title: A concurrent resolution supporting the establishment of a bipartisan Museum
+  Study Commission to study the establishment of a National Museum of the American
+  People to tell the immigration and migration stories of all people of the United
+  States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced: CR S7222)'
+last_action_date: '2015-10-07'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/23
+  gpo: https://api.congress.gov/v3/bill/114/sconres/23/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/23/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2015-10-07'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced: CR S7222)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

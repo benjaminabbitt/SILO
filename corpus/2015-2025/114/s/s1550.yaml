@@ -1,0 +1,196 @@
+bill_id: s1550-114
+congress: 114
+bill_type: s
+bill_number: 1550
+display_number: S. 1550
+title: Program Management Improvement Accountability Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-10'
+status: became_law
+latest_action: 'Became Public Law No: 114-264.'
+last_action_date: '2016-12-14'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1550
+  gpo: https://api.congress.gov/v3/bill/114/s/1550/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1550/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-264.'
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-264.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-05'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-05'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-11-30'
+  text: Senate agreed to House amendment to Senate bill by Unanimous Consent.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-11-30'
+  text: 'Resolving differences -- Senate actions: Senate agreed to House amendment
+    to Senate bill by Unanimous Consent.'
+  type: NotUsed
+  chamber: null
+- date: '2016-11-30'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2016-09-26'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-09-22'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 404 - 11 (Roll no. 550). (text: CR 09/20/2016
+    H5668-5669)'
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 404 - 11 (Roll no.
+    550).(text: CR 09/20/2016 H5668-5669)'
+  type: Floor
+  chamber: null
+- date: '2016-09-22'
+  text: 'Considered as unfinished business. (consideration: CR H5839)'
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1550.
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: 'Considered under suspension of the rules. (consideration: CR H5668-5670)'
+  type: Floor
+  chamber: null
+- date: '2016-09-20'
+  text: Mr. Carter (GA) moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: Placed on the Union Calendar, Calendar No. 495.
+  type: Calendars
+  chamber: null
+- date: '2016-06-21'
+  text: Reported (Amended) by the Committee on Oversight and Government Reform. H.
+    Rept. 114-637.
+  type: Committee
+  chamber: null
+- date: '2016-06-21'
+  text: Reported (Amended) by the Committee on Oversight and Government Reform. H.
+    Rept. 114-637.
+  type: Committee
+  chamber: null
+- date: '2016-05-17'
+  text: Ordered to be Reported (Amended) by Voice Vote.
+  type: Committee
+  chamber: null
+- date: '2016-05-17'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2015-11-30'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-11-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S8172-8173)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S8172-8173)'
+  type: Floor
+  chamber: null
+- date: '2015-11-19'
+  text: 'The committee substitute as amended agreed to by Unanimous Consent. (text
+    of committee substitute as amended: CR S8171-8172)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S8171-8173)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 288.
+  type: Calendars
+  chamber: senate
+- date: '2015-11-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    114-162.
+  type: Committee
+  chamber: senate
+- date: '2015-11-03'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. With written report No.
+    114-162.
+  type: Committee
+  chamber: null
+- date: '2015-06-24'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-10'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

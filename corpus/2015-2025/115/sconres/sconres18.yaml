@@ -1,0 +1,42 @@
+bill_id: sconres18-115
+congress: 115
+bill_type: sconres
+bill_number: 18
+display_number: S.Con.Res. 18
+title: A concurrent resolution honoring David Americo Ortiz Arias, the 3-time World
+  Series Champion Major League Baseball player who played for the Minnesota Twins
+  and the Boston Red Sox for a combined 20 seasons.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S3736-3737)'
+last_action_date: '2017-06-22'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/18
+  gpo: https://api.congress.gov/v3/bill/115/sconres/18/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/18/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2017-06-22'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S3736-3737)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

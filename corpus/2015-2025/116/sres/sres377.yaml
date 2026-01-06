@@ -1,0 +1,60 @@
+bill_id: sres377-116
+congress: 116
+bill_type: sres
+bill_number: 377
+display_number: S.Res. 377
+title: A resolution designating October 30, 2019, as a national day of remembrance
+  for the workers of the nuclear weapons program of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-24'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 10/24/2019 CR S6160)'
+last_action_date: '2019-10-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/377
+  gpo: https://api.congress.gov/v3/bill/116/sres/377/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/377/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2019-10-30'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 10/24/2019 CR S6160)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-30'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 10/24/2019 CR S6160)'
+  type: Floor
+  chamber: null
+- date: '2019-10-30'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6307)'
+  type: Discharge
+  chamber: senate
+- date: '2019-10-30'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6307)'
+  type: Committee
+  chamber: null
+- date: '2019-10-24'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

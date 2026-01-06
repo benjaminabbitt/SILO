@@ -1,0 +1,174 @@
+bill_id: s304-114
+congress: 114
+bill_type: s
+bill_number: 304
+display_number: S. 304
+title: Motor Vehicle Safety Whistleblower Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-29'
+status: passed_both
+latest_action: 'Message on House action received in Senate and at desk: House amendment
+  to Senate bill.'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/304
+  gpo: https://api.congress.gov/v3/bill/114/s/304/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/304/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-07-14'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-07-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'On passage Passed by the Yeas and Nays: 245 - 182 (Roll no. 443). (text:
+    CR H4844-4845)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 245 -
+    182 (Roll no. 443).(text: CR H4844-4845)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'On motion to recommit with instructions Failed by the Yeas and Nays: 182
+    - 244 (Roll no. 442).'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Considered as unfinished business. (consideration: CR H4866)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the motion to recommit
+    with instructions, the Chair put the question on agreeing to the motion, and by
+    voice vote, announced that the nays had prevailed. Ms. Wasserman Shultz demanded
+    the yeas and nays and the Chair postponed further proceedings on the motion until
+    a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the motion to recommit
+    with instructions, pending the reservation of a point of order. The instructions
+    contained in the motion seek to require the bill to be reported back to the House
+    with an amendment to add a section to the bill prohibiting the provisions of section
+    3 from applying to the extent that such provisions would reduce access to health
+    care services to prevent, prepare for, or respond to the Zika virus. The reservation
+    was subsequently withdrawn.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Ms. Wasserman Schultz moved to recommit with instructions to the Committee
+    on Energy and Commerce. (consideration: CR H4859; text: CR H4859)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: DEBATE - The House proceeded with one hour of debate on S. 304.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: Previous question shall be considered as ordered without intervening motions
+    except motion to recommit with or without instructions. Provides for consideration
+    of the Senate amendment to the House amendment to S. 764. The resolution makes
+    in order a motion that the House agree to the Senate amendment to the House amendment
+    to S. 764.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: 'Considered under the provisions of rule H. Res. 822. (consideration: CR H4844-4860)'
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: ORDER OF PROCEDURE - Mrs. Blackburn asked unanimous consent that the question
+    of adopting a motion to recommit on S. 304 may be subject to postponement as though
+    under clause 8 of rule 20. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-07-13'
+  text: Rule H. Res. 822 passed House.
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: Rules Committee Resolution H. Res. 822 Reported to House. Previous question
+    shall be considered as ordered without intervening motions except motion to recommit
+    with or without instructions. Provides for consideration of the Senate amendment
+    to the House amendment to S. 764. The resolution makes in order a motion that
+    the House agree to the Senate amendment to the House amendment to S. 764.
+  type: Floor
+  chamber: null
+- date: '2015-05-01'
+  text: Referred to the Subcommittee on Commerce, Manufacturing, and Trade.
+  type: Committee
+  chamber: null
+- date: '2015-04-29'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-04-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-04-28'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S2487-2488; text as passed Senate: CR S2487-2488)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-28'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S2487-2488; text as passed Senate: CR S2487-2488)'
+  type: Floor
+  chamber: null
+- date: '2015-04-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 36.
+  type: Calendars
+  chamber: senate
+- date: '2015-04-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-13.
+  type: Committee
+  chamber: senate
+- date: '2015-04-13'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    with an amendment in the nature of a substitute. With written report No. 114-13.
+  type: Committee
+  chamber: null
+- date: '2015-02-26'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-01-29'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S655-656)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

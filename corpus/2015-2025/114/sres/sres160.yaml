@@ -1,0 +1,50 @@
+bill_id: sres160-114
+congress: 114
+bill_type: sres
+bill_number: 160
+display_number: S.Res. 160
+title: A resolution expressing the sense of the Senate that public servants should
+  be commended for their dedication and continued service to the United States during
+  Public Service Recognition Week.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2589; text as passed
+  Senate: CR S2580-2581)'
+last_action_date: '2015-04-30'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/160
+  gpo: https://api.congress.gov/v3/bill/114/sres/160/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/160/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2015-04-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2589; text as passed
+    Senate: CR S2580-2581)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2589; text as passed Senate: CR S2580-2581)'
+  type: Floor
+  chamber: null
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

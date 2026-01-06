@@ -1,0 +1,40 @@
+bill_id: s92-115
+congress: 115
+bill_type: s
+bill_number: 92
+display_number: S. 92
+title: Safe and Affordable Drugs from Canada Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2017-01-10'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/92
+  gpo: https://api.congress.gov/v3/bill/115/s/92/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/92/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2017-01-10'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

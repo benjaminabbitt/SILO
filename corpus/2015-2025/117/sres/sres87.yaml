@@ -1,0 +1,41 @@
+bill_id: sres87-117
+congress: 117
+bill_type: sres
+bill_number: 87
+display_number: S.Res. 87
+title: A resolution recognizing that the United States needs a Marshall Plan for Moms
+  in order to revitalize and restore mothers in the workforce.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-03'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S1030-1031)'
+last_action_date: '2021-03-03'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/87
+  gpo: https://api.congress.gov/v3/bill/117/sres/87/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/87/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-03-03'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S1030-1031)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

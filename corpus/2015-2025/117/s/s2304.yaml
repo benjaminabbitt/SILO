@@ -1,0 +1,38 @@
+bill_id: s2304-117
+congress: 117
+bill_type: s
+bill_number: 2304
+display_number: S. 2304
+title: DTC Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text: CR S4780-4781)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2304
+  gpo: https://api.congress.gov/v3/bill/117/s/2304/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2304/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2021-06-24'
+  text: 'Read twice and referred to the Committee on Finance. (text: CR S4780-4781)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

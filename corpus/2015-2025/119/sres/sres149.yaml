@@ -1,0 +1,57 @@
+bill_id: sres149-119
+congress: 119
+bill_type: sres
+bill_number: 149
+display_number: S.Res. 149
+title: A resolution designating April 2025 as "Second Chance Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-01'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S2610; text: 3/31/2025 CR S2096)'
+last_action_date: '2025-04-28'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/149
+  gpo: https://api.congress.gov/v3/bill/119/sres/149/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/149/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-04-28'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S2610; text: 3/31/2025 CR S2096)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-04-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-04-28'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-04-01'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

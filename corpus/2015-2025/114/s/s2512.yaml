@@ -1,0 +1,134 @@
+bill_id: s2512-114
+congress: 114
+bill_type: s
+bill_number: 2512
+display_number: S. 2512
+title: Adding Zika Virus to the FDA Priority Review Voucher Program Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-08'
+status: became_law
+latest_action: 'Became Public Law No: 114-146.'
+last_action_date: '2016-04-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2512
+  gpo: https://api.congress.gov/v3/bill/114/s/2512/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2512/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Franken, Al [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: F000457
+actions:
+- date: '2016-04-19'
+  text: 'Became Public Law No: 114-146.'
+  type: President
+  chamber: null
+- date: '2016-04-19'
+  text: 'Became Public Law No: 114-146.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-04-19'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-04-19'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-04-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-04-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-04-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-04-12'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1602)'
+  type: Floor
+  chamber: null
+- date: '2016-04-12'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1602)'
+  type: Floor
+  chamber: null
+- date: '2016-04-12'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2512.
+  type: Floor
+  chamber: null
+- date: '2016-04-12'
+  text: 'Considered under suspension of the rules. (consideration: CR H1602-1605)'
+  type: Floor
+  chamber: null
+- date: '2016-04-12'
+  text: Mrs. Brooks (IN) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-03-25'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2016-03-21'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2016-03-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-03-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S1606-1607; text as passed Senate: CR S1606)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S1606-1607; text as passed Senate: CR S1606)'
+  type: Floor
+  chamber: null
+- date: '2016-03-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 389.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-15'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-03-15'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-03-09'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-02-08'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

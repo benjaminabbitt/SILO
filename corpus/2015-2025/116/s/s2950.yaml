@@ -1,0 +1,58 @@
+bill_id: s2950-116
+congress: 116
+bill_type: s
+bill_number: 2950
+display_number: S. 2950
+title: Veterans Burn Pits Exposure Recognition Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 542.
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2950
+  gpo: https://api.congress.gov/v3/bill/116/s/2950/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2950/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2020-09-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 542.
+  type: Calendars
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-08-05'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-11-21'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

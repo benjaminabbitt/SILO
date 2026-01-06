@@ -1,0 +1,51 @@
+bill_id: s1100-114
+congress: 114
+bill_type: s
+bill_number: 1100
+display_number: S. 1100
+title: Prescribed Burn Approval Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-27'
+status: died_on_floor
+latest_action: 'Committee on Agriculture, Nutrition, and Forestry. Hearings held.
+  Hearings printed: S.Hrg. 114-154.'
+last_action_date: '2015-07-16'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1100
+  gpo: https://api.congress.gov/v3/bill/114/s/1100/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1100/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2015-07-16'
+  text: 'Committee on Agriculture, Nutrition, and Forestry. Hearings held. Hearings
+    printed: S.Hrg. 114-154.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-27'
+  text: Read twice and referred sequentially to the Committee on Agriculture, Nutrition,
+    and Forestry by unanimous consent with instructions that if the bill is reported
+    by that Committee, the bill be referred to the Committee on Energy and Natural
+    Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

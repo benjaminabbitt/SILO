@@ -1,0 +1,49 @@
+bill_id: sres163-114
+congress: 114
+bill_type: sres
+bill_number: 163
+display_number: S.Res. 163
+title: A resolution expressing the sense of the Senate on the humanitarian catastrophe
+  caused by the April 25, 2015, earthquake in Nepal.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2589; text as passed
+  Senate: CR S2581-2582)'
+last_action_date: '2015-04-30'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/163
+  gpo: https://api.congress.gov/v3/bill/114/sres/163/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/163/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-04-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2589; text as passed
+    Senate: CR S2581-2582)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2589; text as passed Senate: CR S2581-2582)'
+  type: Floor
+  chamber: null
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s2269-114
+congress: 114
+bill_type: s
+bill_number: 2269
+display_number: S. 2269
+title: Government Transformation Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2015-11-10'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2269
+  gpo: https://api.congress.gov/v3/bill/114/s/2269/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2269/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kirk, Mark Steven [R-IL]
+  party: R
+  state: IL
+  district: null
+  bioguide_id: K000360
+actions:
+- date: '2015-11-10'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

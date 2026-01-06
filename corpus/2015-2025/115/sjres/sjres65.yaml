@@ -1,0 +1,49 @@
+bill_id: sjres65-115
+congress: 115
+bill_type: sjres
+bill_number: 65
+display_number: S.J.Res. 65
+title: A joint resolution relating to the disapproval of the proposed export to the
+  Government of the Kingdom of Bahrain of certain defense articles and services.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-10-10'
+status: died_in_committee
+latest_action: 'Motion to discharge Senate Committee on Foreign Relations tabled by
+  Yea-Nay Vote. 77 - 21. Record Vote Number: 243.'
+last_action_date: '2018-11-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/65
+  gpo: https://api.congress.gov/v3/bill/115/sjres/65/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sjres/65/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2018-11-15'
+  text: 'Motion to discharge Senate Committee on Foreign Relations tabled by Yea-Nay
+    Vote. 77 - 21. Record Vote Number: 243.'
+  type: Discharge
+  chamber: senate
+- date: '2018-11-15'
+  text: Motion to discharge Senate Committee on Foreign Relations made.
+  type: Discharge
+  chamber: senate
+- date: '2018-10-10'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-10-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,45 @@
+bill_id: sres411-116
+congress: 116
+bill_type: sres
+bill_number: 411
+display_number: S.Res. 411
+title: A resolution affirming that States maintain primacy for the regulation of hydraulic
+  fracturing for oil and natural gas production on State and private lands, that the
+  President has no authority to declare a moratorium on the use of hydraulic fracturing
+  on State and private lands, and that the President should not attempt to declare
+  a moratorium on the use of hydraulic fracturing on Federal lands (including the
+  Outer Continental Shelf) or lands held in trust for an Indian Tribe, unless the
+  moratorium is authorized by an Act of Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text:
+  CR S6480)'
+last_action_date: '2019-11-07'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/411
+  gpo: https://api.congress.gov/v3/bill/116/sres/411/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/411/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2019-11-07'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text: CR S6480)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-11-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

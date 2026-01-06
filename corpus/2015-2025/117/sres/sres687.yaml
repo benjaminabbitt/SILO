@@ -1,0 +1,40 @@
+bill_id: sres687-117
+congress: 117
+bill_type: sres
+bill_number: 687
+display_number: S.Res. 687
+title: A resolution amending rule XLIV of the Standing Rules of the Senate to include
+  amendments of the House of Representatives in the requirements for identifying spending
+  items, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text: CR S3079)'
+last_action_date: '2022-06-22'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/687
+  gpo: https://api.congress.gov/v3/bill/117/sres/687/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/687/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-06-22'
+  text: 'Referred to the Committee on Rules and Administration. (text: CR S3079)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

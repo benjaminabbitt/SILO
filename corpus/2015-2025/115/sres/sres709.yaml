@@ -1,0 +1,61 @@
+bill_id: sres709-115
+congress: 115
+bill_type: sres
+bill_number: 709
+display_number: S.Res. 709
+title: A resolution condemning Russia's provocative actions in the Kerch Strait against
+  the Ukrainian navy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-27'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-11-29'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 55
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/709
+  gpo: https://api.congress.gov/v3/bill/115/sres/709/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/709/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2018-11-29'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-11-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-11-29'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S7247)'
+  type: Discharge
+  chamber: senate
+- date: '2018-11-29'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S7247)'
+  type: Committee
+  chamber: null
+- date: '2018-11-27'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S7138)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s1066-119
+congress: 119
+bill_type: s
+bill_number: 1066
+display_number: S. 1066
+title: Highway Funding Flexibility Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-13'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-03-13'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1066
+  gpo: https://api.congress.gov/v3/bill/119/s/1066/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1066/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lummis, Cynthia M. [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: L000571
+actions:
+- date: '2025-03-13'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

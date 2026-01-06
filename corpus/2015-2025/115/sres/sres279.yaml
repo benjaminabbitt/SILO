@@ -1,0 +1,75 @@
+bill_id: sres279-115
+congress: 115
+bill_type: sres
+bill_number: 279
+display_number: S.Res. 279
+title: A resolution reaffirming the commitment of the United States to promote democracy,
+  human rights, and the rule of law in Cambodia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-03'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (text: CR S7309-7310)'
+last_action_date: '2017-11-16'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/279
+  gpo: https://api.congress.gov/v3/bill/115/sres/279/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/279/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCain, John [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: M000303
+actions:
+- date: '2017-11-16'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (text: CR S7309-7310)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(text: CR S7309-7310)'
+  type: Floor
+  chamber: null
+- date: '2017-11-16'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7308-7310;
+    text of measure as reported: CR S7308-7309)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 257.
+  type: Calendars
+  chamber: senate
+- date: '2017-11-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-11-01'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-10-26'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-10-03'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6290-6291)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-10-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

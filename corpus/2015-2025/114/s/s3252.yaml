@@ -1,0 +1,40 @@
+bill_id: s3252-114
+congress: 114
+bill_type: s
+bill_number: 3252
+display_number: S. 3252
+title: Automatic Voter Registration Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Rules and Administration.
+  (Sponsor introductory remarks on measure: CR S5168-5169)'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3252
+  gpo: https://api.congress.gov/v3/bill/114/s/3252/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3252/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2016-07-14'
+  text: 'Read twice and referred to the Committee on Rules and Administration. (Sponsor
+    introductory remarks on measure: CR S5168-5169)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,50 @@
+bill_id: sres305-115
+congress: 115
+bill_type: sres
+bill_number: 305
+display_number: S.Res. 305
+title: A resolution recognizing the month of October 2017 as Filipino American History
+  Month and celebrating the history and culture of Filipino Americans and their immense
+  contributions to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6820; text as passed
+  Senate: CR S6819)'
+last_action_date: '2017-10-25'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/305
+  gpo: https://api.congress.gov/v3/bill/115/sres/305/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/305/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-10-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6820; text as passed
+    Senate: CR S6819)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6820; text as passed Senate: CR S6819)'
+  type: Floor
+  chamber: null
+- date: '2017-10-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

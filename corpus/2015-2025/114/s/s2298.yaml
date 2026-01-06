@@ -1,0 +1,42 @@
+bill_id: s2298-114
+congress: 114
+bill_type: s
+bill_number: 2298
+display_number: S. 2298
+title: Mens Rea Reform Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-18'
+status: died_in_committee
+latest_action: Committee on the Judiciary. Hearings held.
+last_action_date: '2016-01-20'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2298
+  gpo: https://api.congress.gov/v3/bill/114/s/2298/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2298/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2016-01-20'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2015-11-18'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

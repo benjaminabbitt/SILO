@@ -1,0 +1,40 @@
+bill_id: s4169-116
+congress: 116
+bill_type: s
+bill_number: 4169
+display_number: S. 4169
+title: National Commission on United States Counterterrorism Policy Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4169
+  gpo: https://api.congress.gov/v3/bill/116/s/4169/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4169/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2020-07-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

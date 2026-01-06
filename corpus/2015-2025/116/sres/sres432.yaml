@@ -1,0 +1,46 @@
+bill_id: sres432-116
+congress: 116
+bill_type: sres
+bill_number: 432
+display_number: S.Res. 432
+title: A resolution designating November 2019 as "National College Application Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6679; text: CR S6675)'
+last_action_date: '2019-11-19'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/432
+  gpo: https://api.congress.gov/v3/bill/116/sres/432/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2019-11-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6679; text: CR S6675)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6679; text: CR S6675)'
+  type: Floor
+  chamber: null
+- date: '2019-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

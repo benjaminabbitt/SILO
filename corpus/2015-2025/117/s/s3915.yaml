@@ -1,0 +1,48 @@
+bill_id: s3915-117
+congress: 117
+bill_type: s
+bill_number: 3915
+display_number: S. 3915
+title: Mining Schools Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-24'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 117-523.'
+last_action_date: '2022-12-01'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3915
+  gpo: https://api.congress.gov/v3/bill/117/s/3915/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3915/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2022-12-01'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 117-523.'
+  type: Committee
+  chamber: senate
+- date: '2022-03-24'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2022-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

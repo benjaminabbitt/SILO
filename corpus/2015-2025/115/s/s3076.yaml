@@ -1,0 +1,41 @@
+bill_id: s3076-115
+congress: 115
+bill_type: s
+bill_number: 3076
+display_number: S. 3076
+title: National Commission of the Federal Response to Natural Disasters in Puerto
+  Rico Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2018-06-14'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3076
+  gpo: https://api.congress.gov/v3/bill/115/s/3076/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3076/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2018-06-14'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

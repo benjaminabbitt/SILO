@@ -1,0 +1,38 @@
+bill_id: s1445-114
+congress: 114
+bill_type: s
+bill_number: 1445
+display_number: S. 1445
+title: Microloan Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+last_action_date: '2015-05-21'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1445
+  gpo: https://api.congress.gov/v3/bill/114/s/1445/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1445/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2015-05-21'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

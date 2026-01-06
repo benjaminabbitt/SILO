@@ -1,0 +1,62 @@
+bill_id: sres527-117
+congress: 117
+bill_type: sres
+bill_number: 527
+display_number: S.Res. 527
+title: A resolution designating the week of February 12 through February 19, 2022,
+  as "National Entrepreneurship Week" to recognize the importance and contributions
+  of entrepreneurs and startups to the economic prosperity of the United States and
+  the well-being of every community across the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-17'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 2/17/2022 CR S796)'
+last_action_date: '2022-03-02'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/527
+  gpo: https://api.congress.gov/v3/bill/117/sres/527/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2022-03-02'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 2/17/2022 CR S796)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-02'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 2/17/2022 CR S796)'
+  type: Floor
+  chamber: null
+- date: '2022-03-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S958-959)'
+  type: Discharge
+  chamber: senate
+- date: '2022-03-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S958-959)'
+  type: Committee
+  chamber: null
+- date: '2022-02-17'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S796)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

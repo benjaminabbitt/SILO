@@ -1,0 +1,39 @@
+bill_id: s3437-114
+congress: 114
+bill_type: s
+bill_number: 3437
+display_number: S. 3437
+title: A bill to establish a procedure for the conveyance of certain Federal property
+  around the Dickinson Reservoir in the State of North Dakota.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2016-09-28'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3437
+  gpo: https://api.congress.gov/v3/bill/114/s/3437/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3437/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2016-09-28'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

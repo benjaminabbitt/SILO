@@ -1,0 +1,40 @@
+bill_id: s2374-117
+congress: 117
+bill_type: s
+bill_number: 2374
+display_number: S. 2374
+title: A bill to impose sanctions with respect to the Supreme Leader of the Islamic
+  Republic of Iran, Ayatollah Ali Khamenei, and Sayyud Ebrahim Raisol-Sadati, who
+  was elected president of the Islamic Republic of Iran in the 2021 presidential election.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2021-07-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2374
+  gpo: https://api.congress.gov/v3/bill/117/s/2374/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2374/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2021-07-15'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

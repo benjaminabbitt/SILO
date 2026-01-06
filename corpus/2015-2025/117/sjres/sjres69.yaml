@@ -1,0 +1,40 @@
+bill_id: sjres69-117
+congress: 117
+bill_type: sjres
+bill_number: 69
+display_number: S.J.Res. 69
+title: A joint resolution proposing an amendment to the Constitution of the United
+  States to abolish the electoral college and to provide for the direct election of
+  the President and Vice President of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2022-12-15'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/69
+  gpo: https://api.congress.gov/v3/bill/117/sjres/69/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/69/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2022-12-15'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

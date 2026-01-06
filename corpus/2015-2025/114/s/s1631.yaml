@@ -1,0 +1,38 @@
+bill_id: s1631-114
+congress: 114
+bill_type: s
+bill_number: 1631
+display_number: S. 1631
+title: Keep Our Pension Promises Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2015-06-18'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1631
+  gpo: https://api.congress.gov/v3/bill/114/s/1631/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1631/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2015-06-18'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

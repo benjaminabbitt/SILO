@@ -1,0 +1,39 @@
+bill_id: s255-119
+congress: 119
+bill_type: s
+bill_number: 255
+display_number: S. 255
+title: Archie Cavanaugh Migratory Bird Treaty Amendment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-24'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2025-01-24'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/255
+  gpo: https://api.congress.gov/v3/bill/119/s/255/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/255/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-01-24'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

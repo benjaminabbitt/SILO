@@ -1,0 +1,50 @@
+bill_id: sres215-114
+congress: 114
+bill_type: sres
+bill_number: 215
+display_number: S.Res. 215
+title: A resolution designating the month of June 2015 as "National Post-Traumatic
+  Stress Disorder Awareness Month" and June 27, 2015, as "National Post-Traumatic
+  Stress Disorder Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4657; text as passed
+  Senate: CR S4654)'
+last_action_date: '2015-06-25'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/215
+  gpo: https://api.congress.gov/v3/bill/114/sres/215/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/215/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2015-06-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4657; text as passed
+    Senate: CR S4654)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4657; text as passed Senate: CR S4654)'
+  type: Floor
+  chamber: null
+- date: '2015-06-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

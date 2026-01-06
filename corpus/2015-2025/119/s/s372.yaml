@@ -1,0 +1,40 @@
+bill_id: s372-119
+congress: 119
+bill_type: s
+bill_number: 372
+display_number: S. 372
+title: Investing in Community Resilience Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-02-03'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/372
+  gpo: https://api.congress.gov/v3/bill/119/s/372/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/372/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2025-02-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

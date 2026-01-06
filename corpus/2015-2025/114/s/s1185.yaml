@@ -1,0 +1,40 @@
+bill_id: s1185-114
+congress: 114
+bill_type: s
+bill_number: 1185
+display_number: S. 1185
+title: Educating Tomorrow's Engineers Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2015-05-04'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1185
+  gpo: https://api.congress.gov/v3/bill/114/s/1185/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1185/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2015-05-04'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

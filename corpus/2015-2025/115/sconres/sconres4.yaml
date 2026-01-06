@@ -1,0 +1,43 @@
+bill_id: sconres4-115
+congress: 115
+bill_type: sconres
+bill_number: 4
+display_number: S.Con.Res. 4
+title: A concurrent resolution clarifying any potential misunderstanding as to whether
+  actions taken by President-elect Donald Trump constitute a violation of the Emoluments
+  Clause, and calling on President-elect Trump to divest his interest in, and sever
+  his relationship to, the Trump Organization.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (Sponsor introductory remarks on measure: CR S62-65)'
+last_action_date: '2017-01-04'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/4
+  gpo: https://api.congress.gov/v3/bill/115/sconres/4/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sconres/4/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-01-04'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (Sponsor introductory remarks on measure: CR S62-65)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

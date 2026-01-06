@@ -1,0 +1,43 @@
+bill_id: s1475-117
+congress: 117
+bill_type: s
+bill_number: 1475
+display_number: S. 1475
+title: Livestock Regulatory Protection Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-29'
+status: died_in_committee
+latest_action: Committee on Environment and Public Works. Hearings held.
+last_action_date: '2022-09-07'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1475
+  gpo: https://api.congress.gov/v3/bill/117/s/1475/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1475/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-09-07'
+  text: Committee on Environment and Public Works. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-04-29'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text: CR S2361-2362; Sponsor introductory remarks on measure: CR S2361-2362)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

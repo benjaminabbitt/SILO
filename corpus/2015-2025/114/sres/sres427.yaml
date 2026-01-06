@@ -1,0 +1,48 @@
+bill_id: sres427-114
+congress: 114
+bill_type: sres
+bill_number: 427
+display_number: S.Res. 427
+title: A resolution designating April 2016 as "Financial Literacy Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2107; text as passed
+  Senate: CR S2102)'
+last_action_date: '2016-04-14'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/427
+  gpo: https://api.congress.gov/v3/bill/114/sres/427/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/427/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2016-04-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2107; text as passed
+    Senate: CR S2102)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2107; text as passed Senate: CR S2102)'
+  type: Floor
+  chamber: null
+- date: '2016-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

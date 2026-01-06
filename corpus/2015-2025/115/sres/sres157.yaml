@@ -1,0 +1,43 @@
+bill_id: sres157-115
+congress: 115
+bill_type: sres
+bill_number: 157
+display_number: S.Res. 157
+title: A resolution recognizing that for 50 years, the Association of South East Asian
+  Nations (ASEAN) and its ten members-Brunei, Cambodia, Indonesia, Laos, Malaysia,
+  Myanmar, the Philippines, Singapore, Thailand, and Vietnam-have worked toward stability,
+  prosperity, and peace in Southeast Asia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2778-2780)'
+last_action_date: '2017-05-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/157
+  gpo: https://api.congress.gov/v3/bill/115/sres/157/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/157/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-05-04'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2778-2780)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

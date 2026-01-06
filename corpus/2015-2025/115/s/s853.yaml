@@ -1,0 +1,38 @@
+bill_id: s853-115
+congress: 115
+bill_type: s
+bill_number: 853
+display_number: S. 853
+title: Combating Global Corruption Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2017-04-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/853
+  gpo: https://api.congress.gov/v3/bill/115/s/853/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/853/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2017-04-05'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

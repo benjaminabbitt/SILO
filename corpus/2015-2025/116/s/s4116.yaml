@@ -1,0 +1,101 @@
+bill_id: s4116-116
+congress: 116
+bill_type: s
+bill_number: 4116
+display_number: S. 4116
+title: A bill to extend the authority for commitments for the paycheck protection
+  program and separate amounts authorized for other loans under section 7(a) of the
+  Small Business Act, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-30'
+status: became_law
+latest_action: 'Became Public Law No: 116-147.'
+last_action_date: '2020-07-04'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4116
+  gpo: https://api.congress.gov/v3/bill/116/s/4116/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4116/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2020-07-04'
+  text: 'Became Public Law No: 116-147.'
+  type: President
+  chamber: null
+- date: '2020-07-04'
+  text: 'Became Public Law No: 116-147.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-04'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-07-04'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-02'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-07-02'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-07-01'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: 'On passage Passed without objection. (text: CR H3044)'
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H3044)'
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: Ms. Craig asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: 'Considered by unanimous consent. (consideration: CR H3044)'
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-07-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-06-30'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S4024; text:
+    CR S4024)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-30'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S4024; text: CR S4024)'
+  type: Floor
+  chamber: null
+- date: '2020-06-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

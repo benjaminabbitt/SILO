@@ -1,0 +1,132 @@
+bill_id: s831-115
+congress: 115
+bill_type: s
+bill_number: 831
+display_number: S. 831
+title: A bill to designate the facility of the United States Postal Service located
+  at 120 West Pike Street in Canonsburg, Pennsylvania, as the "Police Officer Scott
+  Bashioum Post Office Building".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-05'
+status: became_law
+latest_action: 'Became Public Law No: 115-137.'
+last_action_date: '2018-03-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/831
+  gpo: https://api.congress.gov/v3/bill/115/s/831/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/831/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2018-03-16'
+  text: 'Became Public Law No: 115-137.'
+  type: President
+  chamber: null
+- date: '2018-03-16'
+  text: 'Became Public Law No: 115-137.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-03-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-03-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-03-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-03-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-03-05'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1352)'
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1352)'
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 831.
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H1351-1352)'
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: Mr. Palmer moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-06-14'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2017-06-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-06-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-06-13'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S3459; text: CR S3459)'
+  type: Floor
+  chamber: senate
+- date: '2017-06-13'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S3459; text: CR S3459)'
+  type: Floor
+  chamber: null
+- date: '2017-05-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 92.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-04-05'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

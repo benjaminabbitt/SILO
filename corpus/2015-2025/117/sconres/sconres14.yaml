@@ -1,0 +1,96 @@
+bill_id: sconres14-117
+congress: 117
+bill_type: sconres
+bill_number: 14
+display_number: S.Con.Res. 14
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2022 and setting forth the appropriate budgetary
+  levels for fiscal years 2023 through 2031.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-09'
+status: passed_house
+latest_action: 'Pursuant to the provisions of H. Res. 601, S. Con. Res. 14 is considered
+  passed House. (text: CR H4372-4384)'
+last_action_date: '2021-08-24'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/117/sconres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sanders, Bernard [I-VT]
+  party: I
+  state: VT
+  district: null
+  bioguide_id: S000033
+actions:
+- date: '2021-08-24'
+  text: 'Pursuant to the provisions of H. Res. 601, S. Con. Res. 14 is considered
+    passed House. (text: CR H4372-4384)'
+  type: Floor
+  chamber: null
+- date: '2021-08-24'
+  text: 'Passed/agreed to in House: Pursuant to the provisions of H. Res. 601, S.
+    Con. Res. 14 is considered passed House.(text: CR H4372-4384)'
+  type: Floor
+  chamber: null
+- date: '2021-08-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-08-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-08-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-08-11'
+  text: 'Resolution agreed to in Senate with amendments by Yea-Nay Vote. 50 - 49.
+    Record Vote Number: 357. (text: CR S6237-6249)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with amendments
+    by Yea-Nay Vote. 50 - 49. Record Vote Number: 357.(text: CR S6237-6249)'
+  type: Floor
+  chamber: null
+- date: '2021-08-10'
+  text: 'Measure laid before Senate by motion. (consideration: CR S6204-6249)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-10'
+  text: 'Motion to proceed to consideration of measure agreed to in Senate by Yea-Nay
+    Vote. 50 - 49. Record Vote Number: 315. (CR S6203)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 122.
+  type: Calendars
+  chamber: senate
+- date: '2021-08-09'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Discharge
+  chamber: senate
+- date: '2021-08-09'
+  text: Senate Committee on the Budget discharged pursuant to Section 300 of the Congressional
+    Budget Act.
+  type: Committee
+  chamber: null
+- date: '2021-08-09'
+  text: 'Referred to the Committee on the Budget. (text: CR S6117-6125)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres528-119
+congress: 119
+bill_type: sres
+bill_number: 528
+display_number: S.Res. 528
+title: A resolution supporting after-school programs and Lights On Afterschool, a
+  national celebration of after-school programs held on October 23, 2025.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8487; text: CR S8486-8487)'
+last_action_date: '2025-12-03'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/528
+  gpo: https://api.congress.gov/v3/bill/119/sres/528/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/528/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2025-12-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8487; text: CR S8486-8487)'
+  type: Floor
+  chamber: senate
+- date: '2025-12-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

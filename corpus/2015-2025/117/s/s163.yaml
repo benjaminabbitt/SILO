@@ -1,0 +1,69 @@
+bill_id: s163-117
+congress: 117
+bill_type: s
+bill_number: 163
+display_number: S. 163
+title: Telecommunications Skilled Workforce Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-02-02'
+status: died_on_floor
+latest_action: By Senator Cantwell from Committee on Commerce, Science, and Transportation
+  filed written report. Report No. 117-75.
+last_action_date: '2022-02-15'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/163
+  gpo: https://api.congress.gov/v3/bill/117/s/163/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/163/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-02-15'
+  text: By Senator Cantwell from Committee on Commerce, Science, and Transportation
+    filed written report. Report No. 117-75.
+  type: Floor
+  chamber: senate
+- date: '2022-02-15'
+  text: By Senator Cantwell from Committee on Commerce, Science, and Transportation
+    filed written report. Report No. 117-75.
+  type: Committee
+  chamber: null
+- date: '2021-12-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 194.
+  type: Calendars
+  chamber: senate
+- date: '2021-12-16'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-12-16'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-04-28'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-02-02'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (text: CR S250-251)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-02-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

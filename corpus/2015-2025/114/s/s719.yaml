@@ -1,0 +1,135 @@
+bill_id: s719-114
+congress: 114
+bill_type: s
+bill_number: 719
+display_number: S. 719
+title: A bill to rename the Armed Forces Reserve Center in Great Falls, Montana, the
+  Captain John E. Moran and Captain William Wylie Galt Armed Forces Reserve Center.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-11'
+status: became_law
+latest_action: 'Became Public Law No: 114-149.'
+last_action_date: '2016-04-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/719
+  gpo: https://api.congress.gov/v3/bill/114/s/719/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/719/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2016-04-29'
+  text: 'Became Public Law No: 114-149.'
+  type: President
+  chamber: null
+- date: '2016-04-29'
+  text: 'Became Public Law No: 114-149.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-04-29'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-04-29'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-04-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-04-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-04-18'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 387 - 0, 1 Present (Roll no. 154). (text: CR H1776)'
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 387 - 0, 1 Present (Roll no. 154).(text:
+    CR H1776)'
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: 'Considered as unfinished business. (consideration: CR H1781-1782)'
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 719.
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: 'Considered under suspension of the rules. (consideration: CR H1776-1777)'
+  type: Floor
+  chamber: null
+- date: '2016-04-18'
+  text: Mr. Zinke moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-03-21'
+  text: Referred to the Subcommittee on Readiness.
+  type: Committee
+  chamber: null
+- date: '2016-03-17'
+  text: Referred to the House Committee on Armed Services.
+  type: IntroReferral
+  chamber: null
+- date: '2016-03-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-03-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-03-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S1549)'
+  type: Floor
+  chamber: senate
+- date: '2016-03-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S1549)'
+  type: Floor
+  chamber: null
+- date: '2016-03-16'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S1548-1549)'
+  type: Discharge
+  chamber: senate
+- date: '2016-03-16'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S1548-1549)'
+  type: Committee
+  chamber: null
+- date: '2015-03-11'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

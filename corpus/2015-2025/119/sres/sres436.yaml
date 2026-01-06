@@ -1,0 +1,46 @@
+bill_id: sres436-119
+congress: 119
+bill_type: sres
+bill_number: 436
+display_number: S.Res. 436
+title: A resolution expressing support for the designation of September 2025 as "National
+  Prostate Cancer Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-06'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6958-6959)'
+last_action_date: '2025-10-06'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/436
+  gpo: https://api.congress.gov/v3/bill/119/sres/436/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/436/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2025-10-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6959; text: CR S6958-6959)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

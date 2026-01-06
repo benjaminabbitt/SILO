@@ -1,0 +1,48 @@
+bill_id: s3019-116
+congress: 116
+bill_type: s
+bill_number: 3019
+display_number: S. 3019
+title: Montana Water Rights Protection Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-11'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2020-07-29'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3019
+  gpo: https://api.congress.gov/v3/bill/116/s/3019/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3019/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2020-07-29'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-06-24'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 116-338.'
+  type: Committee
+  chamber: senate
+- date: '2019-12-11'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

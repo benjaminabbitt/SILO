@@ -1,0 +1,45 @@
+bill_id: s3093-115
+congress: 115
+bill_type: s
+bill_number: 3093
+display_number: S. 3093
+title: Keep Families Together and Enforce the Law Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-20'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 477.
+last_action_date: '2018-06-21'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 39
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3093
+  gpo: https://api.congress.gov/v3/bill/115/s/3093/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3093/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2018-06-21'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 477.
+  type: Calendars
+  chamber: senate
+- date: '2018-06-20'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2018-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

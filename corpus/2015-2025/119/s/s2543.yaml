@@ -1,0 +1,39 @@
+bill_id: s2543-119
+congress: 119
+bill_type: s
+bill_number: 2543
+display_number: S. 2543
+title: Stop the SWARM Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-30'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-07-30'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2543
+  gpo: https://api.congress.gov/v3/bill/119/s/2543/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2543/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-07-30'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

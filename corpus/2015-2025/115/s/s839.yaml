@@ -1,0 +1,44 @@
+bill_id: s839-115
+congress: 115
+bill_type: s
+bill_number: 839
+display_number: S. 839
+title: Blocking Regulatory Interference from Closing Kilns Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-05'
+status: died_in_committee
+latest_action: 'Committee on Environment and Public Works Senate Subcommittee on Clean
+  Air and Nuclear Safety. Hearings held. With printed Hearing: S.Hrg. 115-127.'
+last_action_date: '2017-11-14'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/839
+  gpo: https://api.congress.gov/v3/bill/115/s/839/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/839/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2017-11-14'
+  text: 'Committee on Environment and Public Works Senate Subcommittee on Clean Air
+    and Nuclear Safety. Hearings held. With printed Hearing: S.Hrg. 115-127.'
+  type: Committee
+  chamber: senate
+- date: '2017-04-05'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

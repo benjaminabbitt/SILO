@@ -1,0 +1,38 @@
+bill_id: sres492-117
+congress: 117
+bill_type: sres
+bill_number: 492
+display_number: S.Res. 492
+title: A resolution designating January 23, 2022, as "Maternal Health Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S352)'
+last_action_date: '2022-01-19'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/492
+  gpo: https://api.congress.gov/v3/bill/117/sres/492/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/492/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2022-01-19'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S352)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

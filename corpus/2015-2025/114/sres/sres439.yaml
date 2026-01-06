@@ -1,0 +1,49 @@
+bill_id: sres439-114
+congress: 114
+bill_type: sres
+bill_number: 439
+display_number: S.Res. 439
+title: A resolution congratulating the University of Nebraska-Lincoln women's bowling
+  team for winning the 2015 National Collegiate Athletic Association Bowling Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2423; text as passed
+  Senate: CR S2421)'
+last_action_date: '2016-04-25'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/439
+  gpo: https://api.congress.gov/v3/bill/114/sres/439/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/439/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2016-04-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2423; text as passed
+    Senate: CR S2421)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2423; text as passed Senate: CR S2421)'
+  type: Floor
+  chamber: null
+- date: '2016-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

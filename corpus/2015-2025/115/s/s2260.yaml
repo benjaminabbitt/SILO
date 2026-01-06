@@ -1,0 +1,38 @@
+bill_id: s2260-115
+congress: 115
+bill_type: s
+bill_number: 2260
+display_number: S. 2260
+title: Opioids and STOP Pain Initiative Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-12-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2260
+  gpo: https://api.congress.gov/v3/bill/115/s/2260/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2260/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2017-12-21'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

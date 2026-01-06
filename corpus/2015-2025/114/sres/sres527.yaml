@@ -1,0 +1,61 @@
+bill_id: sres527-114
+congress: 114
+bill_type: sres
+bill_number: 527
+display_number: S.Res. 527
+title: A resolution recognizing the 75th anniversary of the opening of the National
+  Gallery of Art.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-12'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-09-29'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/527
+  gpo: https://api.congress.gov/v3/bill/114/sres/527/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2016-09-29'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-09-29'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.
+    (consideration: CR S6256)'
+  type: Discharge
+  chamber: senate
+- date: '2016-09-29'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.(consideration:
+    CR S6256)'
+  type: Committee
+  chamber: null
+- date: '2016-07-12'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S5008)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

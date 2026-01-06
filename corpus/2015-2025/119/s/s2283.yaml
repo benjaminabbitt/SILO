@@ -1,0 +1,71 @@
+bill_id: s2283-119
+congress: 119
+bill_type: s
+bill_number: 2283
+display_number: S. 2283
+title: A bill to designate the facility of the United States Postal Service located
+  at 201 West Oklahoma Avenue in Guthrie, Oklahoma, as the "Oscar J. Upham Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-15'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-10-17'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2283
+  gpo: https://api.congress.gov/v3/bill/119/s/2283/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2283/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2025-10-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-10-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-10-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-10-09'
+  text: Passed Senate without amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2025-10-09'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-09'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-10-09'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-07-15'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

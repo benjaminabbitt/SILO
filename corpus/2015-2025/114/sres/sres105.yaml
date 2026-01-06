@@ -1,0 +1,61 @@
+bill_id: sres105-114
+congress: 114
+bill_type: sres
+bill_number: 105
+display_number: S.Res. 105
+title: A resolution recognizing the 194th anniversary of the independence of Greece
+  and celebrating democracy in Greece and the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-19'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-03-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/105
+  gpo: https://api.congress.gov/v3/bill/114/sres/105/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/105/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2015-03-27'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-03-27'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR 3/26/2015 S2088)'
+  type: Discharge
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR 3/26/2015 S2088)'
+  type: Committee
+  chamber: null
+- date: '2015-03-19'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1669)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

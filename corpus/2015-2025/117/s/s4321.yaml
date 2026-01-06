@@ -1,0 +1,86 @@
+bill_id: s4321-117
+congress: 117
+bill_type: s
+bill_number: 4321
+display_number: S. 4321
+title: Save Our Seas 2.0 Amendments Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-26'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2022-12-23'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4321
+  gpo: https://api.congress.gov/v3/bill/117/s/4321/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4321/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2022-12-23'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-22'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S10100-10102)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-22'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-22'
+  text: The committee amendment withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-12-22'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S10100-10102)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 663.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-15'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-06-22'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-26'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

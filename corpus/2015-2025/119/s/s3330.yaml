@@ -1,0 +1,42 @@
+bill_id: s3330-119
+congress: 119
+bill_type: s
+bill_number: 3330
+display_number: S. 3330
+title: A bill to impose sanctions with respect to persons that contribute to international
+  trafficking of illicit drugs, including companies of the People's Republic of China
+  that supply fentanyl precursors and certain cartels that traffic fentanyl into the
+  United States, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-12-03'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3330
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Luján, Ben Ray [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: L000570
+actions:
+- date: '2025-12-03'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

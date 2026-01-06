@@ -1,0 +1,45 @@
+bill_id: sres252-119
+congress: 119
+bill_type: sres
+bill_number: 252
+display_number: S.Res. 252
+title: A resolution designating May 2025 as "Older Americans Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3141; text: CR S3123-3124)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/252
+  gpo: https://api.congress.gov/v3/bill/119/sres/252/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/252/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2025-05-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3141; text: CR S3123-3124)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,171 @@
+bill_id: s32-114
+congress: 114
+bill_type: s
+bill_number: 32
+display_number: S. 32
+title: Transnational Drug Trafficking Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-06'
+status: became_law
+latest_action: 'Became Public Law No: 114-154.'
+last_action_date: '2016-05-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/32
+  gpo: https://api.congress.gov/v3/bill/114/s/32/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/32/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2016-05-16'
+  text: 'Became Public Law No: 114-154.'
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: 'Became Public Law No: 114-154.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-16'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-05-16'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-05-13'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-05-13'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-05-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H2175)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H2175)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 32.
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: 'Considered under suspension of the rules. (consideration: CR H2175-2179)'
+  type: Floor
+  chamber: null
+- date: '2016-05-10'
+  text: Mr. Goodlatte moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-11-17'
+  text: Committee on United States Senate Caucus on International Narcotics Control.
+    Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2015-11-03'
+  text: Referred to the Subcommittee on Crime, Terrorism, Homeland Security, and Investigations.
+  type: Committee
+  chamber: null
+- date: '2015-10-09'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2015-10-08'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-10-08'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-10-08'
+  text: Referred to the Committee on the Judiciary, and in addition to the Committee
+    on Energy and Commerce, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2015-10-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-10-07'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7223; text as passed Senate: CR S7223)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-07'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S7223; text as passed Senate: CR S7223)'
+  type: Floor
+  chamber: null
+- date: '2015-09-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 232.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-17'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-09-17'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-09-17'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-01-13'
+  text: Referred to the Committee on the Judiciary by unanimous consent.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-13'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-01-13'
+  text: Senate Committee on Finance discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-01-06'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S18-19)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

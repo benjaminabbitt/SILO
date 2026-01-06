@@ -1,0 +1,207 @@
+bill_id: s1579-114
+congress: 114
+bill_type: s
+bill_number: 1579
+display_number: S. 1579
+title: NATIVE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-16'
+status: became_law
+latest_action: 'Became Public Law No: 114-221.'
+last_action_date: '2016-09-23'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1579
+  gpo: https://api.congress.gov/v3/bill/114/s/1579/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1579/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2016-09-23'
+  text: 'Became Public Law No: 114-221.'
+  type: President
+  chamber: null
+- date: '2016-09-23'
+  text: 'Became Public Law No: 114-221.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-09-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-09-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-09-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-09-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-09-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H5290-5291)'
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H5290-5291)'
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1579.
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: 'Considered under suspension of the rules. (consideration: CR H5289-5292)'
+  type: Floor
+  chamber: null
+- date: '2016-09-12'
+  text: Mrs. Radewagen moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-09-06'
+  text: Placed on the Union Calendar, Calendar No. 559.
+  type: Calendars
+  chamber: null
+- date: '2016-09-06'
+  text: Committee on House Administration discharged.
+  type: Discharge
+  chamber: null
+- date: '2016-09-06'
+  text: Committee on House Administration discharged.
+  type: Committee
+  chamber: null
+- date: '2016-09-06'
+  text: Committee on Energy and Commerce discharged.
+  type: Discharge
+  chamber: null
+- date: '2016-09-06'
+  text: Committee on Energy and Commerce discharged.
+  type: Committee
+  chamber: null
+- date: '2016-09-06'
+  text: Reported by the Committee on Natural Resources. H. Rept. 114-721, Part I.
+  type: Committee
+  chamber: null
+- date: '2016-09-06'
+  text: Reported by the Committee on Natural Resources. H. Rept. 114-721, Part I.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2016-07-13'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2016-07-12'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2016-07-12'
+  text: Subcommittee on Indian, Insular and Alaska Native Affairs Discharged.
+  type: Committee
+  chamber: null
+- date: '2016-04-29'
+  text: Referred to the Subcommittee on Commerce, Manufacturing, and Trade.
+  type: Committee
+  chamber: null
+- date: '2016-04-27'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2016-04-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Energy and Commerce, and House Administration, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Energy and Commerce, and House Administration, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Energy and Commerce, and House Administration, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-26'
+  text: Referred to the Committee on Natural Resources, and in addition to the Committees
+    on Energy and Commerce, and House Administration, for a period to be subsequently
+    determined by the Speaker, in each case for consideration of such provisions as
+    fall within the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-04-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-04-26'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-04-25'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-04-25'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-04-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2423)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 345.
+  type: Calendars
+  chamber: senate
+- date: '2016-01-12'
+  text: Committee on Indian Affairs. Reported by Senator Barrasso without amendment.
+    With written report No. 114-201.
+  type: Committee
+  chamber: senate
+- date: '2016-01-12'
+  text: Committee on Indian Affairs. Reported by Senator Barrasso without amendment.
+    With written report No. 114-201.
+  type: Committee
+  chamber: null
+- date: '2015-10-07'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-16'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

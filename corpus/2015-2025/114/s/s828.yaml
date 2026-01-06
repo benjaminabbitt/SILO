@@ -1,0 +1,38 @@
+bill_id: s828-114
+congress: 114
+bill_type: s
+bill_number: 828
+display_number: S. 828
+title: Fracturing Regulations are Effective in State Hands Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2015-03-19'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 28
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/828
+  gpo: https://api.congress.gov/v3/bill/114/s/828/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/828/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2015-03-19'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

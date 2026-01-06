@@ -1,0 +1,156 @@
+bill_id: s209-116
+congress: 116
+bill_type: s
+bill_number: 209
+display_number: S. 209
+title: PROGRESS for Indian Tribes Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-24'
+status: became_law
+latest_action: 'Became Public Law No: 116-180.'
+last_action_date: '2020-10-21'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/209
+  gpo: https://api.congress.gov/v3/bill/116/s/209/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/209/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2020-10-21'
+  text: 'Became Public Law No: 116-180.'
+  type: President
+  chamber: null
+- date: '2020-10-21'
+  text: 'Became Public Law No: 116-180.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-21'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-10-21'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-10-09'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-10-09'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-09-21'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H4550-4556)'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 209.
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: 'Considered under suspension of the rules. (consideration: CR H4549-4557)'
+  type: Floor
+  chamber: null
+- date: '2020-09-21'
+  text: Ms. Haaland moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Placed on the Union Calendar, Calendar No. 338.
+  type: Calendars
+  chamber: null
+- date: '2020-05-22'
+  text: Reported by the Committee on Natural Resources. H. Rept. 116-422.
+  type: Committee
+  chamber: null
+- date: '2020-05-22'
+  text: Reported by the Committee on Natural Resources. H. Rept. 116-422.
+  type: Committee
+  chamber: null
+- date: '2019-12-05'
+  text: 'Ordered to be Reported by the Yeas and Nays: 22 - 10.'
+  type: Committee
+  chamber: null
+- date: '2019-12-05'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2019-12-05'
+  text: Subcommittee for Indigenous Peoples of the United States Discharged.
+  type: Committee
+  chamber: null
+- date: '2019-07-03'
+  text: Referred to the Subcommittee for Indigenous Peoples of the United States.
+  type: Committee
+  chamber: null
+- date: '2019-06-28'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2019-06-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2019-06-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2019-06-27'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S4652-4664;
+    text: CR S4653-4660)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-27'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S4652-4664; text: CR S4653-4660)'
+  type: Floor
+  chamber: null
+- date: '2019-04-29'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 73.
+  type: Calendars
+  chamber: senate
+- date: '2019-04-29'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 116-34.
+  type: Committee
+  chamber: senate
+- date: '2019-04-29'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 116-34.
+  type: Committee
+  chamber: null
+- date: '2019-01-29'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-01-24'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

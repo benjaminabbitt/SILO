@@ -1,0 +1,40 @@
+bill_id: s5257-117
+congress: 117
+bill_type: s
+bill_number: 5257
+display_number: S. 5257
+title: A bill to amend the Internal Revenue Code of 1986 to extend the time during
+  which a qualified disaster may have occurred for purposes of the special rules for
+  personal casualty losses.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-12-14'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5257
+  gpo: https://api.congress.gov/v3/bill/117/s/5257/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5257/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2022-12-14'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

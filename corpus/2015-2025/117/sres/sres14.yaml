@@ -1,0 +1,38 @@
+bill_id: sres14-117
+congress: 117
+bill_type: sres
+bill_number: 14
+display_number: S.Res. 14
+title: A resolution designating January 23, 2021, as "Maternal Health Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-01-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S107)'
+last_action_date: '2021-01-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/117/sres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2021-01-22'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S107)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-01-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,51 @@
+bill_id: sres866-117
+congress: 117
+bill_type: sres
+bill_number: 866
+display_number: S.Res. 866
+title: A resolution expressing support for the designation of October 2022 as "National
+  Co-Op Month" and commending the cooperative business model and the member-owners,
+  businesses, employees, farmers, ranchers, and practitioners who use the cooperative
+  business model to positively impact the economy and society.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-08'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7083-7084; text: CR
+  S7073-7074)'
+last_action_date: '2022-12-08'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/866
+  gpo: https://api.congress.gov/v3/bill/117/sres/866/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/866/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2022-12-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7083-7084; text: CR
+    S7073-7074)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7083-7084; text: CR S7073-7074)'
+  type: Floor
+  chamber: null
+- date: '2022-12-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

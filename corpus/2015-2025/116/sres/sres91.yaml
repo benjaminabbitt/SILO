@@ -1,0 +1,61 @@
+bill_id: sres91-116
+congress: 116
+bill_type: sres
+bill_number: 91
+display_number: S.Res. 91
+title: A resolution designating March 3, 2019, as "World Wildlife Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-28'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Voice Vote. (text: CR S1800)'
+last_action_date: '2019-03-12'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/91
+  gpo: https://api.congress.gov/v3/bill/116/sres/91/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/91/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2019-03-12'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Voice Vote. (text: CR S1800)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-12'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Voice Vote.(text: CR S1800)'
+  type: Floor
+  chamber: null
+- date: '2019-03-12'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1799-1800)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-12'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2019-03-12'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2019-02-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1604-1605)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

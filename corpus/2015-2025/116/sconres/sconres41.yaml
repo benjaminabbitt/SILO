@@ -1,0 +1,40 @@
+bill_id: sconres41-116
+congress: 116
+bill_type: sconres
+bill_number: 41
+display_number: S.Con.Res. 41
+title: A concurrent resolution expressing the sense of Congress that the Secretary
+  of the Navy should name the next Virginia-class submarine of the United States Navy
+  the "USS Wisconsin".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S4477)'
+last_action_date: '2020-07-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/41
+  gpo: https://api.congress.gov/v3/bill/116/sconres/41/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/41/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2020-07-23'
+  text: 'Referred to the Committee on Armed Services. (text: CR S4477)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

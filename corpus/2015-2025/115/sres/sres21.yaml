@@ -1,0 +1,50 @@
+bill_id: sres21-115
+congress: 115
+bill_type: sres
+bill_number: 21
+display_number: S.Res. 21
+title: An original resolution authorizing expenditures by the Committee on the Judiciary.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-24'
+status: died_on_floor
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S452)'
+last_action_date: '2017-01-24'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/21
+  gpo: https://api.congress.gov/v3/bill/115/sres/21/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/21/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-01-24'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S452)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-24'
+  text: Committee on the Judiciary. Original measure reported to Senate by Senator
+    Grassley. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-01-24'
+  text: Committee on the Judiciary. Original measure reported to Senate by Senator
+    Grassley. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-01-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

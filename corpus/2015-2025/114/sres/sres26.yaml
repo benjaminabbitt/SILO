@@ -1,0 +1,42 @@
+bill_id: sres26-114
+congress: 114
+bill_type: sres
+bill_number: 26
+display_number: S.Res. 26
+title: A resolution commending Pope Francis for his leadership in helping to secure
+  the release of Alan Gross and for working with the Governments of the United States
+  and Cuba to achieve a more positive relationship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S209-210)'
+last_action_date: '2015-01-13'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/26
+  gpo: https://api.congress.gov/v3/bill/114/sres/26/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/26/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2015-01-13'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S209-210)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

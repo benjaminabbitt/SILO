@@ -1,0 +1,59 @@
+bill_id: s1004-116
+congress: 116
+bill_type: s
+bill_number: 1004
+display_number: S. 1004
+title: Securing America's Ports of Entry Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-03'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 527.
+last_action_date: '2020-09-09'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/1004
+  gpo: https://api.congress.gov/v3/bill/116/s/1004/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/1004/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2020-09-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 527.
+  type: Calendars
+  chamber: senate
+- date: '2020-09-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 116-264.
+  type: Committee
+  chamber: senate
+- date: '2020-09-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 116-264.
+  type: Committee
+  chamber: null
+- date: '2019-06-19'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-04-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

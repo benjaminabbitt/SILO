@@ -1,0 +1,40 @@
+bill_id: s2024-119
+congress: 119
+bill_type: s
+bill_number: 2024
+display_number: S. 2024
+title: ENROLL Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-11'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-06-11'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2024
+  gpo: https://api.congress.gov/v3/bill/119/s/2024/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2024/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2025-06-11'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

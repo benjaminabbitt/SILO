@@ -1,0 +1,61 @@
+bill_id: s2989-117
+congress: 117
+bill_type: s
+bill_number: 2989
+display_number: S. 2989
+title: DHS Blue Campaign Enhancement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 634.
+last_action_date: '2022-12-13'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2989
+  gpo: https://api.congress.gov/v3/bill/117/s/2989/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2989/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-12-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 634.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-250.
+  type: Committee
+  chamber: senate
+- date: '2022-12-13'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-250.
+  type: Committee
+  chamber: null
+- date: '2021-11-03'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-18'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

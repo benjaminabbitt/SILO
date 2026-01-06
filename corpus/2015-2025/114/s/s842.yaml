@@ -1,0 +1,39 @@
+bill_id: s842-114
+congress: 114
+bill_type: s
+bill_number: 842
+display_number: S. 842
+title: Intermountain West Corridor Development Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-24'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2015-03-24'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/842
+  gpo: https://api.congress.gov/v3/bill/114/s/842/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/842/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2015-03-24'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

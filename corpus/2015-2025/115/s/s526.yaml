@@ -1,0 +1,97 @@
+bill_id: s526-115
+congress: 115
+bill_type: s
+bill_number: 526
+display_number: S. 526
+title: Microloan Modernization Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-02'
+status: passed_senate
+latest_action: By Senator Risch from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 115-452.
+last_action_date: '2018-12-20'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/526
+  gpo: https://api.congress.gov/v3/bill/115/s/526/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/526/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2018-12-20'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-452.
+  type: Floor
+  chamber: senate
+- date: '2018-12-20'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-452.
+  type: Committee
+  chamber: null
+- date: '2018-07-19'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-07-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-07-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-07-18'
+  text: 'Passed Senate with an amendment by Voice Vote. (text: CR S5073)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-18'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.(text:
+    CR S5073)'
+  type: Floor
+  chamber: null
+- date: '2018-07-18'
+  text: The committee substitute as amended agreed to by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-07-18'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5072-5073)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 346.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-02'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sres103-117
+congress: 117
+bill_type: sres
+bill_number: 103
+display_number: S.Res. 103
+title: A resolution condemning military aggression and use of force by the Chinese
+  Coast Guard against peaceful foreign vessels that purportedly violate the unlawful
+  maritime sovereignty of China.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1471-1472)'
+last_action_date: '2021-03-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/103
+  gpo: https://api.congress.gov/v3/bill/117/sres/103/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/103/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Rick [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: S001217
+actions:
+- date: '2021-03-10'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1471-1472)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

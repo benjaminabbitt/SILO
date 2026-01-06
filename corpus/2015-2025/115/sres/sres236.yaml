@@ -1,0 +1,40 @@
+bill_id: sres236-115
+congress: 115
+bill_type: sres
+bill_number: 236
+display_number: S.Res. 236
+title: A resolution recognizing July 28, 2017, as "World Hepatitis Day 2017".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S4433-4434)'
+last_action_date: '2017-07-27'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/236
+  gpo: https://api.congress.gov/v3/bill/115/sres/236/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/236/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-07-27'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S4433-4434)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

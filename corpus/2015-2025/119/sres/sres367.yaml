@@ -1,0 +1,46 @@
+bill_id: sres367-119
+congress: 119
+bill_type: sres
+bill_number: 367
+display_number: S.Res. 367
+title: A resolution designating July 2025 as "American Grown Flower and Foliage Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-08-01'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5475; text: CR S5212)'
+last_action_date: '2025-08-01'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/367
+  gpo: https://api.congress.gov/v3/bill/119/sres/367/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2025-08-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5475; text: CR S5212)'
+  type: Floor
+  chamber: senate
+- date: '2025-08-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent. (consideration:
+    CR S5475: 5; text: CR S5212-5213: 3)'
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

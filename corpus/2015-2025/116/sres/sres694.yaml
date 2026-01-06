@@ -1,0 +1,60 @@
+bill_id: sres694-116
+congress: 116
+bill_type: sres
+bill_number: 694
+display_number: S.Res. 694
+title: A resolution recognizing 100 years of service by chief petty officers in the
+  United States Coast Guard.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-15'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 9/15/2020 CR S5613-5614)'
+last_action_date: '2020-09-30'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/694
+  gpo: https://api.congress.gov/v3/bill/116/sres/694/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/694/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2020-09-30'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 9/15/2020 CR S5613-5614)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 9/15/2020 CR S5613-5614)'
+  type: Floor
+  chamber: null
+- date: '2020-09-30'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent. (consideration: CR S5998-5999)'
+  type: Discharge
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Senate Committee on Commerce, Science, and Transportation discharged by Unanimous
+    Consent.(consideration: CR S5998-5999)'
+  type: Committee
+  chamber: null
+- date: '2020-09-15'
+  text: Referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

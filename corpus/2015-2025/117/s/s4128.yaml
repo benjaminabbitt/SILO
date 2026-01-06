@@ -1,0 +1,61 @@
+bill_id: s4128-117
+congress: 117
+bill_type: s
+bill_number: 4128
+display_number: S. 4128
+title: Improving Government for America's Taxpayers Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-03'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 566.
+last_action_date: '2022-11-28'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4128
+  gpo: https://api.congress.gov/v3/bill/117/s/4128/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4128/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2022-11-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 566.
+  type: Calendars
+  chamber: senate
+- date: '2022-11-28'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-213.
+  type: Committee
+  chamber: senate
+- date: '2022-11-28'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-213.
+  type: Committee
+  chamber: null
+- date: '2022-05-25'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-05-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

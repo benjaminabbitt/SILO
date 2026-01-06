@@ -1,0 +1,82 @@
+bill_id: s343-115
+congress: 115
+bill_type: s
+bill_number: 343
+display_number: S. 343
+title: RESPECT Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-08'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+last_action_date: '2017-12-04'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/343
+  gpo: https://api.congress.gov/v3/bill/115/s/343/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/343/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2017-12-04'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2017-11-30'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-11-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-11-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7497; text: CR S7497)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S7497; text: CR S7497)'
+  type: Floor
+  chamber: null
+- date: '2017-05-24'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 105.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-85.
+  type: Committee
+  chamber: senate
+- date: '2017-05-24'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-85.
+  type: Committee
+  chamber: null
+- date: '2017-03-29'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-02-08'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

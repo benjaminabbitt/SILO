@@ -1,0 +1,64 @@
+bill_id: s4080-117
+congress: 117
+bill_type: s
+bill_number: 4080
+display_number: S. 4080
+title: Berryessa Snow Mountain National Monument Expansion Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-25'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 622.
+last_action_date: '2022-12-12'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4080
+  gpo: https://api.congress.gov/v3/bill/117/s/4080/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4080/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2022-12-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 622.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-12'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. With written report No. 117-245.
+  type: Committee
+  chamber: senate
+- date: '2022-12-12'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin without
+    amendment. With written report No. 117-245.
+  type: Committee
+  chamber: null
+- date: '2022-07-21'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-06-07'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-04-25'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S2132-2133)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,186 @@
+bill_id: s2328-114
+congress: 114
+bill_type: s
+bill_number: 2328
+display_number: S. 2328
+title: PROMESA
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-19'
+status: became_law
+latest_action: 'Became Public Law No: 114-187.'
+last_action_date: '2016-06-30'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2328
+  gpo: https://api.congress.gov/v3/bill/114/s/2328/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2328/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2016-06-30'
+  text: 'Became Public Law No: 114-187.'
+  type: President
+  chamber: null
+- date: '2016-06-30'
+  text: 'Became Public Law No: 114-187.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-06-30'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-06-30'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-06-30'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-06-30'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-06-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Senate agreed to the House amendment to S. 2328 by Yea-Nay Vote. 68 - 30.
+    Record Vote Number: 116.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 2328 by Yea-Nay Vote. 68 - 30. Record Vote Number: 116.'
+  type: NotUsed
+  chamber: null
+- date: '2016-06-29'
+  text: 'Motion to concur in the House amendment to S. 2328 with amendment SA 4865
+    withdrawn in Senate. (consideration: CR S4701-4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion to waive all applicable budgetary discipline with respect to the measure
+    (the motion to agree to the House amendment to S. 2328) agreed to in Senate by
+    Yea-Nay Vote. 85 - 13. Record Vote Number: 115. (consideration: CR S4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion to table the motion to concur in the House amendment to S. 2328 with
+    amendment SA 4865 rejected in Senate by Yea-Nay Vote. 44 - 54. Record Vote Number:
+    114. (consideration: CR S4701-4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion to waive all applicable budgetary discipline with respect to the measure
+    (the motion to agree to the House amendment to S. 2328) made in Senate. (consideration:
+    CR S4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: Point of order that the motion to agree to the House amendment to S. 2328
+    violates section 425(a)(2) of the CBA raised in Senate.
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Motion by Senator McConnell to refer to Senate Committee on Energy and Natural
+    Resources fell when cloture was invoked on the motion to concur in the House amendment
+    to S. 2328 in Senate. (consideration: CR S4685, S4689-4690)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Cloture on the motion to agree to the House amendment to the Senate bill
+    invoked in Senate by Yea-Nay Vote. 68 - 32. Record Vote Number: 113. (consideration:
+    CR S4685, S4689-4690; text: CR S4689)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-29'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S4685-4690, S4690-4699, S4699-4702)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Motion by Senator McConnell to refer to Senate Committee on Energy and Natural
+    Resources the House message to accompany S. 2328 with instructions to report back
+    forthwith with the following amendment (SA 4867) made in Senate. (consideration:
+    CR S4577)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Motion by Senator McConnell to concur in the House amendment to the Senate
+    bill with an amendment (SA 4865) made in Senate. (consideration: CR S4577)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Cloture motion on the motion to agree to the House amendment to the Senate
+    bill presented in Senate. (consideration: CR S4577; text: CR S4577)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Motion by Senator McConnell to agree to the House amendment to the Senate
+    bill made in Senate. (consideration: CR S4577)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-27'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4577-4578)'
+  type: Floor
+  chamber: senate
+- date: '2016-06-13'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2016-06-09'
+  text: Pursuant to the provisions of H. Res. 770, S. 2328 is considered passed House
+    as amended.
+  type: Floor
+  chamber: null
+- date: '2016-06-09'
+  text: 'Passed/agreed to in House: Pursuant to the provisions of H. Res. 770, S.
+    2328 is considered passed House as amended.'
+  type: Floor
+  chamber: null
+- date: '2015-12-01'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2015-11-30'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2015-11-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-11-20'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S8173-8174;
+    text as passed Senate: CR S8173-8174)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-19'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S8173-8174; text as passed Senate: CR S8173-8174)'
+  type: Floor
+  chamber: null
+- date: '2015-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

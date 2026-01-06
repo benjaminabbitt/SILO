@@ -1,0 +1,43 @@
+bill_id: sres301-114
+congress: 114
+bill_type: sres
+bill_number: 301
+display_number: S.Res. 301
+title: A resolution calling on the Council for the Accreditation of Educator Preparation
+  to modify the accreditation standards of the Council to prevent the standards from
+  negatively impacting Alaska Native and Native American teacher candidates.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (Sponsor introductory remarks on measure: CR S7676; text of measure as introduced:
+  CR S7675-7676)'
+last_action_date: '2015-10-30'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/301
+  gpo: https://api.congress.gov/v3/bill/114/sres/301/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/301/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2015-10-30'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (Sponsor
+    introductory remarks on measure: CR S7676; text of measure as introduced: CR S7675-7676)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

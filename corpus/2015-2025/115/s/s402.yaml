@@ -1,0 +1,41 @@
+bill_id: s402-115
+congress: 115
+bill_type: s
+bill_number: 402
+display_number: S. 402
+title: A bill to direct the Joint Committee on the Library to enter into an agreement
+  with the Harriet Tubman Statue Commission of the State of Maryland for the acceptance
+  of a statue of Harriet Tubman for display in a prominent location in the United
+  States Capitol.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-15'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2017-02-15'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/402
+  gpo: https://api.congress.gov/v3/bill/115/s/402/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/402/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Van Hollen, Chris [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: V000128
+actions:
+- date: '2017-02-15'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

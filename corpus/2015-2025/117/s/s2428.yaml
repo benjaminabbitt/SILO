@@ -1,0 +1,58 @@
+bill_id: s2428-117
+congress: 117
+bill_type: s
+bill_number: 2428
+display_number: S. 2428
+title: False Claims Amendments Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-07-22'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 166.
+last_action_date: '2021-11-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2428
+  gpo: https://api.congress.gov/v3/bill/117/s/2428/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2428/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2021-11-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 166.
+  type: Calendars
+  chamber: senate
+- date: '2021-11-16'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-11-16'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-10-28'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-07-22'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-07-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

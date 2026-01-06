@@ -1,0 +1,41 @@
+bill_id: sres121-115
+congress: 115
+bill_type: sres
+bill_number: 121
+display_number: S.Res. 121
+title: A resolution designating April 11, 2017, as the "National Birthday of the U.S.
+  Navy Submarine Force".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-06'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S2430-2431)'
+last_action_date: '2017-04-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/121
+  gpo: https://api.congress.gov/v3/bill/115/sres/121/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/121/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2017-04-06'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S2430-2431)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

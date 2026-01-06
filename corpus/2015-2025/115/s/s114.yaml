@@ -1,0 +1,209 @@
+bill_id: s114-115
+congress: 115
+bill_type: s
+bill_number: 114
+display_number: S. 114
+title: VA Choice and Quality Employment Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: became_law
+latest_action: 'Became Public Law No: 115-46.'
+last_action_date: '2017-08-12'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/114
+  gpo: https://api.congress.gov/v3/bill/115/s/114/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/114/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2017-08-12'
+  text: 'Became Public Law No: 115-46.'
+  type: President
+  chamber: null
+- date: '2017-08-12'
+  text: 'Became Public Law No: 115-46.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-08-12'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-08-12'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-08-07'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-08-07'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-08-01'
+  text: 'Senate agreed to the House amendments to the Senate bill by Voice Vote. (text
+    as Senate agree to the House amendment: CR S4686)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2017-08-01'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendments
+    to the Senate bill by Voice Vote.(text as Senate agree to the House amendment:
+    CR S4686)'
+  type: NotUsed
+  chamber: null
+- date: '2017-07-31'
+  text: 'Message on House action received in Senate and at desk: House amendments
+    to Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2017-07-28'
+  text: The title of the measure was amended. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'On passage Passed by the Yeas and Nays: 414 - 0 (Roll no. 438). (text: CR
+    H6531-6535)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 414 -
+    0 (Roll no. 438).(text: CR H6531-6535)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Considered as unfinished business. (consideration: CR H6557-6558)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 114, the Chair put
+    the question on passage of the bill and by voice vote, announced that the aye
+    had prevailed. Mr. Roe(TN) demanded the yeas and nays and the Chair postponed
+    further proceedings on the question of passage until later in the legislative
+    day.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: DEBATE - The House proceeded with one hour of debate on S. 114.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: Rule provides for consideration of S. 114 with 1 hour of general debate. Motion
+    to recommit with or without instructions allowed. The resolution provides that
+    the amendment in the nature of a substitute printed in the Rules Committee report
+    shall be considered as adopted and the bill, as amended, shall be considered as
+    read.
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: 'Considered under the provisions of rule H. Res. 480. (consideration: CR H6531-6538)'
+  type: Floor
+  chamber: null
+- date: '2017-07-28'
+  text: Rule H. Res. 480 passed House.
+  type: Floor
+  chamber: null
+- date: '2017-07-27'
+  text: Rules Committee Resolution H. Res. 480 Reported to House. Rule provides for
+    consideration of S. 114 with 1 hour of general debate. Motion to recommit with
+    or without instructions allowed. The resolution provides that the amendment in
+    the nature of a substitute printed in the Rules Committee report shall be considered
+    as adopted and the bill, as amended, shall be considered as read.
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: 'On motion to suspend the rules and pass the bill, as amended Failed by the
+    Yeas and Nays: (2/3 required): 219 - 186 (Roll no. 408).'
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: 'Failed of passage/not agreed to in House: On motion to suspend the rules
+    and pass the bill, as amended Failed by the Yeas and Nays: (2/3 required): 219
+    - 186 (Roll no. 408).'
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: 'Considered as unfinished business. (consideration: CR H6196-6197)'
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 114.
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: 'Considered under suspension of the rules. (consideration: CR H6151-6158;
+    text of measure as received: CR H6151)'
+  type: Floor
+  chamber: null
+- date: '2017-07-24'
+  text: Mr. Roe (TN) moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2017-05-26'
+  text: Referred to the House Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2017-05-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S3190)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S3190)'
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S3190)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-25'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S3190)'
+  type: Committee
+  chamber: null
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

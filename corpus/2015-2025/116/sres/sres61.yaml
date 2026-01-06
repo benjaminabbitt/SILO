@@ -1,0 +1,38 @@
+bill_id: sres61-116
+congress: 116
+bill_type: sres
+bill_number: 61
+display_number: S.Res. 61
+title: A resolution honoring the life of Rosemary Mariner.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-02-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S1142-1143)'
+last_action_date: '2019-02-07'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/61
+  gpo: https://api.congress.gov/v3/bill/116/sres/61/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/61/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2019-02-07'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S1142-1143)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

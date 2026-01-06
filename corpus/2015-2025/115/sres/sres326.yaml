@@ -1,0 +1,60 @@
+bill_id: sres326-115
+congress: 115
+bill_type: sres
+bill_number: 326
+display_number: S.Res. 326
+title: A resolution recognizing the crew of the San Antonio Rose, B-17F, who sacrificed
+  their lives during World War II, and honoring their memory during the week of the
+  75th anniversary of that tragic event.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-09'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S8154)'
+last_action_date: '2017-12-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/326
+  gpo: https://api.congress.gov/v3/bill/115/sres/326/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/326/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2017-12-20'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S8154)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S8154)'
+  type: Floor
+  chamber: null
+- date: '2017-12-20'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-12-20'
+  text: Senate Committee on Armed Services discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2017-11-09'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S7158-7159)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

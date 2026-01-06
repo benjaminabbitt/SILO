@@ -1,0 +1,143 @@
+bill_id: s566-117
+congress: 117
+bill_type: s
+bill_number: 566
+display_number: S. 566
+title: A bill to designate the facility of the United States Postal Service located
+  at 42 Main Street in Slatersville, Rhode Island, as the "Specialist Matthew R. Turcotte
+  Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-03'
+status: became_law
+latest_action: 'Became Public Law No: 117-87.'
+last_action_date: '2022-02-22'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/566
+  gpo: https://api.congress.gov/v3/bill/117/s/566/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/566/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2022-02-22'
+  text: 'Became Public Law No: 117-87.'
+  type: President
+  chamber: null
+- date: '2022-02-22'
+  text: 'Became Public Law No: 117-87.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-02-22'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-02-22'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-02-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-02-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-02-08'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-02-08'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 432 - 0, 1 Present (Roll no. 37).'
+  type: Floor
+  chamber: null
+- date: '2022-02-08'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 432 - 0, 1 Present (Roll no. 37).'
+  type: Floor
+  chamber: null
+- date: '2022-02-08'
+  text: 'Considered as unfinished business. (consideration: CR H1056)'
+  type: Floor
+  chamber: null
+- date: '2022-02-01'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-02-01'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 566.
+  type: Floor
+  chamber: null
+- date: '2022-02-01'
+  text: 'Considered under suspension of the rules. (consideration: CR H317-318; text:
+    CR H317)'
+  type: Floor
+  chamber: null
+- date: '2022-02-01'
+  text: Ms. Wasserman Schultz moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-07-28'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-07-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-07-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-07-27'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5110; text: CR S5110)'
+  type: Floor
+  chamber: senate
+- date: '2021-07-27'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S5110; text: CR S5110)'
+  type: Floor
+  chamber: null
+- date: '2021-04-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 35.
+  type: Calendars
+  chamber: senate
+- date: '2021-04-14'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2021-04-14'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2021-03-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-03-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,51 @@
+bill_id: sres356-115
+congress: 115
+bill_type: sres
+bill_number: 356
+display_number: S.Res. 356
+title: A resolution expressing the sense of the Senate that Members of Congress should
+  substitute teach at least 1 day per year in a public school to gain firsthand knowledge
+  on how to address the prevailing challenges facing educators and how to remove obstacles
+  to learning for students.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-11'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S7946-7947; text as passed
+  Senate: CR S7946)'
+last_action_date: '2017-12-11'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/356
+  gpo: https://api.congress.gov/v3/bill/115/sres/356/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/356/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2017-12-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S7946-7947; text as passed Senate:
+    CR S7946)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S7946-7947;
+    text as passed Senate: CR S7946)'
+  type: Floor
+  chamber: null
+- date: '2017-12-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

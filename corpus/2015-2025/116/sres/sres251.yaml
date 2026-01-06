@@ -1,0 +1,42 @@
+bill_id: sres251-116
+congress: 116
+bill_type: sres
+bill_number: 251
+display_number: S.Res. 251
+title: A resolution recognizing 2019 as the International Year of the Salmon, a framework
+  of collaboration across the Northern Hemisphere to sustain and recover salmon stocks
+  through research, partnerships, and public action.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S3483)'
+last_action_date: '2019-06-13'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/251
+  gpo: https://api.congress.gov/v3/bill/116/sres/251/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/251/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2019-06-13'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S3483)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

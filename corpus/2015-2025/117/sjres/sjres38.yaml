@@ -1,0 +1,60 @@
+bill_id: sjres38-117
+congress: 117
+bill_type: sjres
+bill_number: 38
+display_number: S.J.Res. 38
+title: A joint resolution relating to a national emergency declared by the President
+  on March 13, 2020.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-14'
+status: passed_senate
+latest_action: 'Passed Senate without amendment by Yea-Nay Vote. 48 - 47. Record Vote
+  Number: 68. (text: CR S982)'
+last_action_date: '2022-03-03'
+summary: null
+policy_area: Emergency Management
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/38
+  gpo: https://api.congress.gov/v3/bill/117/sjres/38/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sjres/38/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Marshall, Roger [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M001198
+actions:
+- date: '2022-03-03'
+  text: 'Passed Senate without amendment by Yea-Nay Vote. 48 - 47. Record Vote Number:
+    68. (text: CR S982)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-03'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Yea-Nay Vote.
+    48 - 47. Record Vote Number: 68.(text: CR S982)'
+  type: Floor
+  chamber: null
+- date: '2022-03-03'
+  text: 'Senate Committee on Finance discharged Unanimous Consent. (consideration:
+    CR S965-982)'
+  type: Discharge
+  chamber: senate
+- date: '2022-03-03'
+  text: 'Senate Committee on Finance discharged Unanimous Consent.(consideration:
+    CR S965-982)'
+  type: Committee
+  chamber: null
+- date: '2022-02-14'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

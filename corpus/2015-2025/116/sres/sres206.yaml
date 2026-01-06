@@ -1,0 +1,63 @@
+bill_id: sres206-116
+congress: 116
+bill_type: sres
+bill_number: 206
+display_number: S.Res. 206
+title: A resolution marking the 70th anniversary of the four Geneva Conventions of
+  1949, expressing concern about significant violations of international humanitarian
+  law on contemporary battlefields, and encouraging United States leadership in ensuring
+  greater respect for international humanitarian law in current conflicts, particularly
+  with its security partners.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-14'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 146.
+last_action_date: '2019-07-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/206
+  gpo: https://api.congress.gov/v3/bill/116/sres/206/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/206/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2019-07-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 146.
+  type: Calendars
+  chamber: senate
+- date: '2019-07-15'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-07-15'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-06-25'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-05-14'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S2834)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

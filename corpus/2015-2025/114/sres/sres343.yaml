@@ -1,0 +1,49 @@
+bill_id: sres343-114
+congress: 114
+bill_type: sres
+bill_number: 343
+display_number: S.Res. 343
+title: A resolution relative to the death of Dale Bumpers, former United States Senator
+  for the State of Arkansas.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-01-11'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S33; text as passed
+  Senate: CR S33)'
+last_action_date: '2016-01-11'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/343
+  gpo: https://api.congress.gov/v3/bill/114/sres/343/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/343/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Boozman, John [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: B001236
+actions:
+- date: '2016-01-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S33; text as passed Senate:
+    CR S33)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S33; text as passed Senate: CR S33)'
+  type: Floor
+  chamber: null
+- date: '2016-01-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

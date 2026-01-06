@@ -1,0 +1,39 @@
+bill_id: s649-117
+congress: 117
+bill_type: s
+bill_number: 649
+display_number: S. 649
+title: MORE DOT Grants Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2021-03-09'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/649
+  gpo: https://api.congress.gov/v3/bill/117/s/649/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/649/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2021-03-09'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

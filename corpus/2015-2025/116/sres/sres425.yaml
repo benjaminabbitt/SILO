@@ -1,0 +1,47 @@
+bill_id: sres425-116
+congress: 116
+bill_type: sres
+bill_number: 425
+display_number: S.Res. 425
+title: A resolution designating October 2019 as "National Down Syndrome Awareness
+  Month" and supporting the goals and ideals of National Down Syndrome Awareness Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-14'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6612)'
+last_action_date: '2019-11-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/425
+  gpo: https://api.congress.gov/v3/bill/116/sres/425/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/425/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2019-11-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6612)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6614; text: CR S6612)'
+  type: Floor
+  chamber: null
+- date: '2019-11-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

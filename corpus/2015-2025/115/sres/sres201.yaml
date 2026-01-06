@@ -1,0 +1,42 @@
+bill_id: sres201-115
+congress: 115
+bill_type: sres
+bill_number: 201
+display_number: S.Res. 201
+title: A resolution affirming the importance of title IX, applauding the increase
+  in educational opportunities available to women and girls, and recognizing the tremendous
+  amount of work left to be done to further increase those opportunities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S3736)'
+last_action_date: '2017-06-22'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/201
+  gpo: https://api.congress.gov/v3/bill/115/sres/201/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/201/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2017-06-22'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S3736)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

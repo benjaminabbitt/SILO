@@ -1,0 +1,44 @@
+bill_id: s4357-117
+congress: 117
+bill_type: s
+bill_number: 4357
+display_number: S. 4357
+title: Maritime Administration Authorization Act for Fiscal Year 2023
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-08'
+status: died_on_floor
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  with an amendment in the nature of a substitute favorably.
+last_action_date: '2022-06-22'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4357
+  gpo: https://api.congress.gov/v3/bill/117/s/4357/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4357/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2022-06-22'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-06-08'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

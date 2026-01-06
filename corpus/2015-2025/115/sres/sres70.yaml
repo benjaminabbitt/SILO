@@ -1,0 +1,44 @@
+bill_id: sres70-115
+congress: 115
+bill_type: sres
+bill_number: 70
+display_number: S.Res. 70
+title: A resolution recognizing the 75th anniversary of Executive Order 9066 and expressing
+  the sense of the Senate that policies that discriminate against any individual based
+  on the actual or perceived race, ethnicity, national origin, or religion of that
+  individual would be a repetition of the mistakes of Executive Order 9066 and contrary
+  to the values of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S1453)'
+last_action_date: '2017-02-27'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/70
+  gpo: https://api.congress.gov/v3/bill/115/sres/70/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/70/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-02-27'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1453)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

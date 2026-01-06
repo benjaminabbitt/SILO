@@ -1,0 +1,42 @@
+bill_id: sconres43-114
+congress: 114
+bill_type: sconres
+bill_number: 43
+display_number: S.Con.Res. 43
+title: A concurrent resolution supporting the bid of Los Angeles, California, to bring
+  the 2024 Summer Olympic Games back to the United States and pledging the cooperation
+  of Congress with respect to that bid.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-11'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced: CR S4946-4947)'
+last_action_date: '2016-07-11'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/43
+  gpo: https://api.congress.gov/v3/bill/114/sconres/43/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/43/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2016-07-11'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S4946-4947)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

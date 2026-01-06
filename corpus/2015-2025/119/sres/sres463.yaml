@@ -1,0 +1,64 @@
+bill_id: sres463-119
+congress: 119
+bill_type: sres
+bill_number: 463
+display_number: S.Res. 463
+title: A resolution expressing condemnation of the Chinese Communist Party's persecution
+  of religious minority groups, including Christians, Muslims, and Buddhists and the
+  detention of Pastor "Ezra" Jin Mingri and leaders of the Zion Church, and reaffirming
+  the United States' global commitment to promote religious freedom and tolerance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-23'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Voice Vote. (text of amendment in the nature of a substitute: CR S7976)'
+last_action_date: '2025-11-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/463
+  gpo: https://api.congress.gov/v3/bill/119/sres/463/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/463/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-11-07'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Voice Vote. (text of amendment in the nature of a substitute: CR S7976)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2025-11-07'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7974-7976)'
+  type: Floor
+  chamber: senate
+- date: '2025-11-07'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-11-07'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-10-23'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7732)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

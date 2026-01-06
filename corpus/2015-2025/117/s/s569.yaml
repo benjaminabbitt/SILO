@@ -1,0 +1,63 @@
+bill_id: s569-117
+congress: 117
+bill_type: s
+bill_number: 569
+display_number: S. 569
+title: Gilt Edge Mine Conveyance Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-03'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 252.
+last_action_date: '2022-01-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/569
+  gpo: https://api.congress.gov/v3/bill/117/s/569/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/569/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2022-01-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 252.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-19'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment. With written report No. 117-55.
+  type: Committee
+  chamber: senate
+- date: '2022-01-19'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment. With written report No. 117-55.
+  type: Committee
+  chamber: null
+- date: '2021-11-18'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-06-16'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-03-03'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

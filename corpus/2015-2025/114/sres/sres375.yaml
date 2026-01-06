@@ -1,0 +1,68 @@
+bill_id: sres375-114
+congress: 114
+bill_type: sres
+bill_number: 375
+display_number: S.Res. 375
+title: A resolution raising awareness of modern slavery.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-25'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S3060-3061)'
+last_action_date: '2016-05-23'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/375
+  gpo: https://api.congress.gov/v3/bill/114/sres/375/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/375/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2016-05-23'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S3060-3061)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-23'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S3060-3061)'
+  type: Floor
+  chamber: null
+- date: '2016-03-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 398.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-03-16'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-03-10'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-02-25'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1060)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

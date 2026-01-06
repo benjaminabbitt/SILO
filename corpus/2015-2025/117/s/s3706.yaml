@@ -1,0 +1,108 @@
+bill_id: s3706-117
+congress: 117
+bill_type: s
+bill_number: 3706
+display_number: S. 3706
+title: A bill to provide for the application of certain provisions of the Secure Rural
+  Schools and Community Self-Determination Act of 2000 for fiscal year 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-17'
+status: became_law
+latest_action: 'Became Public Law No: 117-102.'
+last_action_date: '2022-03-15'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3706
+  gpo: https://api.congress.gov/v3/bill/117/s/3706/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3706/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2022-03-15'
+  text: 'Became Public Law No: 117-102.'
+  type: President
+  chamber: null
+- date: '2022-03-15'
+  text: 'Became Public Law No: 117-102.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-03-15'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-03-15'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-03-03'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-03-03'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-02-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H1156)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H1156)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3706.
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: 'Considered under suspension of the rules. (consideration: CR H1155-1156)'
+  type: Floor
+  chamber: null
+- date: '2022-02-28'
+  text: Mr. Correa moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-02-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-02-17'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S802-803; text:
+    CR S803)'
+  type: Floor
+  chamber: senate
+- date: '2022-02-17'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

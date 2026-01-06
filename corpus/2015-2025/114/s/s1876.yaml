@@ -1,0 +1,40 @@
+bill_id: s1876-114
+congress: 114
+bill_type: s
+bill_number: 1876
+display_number: S. 1876
+title: A bill to rename the Office to Monitor and Combat Trafficking of the Department
+  of State the Bureau to Monitor and Combat Trafficking in Persons and to provide
+  for an Assistant Secretary to head such Bureau, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2015-07-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1876
+  gpo: https://api.congress.gov/v3/bill/114/s/1876/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1876/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2015-07-28'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

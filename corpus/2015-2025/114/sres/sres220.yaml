@@ -1,0 +1,48 @@
+bill_id: sres220-114
+congress: 114
+bill_type: sres
+bill_number: 220
+display_number: S.Res. 220
+title: A resolution commemorating the 50th anniversary of the Medora Musical.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-09'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4984; text as passed
+  Senate: CR S4962)'
+last_action_date: '2015-07-09'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/220
+  gpo: https://api.congress.gov/v3/bill/114/sres/220/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/220/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2015-07-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4984; text as passed
+    Senate: CR S4962)'
+  type: Floor
+  chamber: senate
+- date: '2015-07-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4984; text as passed Senate: CR S4962)'
+  type: Floor
+  chamber: null
+- date: '2015-07-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

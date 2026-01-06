@@ -1,0 +1,39 @@
+bill_id: s2829-115
+congress: 115
+bill_type: s
+bill_number: 2829
+display_number: S. 2829
+title: Ensuring Diverse Leadership Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2018-05-10'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2829
+  gpo: https://api.congress.gov/v3/bill/115/s/2829/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2829/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2018-05-10'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,62 @@
+bill_id: sres702-115
+congress: 115
+bill_type: sres
+bill_number: 702
+display_number: S.Res. 702
+title: A resolution recognizing National Native American Heritage Month and celebrating
+  the heritages and cultures of Native Americans and the contributions of Native Americans
+  to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-15'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote.
+last_action_date: '2018-11-26'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/702
+  gpo: https://api.congress.gov/v3/bill/115/sres/702/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/702/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2018-11-26'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-11-26'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2018-11-26'
+  text: 'Senate Committee on Indian Affairs discharged by Unanimous Consent. (consideration:
+    CR S7099)'
+  type: Discharge
+  chamber: senate
+- date: '2018-11-26'
+  text: 'Senate Committee on Indian Affairs discharged by Unanimous Consent.(consideration:
+    CR S7099)'
+  type: Committee
+  chamber: null
+- date: '2018-11-15'
+  text: 'Referred to the Committee on Indian Affairs. (text of measure as introduced:
+    CR S7060)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

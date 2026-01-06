@@ -1,0 +1,44 @@
+bill_id: sres548-115
+congress: 115
+bill_type: sres
+bill_number: 548
+display_number: S.Res. 548
+title: A resolution expressing the sense of the Senate that high performance buildings
+  improve the quality of life for millions of individuals, produce a more resilient
+  and sustainable world for current and future generations, reduce operating costs,
+  and improve the productivity, comfort, and health of occupants, and designating
+  the week of June 11 through June 15, 2018, as "High Performance Building Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S3954-3955)'
+last_action_date: '2018-06-14'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/548
+  gpo: https://api.congress.gov/v3/bill/115/sres/548/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/548/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2018-06-14'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S3954-3955)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

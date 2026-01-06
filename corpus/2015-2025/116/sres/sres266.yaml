@@ -1,0 +1,47 @@
+bill_id: sres266-116
+congress: 116
+bill_type: sres
+bill_number: 266
+display_number: S.Res. 266
+title: A resolution congratulating the St. Louis Blues for winning the 2019 Stanley
+  Cup Final.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-26'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4584; text: CR S4579-4580)'
+last_action_date: '2019-06-26'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/266
+  gpo: https://api.congress.gov/v3/bill/116/sres/266/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/266/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2019-06-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4584; text: CR S4579-4580)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4584; text: CR S4579-4580)'
+  type: Floor
+  chamber: null
+- date: '2019-06-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,57 @@
+bill_id: s63-115
+congress: 115
+bill_type: s
+bill_number: 63
+display_number: S. 63
+title: Tribal Labor Sovereignty Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-09'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 9.
+last_action_date: '2017-02-17'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/63
+  gpo: https://api.congress.gov/v3/bill/115/s/63/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/63/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2017-02-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.
+  type: Calendars
+  chamber: senate
+- date: '2017-02-17'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-3.
+  type: Committee
+  chamber: senate
+- date: '2017-02-17'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven without amendment.
+    With written report No. 115-3.
+  type: Committee
+  chamber: null
+- date: '2017-02-08'
+  text: Committee on Indian Affairs. Ordered to be reported favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-09'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

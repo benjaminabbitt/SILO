@@ -1,0 +1,47 @@
+bill_id: sres262-119
+congress: 119
+bill_type: sres
+bill_number: 262
+display_number: S.Res. 262
+title: A resolution to authorize testimony, document production, and representation
+  by the Senate Legal Counsel in the case of In re Architect of the Capitol Employment
+  Dispute.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-04'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3237; text: CR S3236)'
+last_action_date: '2025-06-04'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/262
+  gpo: https://api.congress.gov/v3/bill/119/sres/262/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/262/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2025-06-04'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3237; text: CR S3236)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-04'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

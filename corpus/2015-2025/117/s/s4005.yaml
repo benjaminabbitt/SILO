@@ -1,0 +1,39 @@
+bill_id: s4005-117
+congress: 117
+bill_type: s
+bill_number: 4005
+display_number: S. 4005
+title: Protecting Horses from Soring Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2022-04-05'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4005
+  gpo: https://api.congress.gov/v3/bill/117/s/4005/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4005/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hagerty, Bill [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: H000601
+actions:
+- date: '2022-04-05'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

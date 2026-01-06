@@ -1,0 +1,40 @@
+bill_id: sres593-116
+congress: 116
+bill_type: sres
+bill_number: 593
+display_number: S.Res. 593
+title: A resolution to recognize the 50th anniversary of Earth Day and the leadership
+  of its founder, Senator Gaylord Nelson.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (text:
+  CR S2556-2557)'
+last_action_date: '2020-05-20'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/593
+  gpo: https://api.congress.gov/v3/bill/116/sres/593/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/593/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2020-05-20'
+  text: 'Referred to the Committee on Environment and Public Works. (text: CR S2556-2557)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

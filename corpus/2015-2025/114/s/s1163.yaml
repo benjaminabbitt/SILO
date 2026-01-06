@@ -1,0 +1,47 @@
+bill_id: s1163-114
+congress: 114
+bill_type: s
+bill_number: 1163
+display_number: S. 1163
+title: Native American Languages Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported without amendment
+  favorably.
+last_action_date: '2016-05-11'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1163
+  gpo: https://api.congress.gov/v3/bill/114/s/1163/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1163/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2016-05-11'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-11-18'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 114-192.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

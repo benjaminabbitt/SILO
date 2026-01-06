@@ -1,0 +1,181 @@
+bill_id: s937-117
+congress: 117
+bill_type: s
+bill_number: 937
+display_number: S. 937
+title: COVID-19 Hate Crimes Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-23'
+status: became_law
+latest_action: 'Became Public Law No: 117-13.'
+last_action_date: '2021-05-20'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 44
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/937
+  gpo: https://api.congress.gov/v3/bill/117/s/937/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/937/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2021-05-20'
+  text: 'Became Public Law No: 117-13.'
+  type: President
+  chamber: null
+- date: '2021-05-20'
+  text: 'Became Public Law No: 117-13.'
+  type: BecameLaw
+  chamber: null
+- date: '2021-05-20'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2021-05-20'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2021-05-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2021-05-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2021-05-18'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 364 - 62 (Roll no. 145). (text: CR H2464-2466)'
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 364 - 62 (Roll no. 145).(text:
+    CR H2464-2466)'
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: 'Considered as unfinished business. (consideration: CR H2479-2480)'
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 937.
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: 'Considered under suspension of the rules. (consideration: CR H2464-2472)'
+  type: Floor
+  chamber: null
+- date: '2021-05-18'
+  text: Mr. Nadler moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-04-26'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-04-26'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-04-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-04-22'
+  text: 'Passed Senate, under the order of 4/21/21, having achieved 60 votes in the
+    affirmative, with an amendment by Yea-Nay Vote. 94 - 1. Record Vote Number: 165.
+    (text: CR S2148-2150)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-22'
+  text: 'Passed/agreed to in Senate: Passed Senate, under the order of 4/21/21, having
+    achieved 60 votes in the affirmative, with an amendment by Yea-Nay Vote. 94 -
+    1. Record Vote Number: 165.(text: CR S2148-2150)'
+  type: Floor
+  chamber: null
+- date: '2021-04-22'
+  text: 'Considered by Senate. (consideration: CR S2140-2148)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-21'
+  text: Cloture motion on the measure withdrawn by unanimous consent in Senate. (CR
+    S2117)
+  type: Floor
+  chamber: senate
+- date: '2021-04-20'
+  text: Cloture motion on the measure presented in Senate. (CR S2061)
+  type: Floor
+  chamber: senate
+- date: '2021-04-20'
+  text: 'Considered by Senate. (consideration: CR S2043, S2046, S2058)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-19'
+  text: 'Considered by Senate. (consideration: CR S2002-2003)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-15'
+  text: 'Measure laid before Senate by motion. (consideration: CR S1998)'
+  type: Floor
+  chamber: senate
+- date: '2021-04-15'
+  text: Motion to proceed to consideration of measure agreed to in Senate by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2021-04-15'
+  text: Motion to proceed to measure considered in Senate. (CR S1953)
+  type: Floor
+  chamber: senate
+- date: '2021-04-14'
+  text: Motion to proceed to measure considered in Senate. (CR S1923)
+  type: Floor
+  chamber: senate
+- date: '2021-04-14'
+  text: 'Cloture on the motion to proceed invoked in Senate by Yea-Nay Vote. 92 -
+    6. Record Vote Number: 151. (CR S1923)'
+  type: Floor
+  chamber: senate
+- date: '2021-03-25'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S1805)
+  type: Floor
+  chamber: senate
+- date: '2021-03-25'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S1804-1805)
+  type: Floor
+  chamber: senate
+- date: '2021-03-24'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 13.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-23'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2021-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

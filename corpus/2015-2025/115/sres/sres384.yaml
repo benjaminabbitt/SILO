@@ -1,0 +1,42 @@
+bill_id: sres384-115
+congress: 115
+bill_type: sres
+bill_number: 384
+display_number: S.Res. 384
+title: A resolution congratulating the Republic of Korea for hosting the 2018 Winter
+  Olympic Games and supporting the alliance between the United States and the Republic
+  of Korea.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-29'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S552)'
+last_action_date: '2018-01-29'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/384
+  gpo: https://api.congress.gov/v3/bill/115/sres/384/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/384/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2018-01-29'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S552)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

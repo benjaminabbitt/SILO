@@ -1,0 +1,65 @@
+bill_id: sres252-114
+congress: 114
+bill_type: sres
+bill_number: 252
+display_number: S.Res. 252
+title: An original resolution expressing the sense of the Committee on Small Business
+  and Entrepreneurship of the Senate relating to easing the burden of Federal tax
+  compliance on small businesses.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: died_on_floor
+latest_action: By Senator Vitter from Committee on Small Business and Entrepreneurship
+  filed written report under authority of the order of the Senate of 12/10/2016. Report
+  No. 114-424.
+last_action_date: '2016-12-20'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/252
+  gpo: https://api.congress.gov/v3/bill/114/sres/252/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/252/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2016-12-20'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report under authority of the order of the Senate of 12/10/2016. Report
+    No. 114-424.
+  type: Floor
+  chamber: senate
+- date: '2016-12-20'
+  text: By Senator Vitter from Committee on Small Business and Entrepreneurship filed
+    written report under authority of the order of the Senate of 12/10/2016. Report
+    No. 114-424.
+  type: Committee
+  chamber: null
+- date: '2015-09-15'
+  text: 'Placed on Senate Legislative Calendar under General Orders. Calendar No.
+    226. (text of measure as introduced: CR S6654-6656)'
+  type: Calendars
+  chamber: senate
+- date: '2015-09-15'
+  text: Committee on Small Business and Entrepreneurship. Original measure reported
+    to Senate by Senator Vitter with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-09-15'
+  text: Committee on Small Business and Entrepreneurship. Original measure reported
+    to Senate by Senator Vitter with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

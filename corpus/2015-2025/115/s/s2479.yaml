@@ -1,0 +1,39 @@
+bill_id: s2479-115
+congress: 115
+bill_type: s
+bill_number: 2479
+display_number: S. 2479
+title: AG RESEARCH Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-01'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2018-03-01'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2479
+  gpo: https://api.congress.gov/v3/bill/115/s/2479/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2479/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2018-03-01'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

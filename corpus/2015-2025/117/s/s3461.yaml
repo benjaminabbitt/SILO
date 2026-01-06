@@ -1,0 +1,45 @@
+bill_id: s3461-117
+congress: 117
+bill_type: s
+bill_number: 3461
+display_number: S. 3461
+title: Prohibiting Private Sector Vaccine Mandates Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-10'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 241.
+last_action_date: '2022-01-18'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3461
+  gpo: https://api.congress.gov/v3/bill/117/s/3461/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3461/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-01-18'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 241.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

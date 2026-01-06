@@ -1,0 +1,50 @@
+bill_id: sres584-115
+congress: 115
+bill_type: sres
+bill_number: 584
+display_number: S.Res. 584
+title: A resolution expressing the sense of the Senate against the making available
+  of current and former diplomats, officials, and members of the Armed Forces of the
+  United States for questioning by the government of Vladimir Putin.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Yea-Nay Vote. 98 - 0. Record Vote Number: 162. (consideration: CR S5098-5099;
+  text: CR S5110)'
+last_action_date: '2018-07-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/584
+  gpo: https://api.congress.gov/v3/bill/115/sres/584/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/584/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2018-07-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Yea-Nay
+    Vote. 98 - 0. Record Vote Number: 162. (consideration: CR S5098-5099; text: CR
+    S5110)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Yea-Nay Vote. 98 - 0. Record Vote Number: 162.(consideration:
+    CR S5098-5099; text: CR S5110)'
+  type: Floor
+  chamber: null
+- date: '2018-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

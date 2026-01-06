@@ -1,0 +1,38 @@
+bill_id: s4646-117
+congress: 117
+bill_type: s
+bill_number: 4646
+display_number: S. 4646
+title: Faster Payments to Veterans’ Survivors Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-27'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2022-07-27'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4646
+  gpo: https://api.congress.gov/v3/bill/117/s/4646/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4646/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2022-07-27'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

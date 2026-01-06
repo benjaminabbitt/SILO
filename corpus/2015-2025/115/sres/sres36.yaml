@@ -1,0 +1,51 @@
+bill_id: sres36-115
+congress: 115
+bill_type: sres
+bill_number: 36
+display_number: S.Res. 36
+title: An original resolution authorizing expenditures by the Senate Committee on
+  Indian Affairs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-01'
+status: died_on_floor
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S601)'
+last_action_date: '2017-02-01'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/36
+  gpo: https://api.congress.gov/v3/bill/115/sres/36/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/36/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2017-02-01'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S601)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-01'
+  text: Committee on Indian Affairs. Original measure reported to Senate by Senator
+    Hoeven. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-02-01'
+  text: Committee on Indian Affairs. Original measure reported to Senate by Senator
+    Hoeven. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

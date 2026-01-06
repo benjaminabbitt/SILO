@@ -1,0 +1,40 @@
+bill_id: s3746-116
+congress: 116
+bill_type: s
+bill_number: 3746
+display_number: S. 3746
+title: Stopping Doctor Shortages Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S2455)'
+last_action_date: '2020-05-14'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3746
+  gpo: https://api.congress.gov/v3/bill/116/s/3746/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3746/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2020-05-14'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S2455)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

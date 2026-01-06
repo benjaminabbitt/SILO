@@ -1,0 +1,41 @@
+bill_id: sconres15-114
+congress: 114
+bill_type: sconres
+bill_number: 15
+display_number: S.Con.Res. 15
+title: A concurrent resolution commemorating the 100th Anniversary of the 1915 Panama-California
+  Exposition and the establishment of Balboa Park in San Diego, California.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text of
+  measure as introduced: CR S2602)'
+last_action_date: '2015-05-04'
+summary: null
+policy_area: Social Sciences and History
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/15
+  gpo: https://api.congress.gov/v3/bill/114/sconres/15/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/15/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-05-04'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text of measure
+    as introduced: CR S2602)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s409-114
+congress: 114
+bill_type: s
+bill_number: 409
+display_number: S. 409
+title: Military Sex Offender Reporting Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2015-02-05'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/409
+  gpo: https://api.congress.gov/v3/bill/114/s/409/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/409/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Burr, Richard [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: B001135
+actions:
+- date: '2015-02-05'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

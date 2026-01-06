@@ -1,0 +1,42 @@
+bill_id: sres523-115
+congress: 115
+bill_type: sres
+bill_number: 523
+display_number: S.Res. 523
+title: A resolution encouraging companies to apply privacy protections included in
+  the General Data Protection Regulation of the European Union to citizens of the
+  United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-24'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced: CR S2937)'
+last_action_date: '2018-05-24'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/523
+  gpo: https://api.congress.gov/v3/bill/115/sres/523/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/523/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2018-05-24'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S2937)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

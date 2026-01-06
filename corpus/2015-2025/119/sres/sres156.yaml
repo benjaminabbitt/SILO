@@ -1,0 +1,46 @@
+bill_id: sres156-119
+congress: 119
+bill_type: sres
+bill_number: 156
+display_number: S.Res. 156
+title: A resolution commemorating the 50th anniversary of the Indian Self-Determination
+  and Education Assistance Act.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-05'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2447-2448)'
+last_action_date: '2025-04-05'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/156
+  gpo: https://api.congress.gov/v3/bill/119/sres/156/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/156/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2025-04-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2447-2448)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

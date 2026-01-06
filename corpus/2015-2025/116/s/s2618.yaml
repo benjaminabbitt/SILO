@@ -1,0 +1,59 @@
+bill_id: s2618-116
+congress: 116
+bill_type: s
+bill_number: 2618
+display_number: S. 2618
+title: Bonuses for Cost-Cutters Act of 2019
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 478.
+last_action_date: '2020-06-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2618
+  gpo: https://api.congress.gov/v3/bill/116/s/2618/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2618/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2020-06-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 478.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 116-231. Minority views filed.
+  type: Committee
+  chamber: senate
+- date: '2020-06-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 116-231. Minority views filed.
+  type: Committee
+  chamber: null
+- date: '2019-11-06'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-10-17'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

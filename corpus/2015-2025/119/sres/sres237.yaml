@@ -1,0 +1,49 @@
+bill_id: sres237-119
+congress: 119
+bill_type: sres
+bill_number: 237
+display_number: S.Res. 237
+title: A resolution honoring the service and memory of Army Staff Sgt. Jose Duenez
+  Jr., Army Staff Sgt. Edvin F. Franco, Army Staff Sgt. Troy S. Knutson-Collins, and
+  Army Pfc. Dante D. Taitano of the 1st Armored Brigade Combat Team, 3rd Infantry
+  Division, who died during a recovery mission in support of a regularly scheduled
+  training exercise while serving in Lithuania.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-20'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3003; text: CR S3012)'
+last_action_date: '2025-05-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/237
+  gpo: https://api.congress.gov/v3/bill/119/sres/237/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/237/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-05-20'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3003; text: CR S3012)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-20'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

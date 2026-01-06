@@ -1,0 +1,41 @@
+bill_id: sconres30-117
+congress: 117
+bill_type: sconres
+bill_number: 30
+display_number: S.Con.Res. 30
+title: A concurrent resolution expressing the sense of Congress that the United Nations
+  should take immediate procedural actions necessary to amend Article 23 of the Charter
+  of the United Nations to remove the Russian Federation as a permanent member of
+  the United Nations Security Council.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-01'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S886)'
+last_action_date: '2022-03-01'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/30
+  gpo: https://api.congress.gov/v3/bill/117/sconres/30/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/30/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2022-03-01'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S886)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

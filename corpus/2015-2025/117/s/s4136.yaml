@@ -1,0 +1,59 @@
+bill_id: s4136-117
+congress: 117
+bill_type: s
+bill_number: 4136
+display_number: S. 4136
+title: Water Resources Development Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-04'
+status: died_on_floor
+latest_action: By Senator Carper from Committee on Environment and Public Works filed
+  written report. Report No. 117-124.
+last_action_date: '2022-06-22'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4136
+  gpo: https://api.congress.gov/v3/bill/117/s/4136/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4136/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2022-06-22'
+  text: By Senator Carper from Committee on Environment and Public Works filed written
+    report. Report No. 117-124.
+  type: Floor
+  chamber: senate
+- date: '2022-06-22'
+  text: By Senator Carper from Committee on Environment and Public Works filed written
+    report. Report No. 117-124.
+  type: Committee
+  chamber: null
+- date: '2022-05-04'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 361.
+  type: Calendars
+  chamber: senate
+- date: '2022-05-04'
+  text: Committee on Environment and Public Works. Original measure reported to Senate
+    by Senator Carper. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-05-04'
+  text: Committee on Environment and Public Works. Original measure reported to Senate
+    by Senator Carper. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

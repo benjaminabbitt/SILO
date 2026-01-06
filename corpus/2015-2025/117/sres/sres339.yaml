@@ -1,0 +1,66 @@
+bill_id: sres339-117
+congress: 117
+bill_type: sres
+bill_number: 339
+display_number: S.Res. 339
+title: A resolution expressing support for the designation of September 25, 2021,
+  as "National Ataxia Awareness Day", and raising awareness of ataxia, ataxia research,
+  and the search for a cure.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-05'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S6482)'
+last_action_date: '2021-09-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/339
+  gpo: https://api.congress.gov/v3/bill/117/sres/339/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/339/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2021-09-14'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S6482)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S6482)'
+  type: Floor
+  chamber: null
+- date: '2021-09-14'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6482)'
+  type: Floor
+  chamber: senate
+- date: '2021-09-14'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2021-09-14'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-08-05'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S5951-5952)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

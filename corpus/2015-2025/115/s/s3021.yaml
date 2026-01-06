@@ -1,0 +1,209 @@
+bill_id: s3021-115
+congress: 115
+bill_type: s
+bill_number: 3021
+display_number: S. 3021
+title: America's Water Infrastructure Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-07'
+status: became_law
+latest_action: 'Became Public Law No: 115-270.'
+last_action_date: '2018-10-23'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3021
+  gpo: https://api.congress.gov/v3/bill/115/s/3021/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3021/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2018-10-23'
+  text: 'Became Public Law No: 115-270.'
+  type: President
+  chamber: null
+- date: '2018-10-23'
+  text: 'Became Public Law No: 115-270.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-10-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-10-12'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-10-12'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-10-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-10-10'
+  text: 'Senate agreed to the House amendments to S. 3021 by Yea-Nay Vote. 99 - 1.
+    Record Vote Number: 225.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-10-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendments
+    to S. 3021 by Yea-Nay Vote. 99 - 1. Record Vote Number: 225.'
+  type: NotUsed
+  chamber: null
+- date: '2018-10-10'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 3021 with
+    an amendment (SA 4048) was withdrawn.
+  type: Floor
+  chamber: senate
+- date: '2018-10-10'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6747)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-09'
+  text: Motion by Senator McConnell to refer to Senate Committee on Environment and
+    Public Works the House message to accompany S. 3021 with instructions to report
+    back forthwith with the following amendment (SA 4050) fell when cloture was invoked
+    on the motion to concur in the House amendments to S. 3021 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-09'
+  text: 'Cloture on the motion to concur in the House amendments to S. 3021 invoked
+    in Senate by Yea-Nay Vote. 96 - 3. Record Vote Number: 224. (CR S6714-6715)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-09'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S6703-6719)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-06'
+  text: Motion by Senator McConnell to refer to Senate Committee on Environment and
+    Public Works the House message to accompany S. 3021 with instructions to report
+    back forthwith with the following amendment (SA 4050) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-06'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 3021 with
+    an amendment (SA 4048) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-06'
+  text: Cloture motion on the motion to concur in the House amendments to S. 3021
+    presented in Senate. (CR S6697-6698)
+  type: Floor
+  chamber: senate
+- date: '2018-10-06'
+  text: Motion by Senator McConnell to concur in the House amendments to S. 3021 made
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-10-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6697-6698)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-17'
+  text: 'Message on House action received in Senate and at desk: House amendments
+    to Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-09-13'
+  text: The title of the measure was amended. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H8185-8221)'
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H8185-8221)'
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 3021.
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: 'Considered under suspension of the rules. (consideration: CR H8184-8228)'
+  type: Floor
+  chamber: null
+- date: '2018-09-13'
+  text: Mr. Shuster moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2018-09-05'
+  text: Referred to the Subcommittee on Economic Development, Public Buildings and
+    Emergency Management.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Referred to the House Committee on Transportation and Infrastructure.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-09-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-04'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6032; text: CR S6032)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-04'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S6032; text: CR S6032)'
+  type: Floor
+  chamber: null
+- date: '2018-08-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 550.
+  type: Calendars
+  chamber: senate
+- date: '2018-08-01'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-08-01'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-08-01'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-06-07'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

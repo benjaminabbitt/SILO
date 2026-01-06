@@ -1,0 +1,47 @@
+bill_id: sres253-115
+congress: 115
+bill_type: sres
+bill_number: 253
+display_number: S.Res. 253
+title: A resolution designating the week beginning September 18, 2017, as "National
+  Hispanic-Serving Institutions Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-13'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5707; text: CR S5485)'
+last_action_date: '2017-09-13'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/253
+  gpo: https://api.congress.gov/v3/bill/115/sres/253/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/253/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2017-09-13'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5707; text: CR S5485)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-13'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5707; text: CR S5485)'
+  type: Floor
+  chamber: null
+- date: '2017-09-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

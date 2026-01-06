@@ -1,0 +1,47 @@
+bill_id: sres853-117
+congress: 117
+bill_type: sres
+bill_number: 853
+display_number: S.Res. 853
+title: A resolution recognizing November 2022, as "National Homeless Children and
+  Youth Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-11-30'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6911; text: CR S6910)'
+last_action_date: '2022-11-30'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 13
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/853
+  gpo: https://api.congress.gov/v3/bill/117/sres/853/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/853/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2022-11-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6911; text: CR S6910)'
+  type: Floor
+  chamber: senate
+- date: '2022-11-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6911; text: CR S6910)'
+  type: Floor
+  chamber: null
+- date: '2022-11-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

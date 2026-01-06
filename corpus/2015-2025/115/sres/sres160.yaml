@@ -1,0 +1,61 @@
+bill_id: sres160-115
+congress: 115
+bill_type: sres
+bill_number: 160
+display_number: S.Res. 160
+title: A resolution honoring the service to United States Armed Forces provided by
+  military working dogs and contract working dogs, also known as "war dogs".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-09'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-09-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/160
+  gpo: https://api.congress.gov/v3/bill/115/sres/160/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/160/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2017-09-06'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-09-06'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-09-06'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent. (consideration:
+    CR S5017)'
+  type: Discharge
+  chamber: senate
+- date: '2017-09-06'
+  text: 'Senate Committee on Armed Services discharged by Unanimous Consent.(consideration:
+    CR S5017)'
+  type: Committee
+  chamber: null
+- date: '2017-05-09'
+  text: 'Referred to the Committee on Armed Services. (text of measure as introduced:
+    CR S2847-2848)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

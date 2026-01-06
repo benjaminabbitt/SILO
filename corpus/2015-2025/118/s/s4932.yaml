@@ -1,0 +1,59 @@
+bill_id: s4932-118
+congress: 118
+bill_type: s
+bill_number: 4932
+display_number: S. 4932
+title: Department of Energy Quantum Leadership Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-08-01'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 633.
+last_action_date: '2024-11-21'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4932
+  gpo: https://api.congress.gov/v3/bill/118/s/4932/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4932/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2024-11-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 633.
+  type: Calendars
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-11-21'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-11-19'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-08-01'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (text: CR S5778-5780)'
+  type: IntroReferral
+  chamber: senate
+- date: '2024-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

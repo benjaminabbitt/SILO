@@ -1,0 +1,40 @@
+bill_id: s1825-115
+congress: 115
+bill_type: s
+bill_number: 1825
+display_number: S. 1825
+title: A bill to amend title XVIII of the Social Security Act to improve the accuracy
+  of geographic adjustment factors under the Medicare program and to permanently extend
+  certain adjustments to such factors for certain localities, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2017-09-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1825
+  gpo: https://api.congress.gov/v3/bill/115/s/1825/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1825/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-09-18'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

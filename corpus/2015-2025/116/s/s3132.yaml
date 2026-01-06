@@ -1,0 +1,59 @@
+bill_id: s3132-116
+congress: 116
+bill_type: s
+bill_number: 3132
+display_number: S. 3132
+title: A bill to extend the Undertaking Spam, Spyware, And Fraud Enforcement With
+  Enforcers beyond Borders Act of 2006, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-19'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 517.
+last_action_date: '2020-08-12'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3132
+  gpo: https://api.congress.gov/v3/bill/116/s/3132/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3132/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2020-08-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 517.
+  type: Calendars
+  chamber: senate
+- date: '2020-08-12'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-256.
+  type: Committee
+  chamber: senate
+- date: '2020-08-12'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    without amendment. With written report No. 116-256.
+  type: Committee
+  chamber: null
+- date: '2020-03-11'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-12-19'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

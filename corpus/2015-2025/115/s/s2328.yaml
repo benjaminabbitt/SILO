@@ -1,0 +1,38 @@
+bill_id: s2328-115
+congress: 115
+bill_type: s
+bill_number: 2328
+display_number: S. 2328
+title: Pay Our Military Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Appropriations.
+last_action_date: '2018-01-19'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 48
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2328
+  gpo: https://api.congress.gov/v3/bill/115/s/2328/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2328/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2018-01-19'
+  text: Read twice and referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

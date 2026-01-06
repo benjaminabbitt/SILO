@@ -1,0 +1,38 @@
+bill_id: s5076-117
+congress: 117
+bill_type: s
+bill_number: 5076
+display_number: S. 5076
+title: Service-Disabled Veteran Opportunities in Small Business Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-11-14'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+last_action_date: '2022-11-14'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5076
+  gpo: https://api.congress.gov/v3/bill/117/s/5076/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5076/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ernst, Joni [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: E000295
+actions:
+- date: '2022-11-14'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-11-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

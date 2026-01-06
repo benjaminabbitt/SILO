@@ -1,0 +1,39 @@
+bill_id: sres613-116
+congress: 116
+bill_type: sres
+bill_number: 613
+display_number: S.Res. 613
+title: A resolution calling for justice for George Floyd and opposing calls to defund
+  the police.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2879-2880)'
+last_action_date: '2020-06-10'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 29
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/613
+  gpo: https://api.congress.gov/v3/bill/116/sres/613/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2020-06-10'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2879-2880)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

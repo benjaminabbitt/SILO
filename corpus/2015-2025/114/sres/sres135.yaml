@@ -1,0 +1,46 @@
+bill_id: sres135-114
+congress: 114
+bill_type: sres
+bill_number: 135
+display_number: S.Res. 135
+title: A resolution making minority party appointments for the 114th Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S2183; text as passed Senate: CR S2175)'
+last_action_date: '2015-04-14'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/135
+  gpo: https://api.congress.gov/v3/bill/114/sres/135/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/135/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reid, Harry [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000146
+actions:
+- date: '2015-04-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S2183; text as passed Senate: CR S2175)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S2183; text as passed
+    Senate: CR S2175)'
+  type: Floor
+  chamber: null
+- date: '2015-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,41 @@
+bill_id: s3760-116
+congress: 116
+bill_type: s
+bill_number: 3760
+display_number: S. 3760
+title: Strengthening Loan Forgiveness for Public Servants During the COVID–19 Crisis
+  Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-19'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2020-05-19'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3760
+  gpo: https://api.congress.gov/v3/bill/116/s/3760/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3760/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-05-19'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

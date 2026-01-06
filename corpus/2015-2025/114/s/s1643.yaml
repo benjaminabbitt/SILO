@@ -1,0 +1,57 @@
+bill_id: s1643-114
+congress: 114
+bill_type: s
+bill_number: 1643
+display_number: S. 1643
+title: Ensuring the Safety and Security of Iranian Dissidents in Iraq Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 133.
+last_action_date: '2015-06-25'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1643
+  gpo: https://api.congress.gov/v3/bill/114/s/1643/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1643/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2015-06-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 133.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-23'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: sres297-116
+congress: 116
+bill_type: sres
+bill_number: 297
+display_number: S.Res. 297
+title: A resolution commending the Inter-American Foundation (IAF) on the occasion
+  of its 50th anniversary for its significant accomplishments and contributions to
+  the economic and social development of the Americas.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-31'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 367.
+last_action_date: '2019-12-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/297
+  gpo: https://api.congress.gov/v3/bill/116/sres/297/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/297/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 367.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-11'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-07-31'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S5257)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

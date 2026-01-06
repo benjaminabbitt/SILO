@@ -1,0 +1,46 @@
+bill_id: sres49-119
+congress: 119
+bill_type: sres
+bill_number: 49
+display_number: S.Res. 49
+title: A resolution designating the week beginning February 3, 2025, as "National
+  Tribal Colleges and Universities Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-30'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S527; text: CR S525-526)'
+last_action_date: '2025-01-30'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/119/sres/49/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2025-01-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S527; text: CR S525-526)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

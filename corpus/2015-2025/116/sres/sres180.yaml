@@ -1,0 +1,48 @@
+bill_id: sres180-116
+congress: 116
+bill_type: sres
+bill_number: 180
+display_number: S.Res. 180
+title: A resolution expressing the sense of the Senate that, during Public Service
+  Recognition Week, public servants should be commended for their dedication and continued
+  service to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-01'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2577; text: CR S2575)'
+last_action_date: '2019-05-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/180
+  gpo: https://api.congress.gov/v3/bill/116/sres/180/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/180/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lankford, James [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: L000575
+actions:
+- date: '2019-05-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2577; text: CR S2575)'
+  type: Floor
+  chamber: senate
+- date: '2019-05-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2577; text: CR S2575)'
+  type: Floor
+  chamber: null
+- date: '2019-05-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

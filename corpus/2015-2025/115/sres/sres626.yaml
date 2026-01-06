@@ -1,0 +1,40 @@
+bill_id: sres626-115
+congress: 115
+bill_type: sres
+bill_number: 626
+display_number: S.Res. 626
+title: A resolution designating September 2018 as "National Voting Rights Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-09-12'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S6146-6147)'
+last_action_date: '2018-09-12'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/626
+  gpo: https://api.congress.gov/v3/bill/115/sres/626/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/626/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wyden, Ron [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: W000779
+actions:
+- date: '2018-09-12'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S6146-6147)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

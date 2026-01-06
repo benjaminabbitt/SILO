@@ -1,0 +1,44 @@
+bill_id: s3081-114
+congress: 114
+bill_type: s
+bill_number: 3081
+display_number: S. 3081
+title: WINGMAN Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-21'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 114-707.'
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/3081
+  gpo: https://api.congress.gov/v3/bill/114/s/3081/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/3081/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2016-06-29'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    114-707.'
+  type: Committee
+  chamber: senate
+- date: '2016-06-21'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

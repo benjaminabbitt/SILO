@@ -1,0 +1,40 @@
+bill_id: s3354-117
+congress: 117
+bill_type: s
+bill_number: 3354
+display_number: S. 3354
+title: A bill to delay the implementation of a rule relating to the importation of
+  sheep and goats and products derived from sheep and goats, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-12-09'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2021-12-09'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3354
+  gpo: https://api.congress.gov/v3/bill/117/s/3354/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3354/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Barrasso, John [R-WY]
+  party: R
+  state: WY
+  district: null
+  bioguide_id: B001261
+actions:
+- date: '2021-12-09'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-12-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sconres11-116
+congress: 116
+bill_type: sconres
+bill_number: 11
+display_number: S.Con.Res. 11
+title: A concurrent resolution setting forth the congressional budget for the United
+  States Government for fiscal year 2020 and setting forth the appropriate budgetary
+  levels for fiscal years 2021 through 2029.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-04-01'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Budget. (text: CR S2121-2127)'
+last_action_date: '2019-04-01'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/11
+  gpo: https://api.congress.gov/v3/bill/116/sconres/11/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sconres/11/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2019-04-01'
+  text: 'Referred to the Committee on the Budget. (text: CR S2121-2127)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-04-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,60 @@
+bill_id: sres676-117
+congress: 117
+bill_type: sres
+bill_number: 676
+display_number: S.Res. 676
+title: A resolution expressing support for the designation of June 23, 2022, as "National
+  Pell Grant Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-15'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Voice Vote. (text: 06/15/2022 CR S2972)'
+last_action_date: '2022-06-23'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 38
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/676
+  gpo: https://api.congress.gov/v3/bill/117/sres/676/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/676/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2022-06-23'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Voice
+    Vote. (text: 06/15/2022 CR S2972)'
+  type: Floor
+  chamber: senate
+- date: '2022-06-23'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Voice Vote.(text: 06/15/2022 CR S2972)'
+  type: Floor
+  chamber: null
+- date: '2022-06-23'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S3149-3150)'
+  type: Discharge
+  chamber: senate
+- date: '2022-06-23'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2022-06-15'
+  text: Referred to the Committee on Health, Education, Labor, and Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

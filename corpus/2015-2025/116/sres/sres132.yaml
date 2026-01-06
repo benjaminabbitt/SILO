@@ -1,0 +1,59 @@
+bill_id: sres132-116
+congress: 116
+bill_type: sres
+bill_number: 132
+display_number: S.Res. 132
+title: A resolution honoring the life of Ted Lindsay.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 3/28/2019 S2094)'
+last_action_date: '2019-04-02'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/132
+  gpo: https://api.congress.gov/v3/bill/116/sres/132/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/132/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2019-04-02'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 3/28/2019 S2094)'
+  type: Floor
+  chamber: senate
+- date: '2019-04-02'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 3/28/2019 S2094)'
+  type: Floor
+  chamber: null
+- date: '2019-04-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2203-2204)'
+  type: Discharge
+  chamber: senate
+- date: '2019-04-02'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2203-2204)'
+  type: Committee
+  chamber: null
+- date: '2019-03-28'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

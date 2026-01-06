@@ -1,0 +1,44 @@
+bill_id: s2033-119
+congress: 119
+bill_type: s
+bill_number: 2033
+display_number: S. 2033
+title: Cross-Boundary Wildfire Solutions Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-11'
+status: referred_to_committee
+latest_action: Committee on Energy and Natural Resources Subcommittee on Public Lands,
+  Forests, and Mining. Hearings held.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2033
+  gpo: https://api.congress.gov/v3/bill/119/s/2033/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2033/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gallego, Ruben [D-AZ]
+  party: D
+  state: AZ
+  district: null
+  bioguide_id: G000574
+actions:
+- date: '2025-12-02'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-06-11'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

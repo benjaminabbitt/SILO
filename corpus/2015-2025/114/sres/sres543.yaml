@@ -1,0 +1,50 @@
+bill_id: sres543-114
+congress: 114
+bill_type: sres
+bill_number: 543
+display_number: S.Res. 543
+title: A resolution commemorating the past success of the United States Olympic and
+  Paralympic Teams and supporting the United States Olympic and Paralympic Teams in
+  the 2016 Olympic Games and Paralympic Games.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as
+  passed Senate: CR S5174)'
+last_action_date: '2016-07-14'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/543
+  gpo: https://api.congress.gov/v3/bill/114/sres/543/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/543/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2016-07-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5193-5194; text as passed
+    Senate: CR S5174)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5193-5194; text as passed Senate: CR S5174)'
+  type: Floor
+  chamber: null
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

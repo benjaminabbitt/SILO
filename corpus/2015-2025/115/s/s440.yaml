@@ -1,0 +1,164 @@
+bill_id: s440-115
+congress: 115
+bill_type: s
+bill_number: 440
+display_number: S. 440
+title: A bill to establish a procedure for the conveyance of certain Federal property
+  around the Dickinson Reservoir in the State of North Dakota.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-17'
+status: became_law
+latest_action: 'Became Public Law No: 115-306.'
+last_action_date: '2018-12-11'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/440
+  gpo: https://api.congress.gov/v3/bill/115/s/440/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/440/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2018-12-11'
+  text: 'Became Public Law No: 115-306.'
+  type: President
+  chamber: null
+- date: '2018-12-11'
+  text: 'Became Public Law No: 115-306.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-11'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-11'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-11-29'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-11-29'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-11-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-11-27'
+  text: 'Senate agreed to the House amendment to the Senate bill by Unanimous Consent.
+    (consideration: CR S7141)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-11-27'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to the Senate bill by Unanimous Consent.(consideration: CR S7141)'
+  type: NotUsed
+  chamber: null
+- date: '2018-11-14'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-11-13'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-11-13'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H9480-9481)'
+  type: Floor
+  chamber: null
+- date: '2018-11-13'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H9480-9481)'
+  type: Floor
+  chamber: null
+- date: '2018-11-13'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 440.
+  type: Floor
+  chamber: null
+- date: '2018-11-13'
+  text: 'Considered under suspension of the rules. (consideration: CR H9480-9482)'
+  type: Floor
+  chamber: null
+- date: '2018-11-13'
+  text: Mr. Lamborn moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2018-10-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-10-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-10-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-10-04'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6549-6550; text: CR S6549-6550)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-04'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S6549-6550; text: CR S6549-6550)'
+  type: Floor
+  chamber: null
+- date: '2018-08-01'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-313.
+  type: Floor
+  chamber: senate
+- date: '2018-08-01'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-313.
+  type: Committee
+  chamber: null
+- date: '2018-07-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 533.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-07-30'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-05-17'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on Water and Power.
+    Hearings held. With printed Hearing: S.Hrg. 115-38.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-17'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

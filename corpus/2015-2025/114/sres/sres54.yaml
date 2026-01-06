@@ -1,0 +1,51 @@
+bill_id: sres54-114
+congress: 114
+bill_type: sres
+bill_number: 54
+display_number: S.Res. 54
+title: An original resolution authorizing expenditures by the Committee on Rules and
+  Administration.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-29'
+status: died_on_floor
+latest_action: 'Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 9. (text of measure as introduced: CR S659)'
+last_action_date: '2015-01-29'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/54
+  gpo: https://api.congress.gov/v3/bill/114/sres/54/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/54/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2015-01-29'
+  text: 'Placed on Senate Legislative Calendar under General Orders. Calendar No.
+    9. (text of measure as introduced: CR S659)'
+  type: Calendars
+  chamber: senate
+- date: '2015-01-29'
+  text: Committee on Rules and Administration. Original measure reported to Senate
+    by Senator Blunt. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-01-29'
+  text: Committee on Rules and Administration. Original measure reported to Senate
+    by Senator Blunt. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

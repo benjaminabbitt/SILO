@@ -1,0 +1,59 @@
+bill_id: sres687-116
+congress: 116
+bill_type: sres
+bill_number: 687
+display_number: S.Res. 687
+title: A resolution honoring the life and legacy of Coya Knutson.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-10'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 9/10/2020 CR S5552-5553)'
+last_action_date: '2020-09-30'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/687
+  gpo: https://api.congress.gov/v3/bill/116/sres/687/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/687/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2020-09-30'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 9/10/2020 CR S5552-5553)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 9/10/2020 CR S5552-5553)'
+  type: Floor
+  chamber: null
+- date: '2020-09-30'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S5998)'
+  type: Discharge
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S5998)'
+  type: Committee
+  chamber: null
+- date: '2020-09-10'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-09-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

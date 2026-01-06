@@ -1,0 +1,51 @@
+bill_id: sres31-115
+congress: 115
+bill_type: sres
+bill_number: 31
+display_number: S.Res. 31
+title: An original resolution authorizing the expenditures by the Special Committee
+  on Aging.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-01'
+status: died_on_floor
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S598)'
+last_action_date: '2017-02-01'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/31
+  gpo: https://api.congress.gov/v3/bill/115/sres/31/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/31/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2017-02-01'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S598)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-01'
+  text: Special Committee on Aging. Original measure reported to Senate by Senator
+    Collins. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-02-01'
+  text: Special Committee on Aging. Original measure reported to Senate by Senator
+    Collins. Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

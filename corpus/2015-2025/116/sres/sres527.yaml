@@ -1,0 +1,39 @@
+bill_id: sres527-116
+congress: 116
+bill_type: sres
+bill_number: 527
+display_number: S.Res. 527
+title: A resolution recognizing the longstanding partnership between the United States
+  and Australia to share critical firefighting resources during times of crisis.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-03-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1478-1479)'
+last_action_date: '2020-03-04'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 31
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/527
+  gpo: https://api.congress.gov/v3/bill/116/sres/527/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/527/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2020-03-04'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1478-1479)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

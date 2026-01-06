@@ -1,0 +1,50 @@
+bill_id: sres351-117
+congress: 117
+bill_type: sres
+bill_number: 351
+display_number: S.Res. 351
+title: A resolution designating September 2021 as "National Child Awareness Month"
+  to promote awareness of charities that benefit children and youth-serving organizations
+  throughout the United States and recognizing the efforts made by those charities
+  and organizations on behalf of children and youth as critical contributions to the
+  future of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-09'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6106; text: CR S6116)'
+last_action_date: '2021-08-09'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/351
+  gpo: https://api.congress.gov/v3/bill/117/sres/351/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/351/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2021-08-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6106; text: CR S6116)'
+  type: Floor
+  chamber: senate
+- date: '2021-08-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6106; text: CR S6116)'
+  type: Floor
+  chamber: null
+- date: '2021-08-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

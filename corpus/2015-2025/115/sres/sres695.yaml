@@ -1,0 +1,49 @@
+bill_id: sres695-115
+congress: 115
+bill_type: sres
+bill_number: 695
+display_number: S.Res. 695
+title: A resolution designating the week beginning November 12, 2018, as "National
+  Apprenticeship Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-15'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+  S7057-7058)'
+last_action_date: '2018-11-15'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/695
+  gpo: https://api.congress.gov/v3/bill/115/sres/695/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/695/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2018-11-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7062-7063; text: CR
+    S7057-7058)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7062-7063; text: CR S7057-7058)'
+  type: Floor
+  chamber: null
+- date: '2018-11-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

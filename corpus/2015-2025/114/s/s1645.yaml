@@ -1,0 +1,80 @@
+bill_id: s1645-114
+congress: 114
+bill_type: s
+bill_number: 1645
+display_number: S. 1645
+title: Department of the Interior, Environment, and Related Agencies Appropriations
+  Act, 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 126.
+last_action_date: '2015-06-23'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1645
+  gpo: https://api.congress.gov/v3/bill/114/s/1645/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1645/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2015-06-23'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 126.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-23'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Murkowski. With written report No. 114-70.
+  type: Committee
+  chamber: senate
+- date: '2015-06-23'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Murkowski. With written report No. 114-70.
+  type: Committee
+  chamber: null
+- date: '2015-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-13'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of the Interior,
+    Environment, and Related Agencies. Hearings held prior to introduction and/or
+    referral. Hearings printed: S.Hrg. 114-185.'
+  type: Committee
+  chamber: senate
+- date: '2015-04-29'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of the Interior,
+    Environment, and Related Agencies. Hearings held prior to introduction and/or
+    referral. Hearings printed: S.Hrg. 114-185.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-18'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of the Interior,
+    Environment, and Related Agencies. Hearings held prior to introduction and/or
+    referral. Hearings printed: S.Hrg. 114-185.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-11'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of the Interior,
+    Environment, and Related Agencies. Hearings held prior to introduction and/or
+    referral. Hearings printed: S.Hrg. 114-185.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-04'
+  text: 'Committee on Appropriations Senate Subcommittee on Department of the Interior,
+    Environment, and Related Agencies. Hearings held prior to introduction and/or
+    referral. Hearings printed: S.Hrg. 114-185.'
+  type: Committee
+  chamber: senate

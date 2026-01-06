@@ -1,0 +1,156 @@
+bill_id: s4524-117
+congress: 117
+bill_type: s
+bill_number: 4524
+display_number: S. 4524
+title: Speak Out Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-13'
+status: became_law
+latest_action: 'Became Public Law No: 117-224.'
+last_action_date: '2022-12-07'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4524
+  gpo: https://api.congress.gov/v3/bill/117/s/4524/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4524/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gillibrand, Kirsten E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: G000555
+actions:
+- date: '2022-12-07'
+  text: 'Became Public Law No: 117-224.'
+  type: President
+  chamber: null
+- date: '2022-12-07'
+  text: 'Became Public Law No: 117-224.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-07'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-07'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-01'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-01'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-11-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: 'On passage Passed by the Yeas and Nays: 315 - 109 (Roll no. 480). (text:
+    CR H8518)'
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 315 -
+    109 (Roll no. 480).'
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: DEBATE - The House proceeded with one hour of debate on S. 4524.
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: Rule provides for consideration of S. 4524 with 1 hour of general debate.
+    Bill is closed to amendments. The resolution provides that any time through the
+    legislative day of Nov. 18, 2022, the Speaker may entertain motions offered by
+    the Majority Leader or a designee that the House suspend the rules with respect
+    to multiple measures that were the object of motions to suspend the rules on the
+    legislative day of November 14, 15, 16, 17, and 18, 2022, on which the yeas and
+    nays were postponed. The resolution provides that H.Res. 1463 is hereby adopted
+    and one motion to commit.
+  type: Floor
+  chamber: null
+- date: '2022-11-16'
+  text: 'Considered under the provisions of rule H. Res. 1464. (consideration: CR
+    H8518-8525)'
+  type: Floor
+  chamber: null
+- date: '2022-11-15'
+  text: Rule H. Res. 1464 passed House.
+  type: Floor
+  chamber: null
+- date: '2022-11-14'
+  text: Rules Committee Resolution H. Res. 1464 Reported to House. Rule provides for
+    consideration of S. 4524 with 1 hour of general debate. Bill is closed to amendments.
+    The resolution provides that any time through the legislative day of Nov. 18,
+    2022, the Speaker may entertain motions offered by the Majority Leader or a designee
+    that the House suspend the rules with respect to multiple measures that were the
+    object of motions to suspend the rules on the legislative day of November 14,
+    15, 16, 17, and 18, 2022, on which the yeas and nays were postponed. The resolution
+    provides that H.Res. 1463 is hereby adopted and one motion to commit.
+  type: Floor
+  chamber: null
+- date: '2022-09-30'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-09-30'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-09-30'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-09-29'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6050; text: CR S6050)'
+  type: Floor
+  chamber: senate
+- date: '2022-09-29'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-09-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 493.
+  type: Calendars
+  chamber: senate
+- date: '2022-09-20'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-09-20'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-09-15'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-07-13'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

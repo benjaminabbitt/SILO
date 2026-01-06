@@ -1,0 +1,45 @@
+bill_id: s4431-117
+congress: 117
+bill_type: s
+bill_number: 4431
+display_number: S. 4431
+title: Pregnant Workers Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-16'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 425.
+last_action_date: '2022-06-21'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4431
+  gpo: https://api.congress.gov/v3/bill/117/s/4431/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4431/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2022-06-21'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 425.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-16'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

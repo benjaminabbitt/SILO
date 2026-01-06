@@ -1,0 +1,49 @@
+bill_id: sres640-114
+congress: 114
+bill_type: sres
+bill_number: 640
+display_number: S.Res. 640
+title: A resolution recognizing the death of John Glenn, former Senator for the State
+  of Ohio and the first individual from the United States to orbit the Earth.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-12-10'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7122-7123; text as
+  passed Senate: CR S7039)'
+last_action_date: '2016-12-10'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/640
+  gpo: https://api.congress.gov/v3/bill/114/sres/640/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/640/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2016-12-10'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7122-7123; text as passed
+    Senate: CR S7039)'
+  type: Floor
+  chamber: senate
+- date: '2016-12-10'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7122-7123; text as passed Senate: CR S7039)'
+  type: Floor
+  chamber: null
+- date: '2016-12-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

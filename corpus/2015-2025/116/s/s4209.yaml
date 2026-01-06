@@ -1,0 +1,99 @@
+bill_id: s4209-116
+congress: 116
+bill_type: s
+bill_number: 4209
+display_number: S. 4209
+title: Protecting Nonprofits from Catastrophic Cash Flow Strain Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: became_law
+latest_action: 'Became Public Law No: 116-151.'
+last_action_date: '2020-08-03'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4209
+  gpo: https://api.congress.gov/v3/bill/116/s/4209/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4209/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2020-08-03'
+  text: 'Became Public Law No: 116-151.'
+  type: President
+  chamber: null
+- date: '2020-08-03'
+  text: 'Became Public Law No: 116-151.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-08-03'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-08-03'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-07-22'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-07-22'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-07-09'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-07-09'
+  text: 'On passage Passed without objection. (text: CR H3071)'
+  type: Floor
+  chamber: null
+- date: '2020-07-09'
+  text: 'Passed/agreed to in House: On passage Passed without objection.'
+  type: Floor
+  chamber: null
+- date: '2020-07-09'
+  text: 'Without objection, the Chair laid before the House S. 4209. (consideration:
+    CR H3071)'
+  type: Floor
+  chamber: null
+- date: '2020-07-06'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-07-06'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-07-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-07-02'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S4240; text:
+    CR S4240)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-02'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S4240; text: CR S4240)'
+  type: Floor
+  chamber: null
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: sres479-116
+congress: 116
+bill_type: sres
+bill_number: 479
+display_number: S.Res. 479
+title: A resolution designating January 23, 2020, as "Maternal Health Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S436-437)'
+last_action_date: '2020-01-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/479
+  gpo: https://api.congress.gov/v3/bill/116/sres/479/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/479/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2020-01-21'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S436-437)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

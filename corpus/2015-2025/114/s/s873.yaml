@@ -1,0 +1,64 @@
+bill_id: s873-114
+congress: 114
+bill_type: s
+bill_number: 873
+display_number: S. 873
+title: Jay S. Hammond Wilderness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 211.
+last_action_date: '2015-09-09'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/873
+  gpo: https://api.congress.gov/v3/bill/114/s/873/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/873/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2015-09-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 211.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-131.
+  type: Committee
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-131.
+  type: Committee
+  chamber: null
+- date: '2015-07-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-10'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 114-338.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-26'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S2049-2050)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sconres12-114
+congress: 114
+bill_type: sconres
+bill_number: 12
+display_number: S.Con.Res. 12
+title: A concurrent resolution recognizing the need to improve physical access to
+  many federally funded facilities for all people of the United States, particularly
+  people with disabilities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-16'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S2254-2255)'
+last_action_date: '2015-04-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/12
+  gpo: https://api.congress.gov/v3/bill/114/sconres/12/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/12/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2015-04-16'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S2254-2255)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

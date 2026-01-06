@@ -1,0 +1,40 @@
+bill_id: s983-115
+congress: 115
+bill_type: s
+bill_number: 983
+display_number: S. 983
+title: Helping to Encourage Real Opportunities (HERO) for At-Risk Youth Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-27'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (text of measure
+  as introduced: CR S2620-2621)'
+last_action_date: '2017-04-27'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/983
+  gpo: https://api.congress.gov/v3/bill/115/s/983/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/983/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2017-04-27'
+  text: 'Read twice and referred to the Committee on Finance. (text of measure as
+    introduced: CR S2620-2621)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

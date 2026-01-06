@@ -1,0 +1,40 @@
+bill_id: sres461-119
+congress: 119
+bill_type: sres
+bill_number: 461
+display_number: S.Res. 461
+title: A resolution expressing support for the designation of the week of October
+  20 to October 24, 2025, as "Careers in Energy Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-21'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Energy and Natural Resources. (text:
+  CR S7188)'
+last_action_date: '2025-10-21'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/461
+  gpo: https://api.congress.gov/v3/bill/119/sres/461/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/461/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCormick, David [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: M001243
+actions:
+- date: '2025-10-21'
+  text: 'Referred to the Committee on Energy and Natural Resources. (text: CR S7188)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

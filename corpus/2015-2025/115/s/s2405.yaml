@@ -1,0 +1,44 @@
+bill_id: s2405-115
+congress: 115
+bill_type: s
+bill_number: 2405
+display_number: S. 2405
+title: Clarifying Commercial Real Estate Loans
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-08'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-407.'
+last_action_date: '2018-10-02'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2405
+  gpo: https://api.congress.gov/v3/bill/115/s/2405/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2405/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2018-10-02'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-407.'
+  type: Committee
+  chamber: senate
+- date: '2018-02-08'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

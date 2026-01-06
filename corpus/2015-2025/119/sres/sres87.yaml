@@ -1,0 +1,45 @@
+bill_id: sres87-119
+congress: 119
+bill_type: sres
+bill_number: 87
+display_number: S.Res. 87
+title: A resolution designating February 2025 as "American Heart Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-21'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1303; text: CR S1136)'
+last_action_date: '2025-02-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/87
+  gpo: https://api.congress.gov/v3/bill/119/sres/87/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/87/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-02-21'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1303; text: CR S1136)'
+  type: Floor
+  chamber: senate
+- date: '2025-02-21'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-02-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

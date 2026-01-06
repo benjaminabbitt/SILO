@@ -1,0 +1,49 @@
+bill_id: sres279-114
+congress: 114
+bill_type: sres
+bill_number: 279
+display_number: S.Res. 279
+title: A resolution honoring the Red Land Little League Team of Lewisberry, Pennsylvania,
+  for the performance of the Team in the 2015 Little League World Series.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-06'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7171; text as passed
+  Senate: CR S7162)'
+last_action_date: '2015-10-06'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/279
+  gpo: https://api.congress.gov/v3/bill/114/sres/279/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/279/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2015-10-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7171; text as passed
+    Senate: CR S7162)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7171; text as passed Senate: CR S7162)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

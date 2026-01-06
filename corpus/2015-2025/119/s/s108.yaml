@@ -1,0 +1,38 @@
+bill_id: s108-119
+congress: 119
+bill_type: s
+bill_number: 108
+display_number: S. 108
+title: Protecting Higher Education from the Chinese Communist Party Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-16'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-01-16'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/108
+  gpo: https://api.congress.gov/v3/bill/119/s/108/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/108/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-01-16'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,58 @@
+bill_id: sres332-116
+congress: 116
+bill_type: sres
+bill_number: 332
+display_number: S.Res. 332
+title: A resolution instructing the managers on the part of the Senate on the conference
+  on the bill S. 1790 (116th Congress) to insist upon the provisions contained in
+  section 630A of the House amendment (relating to the repeal of a requirement of
+  reduction of Survivor Benefit Plan survivor annuities by amounts of dependency and
+  indemnity compensation).
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-25'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote.
+  94 - 0. Record Vote Number: 304. (text: CR S5709)'
+last_action_date: '2019-09-25'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/332
+  gpo: https://api.congress.gov/v3/bill/116/sres/332/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/332/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Jones, Doug [D-AL]
+  party: D
+  state: AL
+  district: null
+  bioguide_id: J000300
+actions:
+- date: '2019-09-25'
+  text: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote. 94 - 0.
+    Record Vote Number: 304. (text: CR S5709)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Yea-Nay Vote. 94 - 0. Record Vote Number: 304.(text: CR S5709)'
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5681,
+    S5692-5693)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: Submitted in the Senate.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

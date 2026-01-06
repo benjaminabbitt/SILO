@@ -1,0 +1,141 @@
+bill_id: s2278-115
+congress: 115
+bill_type: s
+bill_number: 2278
+display_number: S. 2278
+title: State Offices of Rural Health Reauthorization Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-04'
+status: became_law
+latest_action: 'Became Public Law No: 115-408.'
+last_action_date: '2018-12-31'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2278
+  gpo: https://api.congress.gov/v3/bill/115/s/2278/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2278/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Roberts, Pat [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: R000307
+actions:
+- date: '2018-12-31'
+  text: 'Became Public Law No: 115-408.'
+  type: President
+  chamber: null
+- date: '2018-12-31'
+  text: 'Became Public Law No: 115-408.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-27'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-27'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-12-19'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 357 - 4 (Roll no. 439). (text: CR H10286-10287)'
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 357 - 4 (Roll no. 439).(text:
+    CR H10286-10287)'
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: 'Considered as unfinished business. (consideration: CR H10315-10316)'
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2278.
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: 'Considered under suspension of the rules. (consideration: CR H10286-10288)'
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: Mr. Walden moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-07-25'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2018-07-25'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-07-25'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-07-24'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S5312-5314; text: CR S5313-5314)'
+  type: Floor
+  chamber: senate
+- date: '2018-07-24'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S5312-5314; text: CR S5313-5314)'
+  type: Floor
+  chamber: null
+- date: '2018-03-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 344.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-12'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-12'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-02-28'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-01-04'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,60 @@
+bill_id: sres279-117
+congress: 117
+bill_type: sres
+bill_number: 279
+display_number: S.Res. 279
+title: A resolution designating June 21, 2021 through June 25, 2021, as "National
+  Cybersecurity Education Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-17'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 06/17/2021 CR S4633)'
+last_action_date: '2021-06-24'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/279
+  gpo: https://api.congress.gov/v3/bill/117/sres/279/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/279/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2021-06-24'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 06/17/2021 CR S4633)'
+  type: Floor
+  chamber: senate
+- date: '2021-06-24'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 06/17/2021 CR S4633)'
+  type: Floor
+  chamber: null
+- date: '2021-06-24'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S4795-4796)'
+  type: Discharge
+  chamber: senate
+- date: '2021-06-24'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S4795-4796)'
+  type: Committee
+  chamber: null
+- date: '2021-06-17'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S4633)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

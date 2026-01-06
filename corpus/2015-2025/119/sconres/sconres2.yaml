@@ -1,0 +1,70 @@
+bill_id: sconres2-119
+congress: 119
+bill_type: sconres
+bill_number: 2
+display_number: S.Con.Res. 2
+title: A concurrent resolution to provide for the counting on January 6, 2025, of
+  the electoral votes for President and Vice President of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-03'
+status: introduced
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2025-01-03'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2
+  gpo: https://api.congress.gov/v3/bill/119/sconres/2/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sconres/2/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2025-01-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: On agreeing to the resolution Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.'
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Considered as privileged matter.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-01-03'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S7; text: CR S7)'
+  type: Floor
+  chamber: senate
+- date: '2025-01-03'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-01-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

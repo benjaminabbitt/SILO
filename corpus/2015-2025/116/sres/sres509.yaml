@@ -1,0 +1,40 @@
+bill_id: sres509-116
+congress: 116
+bill_type: sres
+bill_number: 509
+display_number: S.Res. 509
+title: A resolution calling upon the United Nations Security Council to adopt a resolution
+  on Iran that extends the dates by which Annex B restrictions under Resolution 2231
+  are currently set to expire.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S1226-1227)'
+last_action_date: '2020-02-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 57
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/509
+  gpo: https://api.congress.gov/v3/bill/116/sres/509/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/509/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Toomey, Patrick [R-PA]
+  party: R
+  state: PA
+  district: null
+  bioguide_id: T000461
+actions:
+- date: '2020-02-27'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S1226-1227)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

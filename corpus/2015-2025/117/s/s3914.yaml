@@ -1,0 +1,42 @@
+bill_id: s3914-117
+congress: 117
+bill_type: s
+bill_number: 3914
+display_number: S. 3914
+title: Developing and Empowering our Aspiring Leaders Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-03-24'
+status: died_in_committee
+latest_action: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+last_action_date: '2022-04-05'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3914
+  gpo: https://api.congress.gov/v3/bill/117/s/3914/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3914/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2022-04-05'
+  text: Committee on Banking, Housing, and Urban Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2022-03-24'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

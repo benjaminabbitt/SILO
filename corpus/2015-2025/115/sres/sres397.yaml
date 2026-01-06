@@ -1,0 +1,48 @@
+bill_id: sres397-115
+congress: 115
+bill_type: sres
+bill_number: 397
+display_number: S.Res. 397
+title: A resolution designating the week of February 5 through February 9, 2018, as
+  "National School Counseling Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-07'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S697-698; text: CR
+  S707)'
+last_action_date: '2018-02-07'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/397
+  gpo: https://api.congress.gov/v3/bill/115/sres/397/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/397/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2018-02-07'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S697-698; text: CR S707)'
+  type: Floor
+  chamber: senate
+- date: '2018-02-07'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S697-698; text: CR S707)'
+  type: Floor
+  chamber: null
+- date: '2018-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres525-114
+congress: 114
+bill_type: sres
+bill_number: 525
+display_number: S.Res. 525
+title: A resolution designating August 16, 2016, as "National Airborne Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-11'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4947; text as passed
+  Senate: CR S4946)'
+last_action_date: '2016-07-11'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/525
+  gpo: https://api.congress.gov/v3/bill/114/sres/525/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/525/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2016-07-11'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4947; text as passed
+    Senate: CR S4946)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-11'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4947; text as passed Senate: CR S4946)'
+  type: Floor
+  chamber: null
+- date: '2016-07-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

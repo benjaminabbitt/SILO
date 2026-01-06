@@ -1,0 +1,59 @@
+bill_id: sconres22-114
+congress: 114
+bill_type: sconres
+bill_number: 22
+display_number: S.Con.Res. 22
+title: A concurrent resolution recognizing the 50th anniversary of the White House
+  Fellows program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-06'
+status: passed_senate
+latest_action: Referred to the House Committee on Oversight and Government Reform.
+last_action_date: '2015-10-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/22
+  gpo: https://api.congress.gov/v3/bill/114/sconres/22/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/22/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2015-10-07'
+  text: Referred to the House Committee on Oversight and Government Reform.
+  type: IntroReferral
+  chamber: null
+- date: '2015-10-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-10-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-10-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7171; text as passed
+    Senate: CR S7162-7163)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7171; text as passed Senate: CR S7162-7163)'
+  type: Floor
+  chamber: null
+- date: '2015-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

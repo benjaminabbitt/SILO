@@ -1,0 +1,63 @@
+bill_id: s403-114
+congress: 114
+bill_type: s
+bill_number: 403
+display_number: S. 403
+title: North Country National Scenic Trail Route Adjustment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-05'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 205.
+last_action_date: '2015-09-09'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/403
+  gpo: https://api.congress.gov/v3/bill/114/s/403/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/403/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2015-09-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 205.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-125.
+  type: Committee
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski with
+    an amendment. With written report No. 114-125.
+  type: Committee
+  chamber: null
+- date: '2015-07-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-10'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 114-338.'
+  type: Committee
+  chamber: senate
+- date: '2015-02-05'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,44 @@
+bill_id: sres193-114
+congress: 114
+bill_type: sres
+bill_number: 193
+display_number: S.Res. 193
+title: A resolution celebrating the 50th anniversary of the historic Griswold v. Connecticut
+  decision of the Supreme Court of the United States and expressing the sense of the
+  Senate that the case was an important step forward in helping ensure that all people
+  of the United States are able to use contraceptives to plan pregnancies and have
+  healthier babies.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-04'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S3780-3781)'
+last_action_date: '2015-06-04'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 27
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/193
+  gpo: https://api.congress.gov/v3/bill/114/sres/193/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/193/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2015-06-04'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S3780-3781)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

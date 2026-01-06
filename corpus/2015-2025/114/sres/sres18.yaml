@@ -1,0 +1,40 @@
+bill_id: sres18-114
+congress: 114
+bill_type: sres
+bill_number: 18
+display_number: S.Res. 18
+title: A resolution making majority party appointments for the 114th Congress.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-06'
+status: died_in_committee
+latest_action: 'Submitted in the Senate. Placed on Senate Legislative Calendar under
+  Over, Under the Rule. (text of measure as introduced: CR S21)'
+last_action_date: '2015-01-06'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/18
+  gpo: https://api.congress.gov/v3/bill/114/sres/18/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/18/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2015-01-06'
+  text: 'Submitted in the Senate. Placed on Senate Legislative Calendar under Over,
+    Under the Rule. (text of measure as introduced: CR S21)'
+  type: Calendars
+  chamber: senate
+- date: '2015-01-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

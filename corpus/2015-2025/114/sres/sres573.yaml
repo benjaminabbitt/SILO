@@ -1,0 +1,49 @@
+bill_id: sres573-114
+congress: 114
+bill_type: sres
+bill_number: 573
+display_number: S.Res. 573
+title: A resolution designating October 8, 2016, as "National Hydrogen and Fuel Cell
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-26'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S6088-6089; text as passed
+  Senate: CR S6082)'
+last_action_date: '2016-09-26'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/573
+  gpo: https://api.congress.gov/v3/bill/114/sres/573/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/573/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2016-09-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S6088-6089; text as passed Senate:
+    CR S6082)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S6088-6089;
+    text as passed Senate: CR S6082)'
+  type: Floor
+  chamber: null
+- date: '2016-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

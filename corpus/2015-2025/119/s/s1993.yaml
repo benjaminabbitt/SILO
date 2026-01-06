@@ -1,0 +1,38 @@
+bill_id: s1993-119
+congress: 119
+bill_type: s
+bill_number: 1993
+display_number: S. 1993
+title: RIPPLE Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-09'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-06-09'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1993
+  gpo: https://api.congress.gov/v3/bill/119/s/1993/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1993/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moody, Ashley [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: M001244
+actions:
+- date: '2025-06-09'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

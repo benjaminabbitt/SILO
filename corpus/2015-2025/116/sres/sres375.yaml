@@ -1,0 +1,67 @@
+bill_id: sres375-116
+congress: 116
+bill_type: sres
+bill_number: 375
+display_number: S.Res. 375
+title: A resolution recognizing the 75th anniversary of the Warsaw Uprising.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-23'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S198)'
+last_action_date: '2020-01-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/375
+  gpo: https://api.congress.gov/v3/bill/116/sres/375/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/375/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2020-01-14'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S198)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-14'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S198)'
+  type: Floor
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 339.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-11'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-10-23'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6095-6096)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

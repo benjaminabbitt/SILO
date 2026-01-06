@@ -1,0 +1,40 @@
+bill_id: sres740-115
+congress: 115
+bill_type: sres
+bill_number: 740
+display_number: S.Res. 740
+title: A resolution honoring the life of Admiral James A. Lyons.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-12-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S7990-7991)'
+last_action_date: '2018-12-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/740
+  gpo: https://api.congress.gov/v3/bill/115/sres/740/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/740/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-12-20'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7990-7991)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-12-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

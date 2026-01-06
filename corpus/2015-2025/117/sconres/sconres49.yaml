@@ -1,0 +1,40 @@
+bill_id: sconres49-117
+congress: 117
+bill_type: sconres
+bill_number: 49
+display_number: S.Con.Res. 49
+title: A concurrent resolution expressing support for the Geneva Consensus Declaration
+  on Promoting Women's Health and Strengthening the Family and urging that the United
+  States be added as a signatory.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-11-17'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6786-6787)'
+last_action_date: '2022-11-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/117/sconres/49/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2022-11-17'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6786-6787)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

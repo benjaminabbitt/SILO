@@ -1,0 +1,41 @@
+bill_id: sres161-119
+congress: 119
+bill_type: sres
+bill_number: 161
+display_number: S.Res. 161
+title: A resolution expressing support for the designation of the week of April 7
+  through April 11, 2025, as "National Assistant Principals Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-07'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S2459)'
+last_action_date: '2025-04-07'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/161
+  gpo: https://api.congress.gov/v3/bill/119/sres/161/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/161/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-04-07'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S2459)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

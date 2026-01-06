@@ -1,0 +1,63 @@
+bill_id: s904-117
+congress: 117
+bill_type: s
+bill_number: 904
+display_number: S. 904
+title: Modernizing Access to Our Public Land Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 284.
+last_action_date: '2022-02-28'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/904
+  gpo: https://api.congress.gov/v3/bill/117/s/904/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/904/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2022-02-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 284.
+  type: Calendars
+  chamber: senate
+- date: '2022-02-28'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-83.
+  type: Committee
+  chamber: senate
+- date: '2022-02-28'
+  text: Committee on Energy and Natural Resources. Reported by Senator Manchin with
+    an amendment in the nature of a substitute. With written report No. 117-83.
+  type: Committee
+  chamber: null
+- date: '2021-11-18'
+  text: Committee on Energy and Natural Resources. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-06-16'
+  text: Committee on Energy and Natural Resources Subcommittee on Public Lands, Forests,
+    and Mining. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2021-03-23'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

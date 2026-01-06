@@ -1,0 +1,49 @@
+bill_id: sres302-115
+congress: 115
+bill_type: sres
+bill_number: 302
+display_number: S.Res. 302
+title: A resolution authorizing limited still photography of the Senate Wing of the
+  United States Capitol and authorizing the release of preexisting photographs of
+  the Senate Chamber and Senate Wing of the United States Capitol for a book on the
+  history of the Senate.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-24'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S6774; text as passed Senate: CR S6770-6771)'
+last_action_date: '2017-10-24'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/302
+  gpo: https://api.congress.gov/v3/bill/115/sres/302/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/302/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2017-10-24'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S6774; text as passed Senate: CR S6770-6771)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-24'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S6774; text as passed
+    Senate: CR S6770-6771)'
+  type: Floor
+  chamber: null
+- date: '2017-10-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

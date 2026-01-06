@@ -1,0 +1,71 @@
+bill_id: s2146-114
+congress: 114
+bill_type: s
+bill_number: 2146
+display_number: S. 2146
+title: Stop Sanctuary Policies and Protect Americans Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-06'
+status: died_in_committee
+latest_action: 'Cloture on the motion to proceed to the measure not invoked in Senate
+  by Yea-Nay Vote. 54 - 45. Record Vote Number: 280. (consideration: CR S7323; text:
+  CR S7323)'
+last_action_date: '2015-10-20'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2146
+  gpo: https://api.congress.gov/v3/bill/114/s/2146/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2146/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2015-10-20'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 54 - 45. Record Vote Number: 280. (consideration: CR S7323; text:
+    CR S7323)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-20'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S7314-7323,
+    S7323-7332)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-19'
+  text: 'Motion to proceed to measure considered in Senate. (consideration: CR S7290-7302)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S7249; text: CR S7249)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S7249; text: CR S7249)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-07'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 252.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-06'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2015-10-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

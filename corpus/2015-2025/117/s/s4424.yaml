@@ -1,0 +1,49 @@
+bill_id: s4424-117
+congress: 117
+bill_type: s
+bill_number: 4424
+display_number: S. 4424
+title: Recreation and Public Purposes Tribal Parity Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-16'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 117-523.'
+last_action_date: '2022-12-01'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4424
+  gpo: https://api.congress.gov/v3/bill/117/s/4424/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4424/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2022-12-01'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 117-523.'
+  type: Committee
+  chamber: senate
+- date: '2022-06-16'
+  text: 'Read twice and referred to the Committee on Energy and Natural Resources.
+    (Sponsor introductory remarks on measure: CR S3005)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2022-06-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

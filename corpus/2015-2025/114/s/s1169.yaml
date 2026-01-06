@@ -1,0 +1,59 @@
+bill_id: s1169-114
+congress: 114
+bill_type: s
+bill_number: 1169
+display_number: S. 1169
+title: Juvenile Justice and Delinquency Prevention Reauthorization Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-30'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 325.
+last_action_date: '2015-12-15'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1169
+  gpo: https://api.congress.gov/v3/bill/114/s/1169/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1169/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2015-12-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 325.
+  type: Calendars
+  chamber: senate
+- date: '2015-12-15'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. With written report No. 114-181.
+  type: Committee
+  chamber: senate
+- date: '2015-12-15'
+  text: Committee on the Judiciary. Reported by Senator Grassley with an amendment
+    in the nature of a substitute. With written report No. 114-181.
+  type: Committee
+  chamber: null
+- date: '2015-07-23'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-30'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S2578)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

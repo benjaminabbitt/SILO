@@ -1,0 +1,39 @@
+bill_id: sres398-119
+congress: 119
+bill_type: sres
+bill_number: 398
+display_number: S.Res. 398
+title: A resolution condemning the treatment of Dr. Gubad Ibadoghlu by the Government
+  of Azerbaijan and urging his immediate release.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-17'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S6698)'
+last_action_date: '2025-09-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/398
+  gpo: https://api.congress.gov/v3/bill/119/sres/398/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/398/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2025-09-17'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S6698)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,59 @@
+bill_id: s1867-115
+congress: 115
+bill_type: s
+bill_number: 1867
+display_number: S. 1867
+title: FITARA Enhancement Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-09-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 408.
+last_action_date: '2018-05-10'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1867
+  gpo: https://api.congress.gov/v3/bill/115/s/1867/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1867/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-05-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 408.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-10'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-244.
+  type: Committee
+  chamber: senate
+- date: '2018-05-10'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-244.
+  type: Committee
+  chamber: null
+- date: '2017-10-04'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-09-26'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

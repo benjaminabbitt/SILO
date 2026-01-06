@@ -1,0 +1,42 @@
+bill_id: sres520-115
+congress: 115
+bill_type: sres
+bill_number: 520
+display_number: S.Res. 520
+title: A resolution recognizing and commending the contributions of Li Ka-shing in
+  global business leadership and philanthropy upon his retirement from a 78-year professional
+  career.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2880-2881)'
+last_action_date: '2018-05-23'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/520
+  gpo: https://api.congress.gov/v3/bill/115/sres/520/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/520/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-05-23'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2880-2881)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

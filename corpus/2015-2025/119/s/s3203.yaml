@@ -1,0 +1,41 @@
+bill_id: s3203-119
+congress: 119
+bill_type: s
+bill_number: 3203
+display_number: S. 3203
+title: A bill to require the Secretary of the Army to submit to Congress a report
+  on locations in which the Secretary could establish or expand Arctic training and
+  exercises in order to test soldiers and equipment to meet requirements for operating
+  in Arctic and cold weather conditions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-19'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2025-11-19'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3203
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Slotkin, Elissa [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S001208
+actions:
+- date: '2025-11-19'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

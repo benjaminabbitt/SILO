@@ -1,0 +1,42 @@
+bill_id: s2483-119
+congress: 119
+bill_type: s
+bill_number: 2483
+display_number: S. 2483
+title: A bill to provide that members of the Advisory Committee on Immunization Practices
+  may not be terminated except for cause and to require the immediate reinstatement
+  of the members of such advisory committee.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-28'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-07-28'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2483
+  gpo: https://api.congress.gov/v3/bill/119/s/2483/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2483/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt Rochester, Lisa [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: B001303
+actions:
+- date: '2025-07-28'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

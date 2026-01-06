@@ -1,0 +1,50 @@
+bill_id: sres197-114
+congress: 114
+bill_type: sres
+bill_number: 197
+display_number: S.Res. 197
+title: A resolution recognizing the need to improve physical access to many federally
+  funded facilities for all people of the United States, particularly people with
+  disabilities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-09'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3974-3975; text as
+  passed Senate: CR S3932-3933)'
+last_action_date: '2015-06-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/197
+  gpo: https://api.congress.gov/v3/bill/114/sres/197/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/197/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2015-06-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3974-3975; text as passed
+    Senate: CR S3932-3933)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3974-3975; text as passed Senate: CR S3932-3933)'
+  type: Floor
+  chamber: null
+- date: '2015-06-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

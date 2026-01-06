@@ -1,0 +1,40 @@
+bill_id: s23-114
+congress: 114
+bill_type: s
+bill_number: 23
+display_number: S. 23
+title: Copyright and Marriage Equality Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-06'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (Sponsor
+  introductory remarks on measure: CR S12-13; text of measure as introduced: CR S13)'
+last_action_date: '2015-01-06'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/23
+  gpo: https://api.congress.gov/v3/bill/114/s/23/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/23/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2015-01-06'
+  text: 'Read twice and referred to the Committee on the Judiciary. (Sponsor introductory
+    remarks on measure: CR S12-13; text of measure as introduced: CR S13)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

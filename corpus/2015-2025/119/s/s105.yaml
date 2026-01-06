@@ -1,0 +1,57 @@
+bill_id: s105-119
+congress: 119
+bill_type: s
+bill_number: 105
+display_number: S. 105
+title: Wounded Knee Massacre Memorial and Sacred Site Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-15'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 176.
+last_action_date: '2025-10-02'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/105
+  gpo: https://api.congress.gov/v3/bill/119/s/105/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/105/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2025-10-02'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 176.
+  type: Calendars
+  chamber: senate
+- date: '2025-10-02'
+  text: Committee on Indian Affairs. Reported by Senator Murkowski without amendment.
+    With written report No. 119-71.
+  type: Committee
+  chamber: senate
+- date: '2025-10-02'
+  text: Committee on Indian Affairs. Reported by Senator Murkowski without amendment.
+    With written report No. 119-71.
+  type: Committee
+  chamber: null
+- date: '2025-03-05'
+  text: Committee on Indian Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-15'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

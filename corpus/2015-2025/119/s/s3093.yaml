@@ -1,0 +1,40 @@
+bill_id: s3093-119
+congress: 119
+bill_type: s
+bill_number: 3093
+display_number: S. 3093
+title: DETECT Nitazenes Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-11-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-11-03'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3093
+  gpo: https://api.congress.gov/v3/bill/119/s/3093/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/3093/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schmitt, Eric [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: S001227
+actions:
+- date: '2025-11-03'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-11-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

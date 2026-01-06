@@ -1,0 +1,39 @@
+bill_id: sres477-119
+congress: 119
+bill_type: sres
+bill_number: 477
+display_number: S.Res. 477
+title: A resolution designating the first full week in May as "Tardive Dyskinesia
+  Awareness Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-30'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S7851-7852)'
+last_action_date: '2025-10-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/477
+  gpo: https://api.congress.gov/v3/bill/119/sres/477/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/477/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Mullin, Markwayne [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: M001190
+actions:
+- date: '2025-10-30'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S7851-7852)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

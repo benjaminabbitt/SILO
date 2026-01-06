@@ -1,0 +1,49 @@
+bill_id: sres429-114
+congress: 114
+bill_type: sres
+bill_number: 429
+display_number: S.Res. 429
+title: A resolution expressing support for the designation of the week of April 11
+  through April 15, 2016, as "National Assistant Principals Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-14'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2107; text as passed
+  Senate: CR S2103)'
+last_action_date: '2016-04-14'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/429
+  gpo: https://api.congress.gov/v3/bill/114/sres/429/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/429/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Perdue, David [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: P000612
+actions:
+- date: '2016-04-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2107; text as passed
+    Senate: CR S2103)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S2107; text as passed Senate: CR S2103)'
+  type: Floor
+  chamber: null
+- date: '2016-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

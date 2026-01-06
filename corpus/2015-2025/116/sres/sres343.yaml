@@ -1,0 +1,71 @@
+bill_id: sres343-116
+congress: 116
+bill_type: sres
+bill_number: 343
+display_number: S.Res. 343
+title: A resolution congratulating the people of the Czech Republic and the people
+  of the Slovak Republic on the 30th anniversary of the Velvet Revolution, the 26th
+  anniversary of the formation of the Czech Republic and the Slovak Republic, and
+  the 101st anniversary of the declaration of independence of Czechoslovakia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-26'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S76; text: CR 9/26/2019 S5752)'
+last_action_date: '2020-01-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/343
+  gpo: https://api.congress.gov/v3/bill/116/sres/343/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/343/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2020-01-08'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S76; text: CR 9/26/2019 S5752)'
+  type: Floor
+  chamber: senate
+- date: '2020-01-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(consideration: CR S76; text: CR 9/26/2019
+    S5752)'
+  type: Floor
+  chamber: null
+- date: '2019-12-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 337.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-12-17'
+  text: Committee on Foreign Relations. Reported by Senator Risch without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-12-11'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-09-26'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

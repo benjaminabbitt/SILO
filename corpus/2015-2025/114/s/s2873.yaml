@@ -1,0 +1,125 @@
+bill_id: s2873-114
+congress: 114
+bill_type: s
+bill_number: 2873
+display_number: S. 2873
+title: ECHO Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-28'
+status: became_law
+latest_action: 'Became Public Law No: 114-270.'
+last_action_date: '2016-12-14'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2873
+  gpo: https://api.congress.gov/v3/bill/114/s/2873/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2873/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-270.'
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: 'Became Public Law No: 114-270.'
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2016-12-14'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2016-12-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2016-12-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2016-12-06'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7198)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H7198)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2873.
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: 'Considered under suspension of the rules. (consideration: CR H7198-7199)'
+  type: Floor
+  chamber: null
+- date: '2016-12-06'
+  text: Mr. Burgess moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: Referred to the House Committee on Energy and Commerce.
+  type: IntroReferral
+  chamber: null
+- date: '2016-11-29'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 97 - 0. Record Vote Number:
+    154.'
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    97 - 0. Record Vote Number: 154.'
+  type: Floor
+  chamber: null
+- date: '2016-11-29'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6525-6526)'
+  type: Floor
+  chamber: senate
+- date: '2016-11-29'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2016-11-29'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

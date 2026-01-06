@@ -1,0 +1,70 @@
+bill_id: s1357-114
+congress: 114
+bill_type: s
+bill_number: 1357
+display_number: S. 1357
+title: A bill to extend authority relating to roving surveillance, access to business
+  records, and individual terrorists as agents of foreign powers under the Foreign
+  Intelligence Surveillance Act of 1978 until July 31, 2015, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-14'
+status: died_in_committee
+latest_action: 'Motion by Senator McConnell to reconsider the vote by which cloture
+  was not invoked on the motion to proceed to the measure (Record Vote No. 195) entered
+  in Senate. (consideration: CR S3314)'
+last_action_date: '2015-05-23'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1357
+  gpo: https://api.congress.gov/v3/bill/114/s/1357/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1357/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McConnell, Mitch [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: M000355
+actions:
+- date: '2015-05-23'
+  text: 'Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the motion to proceed to the measure (Record Vote No. 195) entered
+    in Senate. (consideration: CR S3314)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-23'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 45 - 54. Record Vote Number: 195. (consideration: CR S3314; text:
+    CR S3314)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: 'Cloture motion on the motion to proceed to the measure presented in Senate.
+    (consideration: CR S3201; text: CR S3201)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: 'Motion to proceed to consideration of measure made in Senate. (consideration:
+    CR S3201; text: CR S3201)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-18'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 86.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-14'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2015-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

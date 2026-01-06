@@ -1,0 +1,73 @@
+bill_id: sconres53-114
+congress: 114
+bill_type: sconres
+bill_number: 53
+display_number: S.Con.Res. 53
+title: A concurrent resolution directing the Clerk of the House of Representatives
+  to make a correction in the enrollment of H.R. 5325.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-28'
+status: passed_senate
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2016-09-28'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/53
+  gpo: https://api.congress.gov/v3/bill/114/sconres/53/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/53/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cochran, Thad [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: C000567
+actions:
+- date: '2016-09-28'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: On agreeing to the resolution Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Mr. Rogers (KY) asked unanimous consent to take from the Speaker''s table
+    and consider. (consideration: CR H6096; text of measure as received in House:
+    CR H6096)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-09-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S6197; text as passed Senate: CR S6244)'
+  type: Floor
+  chamber: senate
+- date: '2016-09-28'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S6197; text as passed
+    Senate: CR S6244)'
+  type: Floor
+  chamber: null
+- date: '2016-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

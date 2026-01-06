@@ -1,0 +1,40 @@
+bill_id: sres239-119
+congress: 119
+bill_type: sres
+bill_number: 239
+display_number: S.Res. 239
+title: A resolution reaffirming the deep and steadfast partnership between the United
+  States and Canada and the ties that bind the 2 countries in support of economic
+  and national security.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-21'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S3060-3062)'
+last_action_date: '2025-05-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/239
+  gpo: https://api.congress.gov/v3/bill/119/sres/239/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/239/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cramer, Kevin [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: C001096
+actions:
+- date: '2025-05-21'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S3060-3062)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

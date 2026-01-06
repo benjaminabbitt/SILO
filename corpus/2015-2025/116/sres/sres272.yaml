@@ -1,0 +1,41 @@
+bill_id: sres272-116
+congress: 116
+bill_type: sres
+bill_number: 272
+display_number: S.Res. 272
+title: A resolution congratulating the United States Women's National Soccer Team
+  on winning the 2019 FIFA Women's World Cup.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-09'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text: CR S4732)'
+last_action_date: '2019-07-09'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/272
+  gpo: https://api.congress.gov/v3/bill/116/sres/272/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/272/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2019-07-09'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text:
+    CR S4732)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

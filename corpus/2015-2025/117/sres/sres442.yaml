@@ -1,0 +1,46 @@
+bill_id: sres442-117
+congress: 117
+bill_type: sres
+bill_number: 442
+display_number: S.Res. 442
+title: A resolution establishing the SFC Sean Cooley and SPC Christopher Horton Congressional
+  Gold Star Family Fellowship Program for the Senate, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-11-04'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S8055; text: CR S7798-7799)'
+last_action_date: '2021-11-04'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/442
+  gpo: https://api.congress.gov/v3/bill/117/sres/442/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/442/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2021-11-04'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S8055; text: CR S7798-7799)'
+  type: Floor
+  chamber: senate
+- date: '2021-11-04'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S8055; text: CR S7798-7799)'
+  type: Floor
+  chamber: null
+- date: '2021-11-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

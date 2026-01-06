@@ -1,0 +1,240 @@
+bill_id: s2372-115
+congress: 115
+bill_type: s
+bill_number: 2372
+display_number: S. 2372
+title: VA MISSION Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-02-05'
+status: became_law
+latest_action: 'Became Public Law No: 115-182.'
+last_action_date: '2018-06-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2372
+  gpo: https://api.congress.gov/v3/bill/115/s/2372/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2372/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Isakson, Johnny [R-GA]
+  party: R
+  state: GA
+  district: null
+  bioguide_id: I000055
+actions:
+- date: '2018-06-06'
+  text: 'Became Public Law No: 115-182.'
+  type: President
+  chamber: null
+- date: '2018-06-06'
+  text: 'Became Public Law No: 115-182.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-06-06'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-06-06'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-06-05'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-06-05'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-05-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-05-23'
+  text: 'Senate agreed to the House amendment to S. 2372 by Yea-Nay Vote. 92 - 5.
+    Record Vote Number: 106.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-05-23'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 2372 by Yea-Nay Vote. 92 - 5. Record Vote Number: 106.'
+  type: NotUsed
+  chamber: null
+- date: '2018-05-23'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S2865-2866)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-22'
+  text: Motion by Senator McConnell to refer to Senate Committee on Veterans' Affairs
+    the House message to accompany S. 2372 with instructions to report back forthwith
+    with the following amendment (SA 2248) fell when cloture invoked on the motion
+    to concur in the House amendment to S. 2372 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-05-22'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S2815-2827)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-22'
+  text: 'Cloture on the motion to concur in the House amendment to S. 2372 invoked
+    in Senate by Yea-Nay Vote. 91 - 4. Record Vote Number: 104. (CR S2815)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-18'
+  text: Pursuant to the provisions of H. Con. Res. 121, enrollment corrections on
+    S. 2372 have been made.
+  type: Floor
+  chamber: null
+- date: '2018-05-17'
+  text: Motion by Senator McConnell to refer to Senate Committee on Veterans' Affairs
+    the House message to accompany S. 2372 with instructions to report back forthwith
+    with the following amendment (SA 2248) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 2372 with
+    an amendment (SA 2246) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: Cloture motion on the motion to concur in the House amendment to S. 2372 presented
+    in Senate. (CR S2761)
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 2372 made
+    in Senate. (CR S2761)
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: 'Measure laid before Senate by motion. (consideration: CR S2761-2762, S2762-2768)'
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: Motion to proceed to consideration of the House message to accompany S. 2372
+    agreed to in Senate by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-05-17'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-05-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'On passage Passed by recorded vote: 347 - 70 (Roll no. 189).'
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 347 - 70 (Roll
+    no. 189).'
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'Considered as unfinished business. (consideration: CR H4057-4058)'
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 2372, the Chair
+    put the question on passage of the bill and by voice vote announced the ayes had
+    prevailed. Mr. Roe (TN) demanded a recorded vote and the Chair postponed further
+    proceedings on passage of S. 2372 until later in the legislative day.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: DEBATE - The House proceeded with one hour of debate on S. 2372.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: The resolution provides for 1 hour of general on all three bills. For H.R.
+    5698 and H.R. 2, the resolution provides for consideration under a structured
+    rule. For S. 2372, the resolution provides for consideration under a closed rule.
+    Finally, the resolution provides for one motion to recommit with or without instructions
+    on all three bills.
+  type: Floor
+  chamber: null
+- date: '2018-05-16'
+  text: 'Considered under the provisions of rule H. Res. 891. (consideration: CR H4014-4046;
+    text of amendment in the nature of a substitute: CR H4014-4038)'
+  type: Floor
+  chamber: null
+- date: '2018-05-15'
+  text: Rules Committee Resolution H. Res. 891 Reported to House. The resolution provides
+    for 1 hour of general on all three bills. For H.R. 5698 and H.R. 2, the resolution
+    provides for consideration under a structured rule. For S. 2372, the resolution
+    provides for consideration under a closed rule. Finally, the resolution provides
+    for one motion to recommit with or without instructions on all three bills.
+  type: Floor
+  chamber: null
+- date: '2018-03-06'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2018-03-05'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committee
+    on Natural Resources, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-05'
+  text: Referred to the Committee on Veterans' Affairs, and in addition to the Committee
+    on Natural Resources, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-03-05'
+  text: Referred to the Subcommittee on Disability Assistance and Memorial Affairs.
+  type: Committee
+  chamber: null
+- date: '2018-03-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-03-01'
+  text: 'Passed Senate without amendment by Unanimous Consent. (text: CR S1321)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-01'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(text: CR S1321)'
+  type: Floor
+  chamber: null
+- date: '2018-03-01'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent. (consideration:
+    CR S1321)'
+  type: Discharge
+  chamber: senate
+- date: '2018-03-01'
+  text: 'Senate Committee on Veterans'' Affairs discharged by Unanimous Consent.(consideration:
+    CR S1321)'
+  type: Committee
+  chamber: null
+- date: '2018-02-05'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

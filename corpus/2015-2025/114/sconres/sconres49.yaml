@@ -1,0 +1,44 @@
+bill_id: sconres49-114
+congress: 114
+bill_type: sconres
+bill_number: 49
+display_number: S.Con.Res. 49
+title: PROTECT Patrimony Resolution
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-14'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported with an amendment
+  favorably.
+last_action_date: '2016-09-07'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/49
+  gpo: https://api.congress.gov/v3/bill/114/sconres/49/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/49/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2016-09-07'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-07-14'
+  text: 'Referred to the Committee on Indian Affairs. (text of measure as introduced:
+    CR S5177-5178)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

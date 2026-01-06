@@ -1,0 +1,38 @@
+bill_id: s1936-119
+congress: 119
+bill_type: s
+bill_number: 1936
+display_number: S. 1936
+title: Improving Access to Transfusion Care for Hospice Patients Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-03'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2025-06-03'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1936
+  gpo: https://api.congress.gov/v3/bill/119/s/1936/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1936/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2025-06-03'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

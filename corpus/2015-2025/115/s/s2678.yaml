@@ -1,0 +1,40 @@
+bill_id: s2678-115
+congress: 115
+bill_type: s
+bill_number: 2678
+display_number: S. 2678
+title: Ensuring Access to Quality Recovery Living Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-16'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S2142)'
+last_action_date: '2018-04-16'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2678
+  gpo: https://api.congress.gov/v3/bill/115/s/2678/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2678/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2018-04-16'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S2142)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

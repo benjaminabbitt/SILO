@@ -1,0 +1,118 @@
+bill_id: s2322-115
+congress: 115
+bill_type: s
+bill_number: 2322
+display_number: S. 2322
+title: CURD Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-18'
+status: passed_senate
+latest_action: Rules Committee Resolution H. Res. 1185 Reported to House. Rule provides
+  for consideration of S. 2322 with 1 hour of general debate. Previous question shall
+  be considered as ordered without intervening motions except motion to recommit with
+  or without instructions. Measure will be considered read. Bill is closed to amendments.
+last_action_date: '2018-12-21'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2322
+  gpo: https://api.congress.gov/v3/bill/115/s/2322/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2018-12-21'
+  text: Rules Committee Resolution H. Res. 1185 Reported to House. Rule provides for
+    consideration of S. 2322 with 1 hour of general debate. Previous question shall
+    be considered as ordered without intervening motions except motion to recommit
+    with or without instructions. Measure will be considered read. Bill is closed
+    to amendments.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: 'On motion to suspend the rules and pass the bill Failed by the Yeas and Nays:
+    (2/3 required): 230 - 162 (Roll no. 463).'
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: 'Failed of passage/not agreed to in House: On motion to suspend the rules
+    and pass the bill Failed by the Yeas and Nays: (2/3 required): 230 - 162 (Roll
+    no. 463).'
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: 'Considered as unfinished business. (consideration: CR H10440-10441; text:
+    CR H10425)'
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2322.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: 'Considered under suspension of the rules. (consideration: CR H10425-10427)'
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: Mr. Guthrie moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2018-12-19'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-12-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-12-13'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2018-12-13'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2018-12-13'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7623)'
+  type: Floor
+  chamber: senate
+- date: '2018-12-13'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-12-13'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2018-01-18'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

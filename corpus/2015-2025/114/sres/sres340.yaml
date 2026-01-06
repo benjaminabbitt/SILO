@@ -1,0 +1,77 @@
+bill_id: sres340-114
+congress: 114
+bill_type: sres
+bill_number: 340
+display_number: S.Res. 340
+title: A resolution expressing the sense of the Senate that the atrocities perpetrated
+  by the Islamic State of Iraq and the Levant (ISIL) against religious and ethnic
+  minorities in Iraq and Syria include war crimes, crimes against humanity, and genocide.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-18'
+status: passed_senate
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and an amended preamble by Unanimous Consent. (consideration: CR S4920-4922;
+  text as passed Senate: CR S4921-4922; text as reported to Senate: CR S4920-4921)'
+last_action_date: '2016-07-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/340
+  gpo: https://api.congress.gov/v3/bill/114/sres/340/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/340/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2016-07-07'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and an amended preamble by Unanimous Consent. (consideration: CR S4920-4922;
+    text as passed Senate: CR S4921-4922; text as reported to Senate: CR S4920-4921)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-07'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and an amended preamble by Unanimous Consent.(consideration:
+    CR S4920-4922; text as passed Senate: CR S4921-4922; text as reported to Senate:
+    CR S4920-4921)'
+  type: Floor
+  chamber: null
+- date: '2016-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 447.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-28'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-12-18'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S8887-8888)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

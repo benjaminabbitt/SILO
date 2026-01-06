@@ -1,0 +1,38 @@
+bill_id: s3485-117
+congress: 117
+bill_type: s
+bill_number: 3485
+display_number: S. 3485
+title: SERVIS Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2022-01-12'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3485
+  gpo: https://api.congress.gov/v3/bill/117/s/3485/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3485/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2022-01-12'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

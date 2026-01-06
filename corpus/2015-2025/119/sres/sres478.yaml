@@ -1,0 +1,46 @@
+bill_id: sres478-119
+congress: 119
+bill_type: sres
+bill_number: 478
+display_number: S.Res. 478
+title: A resolution to authorize testimony, document production, and representation
+  by the Senate Legal Counsel in the case of United States v. Kaminski.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-30'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7855; text: CR S7852)'
+last_action_date: '2025-10-30'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/478
+  gpo: https://api.congress.gov/v3/bill/119/sres/478/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/478/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2025-10-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7855; text: CR S7852)'
+  type: Floor
+  chamber: senate
+- date: '2025-10-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-10-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres288-115
+congress: 115
+bill_type: sres
+bill_number: 288
+display_number: S.Res. 288
+title: A resolution designating the week of October 1 through 7, 2017, as "National
+  Community Policing Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-05'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6375; text of measure
+  as introduced: CR S6368)'
+last_action_date: '2017-10-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/288
+  gpo: https://api.congress.gov/v3/bill/115/sres/288/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/288/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Shaheen, Jeanne [D-NH]
+  party: D
+  state: NH
+  district: null
+  bioguide_id: S001181
+actions:
+- date: '2017-10-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6375; text of measure
+    as introduced: CR S6368)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6375; text of measure as introduced: CR S6368)'
+  type: Floor
+  chamber: null
+- date: '2017-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

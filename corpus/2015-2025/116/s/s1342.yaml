@@ -1,0 +1,148 @@
+bill_id: s1342-116
+congress: 116
+bill_type: s
+bill_number: 1342
+display_number: S. 1342
+title: Great Lakes Environmental Sensitivity Index Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-07'
+status: became_law
+latest_action: 'Became Public Law No: 116-274.'
+last_action_date: '2020-12-31'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/1342
+  gpo: https://api.congress.gov/v3/bill/116/s/1342/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/1342/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-274.'
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-274.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-11'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-12-10'
+  text: 'Senate agreed to the House amendment to S. 1342 by Unanimous Consent. (consideration:
+    CR S7397)'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2020-12-10'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 1342 by Unanimous Consent.(consideration: CR S7397)'
+  type: NotUsed
+  chamber: null
+- date: '2020-12-07'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2020-12-03'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    voice vote. (text: CR H6108-6109)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by voice vote.(text: CR H6108-6109)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1342.
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: 'Considered under suspension of the rules. (consideration: CR H6108-6110)'
+  type: Floor
+  chamber: null
+- date: '2020-12-03'
+  text: Mr. Case moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6712-6713; text: CR S6712-6713)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-16'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S6712-6713; text: CR S6712-6713)'
+  type: Floor
+  chamber: null
+- date: '2019-12-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 320.
+  type: Calendars
+  chamber: senate
+- date: '2019-12-10'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment. With written report No. 116-170.
+  type: Committee
+  chamber: senate
+- date: '2019-12-10'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Wicker
+    with an amendment. With written report No. 116-170.
+  type: Committee
+  chamber: null
+- date: '2019-07-10'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-05-07'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

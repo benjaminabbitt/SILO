@@ -1,0 +1,58 @@
+bill_id: s273-119
+congress: 119
+bill_type: s
+bill_number: 273
+display_number: S. 273
+title: Small Business Child Care Investment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-28'
+status: reported_by_committee
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 9.
+last_action_date: '2025-02-10'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/273
+  gpo: https://api.congress.gov/v3/bill/119/s/273/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/273/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rosen, Jacky [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000608
+actions:
+- date: '2025-02-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 9.
+  type: Calendars
+  chamber: senate
+- date: '2025-02-10'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Ernst
+    with an amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-02-10'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Ernst
+    with an amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-02-05'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-28'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

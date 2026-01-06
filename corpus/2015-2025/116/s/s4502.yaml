@@ -1,0 +1,40 @@
+bill_id: s4502-116
+congress: 116
+bill_type: s
+bill_number: 4502
+display_number: S. 4502
+title: Pipeline Fairness, Transparency, and Responsible Development Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-06'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S5274-5275)'
+last_action_date: '2020-08-06'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4502
+  gpo: https://api.congress.gov/v3/bill/116/s/4502/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4502/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2020-08-06'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S5274-5275)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

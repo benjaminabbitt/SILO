@@ -1,0 +1,47 @@
+bill_id: sres649-116
+congress: 116
+bill_type: sres
+bill_number: 649
+display_number: S.Res. 649
+title: A resolution expressing support for the designation of July 2020 as "American
+  Grown Flower Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S4240; text: CR S4232)'
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/649
+  gpo: https://api.congress.gov/v3/bill/116/sres/649/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/649/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2020-07-02'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S4240; text: CR S4232)'
+  type: Floor
+  chamber: senate
+- date: '2020-07-02'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S4240;
+    text: CR S4232)'
+  type: Floor
+  chamber: null
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

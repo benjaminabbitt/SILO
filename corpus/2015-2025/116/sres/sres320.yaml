@@ -1,0 +1,47 @@
+bill_id: sres320-116
+congress: 116
+bill_type: sres
+bill_number: 320
+display_number: S.Res. 320
+title: A resolution recognizing and supporting the goals and ideals of National Forensic
+  Science Week.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5609; text: CR S5608)'
+last_action_date: '2019-09-19'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/320
+  gpo: https://api.congress.gov/v3/bill/116/sres/320/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/320/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Crapo, Mike [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: C000880
+actions:
+- date: '2019-09-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5609; text: CR S5608)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5609; text: CR S5608)'
+  type: Floor
+  chamber: null
+- date: '2019-09-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

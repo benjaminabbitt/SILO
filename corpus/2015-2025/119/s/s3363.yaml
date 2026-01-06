@@ -1,0 +1,45 @@
+bill_id: s3363-119
+congress: 119
+bill_type: s
+bill_number: 3363
+display_number: S. 3363
+title: A bill to require the Federal Emergency Management Agency to publish information
+  related to public assistance awards, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-04'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-12-04'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3363
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Moody, Ashley [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: M001244
+actions:
+- date: '2025-12-04'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-04'
+  text: ''
+  type: IntroReferral
+  chamber: null
+- date: '2025-12-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

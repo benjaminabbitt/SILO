@@ -1,0 +1,123 @@
+bill_id: s223-118
+congress: 118
+bill_type: s
+bill_number: 223
+display_number: S. 223
+title: A bill to amend the Controlled Substances Act to fix a technical error in the
+  definitions.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2023-02-01'
+status: became_law
+latest_action: 'Became Public Law No: 118-189.'
+last_action_date: '2024-12-23'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/223
+  gpo: https://api.congress.gov/v3/bill/118/s/223/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/223/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-189.'
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: 'Became Public Law No: 118-189.'
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2024-12-23'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2024-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2024-12-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H7166)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote. (text: CR H7166)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 223.
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H7166)'
+  type: Floor
+  chamber: null
+- date: '2024-12-16'
+  text: Mr. Bucshon moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2023-02-17'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2023-02-06'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on the Judiciary, for a period to be subsequently determined by the Speaker, in
+    each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2023-02-06'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on the Judiciary, for a period to be subsequently determined by the Speaker, in
+    each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2023-02-06'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2023-02-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2023-02-01'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S192; text:
+    CR S192)'
+  type: Floor
+  chamber: senate
+- date: '2023-02-01'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S192; text: CR S192)'
+  type: Floor
+  chamber: null
+- date: '2023-02-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

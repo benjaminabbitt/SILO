@@ -1,0 +1,142 @@
+bill_id: s2293-117
+congress: 117
+bill_type: s
+bill_number: 2293
+display_number: S. 2293
+title: CREW Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-24'
+status: became_law
+latest_action: 'Became Public Law No: 117-178.'
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2293
+  gpo: https://api.congress.gov/v3/bill/117/s/2293/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2293/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-09-29'
+  text: 'Became Public Law No: 117-178.'
+  type: President
+  chamber: null
+- date: '2022-09-29'
+  text: 'Became Public Law No: 117-178.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-09-29'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-09-29'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-09-28'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-09-28'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-09-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-09-14'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 387 - 38 (Roll no. 429). (text: 9/13/2022 CR H7757)'
+  type: Floor
+  chamber: null
+- date: '2022-09-14'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 387 - 38 (Roll no. 429).'
+  type: Floor
+  chamber: null
+- date: '2022-09-14'
+  text: 'Considered as unfinished business. (consideration: CR H7824)'
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2293.
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: 'Considered under suspension of the rules. (consideration: CR H7757-7758)'
+  type: Floor
+  chamber: null
+- date: '2022-09-13'
+  text: Ms. Norton moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2021-12-09'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2021-12-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2021-12-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S9040; text: CR S9040)'
+  type: Floor
+  chamber: senate
+- date: '2021-12-08'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S9040; text: CR S9040)'
+  type: Floor
+  chamber: null
+- date: '2021-10-26'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 154.
+  type: Calendars
+  chamber: senate
+- date: '2021-10-26'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-44.
+  type: Committee
+  chamber: senate
+- date: '2021-10-26'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters with an amendment in the nature of a substitute. With written report No.
+    117-44.
+  type: Committee
+  chamber: null
+- date: '2021-07-14'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-06-24'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

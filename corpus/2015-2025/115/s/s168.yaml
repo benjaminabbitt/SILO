@@ -1,0 +1,58 @@
+bill_id: s168-115
+congress: 115
+bill_type: s
+bill_number: 168
+display_number: S. 168
+title: Commercial Vessel Incidental Discharge Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 27.
+last_action_date: '2017-03-30'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/168
+  gpo: https://api.congress.gov/v3/bill/115/s/168/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/168/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2017-03-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 27.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-16.
+  type: Committee
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-16.
+  type: Committee
+  chamber: null
+- date: '2017-01-24'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-17'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

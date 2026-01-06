@@ -1,0 +1,74 @@
+bill_id: sres207-114
+congress: 114
+bill_type: sres
+bill_number: 207
+display_number: S.Res. 207
+title: A resolution recognizing threats to freedom of the press and expression around
+  the world and reaffirming freedom of the press as a priority in efforts of the United
+  States Government to promote democracy and good governance.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-22'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S8500-8501)'
+last_action_date: '2015-12-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/207
+  gpo: https://api.congress.gov/v3/bill/114/sres/207/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/207/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2015-12-08'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S8500-8501)'
+  type: Floor
+  chamber: senate
+- date: '2015-12-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S8500-8501)'
+  type: Floor
+  chamber: null
+- date: '2015-12-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S8500-8501)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 135.
+  type: Calendars
+  chamber: senate
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Reported by Senator Corker without amendment
+    and with a preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-06-25'
+  text: Committee on Foreign Relations. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-22'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S4347-4348)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s5038-117
+congress: 117
+bill_type: s
+bill_number: 5038
+display_number: S. 5038
+title: Solitary Confinement Reform Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-29'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text:
+  CR S5549-5553; Sponsor introductory remarks on measure: CR S5548-5553)'
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5038
+  gpo: https://api.congress.gov/v3/bill/117/s/5038/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5038/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2022-09-29'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text: CR S5549-5553;
+    Sponsor introductory remarks on measure: CR S5548-5553)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

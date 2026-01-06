@@ -1,0 +1,49 @@
+bill_id: sres322-114
+congress: 114
+bill_type: sres
+bill_number: 322
+display_number: S.Res. 322
+title: A resolution recognizing the 60th anniversary of the refusal of Rosa Louise
+  Parks to give up her seat on a bus on December 1, 1955.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-30'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S8195; text as passed
+  Senate: CR S8193)'
+last_action_date: '2015-11-30'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/322
+  gpo: https://api.congress.gov/v3/bill/114/sres/322/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2015-11-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S8195; text as passed
+    Senate: CR S8193)'
+  type: Floor
+  chamber: senate
+- date: '2015-11-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S8195; text as passed Senate: CR S8193)'
+  type: Floor
+  chamber: null
+- date: '2015-11-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

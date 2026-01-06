@@ -1,0 +1,87 @@
+bill_id: s3321-115
+congress: 115
+bill_type: s
+bill_number: 3321
+display_number: S. 3321
+title: Hidden Figures Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-01'
+status: passed_senate
+latest_action: Referred to the Committee on Financial Services, and in addition to
+  the Committee on House Administration, for a period to be subsequently determined
+  by the Speaker, in each case for consideration of such provisions as fall within
+  the jurisdiction of the committee concerned.
+last_action_date: '2018-11-20'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 69
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3321
+  gpo: https://api.congress.gov/v3/bill/115/s/3321/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3321/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Coons, Christopher A. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C001088
+actions:
+- date: '2018-11-20'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-11-20'
+  text: Referred to the Committee on Financial Services, and in addition to the Committee
+    on House Administration, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-11-20'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-11-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-11-15'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7064-7065)'
+  type: Floor
+  chamber: senate
+- date: '2018-11-15'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2018-11-15'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2018-08-01'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: sres399-117
+congress: 117
+bill_type: sres
+bill_number: 399
+display_number: S.Res. 399
+title: A resolution honoring North Carolinians and other members of the Armed Forces
+  who made the ultimate sacrifice in the attack on Hamid Karzai International Airport
+  on August 26, 2021.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-30'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S6848)'
+last_action_date: '2021-09-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/399
+  gpo: https://api.congress.gov/v3/bill/117/sres/399/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/399/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2021-09-30'
+  text: 'Referred to the Committee on Armed Services. (text: CR S6848)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

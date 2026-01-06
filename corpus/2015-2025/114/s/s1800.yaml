@@ -1,0 +1,75 @@
+bill_id: s1800-114
+congress: 114
+bill_type: s
+bill_number: 1800
+display_number: S. 1800
+title: Agriculture, Rural Development, Food and Drug Administration, and Related Agencies
+  Appropriations Act, 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-07-16'
+status: died_on_floor
+latest_action: 'Committee on Appropriations Senate Subcommittee on Agriculture, Rural
+  Development, Food and Drug Administration, and Related Agencies. Hearings held.
+  With printed Hearing: S.Hrg. 114-633.'
+last_action_date: '2015-10-21'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1800
+  gpo: https://api.congress.gov/v3/bill/114/s/1800/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1800/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2015-10-21'
+  text: 'Committee on Appropriations Senate Subcommittee on Agriculture, Rural Development,
+    Food and Drug Administration, and Related Agencies. Hearings held. With printed
+    Hearing: S.Hrg. 114-633.'
+  type: Committee
+  chamber: senate
+- date: '2015-09-16'
+  text: 'Committee on Appropriations Senate Subcommittee on Agriculture, Rural Development,
+    Food and Drug Administration, and Related Agencies. Hearings held. With printed
+    Hearing: S.Hrg. 114-633.'
+  type: Committee
+  chamber: senate
+- date: '2015-07-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 152.
+  type: Calendars
+  chamber: senate
+- date: '2015-07-16'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 114-82.
+  type: Committee
+  chamber: senate
+- date: '2015-07-16'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Moran. With written report No. 114-82.
+  type: Committee
+  chamber: null
+- date: '2015-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-03-17'
+  text: 'Committee on Appropriations Senate Subcommittee on Agriculture, Rural Development,
+    Food and Drug Administration, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 114-633.'
+  type: Committee
+  chamber: senate
+- date: '2015-03-12'
+  text: 'Committee on Appropriations Senate Subcommittee on Agriculture, Rural Development,
+    Food and Drug Administration, and Related Agencies. Hearings held prior to introduction
+    and/or referral. Hearings printed: S.Hrg. 114-633.'
+  type: Committee
+  chamber: senate

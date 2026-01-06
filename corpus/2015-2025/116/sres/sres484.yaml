@@ -1,0 +1,40 @@
+bill_id: sres484-116
+congress: 116
+bill_type: sres
+bill_number: 484
+display_number: S.Res. 484
+title: A resolution recognizing January 27, 2020, as the anniversary of the first
+  refugee and Muslim ban, calling on Congress to defund the Migrant Protection Protocols,
+  and urging the President to restore refugee resettlement to historic norms.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-01-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S641)'
+last_action_date: '2020-01-28'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/484
+  gpo: https://api.congress.gov/v3/bill/116/sres/484/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/484/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-01-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S641)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-01-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

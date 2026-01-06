@@ -1,0 +1,40 @@
+bill_id: s1021-114
+congress: 114
+bill_type: s
+bill_number: 1021
+display_number: S. 1021
+title: Wounded Warrior Workforce Enhancement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Veterans'' Affairs. (text
+  of measure as introduced: CR S2302-2303)'
+last_action_date: '2015-04-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1021
+  gpo: https://api.congress.gov/v3/bill/114/s/1021/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1021/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2015-04-21'
+  text: 'Read twice and referred to the Committee on Veterans'' Affairs. (text of
+    measure as introduced: CR S2302-2303)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

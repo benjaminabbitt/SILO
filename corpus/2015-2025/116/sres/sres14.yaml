@@ -1,0 +1,39 @@
+bill_id: sres14-116
+congress: 116
+bill_type: sres
+bill_number: 14
+display_number: S.Res. 14
+title: A resolution affirming that the Government of Cuba's foreign medical missions
+  constitute human trafficking.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-10'
+status: died_in_committee
+latest_action: Referred to the Committee on Foreign Relations.
+last_action_date: '2019-01-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/14
+  gpo: https://api.congress.gov/v3/bill/116/sres/14/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/14/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-01-10'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

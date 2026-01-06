@@ -1,0 +1,68 @@
+bill_id: s1538-115
+congress: 115
+bill_type: s
+bill_number: 1538
+display_number: S. 1538
+title: Small Business Employee Ownership Promotion Enhancement Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-12'
+status: died_on_floor
+latest_action: By Senator Risch from Committee on Small Business and Entrepreneurship
+  filed written report. Report No. 115-436.
+last_action_date: '2018-12-19'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1538
+  gpo: https://api.congress.gov/v3/bill/115/s/1538/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1538/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2018-12-19'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-436.
+  type: Floor
+  chamber: senate
+- date: '2018-12-19'
+  text: By Senator Risch from Committee on Small Business and Entrepreneurship filed
+    written report. Report No. 115-436.
+  type: Committee
+  chamber: null
+- date: '2018-03-19'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 348.
+  type: Calendars
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-03-19'
+  text: Committee on Small Business and Entrepreneurship. Reported by Senator Risch
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-03-14'
+  text: Committee on Small Business and Entrepreneurship. Ordered to be reported with
+    an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-07-12'
+  text: Read twice and referred to the Committee on Small Business and Entrepreneurship.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

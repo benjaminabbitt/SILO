@@ -1,0 +1,65 @@
+bill_id: s2747-117
+congress: 117
+bill_type: s
+bill_number: 2747
+display_number: S. 2747
+title: Freedom to Vote Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-14'
+status: died_in_committee
+latest_action: Motion by Senator Schumer to reconsider the vote by which cloture on
+  the motion to proceed to S. 2747 was not invoked (Record Vote No. 420) entered in
+  Senate.
+last_action_date: '2021-10-20'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 49
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2747
+  gpo: https://api.congress.gov/v3/bill/117/s/2747/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2747/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-10-20'
+  text: Motion by Senator Schumer to reconsider the vote by which cloture on the motion
+    to proceed to S. 2747 was not invoked (Record Vote No. 420) entered in Senate.
+  type: Floor
+  chamber: senate
+- date: '2021-10-20'
+  text: 'Cloture on the motion to proceed to the measure not invoked in Senate by
+    Yea-Nay Vote. 49 - 51. Record Vote Number: 420. (CR S7107-7108)'
+  type: Floor
+  chamber: senate
+- date: '2021-10-18'
+  text: Cloture motion on the motion to proceed to the measure presented in Senate.
+    (CR S7028)
+  type: Floor
+  chamber: senate
+- date: '2021-10-18'
+  text: Motion to proceed to consideration of measure made in Senate. (CR S7028)
+  type: Floor
+  chamber: senate
+- date: '2021-09-15'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 125.
+  type: Calendars
+  chamber: senate
+- date: '2021-09-14'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2021-09-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,48 @@
+bill_id: sres708-115
+congress: 115
+bill_type: sres
+bill_number: 708
+display_number: S.Res. 708
+title: 'A resolution expressing the need for bold climate action in response to the
+  release of the United Nations report entitled "Global Warming of 1.5 C, an IPCC
+  special report on the impacts of global warming of 1.5 C above pre-industrial levels
+  and related global greenhouse gas emission pathways, in the context of strengthening
+  the global response to the threat of climate change, sustainable development, and
+  efforts to eradicate poverty" and the Fourth National Climate Assessment report
+  entitled "Volume II: Impacts, Risks, and Adaptation in the United States" by the
+  United States Global Change Research Program.'
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-11-27'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Environment and Public Works. (Sponsor
+  introductory remarks on measure: CR S7136-7138; text of measure as introduced: CR
+  S7136)'
+last_action_date: '2018-11-27'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/708
+  gpo: https://api.congress.gov/v3/bill/115/sres/708/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/708/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-11-27'
+  text: 'Referred to the Committee on Environment and Public Works. (Sponsor introductory
+    remarks on measure: CR S7136-7138; text of measure as introduced: CR S7136)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-11-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

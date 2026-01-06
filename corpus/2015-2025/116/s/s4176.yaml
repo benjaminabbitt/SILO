@@ -1,0 +1,40 @@
+bill_id: s4176-116
+congress: 116
+bill_type: s
+bill_number: 4176
+display_number: S. 4176
+title: A bill to amend title 38, United States Code, to expand eligibility for home
+  loans from the Secretary of Veterans Affairs to certain members of the reserve components
+  of the Armed Forces, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4176
+  gpo: https://api.congress.gov/v3/bill/116/s/4176/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4176/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2020-07-02'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

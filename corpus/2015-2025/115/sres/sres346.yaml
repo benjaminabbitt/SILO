@@ -1,0 +1,61 @@
+bill_id: sres346-115
+congress: 115
+bill_type: sres
+bill_number: 346
+display_number: S.Res. 346
+title: A resolution recognizing the importance and effectiveness of trauma-informed
+  care.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-12-01'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2018-05-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/346
+  gpo: https://api.congress.gov/v3/bill/115/sres/346/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/346/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2018-05-22'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-05-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-05-22'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S2838-2839)'
+  type: Discharge
+  chamber: senate
+- date: '2018-05-22'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S2838-2839)'
+  type: Committee
+  chamber: null
+- date: '2017-12-01'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S7719)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

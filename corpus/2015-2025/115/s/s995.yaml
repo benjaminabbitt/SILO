@@ -1,0 +1,87 @@
+bill_id: s995-115
+congress: 115
+bill_type: s
+bill_number: 995
+display_number: S. 995
+title: Spokane Tribe of Indians of the Spokane Reservation Equitable Compensation
+  Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-01'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2018-10-10'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/995
+  gpo: https://api.congress.gov/v3/bill/115/s/995/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/995/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2018-10-10'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2018-10-10'
+  text: Referred to the Subcommittee on Indian, Insular and Alaska Native Affairs.
+  type: Committee
+  chamber: null
+- date: '2018-10-09'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2018-10-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-10-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-10-04'
+  text: 'Passed Senate with amendments by Voice Vote. (consideration: CR S6546-6549;
+    text: CR S6548-6549)'
+  type: Floor
+  chamber: senate
+- date: '2018-10-04'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Voice Vote.(consideration:
+    CR S6546-6549; text: CR S6548-6549)'
+  type: Floor
+  chamber: null
+- date: '2018-05-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 397.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-07'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven with amendments. With
+    written report No. 115-240.
+  type: Committee
+  chamber: senate
+- date: '2018-05-07'
+  text: Committee on Indian Affairs. Reported by Senator Hoeven with amendments. With
+    written report No. 115-240.
+  type: Committee
+  chamber: null
+- date: '2018-02-14'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-05-01'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

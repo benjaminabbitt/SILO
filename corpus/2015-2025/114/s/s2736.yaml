@@ -1,0 +1,93 @@
+bill_id: s2736-114
+congress: 114
+bill_type: s
+bill_number: 2736
+display_number: S. 2736
+title: Patient Access to Durable Medical Equipment Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-17'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Health.
+last_action_date: '2016-06-29'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 35
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2736
+  gpo: https://api.congress.gov/v3/bill/114/s/2736/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2736/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Thune, John [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: T000250
+actions:
+- date: '2016-06-29'
+  text: Referred to the Subcommittee on Health.
+  type: Committee
+  chamber: null
+- date: '2016-06-21'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-21'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-21'
+  text: Referred to the Committee on Energy and Commerce, and in addition to the Committee
+    on Ways and Means, for a period to be subsequently determined by the Speaker,
+    in each case for consideration of such provisions as fall within the jurisdiction
+    of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2016-06-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-06-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2016-06-21'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2016-06-21'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2016-06-21'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent. (consideration:
+    CR S4429-4430)'
+  type: Discharge
+  chamber: senate
+- date: '2016-06-21'
+  text: 'Senate Committee on Finance discharged by Unanimous Consent.(consideration:
+    CR S4429-4430)'
+  type: Committee
+  chamber: null
+- date: '2016-03-17'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

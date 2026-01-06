@@ -1,0 +1,76 @@
+bill_id: sres99-114
+congress: 114
+bill_type: sres
+bill_number: 99
+display_number: S.Res. 99
+title: A resolution calling on the Government of Iran to follow through on repeated
+  promises of assistance in the case of Robert Levinson, the longest held United States
+  civilian in our Nation's history.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-10'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amendment
+  to the Title and an amended preamble by Unanimous Consent. (consideration: CR S881-882;
+  text of committee substitute as amended: CR S881-882)'
+last_action_date: '2016-02-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/99
+  gpo: https://api.congress.gov/v3/bill/114/sres/99/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/99/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Nelson, Bill [D-FL]
+  party: D
+  state: FL
+  district: null
+  bioguide_id: N000032
+actions:
+- date: '2016-02-11'
+  text: 'Resolution agreed to in Senate with an amendment and an amendment to the
+    Title and an amended preamble by Unanimous Consent. (consideration: CR S881-882;
+    text of committee substitute as amended: CR S881-882)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amendment to the Title and an amended preamble by Unanimous Consent.(consideration:
+    CR S881-882; text of committee substitute as amended: CR S881-882)'
+  type: Floor
+  chamber: null
+- date: '2016-02-10'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 365.
+  type: Calendars
+  chamber: senate
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Reported by Senator Corker with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-02-10'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-03-10'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S1388)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

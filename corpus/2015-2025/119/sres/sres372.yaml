@@ -1,0 +1,39 @@
+bill_id: sres372-119
+congress: 119
+bill_type: sres
+bill_number: 372
+display_number: S.Res. 372
+title: A resolution honoring the life of Kansas City, Kansas police officer Hunter
+  Simoncic.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-03'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S6011)'
+last_action_date: '2025-09-03'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/372
+  gpo: https://api.congress.gov/v3/bill/119/sres/372/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/372/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Moran, Jerry [R-KS]
+  party: R
+  state: KS
+  district: null
+  bioguide_id: M000934
+actions:
+- date: '2025-09-03'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S6011)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

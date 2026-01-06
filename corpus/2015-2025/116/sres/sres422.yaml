@@ -1,0 +1,48 @@
+bill_id: sres422-116
+congress: 116
+bill_type: sres
+bill_number: 422
+display_number: S.Res. 422
+title: A resolution recognizing November 15, 2019, as "America Recycles Day" and expressing
+  the sense of the Senate that recycling promotes a healthy economy and responsible
+  environmental stewardship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-14'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6611)'
+last_action_date: '2019-11-14'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/422
+  gpo: https://api.congress.gov/v3/bill/116/sres/422/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/422/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2019-11-14'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6614; text: CR S6611)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-14'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6614; text: CR S6611)'
+  type: Floor
+  chamber: null
+- date: '2019-11-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

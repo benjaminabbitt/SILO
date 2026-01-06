@@ -1,0 +1,63 @@
+bill_id: sres406-114
+congress: 114
+bill_type: sres
+bill_number: 406
+display_number: S.Res. 406
+title: A resolution recognizing the Girl Scouts of the United States of America on
+  the 100th Anniversary of the Girl Scout Gold Award, the highest award in the Girl
+  Scouts, which has stood for excellence and leadership for girls everywhere since
+  1916.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-17'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-04-05'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/406
+  gpo: https://api.congress.gov/v3/bill/114/sres/406/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/406/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Mikulski, Barbara A. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: M000702
+actions:
+- date: '2016-04-05'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-04-05'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-04-05'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S1676)'
+  type: Discharge
+  chamber: senate
+- date: '2016-04-05'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S1676)'
+  type: Committee
+  chamber: null
+- date: '2016-03-17'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S1601-1602; text of measure as introduced: CR S1601)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

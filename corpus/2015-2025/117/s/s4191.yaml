@@ -1,0 +1,45 @@
+bill_id: s4191-117
+congress: 117
+bill_type: s
+bill_number: 4191
+display_number: S. 4191
+title: Defund the Ministry of Truth Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-11'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 367.
+last_action_date: '2022-05-11'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4191
+  gpo: https://api.congress.gov/v3/bill/117/s/4191/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4191/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2022-05-11'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 367.
+  type: Calendars
+  chamber: senate
+- date: '2022-05-11'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (Legislative Day May 10, 2022).
+  type: Calendars
+  chamber: senate
+- date: '2022-05-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

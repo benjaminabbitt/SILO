@@ -1,0 +1,39 @@
+bill_id: s1066-115
+congress: 115
+bill_type: s
+bill_number: 1066
+display_number: S. 1066
+title: FAIR Student Credit Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-08'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2017-05-08'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1066
+  gpo: https://api.congress.gov/v3/bill/115/s/1066/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1066/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2017-05-08'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s4967-116
+congress: 116
+bill_type: s
+bill_number: 4967
+display_number: S. 4967
+title: A bill to amend the CARES Act to extend the excise tax holiday period for aviation
+  taxes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-12-07'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4967
+  gpo: https://api.congress.gov/v3/bill/116/s/4967/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4967/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2020-12-07'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

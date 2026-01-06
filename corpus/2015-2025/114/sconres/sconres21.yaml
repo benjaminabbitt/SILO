@@ -1,0 +1,71 @@
+bill_id: sconres21-114
+congress: 114
+bill_type: sconres
+bill_number: 21
+display_number: S.Con.Res. 21
+title: A concurrent resolution authorizing the use of Emancipation Hall in the Capitol
+  Visitor Center for a ceremony to commemorate the 150th Anniversary of the ratification
+  of the 13th Amendment.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-05'
+status: died_in_committee
+latest_action: Referred to the House Committee on House Administration.
+last_action_date: '2015-10-13'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/21
+  gpo: https://api.congress.gov/v3/bill/114/sconres/21/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/21/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2015-10-13'
+  text: Referred to the House Committee on House Administration.
+  type: IntroReferral
+  chamber: null
+- date: '2015-10-13'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: 'Resolution agreed to in Senate with an amendment by Unanimous Consent. (text:
+    CR S7281)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    by Unanimous Consent.(text: CR S7281)'
+  type: Floor
+  chamber: null
+- date: '2015-10-08'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7280-7281)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-08'
+  text: Senate Committee on Rules and Administration discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-10-08'
+  text: Senate Committee on Rules and Administration discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-10-05'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S7125)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,45 @@
+bill_id: s2035-114
+congress: 114
+bill_type: s
+bill_number: 2035
+display_number: S. 2035
+title: Federal Employee Fair Treatment Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 229.
+last_action_date: '2015-09-16'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 14
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2035
+  gpo: https://api.congress.gov/v3/bill/114/s/2035/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2035/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2015-09-16'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 229.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-15'
+  text: Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

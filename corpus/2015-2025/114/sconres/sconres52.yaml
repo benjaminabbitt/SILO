@@ -1,0 +1,43 @@
+bill_id: sconres52-114
+congress: 114
+bill_type: sconres
+bill_number: 52
+display_number: S.Con.Res. 52
+title: A concurrent resolution honoring Vincent Edward "Vin" Scully, the United States
+  baseball broadcaster who has magnificently served as the play-by-play announcer
+  for the Brooklyn and Los Angeles Dodgers for 67 Major League Baseball seasons since
+  1950.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (Sponsor introductory
+  remarks on measure: CR S6243-6244; text of measure as introduced: CR S6243-6244)'
+last_action_date: '2016-09-28'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/52
+  gpo: https://api.congress.gov/v3/bill/114/sconres/52/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/52/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2016-09-28'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S6243-6244; text of measure as introduced: CR S6243-6244)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

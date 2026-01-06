@@ -1,0 +1,48 @@
+bill_id: sres294-114
+congress: 114
+bill_type: sres
+bill_number: 294
+display_number: S.Res. 294
+title: A resolution designating October 26, 2015, as Day of the Deployed.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-22'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S7477; text as passed
+  Senate: CR S7474-7475)'
+last_action_date: '2015-10-22'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/294
+  gpo: https://api.congress.gov/v3/bill/114/sres/294/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/294/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2015-10-22'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S7477; text as passed
+    Senate: CR S7474-7475)'
+  type: Floor
+  chamber: senate
+- date: '2015-10-22'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S7477; text as passed Senate: CR S7474-7475)'
+  type: Floor
+  chamber: null
+- date: '2015-10-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

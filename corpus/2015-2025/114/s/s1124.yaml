@@ -1,0 +1,127 @@
+bill_id: s1124-114
+congress: 114
+bill_type: s
+bill_number: 1124
+display_number: S. 1124
+title: WIOA Technical Amendments Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-28'
+status: became_law
+latest_action: 'Became Public Law No: 114-18.'
+last_action_date: '2015-05-22'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1124
+  gpo: https://api.congress.gov/v3/bill/114/s/1124/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1124/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2015-05-22'
+  text: 'Became Public Law No: 114-18.'
+  type: President
+  chamber: null
+- date: '2015-05-22'
+  text: 'Became Public Law No: 114-18.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-22'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-05-22'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-05-14'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-05-14'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-05-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'On passage Passed without objection. (text: CR H2855)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H2855)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'Considered by unanimous consent. (consideration: CR H2855)'
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: 'Committee on Education and the Workforce discharged. (consideration: CR H2855)'
+  type: Discharge
+  chamber: null
+- date: '2015-05-12'
+  text: 'Committee on Education and the Workforce discharged.(consideration: CR H2855)'
+  type: Committee
+  chamber: null
+- date: '2015-05-12'
+  text: 'Ms. Foxx asked unanimous consent to discharge from committee and consider.
+    (consideration: CR H2855)'
+  type: Floor
+  chamber: null
+- date: '2015-05-08'
+  text: Referred to the House Committee on Education and the Workforce.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-06'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-05-06'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-05-06'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2696)'
+  type: Floor
+  chamber: senate
+- date: '2015-04-28'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 61.
+  type: Calendars
+  chamber: senate
+- date: '2015-04-28'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2015-04-28'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

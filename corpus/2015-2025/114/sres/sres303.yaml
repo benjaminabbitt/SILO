@@ -1,0 +1,61 @@
+bill_id: sres303-114
+congress: 114
+bill_type: sres
+bill_number: 303
+display_number: S.Res. 303
+title: A resolution designating the week beginning November 8, 2015, as "National
+  Nurse-Managed Health Clinic Week".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-11-03'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2015-11-05'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/303
+  gpo: https://api.congress.gov/v3/bill/114/sres/303/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/303/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2015-11-05'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2015-11-05'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2015-11-05'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S7843)'
+  type: Discharge
+  chamber: senate
+- date: '2015-11-05'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S7843)'
+  type: Committee
+  chamber: null
+- date: '2015-11-03'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S7726)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-11-03'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,63 @@
+bill_id: sres497-116
+congress: 116
+bill_type: sres
+bill_number: 497
+display_number: S.Res. 497
+title: A resolution commemorating the life of Dr. Li Wenliang and calling for transparency
+  and cooperation from the Government of the People's Republic of China and the Communist
+  Party of China.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-02-11'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S1445)'
+last_action_date: '2020-03-03'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/497
+  gpo: https://api.congress.gov/v3/bill/116/sres/497/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/497/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cotton, Tom [R-AR]
+  party: R
+  state: AR
+  district: null
+  bioguide_id: C001095
+actions:
+- date: '2020-03-03'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S1445)'
+  type: Floor
+  chamber: senate
+- date: '2020-03-03'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S1445)'
+  type: Floor
+  chamber: null
+- date: '2020-03-03'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1444-1445)'
+  type: Floor
+  chamber: senate
+- date: '2020-03-03'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-03-03'
+  text: Senate Committee on Foreign Relations discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2020-02-11'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S994)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-02-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

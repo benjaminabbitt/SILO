@@ -1,0 +1,68 @@
+bill_id: s1607-114
+congress: 114
+bill_type: s
+bill_number: 1607
+display_number: S. 1607
+title: Independent Agency Regulatory Analysis Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-18'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 721.
+last_action_date: '2016-12-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1607
+  gpo: https://api.congress.gov/v3/bill/114/s/1607/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1607/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2016-12-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 721.
+  type: Calendars
+  chamber: senate
+- date: '2016-12-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-12-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2015-10-07'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-09-16'
+  text: 'Committee on Homeland Security and Governmental Affairs. Hearings held. Hearings
+    printed: S.Hrg. 114-480.'
+  type: Committee
+  chamber: senate
+- date: '2015-06-18'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-06-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

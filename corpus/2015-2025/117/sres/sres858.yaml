@@ -1,0 +1,52 @@
+bill_id: sres858-117
+congress: 117
+bill_type: sres
+bill_number: 858
+display_number: S.Res. 858
+title: A resolution expressing support for the goals of National Adoption Day and
+  National Adoption Month by promoting national awareness of adoption and the children
+  awaiting families, celebrating children and families involved in adoption, and encouraging
+  the people of the United States to secure safety, permanency, and well-being for
+  all children.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-05'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6968-6969; text: CR
+  S6968)'
+last_action_date: '2022-12-05'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 43
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/858
+  gpo: https://api.congress.gov/v3/bill/117/sres/858/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/858/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2022-12-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6968-6969; text: CR
+    S6968)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6968-6969; text: CR S6968)'
+  type: Floor
+  chamber: null
+- date: '2022-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s3808-116
+congress: 116
+bill_type: s
+bill_number: 3808
+display_number: S. 3808
+title: Child Care Affordability and Accessibility for Military Families Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-21'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2020-05-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3808
+  gpo: https://api.congress.gov/v3/bill/116/s/3808/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3808/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2020-05-21'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

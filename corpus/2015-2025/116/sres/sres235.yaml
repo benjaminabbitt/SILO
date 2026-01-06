@@ -1,0 +1,63 @@
+bill_id: sres235-116
+congress: 116
+bill_type: sres
+bill_number: 235
+display_number: S.Res. 235
+title: A resolution designating June 12, 2019, as "Women Veterans Appreciation Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-05'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S3804)'
+last_action_date: '2019-06-18'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/235
+  gpo: https://api.congress.gov/v3/bill/116/sres/235/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/235/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2019-06-18'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S3804)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S3804)'
+  type: Floor
+  chamber: null
+- date: '2019-06-18'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2019-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3804)'
+  type: Discharge
+  chamber: senate
+- date: '2019-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S3804)'
+  type: Committee
+  chamber: null
+- date: '2019-06-05'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S3263)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

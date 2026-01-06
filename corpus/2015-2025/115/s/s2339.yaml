@@ -1,0 +1,38 @@
+bill_id: s2339-115
+congress: 115
+bill_type: s
+bill_number: 2339
+display_number: S. 2339
+title: Government Shutdown Prevention Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Appropriations.
+last_action_date: '2018-01-25'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2339
+  gpo: https://api.congress.gov/v3/bill/115/s/2339/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2339/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2018-01-25'
+  text: Read twice and referred to the Committee on Appropriations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

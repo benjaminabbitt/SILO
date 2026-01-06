@@ -1,0 +1,40 @@
+bill_id: s4207-116
+congress: 116
+bill_type: s
+bill_number: 4207
+display_number: S. 4207
+title: A bill to amend the Foreign Agents Registration Act of 1938, as amended to
+  require news outlets that are agents of a foreign principal to provide adequate
+  disclosure of their status.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Foreign Relations.
+last_action_date: '2020-07-02'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4207
+  gpo: https://api.congress.gov/v3/bill/116/s/4207/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4207/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2020-07-02'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

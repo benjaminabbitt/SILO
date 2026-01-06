@@ -1,0 +1,86 @@
+bill_id: s1395-115
+congress: 115
+bill_type: s
+bill_number: 1395
+display_number: S. 1395
+title: A bill to revise the boundaries of certain John H. Chafee Coastal Barrier Resources
+  System units in Delaware.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-21'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2018-01-26'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1395
+  gpo: https://api.congress.gov/v3/bill/115/s/1395/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1395/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2018-01-26'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2018-01-25'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2018-01-25'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-01-24'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-23'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S471; text: CR S471)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-23'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S471; text: CR S471)'
+  type: Floor
+  chamber: null
+- date: '2017-09-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 214.
+  type: Calendars
+  chamber: senate
+- date: '2017-09-07'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. With written report No. 115-149.
+  type: Committee
+  chamber: senate
+- date: '2017-09-07'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso without
+    amendment. With written report No. 115-149.
+  type: Committee
+  chamber: null
+- date: '2017-07-12'
+  text: Committee on Environment and Public Works. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-06-21'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S3688-3689; text of measure as introduced:
+    CR S3689)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,44 @@
+bill_id: sres56-115
+congress: 115
+bill_type: sres
+bill_number: 56
+display_number: S.Res. 56
+title: A resolution expressing the sense of the Senate that the United States should
+  remain a global leader in welcoming and providing refuge to refugees and asylum
+  seekers and that no person should be banned from entering the United States because
+  of their nationality, race, ethnicity, religion, sexual orientation, gender identity,
+  or gender.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S871; Sponsor introductory remarks on measure: CR S871-872)'
+last_action_date: '2017-02-07'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/56
+  gpo: https://api.congress.gov/v3/bill/115/sres/56/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/56/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2017-02-07'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S871; Sponsor introductory remarks on measure: CR S871-872)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

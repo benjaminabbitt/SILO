@@ -1,0 +1,40 @@
+bill_id: sres256-116
+congress: 116
+bill_type: sres
+bill_number: 256
+display_number: S.Res. 256
+title: A resolution expressing support for the designation of the week of June 16
+  through June 23, 2019, as "National GI Bill Commemoration Week" and celebrating
+  the 75th anniversary of the Servicemen's Readjustment Act of 1944.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-06-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Veterans'' Affairs. (text: CR S4177-4178)'
+last_action_date: '2019-06-20'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/256
+  gpo: https://api.congress.gov/v3/bill/116/sres/256/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/256/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2019-06-20'
+  text: 'Referred to the Committee on Veterans'' Affairs. (text: CR S4177-4178)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-06-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

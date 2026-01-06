@@ -1,0 +1,124 @@
+bill_id: s2607-117
+congress: 117
+bill_type: s
+bill_number: 2607
+display_number: S. 2607
+title: Iran Hostages Congressional Gold Medal Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-08-04'
+status: became_law
+latest_action: 'Became Public Law No: 117-320.'
+last_action_date: '2022-12-27'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 69
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/2607
+  gpo: https://api.congress.gov/v3/bill/117/s/2607/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/2607/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Padilla, Alex [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: P000145
+actions:
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-320.'
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-320.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H9815-9816)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: DEBATE - The House resumed debate on S. 2607.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2607.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Considered under suspension of the rules. (consideration: CR H9815-9817)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Mr. Auchincloss moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-12-07'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-12-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-12-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-12-06'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S7004; text: CR S7004-7005)'
+  type: Floor
+  chamber: senate
+- date: '2022-12-06'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2022-12-06'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-12-06'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2021-08-04'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-08-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

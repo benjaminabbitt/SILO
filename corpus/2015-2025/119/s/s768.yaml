@@ -1,0 +1,38 @@
+bill_id: s768-119
+congress: 119
+bill_type: s
+bill_number: 768
+display_number: S. 768
+title: Invest to Protect Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/768
+  gpo: https://api.congress.gov/v3/bill/119/s/768/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/768/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2025-02-27'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

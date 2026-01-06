@@ -1,0 +1,43 @@
+bill_id: s4818-117
+congress: 117
+bill_type: s
+bill_number: 4818
+display_number: S. 4818
+title: A bill to prohibit the use of Federal and local funds to impose or enforce
+  a COVID-19 vaccine mandate in District of Columbia schools, and to repeal the Coronavirus
+  Immunization of School Students and Early Childhood Workers Regulation Amendment
+  Act of 2021 enacted by the District of Columbia Council.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-12'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2022-09-12'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4818
+  gpo: https://api.congress.gov/v3/bill/117/s/4818/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4818/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2022-09-12'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

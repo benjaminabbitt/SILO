@@ -1,0 +1,46 @@
+bill_id: sres434-116
+congress: 116
+bill_type: sres
+bill_number: 434
+display_number: S.Res. 434
+title: A resolution honoring the life of Nicholas Anthony Buoniconti.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-11-19'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6679; text: CR S6675-6676)'
+last_action_date: '2019-11-19'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/434
+  gpo: https://api.congress.gov/v3/bill/116/sres/434/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/434/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2019-11-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6679; text: CR S6675-6676)'
+  type: Floor
+  chamber: senate
+- date: '2019-11-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6679; text: CR S6675-6676)'
+  type: Floor
+  chamber: null
+- date: '2019-11-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

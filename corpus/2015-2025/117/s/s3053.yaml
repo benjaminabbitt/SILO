@@ -1,0 +1,58 @@
+bill_id: s3053-117
+congress: 117
+bill_type: s
+bill_number: 3053
+display_number: S. 3053
+title: PRECIP Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 596.
+last_action_date: '2022-12-07'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3053
+  gpo: https://api.congress.gov/v3/bill/117/s/3053/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3053/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2022-12-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 596.
+  type: Calendars
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-12-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Cantwell
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-11'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-10-21'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

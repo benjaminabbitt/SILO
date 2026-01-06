@@ -1,0 +1,49 @@
+bill_id: s590-114
+congress: 114
+bill_type: s
+bill_number: 590
+display_number: S. 590
+title: Campus Accountability and Safety Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: died_in_committee
+latest_action: 'Committee on Health, Education, Labor, and Pensions. Hearings held.
+  Hearings printed: S.Hrg. 114-672.'
+last_action_date: '2015-07-29'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 37
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/590
+  gpo: https://api.congress.gov/v3/bill/114/s/590/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/590/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. McCaskill, Claire [D-MO]
+  party: D
+  state: MO
+  district: null
+  bioguide_id: M001170
+actions:
+- date: '2015-07-29'
+  text: 'Committee on Health, Education, Labor, and Pensions. Hearings held. Hearings
+    printed: S.Hrg. 114-672.'
+  type: Committee
+  chamber: senate
+- date: '2015-02-26'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

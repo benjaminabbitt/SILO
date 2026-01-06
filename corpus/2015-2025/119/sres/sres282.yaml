@@ -1,0 +1,48 @@
+bill_id: sres282-119
+congress: 119
+bill_type: sres
+bill_number: 282
+display_number: S.Res. 282
+title: A resolution commemorating June 17, 2025, as the tenth anniversary of the Mother
+  Emanuel AME Church shooting.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-17'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3413-3414; text: CR
+  S3438-3439)'
+last_action_date: '2025-06-17'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/282
+  gpo: https://api.congress.gov/v3/bill/119/sres/282/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/282/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2025-06-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3413-3414; text: CR
+    S3438-3439)'
+  type: Floor
+  chamber: senate
+- date: '2025-06-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

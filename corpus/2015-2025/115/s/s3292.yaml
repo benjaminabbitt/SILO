@@ -1,0 +1,41 @@
+bill_id: s3292-115
+congress: 115
+bill_type: s
+bill_number: 3292
+display_number: S. 3292
+title: A bill to amend the Forest and Rangeland Renewable Resources Planning Act of
+  1974 to modify a provision relating to certain consultation requirements.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-26'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (text of measure as introduced: CR S5426)'
+last_action_date: '2018-07-26'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3292
+  gpo: https://api.congress.gov/v3/bill/115/s/3292/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3292/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Daines, Steve [R-MT]
+  party: R
+  state: MT
+  district: null
+  bioguide_id: D000618
+actions:
+- date: '2018-07-26'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (text of measure as introduced: CR S5426)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

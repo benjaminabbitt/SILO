@@ -1,0 +1,39 @@
+bill_id: s388-114
+congress: 114
+bill_type: s
+bill_number: 388
+display_number: S. 388
+title: AWARE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2015-02-05'
+summary: null
+policy_area: Animals
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/388
+  gpo: https://api.congress.gov/v3/bill/114/s/388/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/388/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2015-02-05'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

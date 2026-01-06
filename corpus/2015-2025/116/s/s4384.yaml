@@ -1,0 +1,57 @@
+bill_id: s4384-116
+congress: 116
+bill_type: s
+bill_number: 4384
+display_number: S. 4384
+title: K2 Veterans Advocacy Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-30'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 546.
+last_action_date: '2020-09-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4384
+  gpo: https://api.congress.gov/v3/bill/116/s/4384/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4384/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2020-09-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 546.
+  type: Calendars
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-08-05'
+  text: Committee on Veterans' Affairs. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-07-30'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

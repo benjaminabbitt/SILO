@@ -1,0 +1,58 @@
+bill_id: sres340-119
+congress: 119
+bill_type: sres
+bill_number: 340
+display_number: S.Res. 340
+title: A resolution designating July 30, 2025, as "National Whistleblower Appreciation
+  Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-29'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S5475; text: CR S4828)'
+last_action_date: '2025-08-01'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/340
+  gpo: https://api.congress.gov/v3/bill/119/sres/340/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/340/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-08-01'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S5475; text: CR S4828)'
+  type: Floor
+  chamber: senate
+- date: '2025-08-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-08-01'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-07-29'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

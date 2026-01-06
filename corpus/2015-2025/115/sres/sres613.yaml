@@ -1,0 +1,41 @@
+bill_id: sres613-115
+congress: 115
+bill_type: sres
+bill_number: 613
+display_number: S.Res. 613
+title: A resolution requesting a report on the observance of and respect for human
+  rights and fundamental freedom in Saudi Arabia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-08-22'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S5834)'
+last_action_date: '2018-08-22'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/613
+  gpo: https://api.congress.gov/v3/bill/115/sres/613/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2018-08-22'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S5834)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-08-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

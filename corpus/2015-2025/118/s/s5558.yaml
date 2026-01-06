@@ -1,0 +1,40 @@
+bill_id: s5558-118
+congress: 118
+bill_type: s
+bill_number: 5558
+display_number: S. 5558
+title: A bill to require all high-mobility multipurpose wheeled vehicles of the Army
+  to be equipped with an anti-lock brake system and electronic stability control kit,
+  and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2024-12-17'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5558
+  gpo: https://api.congress.gov/v3/bill/118/s/5558/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5558/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2024-12-17'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

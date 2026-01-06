@@ -1,0 +1,43 @@
+bill_id: sres290-114
+congress: 114
+bill_type: sres
+bill_number: 290
+display_number: S.Res. 290
+title: A resolution expressing the sense of the Senate that any protocol to, or other
+  agreement regarding, the United Nations Framework Convention on Climate Change of
+  1992, negotiated at the 2015 United Nations Climate Change Conference in Paris will
+  be considered a treaty requiring the advice and consent of the Senate.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-10-20'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S7346)'
+last_action_date: '2015-10-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/290
+  gpo: https://api.congress.gov/v3/bill/114/sres/290/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/290/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Paul, Rand [R-KY]
+  party: R
+  state: KY
+  district: null
+  bioguide_id: P000603
+actions:
+- date: '2015-10-20'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S7346)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-10-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

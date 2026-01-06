@@ -1,0 +1,40 @@
+bill_id: s2339-114
+congress: 114
+bill_type: s
+bill_number: 2339
+display_number: S. 2339
+title: A bill to amend the Mineral Leasing Act to increase the royalty rate for coal
+  produced from surface mines on Federal land, to prohibit the export of coal produced
+  on Federal land, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-01'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2015-12-01'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2339
+  gpo: https://api.congress.gov/v3/bill/114/s/2339/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2339/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2015-12-01'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

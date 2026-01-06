@@ -1,0 +1,45 @@
+bill_id: sjres58-116
+congress: 116
+bill_type: sjres
+bill_number: 58
+display_number: S.J.Res. 58
+title: A joint resolution expressing support for freedom of conscience.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-16'
+status: died_in_committee
+latest_action: Read the second time. Placed on Senate Legislative Calendar under General
+  Orders. Calendar No. 245.
+last_action_date: '2019-10-17'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/58
+  gpo: https://api.congress.gov/v3/bill/116/sjres/58/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sjres/58/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sasse, Ben [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: S001197
+actions:
+- date: '2019-10-17'
+  text: Read the second time. Placed on Senate Legislative Calendar under General
+    Orders. Calendar No. 245.
+  type: Calendars
+  chamber: senate
+- date: '2019-10-16'
+  text: 'Introduced in the Senate. Read the first time. Placed on Senate Legislative
+    Calendar under Read the First Time. (text: CR S5850-5851)'
+  type: Calendars
+  chamber: senate
+- date: '2019-10-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

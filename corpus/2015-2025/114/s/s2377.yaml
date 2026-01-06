@@ -1,0 +1,40 @@
+bill_id: s2377-114
+congress: 114
+bill_type: s
+bill_number: 2377
+display_number: S. 2377
+title: Defeat ISIS and Protect and Secure the United States Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-09'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on the Judiciary. (text of
+  measure as introduced: CR S8548-8558)'
+last_action_date: '2015-12-09'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 21
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2377
+  gpo: https://api.congress.gov/v3/bill/114/s/2377/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2377/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reid, Harry [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: R000146
+actions:
+- date: '2015-12-09'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S8548-8558)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

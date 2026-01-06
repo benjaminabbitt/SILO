@@ -1,0 +1,42 @@
+bill_id: s40-114
+congress: 114
+bill_type: s
+bill_number: 40
+display_number: S. 40
+title: Online Competition and Consumer Choice Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-07'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S60; text of measure
+  as introduced: CR S60-61)'
+last_action_date: '2015-01-07'
+summary: null
+policy_area: Science, Technology, Communications
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/40
+  gpo: https://api.congress.gov/v3/bill/114/s/40/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/40/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2015-01-07'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S60; text of measure as introduced:
+    CR S60-61)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s4390-116
+congress: 116
+bill_type: s
+bill_number: 4390
+display_number: S. 4390
+title: Expanding Medical Education Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-30'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S4636-4637)'
+last_action_date: '2020-07-30'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4390
+  gpo: https://api.congress.gov/v3/bill/116/s/4390/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4390/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2020-07-30'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S4636-4637)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

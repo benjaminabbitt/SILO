@@ -1,0 +1,210 @@
+bill_id: s4003-117
+congress: 117
+bill_type: s
+bill_number: 4003
+display_number: S. 4003
+title: Law Enforcement De-Escalation Training Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-05'
+status: became_law
+latest_action: 'Became Public Law No: 117-325.'
+last_action_date: '2022-12-27'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 22
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4003
+  gpo: https://api.congress.gov/v3/bill/117/s/4003/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4003/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-325.'
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: 'Became Public Law No: 117-325.'
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2022-12-27'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2022-12-23'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2022-12-14'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'On passage Passed by the Yeas and Nays: 264 - 162 (Roll no. 525). (text:
+    CR H9831-9834)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 264 -
+    162 (Roll no. 525).'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Considered as unfinished business. (consideration: CR H9841)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on S. 4003, the Chair
+    put the question on passage and by voice vote, announced that the ayes had prevailed.
+    Mr. Biggs demanded the yeas and nays and the Chair postponed further proceedings
+    until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: The previous question was ordered pursuant to the rule.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: DEBATE - The House proceeded with one hour of debate on S. 4003.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Rule provides for consideration of H.R. 1948, S. 3905 and S. 4003. Rule provides
+    for one hour of general debate each for H.R. 1948, S. 3905, S. 4003. Rule provides
+    for one hour of general debate on the Senate amendment to H.R. 1437. Rule provides
+    that H. Res. 1516 and H. Con. Res. 124 are adopted. Rule provides that the House
+    shall be considered to have taken from the Speaker's table H.R. 2617, with the
+    Senate amendments thereto, to have concurred in the Senate amendments numbered
+    1, 2, 3, and 5, and to have concurred in the Senate amendment numbered 4 with
+    an amendment consisting of the text of Rules Committee Print 117-73.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: 'Considered under the provisions of rule H. Res. 1518. (consideration: CR
+    H9745-9752)'
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Rule H. Res. 1518 passed House.
+  type: Floor
+  chamber: null
+- date: '2022-12-14'
+  text: Rules Committee Resolution H. Res. 1518 Reported to House. Rule provides for
+    consideration of H.R. 1948, S. 3905 and S. 4003. Rule provides for one hour of
+    general debate each for H.R. 1948, S. 3905, S. 4003. Rule provides for one hour
+    of general debate on the Senate amendment to H.R. 1437. Rule provides that H.
+    Res. 1516 and H. Con. Res. 124 are adopted. Rule provides that the House shall
+    be considered to have taken from the Speaker's table H.R. 2617, with the Senate
+    amendments thereto, to have concurred in the Senate amendments numbered 1, 2,
+    3, and 5, and to have concurred in the Senate amendment numbered 4 with an amendment
+    consisting of the text of Rules Committee Print 117-73.
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: 'On motion to suspend the rules and pass the bill Failed by the Yeas and Nays:
+    (2/3 required): 247 - 160, 1 Present (Roll no. 486).'
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: 'Failed of passage/not agreed to in House: On motion to suspend the rules
+    and pass the bill Failed by the Yeas and Nays: (2/3 required): 247 - 160, 1 Present
+    (Roll no. 486).'
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: 'Considered as unfinished business. (consideration: CR H8642)'
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 4003.
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: 'Considered under suspension of the rules. (consideration: CR H8612-8618;
+    text: CR H8612-8615)'
+  type: Floor
+  chamber: null
+- date: '2022-11-29'
+  text: Mr. Nadler moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S3832-3835)'
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S3832-3835)'
+  type: Floor
+  chamber: null
+- date: '2022-08-01'
+  text: The committee substitute withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2022-08-01'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3829-3835)'
+  type: Floor
+  chamber: senate
+- date: '2022-06-14'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 422.
+  type: Calendars
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-06-14'
+  text: Committee on the Judiciary. Reported by Senator Durbin with an amendment in
+    the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-05-19'
+  text: Committee on the Judiciary. Ordered to be reported with an amendment in the
+    nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-04-05'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

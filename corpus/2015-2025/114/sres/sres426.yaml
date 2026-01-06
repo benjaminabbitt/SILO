@@ -1,0 +1,42 @@
+bill_id: sres426-114
+congress: 114
+bill_type: sres
+bill_number: 426
+display_number: S.Res. 426
+title: A resolution expressing the sense of the Senate that the United States should
+  support and protect the right of women working in developing countries to safe workplaces,
+  free from gender-based violence, reprisals, and intimidation.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-14'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2101-2102)'
+last_action_date: '2016-04-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/426
+  gpo: https://api.congress.gov/v3/bill/114/sres/426/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/426/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2016-04-14'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2101-2102)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,49 @@
+bill_id: sres239-115
+congress: 115
+bill_type: sres
+bill_number: 239
+display_number: S.Res. 239
+title: A resolution congratulating the Pittsburgh Penguins for winning the 2017 Stanley
+  Cup hockey championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-08-01'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4695; text of measure
+  as introduced: CR S4672-4673)'
+last_action_date: '2017-08-01'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/239
+  gpo: https://api.congress.gov/v3/bill/115/sres/239/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/239/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Casey, Robert P., Jr. [D-PA]
+  party: D
+  state: PA
+  district: null
+  bioguide_id: C001070
+actions:
+- date: '2017-08-01'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4695; text of measure
+    as introduced: CR S4672-4673)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-01'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4695; text of measure as introduced: CR S4672-4673)'
+  type: Floor
+  chamber: null
+- date: '2017-08-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

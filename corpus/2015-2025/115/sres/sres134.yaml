@@ -1,0 +1,42 @@
+bill_id: sres134-115
+congress: 115
+bill_type: sres
+bill_number: 134
+display_number: S.Res. 134
+title: A resolution congratulating the University of South Carolina women's basketball
+  team for winning the 2017 National Collegiate Athletic Association Division I Women's
+  Basketball Tournament Championship.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-04-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Commerce, Science, and Transportation.
+  (text of measure as introduced: CR S2462)'
+last_action_date: '2017-04-07'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/134
+  gpo: https://api.congress.gov/v3/bill/115/sres/134/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/134/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Scott, Tim [R-SC]
+  party: R
+  state: SC
+  district: null
+  bioguide_id: S001184
+actions:
+- date: '2017-04-07'
+  text: 'Referred to the Committee on Commerce, Science, and Transportation. (text
+    of measure as introduced: CR S2462)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

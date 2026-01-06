@@ -1,0 +1,41 @@
+bill_id: sres460-119
+congress: 119
+bill_type: sres
+bill_number: 460
+display_number: S.Res. 460
+title: A resolution recognizing the accomplishments of President Donald J. Trump and
+  recommending that he be awarded the Nobel Peace Prize in 2026.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-10-21'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S7188)'
+last_action_date: '2025-10-21'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/460
+  gpo: https://api.congress.gov/v3/bill/119/sres/460/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/460/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2025-10-21'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S7188)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

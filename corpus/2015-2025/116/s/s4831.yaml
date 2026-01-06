@@ -1,0 +1,40 @@
+bill_id: s4831-116
+congress: 116
+bill_type: s
+bill_number: 4831
+display_number: S. 4831
+title: Learning Opportunity and Achievement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (Sponsor introductory remarks on measure: CR S6379-6380)'
+last_action_date: '2020-10-21'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4831
+  gpo: https://api.congress.gov/v3/bill/116/s/4831/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4831/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2020-10-21'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (Sponsor introductory remarks on measure: CR S6379-6380)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

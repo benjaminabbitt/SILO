@@ -1,0 +1,108 @@
+bill_id: s2036-114
+congress: 114
+bill_type: s
+bill_number: 2036
+display_number: S. 2036
+title: Equity in Government Compensation Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-15'
+status: became_law
+latest_action: 'Became Public Law No: 114-93.'
+last_action_date: '2015-11-25'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2036
+  gpo: https://api.congress.gov/v3/bill/114/s/2036/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2036/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2015-11-25'
+  text: 'Became Public Law No: 114-93.'
+  type: President
+  chamber: null
+- date: '2015-11-25'
+  text: 'Became Public Law No: 114-93.'
+  type: BecameLaw
+  chamber: null
+- date: '2015-11-25'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2015-11-25'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2015-11-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2015-11-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2015-11-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H8221-8222)'
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H8221-8222)'
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2036.
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H8221-8223)'
+  type: Floor
+  chamber: null
+- date: '2015-11-16'
+  text: Mr. Hensarling moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2015-09-16'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2015-09-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-09-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-09-15'
+  text: 'Introduced in the Senate, read twice, considered, read the third time, and
+    passed without amendment by Unanimous Consent. (consideration: CR S6659; text
+    as passed Senate: CR S6659)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-15'
+  text: 'Passed/agreed to in Senate: Introduced in the Senate, read twice, considered,
+    read the third time, and passed without amendment by Unanimous Consent.(consideration:
+    CR S6659; text as passed Senate: CR S6659)'
+  type: Floor
+  chamber: null
+- date: '2015-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

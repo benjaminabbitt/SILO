@@ -1,0 +1,102 @@
+bill_id: s692-115
+congress: 115
+bill_type: s
+bill_number: 692
+display_number: S. 692
+title: Water Infrastructure Flexibility Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-21'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Environment.
+last_action_date: '2017-10-13'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/692
+  gpo: https://api.congress.gov/v3/bill/115/s/692/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/692/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Fischer, Deb [R-NE]
+  party: R
+  state: NE
+  district: null
+  bioguide_id: F000463
+actions:
+- date: '2017-10-13'
+  text: Referred to the Subcommittee on Environment.
+  type: Committee
+  chamber: null
+- date: '2017-10-10'
+  text: Referred to the Committee on Transportation and Infrastructure, and in addition
+    to the Committee on Energy and Commerce, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-10-10'
+  text: Referred to the Committee on Transportation and Infrastructure, and in addition
+    to the Committee on Energy and Commerce, for a period to be subsequently determined
+    by the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2017-10-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-10-10'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (consideration: CR
+    S6373-6374; text: CR S6373-6374)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-05'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(consideration: CR S6373-6374; text: CR S6373-6374)'
+  type: Floor
+  chamber: null
+- date: '2017-05-25'
+  text: An errata sheet on written report No. 115-87 was printed.
+  type: Floor
+  chamber: senate
+- date: '2017-05-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 109.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-25'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. With written report No. 115-87.
+  type: Committee
+  chamber: senate
+- date: '2017-05-25'
+  text: Committee on Environment and Public Works. Reported by Senator Barrasso with
+    an amendment in the nature of a substitute. With written report No. 115-87.
+  type: Committee
+  chamber: null
+- date: '2017-04-05'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-28'
+  text: 'Committee on Environment and Public Works Subcommittee on Fisheries, Water,
+    and Wildlife. Hearings held. With printed Hearing: S.Hrg. 115-12.'
+  type: Committee
+  chamber: senate
+- date: '2017-03-21'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

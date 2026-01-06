@@ -1,0 +1,59 @@
+bill_id: s3217-115
+congress: 115
+bill_type: s
+bill_number: 3217
+display_number: S. 3217
+title: Strengthening Career and Technical Education for the 21st Century Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-16'
+status: died_on_floor
+latest_action: By Senator Alexander from Committee on Health, Education, Labor, and
+  Pensions filed written report. Report No. 115-434.
+last_action_date: '2018-12-19'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3217
+  gpo: https://api.congress.gov/v3/bill/115/s/3217/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3217/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2018-12-19'
+  text: By Senator Alexander from Committee on Health, Education, Labor, and Pensions
+    filed written report. Report No. 115-434.
+  type: Floor
+  chamber: senate
+- date: '2018-12-19'
+  text: By Senator Alexander from Committee on Health, Education, Labor, and Pensions
+    filed written report. Report No. 115-434.
+  type: Committee
+  chamber: null
+- date: '2018-07-16'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 517.
+  type: Calendars
+  chamber: senate
+- date: '2018-07-16'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-07-16'
+  text: Committee on Health, Education, Labor, and Pensions. Original measure reported
+    to Senate by Senator Alexander. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-07-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

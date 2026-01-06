@@ -1,0 +1,38 @@
+bill_id: s5405-118
+congress: 118
+bill_type: s
+bill_number: 5405
+display_number: S. 5405
+title: Office of Transmission Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-02'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2024-12-02'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5405
+  gpo: https://api.congress.gov/v3/bill/118/s/5405/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5405/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2024-12-02'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

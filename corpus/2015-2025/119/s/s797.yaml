@@ -1,0 +1,40 @@
+bill_id: s797-119
+congress: 119
+bill_type: s
+bill_number: 797
+display_number: S. 797
+title: Family Building FEHB Fairness Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/797
+  gpo: https://api.congress.gov/v3/bill/119/s/797/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/797/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2025-02-27'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

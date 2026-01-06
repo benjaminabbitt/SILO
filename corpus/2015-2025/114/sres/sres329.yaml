@@ -1,0 +1,41 @@
+bill_id: sres329-114
+congress: 114
+bill_type: sres
+bill_number: 329
+display_number: S.Res. 329
+title: A resolution expressing the sense of the Senate regarding an agreement reached
+  at the United Nations Climate Change Conference held in Paris in December 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-12-07'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S8440)'
+last_action_date: '2015-12-07'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/329
+  gpo: https://api.congress.gov/v3/bill/114/sres/329/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/329/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2015-12-07'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S8440)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-12-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

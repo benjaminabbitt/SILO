@@ -1,0 +1,44 @@
+bill_id: s2019-114
+congress: 114
+bill_type: s
+bill_number: 2019
+display_number: S. 2019
+title: Preserve Access to Affordable Generics Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-09'
+status: died_in_committee
+latest_action: Committee on the Judiciary Subcommittee on Antitrust, Competition Policy
+  and Consumer Rights. Hearings held.
+last_action_date: '2015-09-22'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2019
+  gpo: https://api.congress.gov/v3/bill/114/s/2019/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2019/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2015-09-22'
+  text: Committee on the Judiciary Subcommittee on Antitrust, Competition Policy and
+    Consumer Rights. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2015-09-09'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

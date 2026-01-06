@@ -1,0 +1,40 @@
+bill_id: s4040-117
+congress: 117
+bill_type: s
+bill_number: 4040
+display_number: S. 4040
+title: Ship Agent Licensure Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-04-07'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Commerce, Science, and
+  Transportation. (Sponsor introductory remarks on measure: CR S2095)'
+last_action_date: '2022-04-07'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4040
+  gpo: https://api.congress.gov/v3/bill/117/s/4040/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4040/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2022-04-07'
+  text: 'Read twice and referred to the Committee on Commerce, Science, and Transportation.
+    (Sponsor introductory remarks on measure: CR S2095)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-04-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

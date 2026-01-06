@@ -1,0 +1,42 @@
+bill_id: sconres35-114
+congress: 114
+bill_type: sconres
+bill_number: 35
+display_number: S.Con.Res. 35
+title: A concurrent resolution expressing the sense of Congress that the United States
+  should continue to exercise its veto in the United Nations Security Council on resolutions
+  regarding the Israeli-Palestinian peace process.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S2200)'
+last_action_date: '2016-04-19'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/35
+  gpo: https://api.congress.gov/v3/bill/114/sconres/35/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/35/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rubio, Marco [R-FL]
+  party: R
+  state: FL
+  district: null
+  bioguide_id: R000595
+actions:
+- date: '2016-04-19'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S2200)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-04-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

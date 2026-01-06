@@ -1,0 +1,39 @@
+bill_id: sres367-117
+congress: 117
+bill_type: sres
+bill_number: 367
+display_number: S.Res. 367
+title: A resolution designating September 2021 as "National Ovarian Cancer Awareness
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-09-20'
+status: died_in_committee
+latest_action: Referred to the Committee on the Judiciary.
+last_action_date: '2021-09-20'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/367
+  gpo: https://api.congress.gov/v3/bill/117/sres/367/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Stabenow, Debbie [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: S000770
+actions:
+- date: '2021-09-20'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-09-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

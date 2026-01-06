@@ -1,0 +1,49 @@
+bill_id: sres102-117
+congress: 117
+bill_type: sres
+bill_number: 102
+display_number: S.Res. 102
+title: A resolution recognizing the 100th anniversary of The Hoosier Gym and the 35th
+  anniversary of the release of the film "Hoosiers".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-10'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1435-1436; text: CR
+  S1471)'
+last_action_date: '2021-03-10'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/102
+  gpo: https://api.congress.gov/v3/bill/117/sres/102/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/102/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2021-03-10'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1435-1436; text: CR
+    S1471)'
+  type: Floor
+  chamber: senate
+- date: '2021-03-10'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1435-1436; text: CR S1471)'
+  type: Floor
+  chamber: null
+- date: '2021-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

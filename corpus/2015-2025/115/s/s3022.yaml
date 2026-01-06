@@ -1,0 +1,38 @@
+bill_id: s3022-115
+congress: 115
+bill_type: s
+bill_number: 3022
+display_number: S. 3022
+title: Protecting American Solar Jobs Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2018-06-07'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3022
+  gpo: https://api.congress.gov/v3/bill/115/s/3022/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3022/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2018-06-07'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,65 @@
+bill_id: sres694-117
+congress: 117
+bill_type: sres
+bill_number: 694
+display_number: S.Res. 694
+title: A resolution expressing support for the designation of July 2022 as "National
+  Sarcoma Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-06-23'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S3529)'
+last_action_date: '2022-07-20'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/694
+  gpo: https://api.congress.gov/v3/bill/117/sres/694/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/694/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2022-07-20'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S3529)'
+  type: Floor
+  chamber: senate
+- date: '2022-07-20'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S3529)'
+  type: Floor
+  chamber: null
+- date: '2022-07-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3529)'
+  type: Floor
+  chamber: senate
+- date: '2022-07-20'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2022-07-20'
+  text: Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2022-06-23'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S3167)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

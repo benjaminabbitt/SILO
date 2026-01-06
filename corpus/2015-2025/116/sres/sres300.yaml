@@ -1,0 +1,46 @@
+bill_id: sres300-116
+congress: 116
+bill_type: sres
+bill_number: 300
+display_number: S.Res. 300
+title: A resolution supporting the goals and ideals of National Public Health Week.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-31'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5274; text: CR S5258)'
+last_action_date: '2019-07-31'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/300
+  gpo: https://api.congress.gov/v3/bill/116/sres/300/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/300/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Udall, Tom [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: U000039
+actions:
+- date: '2019-07-31'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5274; text: CR S5258)'
+  type: Floor
+  chamber: senate
+- date: '2019-07-31'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5274;
+    text: CR S5258)'
+  type: Floor
+  chamber: null
+- date: '2019-07-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

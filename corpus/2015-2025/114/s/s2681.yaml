@@ -1,0 +1,44 @@
+bill_id: s2681-114
+congress: 114
+bill_type: s
+bill_number: 2681
+display_number: S. 2681
+title: San Juan County Settlement Implementation Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-15'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-509.'
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2681
+  gpo: https://api.congress.gov/v3/bill/114/s/2681/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2681/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2016-09-22'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-509.'
+  type: Committee
+  chamber: senate
+- date: '2016-03-15'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

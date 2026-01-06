@@ -1,0 +1,62 @@
+bill_id: sres124-116
+congress: 116
+bill_type: sres
+bill_number: 124
+display_number: S.Res. 124
+title: A resolution condemning the March 15, 2019, terrorist attacks in Christchurch,
+  New Zealand, offering sincere condolences to all of the victims and their families,
+  and expressing and standing in solidarity with the people and Government of New
+  Zealand.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-27'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 3/27/2019 S2055-2056)'
+last_action_date: '2019-03-28'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/124
+  gpo: https://api.congress.gov/v3/bill/116/sres/124/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/124/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2019-03-28'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 3/27/2019 S2055-2056)'
+  type: Floor
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 3/27/2019 S2055-2056)'
+  type: Floor
+  chamber: null
+- date: '2019-03-28'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S2100)'
+  type: Discharge
+  chamber: senate
+- date: '2019-03-28'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S2100)'
+  type: Committee
+  chamber: null
+- date: '2019-03-27'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

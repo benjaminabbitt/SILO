@@ -1,0 +1,61 @@
+bill_id: sres560-114
+congress: 114
+bill_type: sres
+bill_number: 560
+display_number: S.Res. 560
+title: A resolution designating October 30, 2016, as a national day of remembrance
+  for nuclear weapons program workers.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-15'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2016-11-16'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/560
+  gpo: https://api.congress.gov/v3/bill/114/sres/560/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/560/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2016-11-16'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2016-11-16'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2016-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6421)'
+  type: Discharge
+  chamber: senate
+- date: '2016-11-16'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6421)'
+  type: Committee
+  chamber: null
+- date: '2016-09-15'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S5848)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

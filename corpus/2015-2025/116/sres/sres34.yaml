@@ -1,0 +1,63 @@
+bill_id: sres34-116
+congress: 116
+bill_type: sres
+bill_number: 34
+display_number: S.Res. 34
+title: A resolution expressing the sense of the Senate that the Governments of Burma
+  and Bangladesh ensure the safe, dignified, voluntary, and sustainable return of
+  the Rohingya refugees who have been displaced by the campaign of ethnic cleansing
+  conducted by the Burmese military and to immediately release unjustly imprisoned
+  journalists, Wa Lone and Kyaw Soe Oo.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-01-29'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 134.
+last_action_date: '2019-07-08'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 25
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/34
+  gpo: https://api.congress.gov/v3/bill/116/sres/34/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/34/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2019-07-08'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 134.
+  type: Calendars
+  chamber: senate
+- date: '2019-07-08'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2019-07-08'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and an amendment to the title and with an amended
+    preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2019-06-25'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-01-29'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S744-745)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-01-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

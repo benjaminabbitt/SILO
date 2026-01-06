@@ -1,0 +1,49 @@
+bill_id: sres126-114
+congress: 114
+bill_type: sres
+bill_number: 126
+display_number: S.Res. 126
+title: A resolution providing for members on the part of the Senate of the Joint Committee
+  on Printing and the Joint Committee of Congress on the Library.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-27'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR 3/26/2015 S2088; text as passed Senate:
+  CR 3/26/2015 S2054)'
+last_action_date: '2015-03-27'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/126
+  gpo: https://api.congress.gov/v3/bill/114/sres/126/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/126/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2015-03-27'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR 3/26/2015 S2088; text as passed Senate: CR 3/26/2015
+    S2054)'
+  type: Floor
+  chamber: senate
+- date: '2015-03-27'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR 3/26/2015 S2088;
+    text as passed Senate: CR 3/26/2015 S2054)'
+  type: Floor
+  chamber: null
+- date: '2015-03-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

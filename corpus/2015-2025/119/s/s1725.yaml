@@ -1,0 +1,39 @@
+bill_id: s1725-119
+congress: 119
+bill_type: s
+bill_number: 1725
+display_number: S. 1725
+title: Healthy Dog Importation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-13'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2025-05-13'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1725
+  gpo: https://api.congress.gov/v3/bill/119/s/1725/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1725/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-05-13'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

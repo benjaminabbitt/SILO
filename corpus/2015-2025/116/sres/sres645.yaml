@@ -1,0 +1,39 @@
+bill_id: sres645-116
+congress: 116
+bill_type: sres
+bill_number: 645
+display_number: S.Res. 645
+title: A resolution expressing the sense of the Senate that mob violence should be
+  condemned.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-07-02'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S4230)'
+last_action_date: '2020-07-02'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/645
+  gpo: https://api.congress.gov/v3/bill/116/sres/645/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/645/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2020-07-02'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S4230)'
+  type: IntroReferral
+  chamber: senate
+- date: '2020-07-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

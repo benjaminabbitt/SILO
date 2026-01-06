@@ -1,0 +1,40 @@
+bill_id: sres105-119
+congress: 119
+bill_type: sres
+bill_number: 105
+display_number: S.Res. 105
+title: A resolution condemning the mass terminations of employees of the Department
+  of Veterans Affairs carried out with no justification or analysis of the impact
+  on veterans and their families.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-04'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Veterans'' Affairs. (text: CR S1500)'
+last_action_date: '2025-03-04'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 32
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/105
+  gpo: https://api.congress.gov/v3/bill/119/sres/105/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/105/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2025-03-04'
+  text: 'Referred to the Committee on Veterans'' Affairs. (text: CR S1500)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

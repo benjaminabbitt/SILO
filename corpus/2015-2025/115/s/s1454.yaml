@@ -1,0 +1,42 @@
+bill_id: s1454-115
+congress: 115
+bill_type: s
+bill_number: 1454
+display_number: S. 1454
+title: TITLE Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-28'
+status: died_in_committee
+latest_action: Committee on the Judiciary. Hearings held.
+last_action_date: '2018-02-06'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1454
+  gpo: https://api.congress.gov/v3/bill/115/s/1454/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1454/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Whitehouse, Sheldon [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: W000802
+actions:
+- date: '2018-02-06'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2017-06-28'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

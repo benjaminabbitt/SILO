@@ -1,0 +1,39 @@
+bill_id: s5038-116
+congress: 116
+bill_type: s
+bill_number: 5038
+display_number: S. 5038
+title: Supportive Living Food Access Protection Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-12-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2020-12-16'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/5038
+  gpo: https://api.congress.gov/v3/bill/116/s/5038/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/5038/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2020-12-16'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

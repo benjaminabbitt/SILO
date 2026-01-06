@@ -1,0 +1,48 @@
+bill_id: s4877-117
+congress: 117
+bill_type: s
+bill_number: 4877
+display_number: S. 4877
+title: Civilian Conservation Center Enhancement Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-09-15'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 117-477.'
+last_action_date: '2022-09-29'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4877
+  gpo: https://api.congress.gov/v3/bill/117/s/4877/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4877/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2022-09-29'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 117-477.'
+  type: Committee
+  chamber: senate
+- date: '2022-09-15'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2022-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

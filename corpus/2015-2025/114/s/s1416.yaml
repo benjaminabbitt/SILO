@@ -1,0 +1,45 @@
+bill_id: s1416-114
+congress: 114
+bill_type: s
+bill_number: 1416
+display_number: S. 1416
+title: A bill to amend title 54, United States Code, to limit the authority to reserve
+  water rights in designating a national monument.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-21'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-509.'
+last_action_date: '2016-09-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1416
+  gpo: https://api.congress.gov/v3/bill/114/s/1416/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1416/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Flake, Jeff [R-AZ]
+  party: R
+  state: AZ
+  district: null
+  bioguide_id: F000444
+actions:
+- date: '2016-09-22'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-509.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-21'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

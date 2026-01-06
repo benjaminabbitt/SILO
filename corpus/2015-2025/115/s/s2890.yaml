@@ -1,0 +1,41 @@
+bill_id: s2890-115
+congress: 115
+bill_type: s
+bill_number: 2890
+display_number: S. 2890
+title: A bill to improve the prosecution of criminal offenses committed by juveniles
+  on military installations, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-21'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Armed Services. (text
+  of measure as introduced: CR S2796; text: CR S2796)'
+last_action_date: '2018-05-21'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2890
+  gpo: https://api.congress.gov/v3/bill/115/s/2890/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2890/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-05-21'
+  text: 'Read twice and referred to the Committee on Armed Services. (text of measure
+    as introduced: CR S2796; text: CR S2796)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

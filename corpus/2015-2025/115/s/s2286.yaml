@@ -1,0 +1,94 @@
+bill_id: s2286-115
+congress: 115
+bill_type: s
+bill_number: 2286
+display_number: S. 2286
+title: Nick Castle Peace Corps Reform Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-10'
+status: passed_senate
+latest_action: Referred to the Committee on Foreign Affairs, and in addition to the
+  Committee on Education and the Workforce, for a period to be subsequently determined
+  by the Speaker, in each case for consideration of such provisions as fall within
+  the jurisdiction of the committee concerned.
+last_action_date: '2018-03-14'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2286
+  gpo: https://api.congress.gov/v3/bill/115/s/2286/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2286/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Corker, Bob [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: C001071
+actions:
+- date: '2018-03-14'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committee
+    on Education and the Workforce, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-14'
+  text: Referred to the Committee on Foreign Affairs, and in addition to the Committee
+    on Education and the Workforce, for a period to be subsequently determined by
+    the Speaker, in each case for consideration of such provisions as fall within
+    the jurisdiction of the committee concerned.
+  type: IntroReferral
+  chamber: null
+- date: '2018-03-14'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-03-14'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: 'Passed Senate with amendments by Voice Vote. (text as passed: CR S1691-1693)'
+  type: Floor
+  chamber: senate
+- date: '2018-03-13'
+  text: 'Passed/agreed to in Senate: Passed Senate with amendments by Voice Vote.(text
+    as passed: CR S1691-1693)'
+  type: Floor
+  chamber: null
+- date: '2018-03-13'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S1688-1693)'
+  type: Floor
+  chamber: senate
+- date: '2018-02-12'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 308.
+  type: Calendars
+  chamber: senate
+- date: '2018-02-12'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-02-12'
+  text: Committee on Foreign Relations. Reported by Senator Corker with amendments.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-02-07'
+  text: Committee on Foreign Relations. Ordered to be reported with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-01-10'
+  text: Read twice and referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

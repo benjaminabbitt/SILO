@@ -1,0 +1,40 @@
+bill_id: s71-114
+congress: 114
+bill_type: s
+bill_number: 71
+display_number: S. 71
+title: Government Neutrality in Contracting Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-01-07'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2015-01-07'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/71
+  gpo: https://api.congress.gov/v3/bill/114/s/71/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/71/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Vitter, David [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: V000127
+actions:
+- date: '2015-01-07'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-01-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,45 @@
+bill_id: sres330-115
+congress: 115
+bill_type: sres
+bill_number: 330
+display_number: S.Res. 330
+title: Senate Anti-Harassment Training Resolution of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-11-09'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  by Unanimous Consent. (consideration: CR S7167; text: CR S7159-7160)'
+last_action_date: '2017-11-09'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/330
+  gpo: https://api.congress.gov/v3/bill/115/sres/330/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/330/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2017-11-09'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S7167; text: CR S7159-7160)'
+  type: Floor
+  chamber: senate
+- date: '2017-11-09'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S7167; text: CR S7159-7160)'
+  type: Floor
+  chamber: null
+- date: '2017-11-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s2762-115
+congress: 115
+bill_type: s
+bill_number: 2762
+display_number: S. 2762
+title: Next Generation in Agriculture Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-04-26'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Agriculture, Nutrition,
+  and Forestry.
+last_action_date: '2018-04-26'
+summary: null
+policy_area: Agriculture and Food
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2762
+  gpo: https://api.congress.gov/v3/bill/115/s/2762/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2762/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heitkamp, Heidi [D-ND]
+  party: D
+  state: ND
+  district: null
+  bioguide_id: H001069
+actions:
+- date: '2018-04-26'
+  text: Read twice and referred to the Committee on Agriculture, Nutrition, and Forestry.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-04-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

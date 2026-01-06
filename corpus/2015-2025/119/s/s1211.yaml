@@ -1,0 +1,40 @@
+bill_id: s1211-119
+congress: 119
+bill_type: s
+bill_number: 1211
+display_number: S. 1211
+title: AID Youth Employment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-31'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions. (text: CR S1926-1930)'
+last_action_date: '2025-03-31'
+summary: null
+policy_area: Labor and Employment
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1211
+  gpo: https://api.congress.gov/v3/bill/119/s/1211/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1211/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-03-31'
+  text: 'Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions. (text: CR S1926-1930)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-31'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

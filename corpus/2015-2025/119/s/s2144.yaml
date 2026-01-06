@@ -1,0 +1,75 @@
+bill_id: s2144-119
+congress: 119
+bill_type: s
+bill_number: 2144
+display_number: S. 2144
+title: A bill to improve the safety and security of Members of Congress, immediate
+  family members of Members of Congress, and congressional staff.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-23'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-10-10'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2144
+  gpo: https://api.congress.gov/v3/bill/119/s/2144/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2144/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2025-10-10'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-10-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-10-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S6841-6842)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-09-29'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6844)'
+  type: Floor
+  chamber: senate
+- date: '2025-09-29'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-09-29'
+  text: Senate Committee on Homeland Security and Governmental Affairs discharged
+    by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-06-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

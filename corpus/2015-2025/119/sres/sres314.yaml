@@ -1,0 +1,59 @@
+bill_id: sres314-119
+congress: 119
+bill_type: sres
+bill_number: 314
+display_number: S.Res. 314
+title: A resolution recognizing the importance of trademarks in the economy and the
+  role of trademarks in protecting consumer safety, by designating the month of July
+  as "National Anti-Counterfeiting and Consumer Education and Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-08'
+status: referred_to_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (consideration: CR S4490; text: 07/08/2025 CR S4259)'
+last_action_date: '2025-07-17'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/314
+  gpo: https://api.congress.gov/v3/bill/119/sres/314/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/314/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2025-07-17'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (consideration: CR S4490; text: 07/08/2025 CR S4259)'
+  type: Floor
+  chamber: senate
+- date: '2025-07-17'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-07-17'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-07-17'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-07-08'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-07-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

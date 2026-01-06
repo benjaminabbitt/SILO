@@ -1,0 +1,70 @@
+bill_id: s1071-119
+congress: 119
+bill_type: s
+bill_number: 1071
+display_number: S. 1071
+title: A bill to require the Secretary of Veterans Affairs to disinter the remains
+  of Fernando V. Cota from Fort Sam Houston National Cemetery, Texas, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-14'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2025-08-08'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1071
+  gpo: https://api.congress.gov/v3/bill/119/s/1071/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1071/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-08-08'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-08-08'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-08-08'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-08-01'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S5475; text: CR S5475)'
+  type: Floor
+  chamber: senate
+- date: '2025-08-01'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2025-08-01'
+  text: Senate Committee on Veterans' Affairs discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2025-03-14'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

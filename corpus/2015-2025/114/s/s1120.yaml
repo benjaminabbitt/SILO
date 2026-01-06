@@ -1,0 +1,41 @@
+bill_id: s1120-114
+congress: 114
+bill_type: s
+bill_number: 1120
+display_number: S. 1120
+title: A bill to make aliens associated with a criminal gang inadmissible, deportable,
+  and ineligible for various forms of relief.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-28'
+status: died_in_committee
+latest_action: "Read twice and referred to the Committee on the Judiciary. (Sponsor\
+  \ introductory remarks on measure:\r\nCR S2478-2479))"
+last_action_date: '2015-04-28'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1120
+  gpo: https://api.congress.gov/v3/bill/114/s/1120/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1120/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2015-04-28'
+  text: "Read twice and referred to the Committee on the Judiciary. (Sponsor introductory\
+    \ remarks on measure:\r\nCR S2478-2479))"
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

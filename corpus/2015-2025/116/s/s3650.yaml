@@ -1,0 +1,47 @@
+bill_id: s3650-116
+congress: 116
+bill_type: s
+bill_number: 3650
+display_number: S. 3650
+title: Coverage for Urban Indian Health Providers Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-07'
+status: died_on_floor
+latest_action: Committee on Indian Affairs. Ordered to be reported with an amendment
+  favorably.
+last_action_date: '2020-07-29'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/3650
+  gpo: https://api.congress.gov/v3/bill/116/s/3650/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/3650/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2020-07-29'
+  text: Committee on Indian Affairs. Ordered to be reported with an amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2020-07-01'
+  text: 'Committee on Indian Affairs. Hearings held. Hearings printed: S.Hrg. 116-269.'
+  type: Committee
+  chamber: senate
+- date: '2020-05-07'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

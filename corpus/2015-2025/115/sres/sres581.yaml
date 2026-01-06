@@ -1,0 +1,41 @@
+bill_id: sres581-115
+congress: 115
+bill_type: sres
+bill_number: 581
+display_number: S.Res. 581
+title: A resolution authorizing the Senate Legal Counsel to represent the Senate in
+  Texas v. United States, No. 4:18-cv-00167-O (N.D. Tex.).
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-07-19'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Rules and Administration. (text of measure
+  as introduced: CR S5109-5110)'
+last_action_date: '2018-07-19'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 48
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/581
+  gpo: https://api.congress.gov/v3/bill/115/sres/581/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/581/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Manchin, Joe, III [D-WV]
+  party: D
+  state: WV
+  district: null
+  bioguide_id: M001183
+actions:
+- date: '2018-07-19'
+  text: 'Referred to the Committee on Rules and Administration. (text of measure as
+    introduced: CR S5109-5110)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-07-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

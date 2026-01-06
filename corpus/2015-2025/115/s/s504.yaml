@@ -1,0 +1,144 @@
+bill_id: s504-115
+congress: 115
+bill_type: s
+bill_number: 504
+display_number: S. 504
+title: Asia-Pacific Economic Cooperation Business Travel Cards Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-02'
+status: became_law
+latest_action: 'Became Public Law No: 115-79.'
+last_action_date: '2017-11-02'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/504
+  gpo: https://api.congress.gov/v3/bill/115/s/504/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/504/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-79.'
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: 'Became Public Law No: 115-79.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-11-02'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-10-26'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-10-26'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-10-23'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 401 - 2 (Roll no. 570). (text: CR H8056)'
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 401 - 2 (Roll no. 570).(text:
+    CR H8056)'
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: 'Considered as unfinished business. (consideration: CR H8062-8063)'
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 504.
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: 'Considered under suspension of the rules. (consideration: CR H8056-8057)'
+  type: Floor
+  chamber: null
+- date: '2017-10-23'
+  text: Ms. McSally moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-09-27'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-09-27'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-27'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-26'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text: CR S6144-6145)'
+  type: Floor
+  chamber: senate
+- date: '2017-09-26'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text: CR S6144-6145)'
+  type: Floor
+  chamber: null
+- date: '2017-09-26'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6144-6145)'
+  type: Floor
+  chamber: senate
+- date: '2017-08-01'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 190.
+  type: Calendars
+  chamber: senate
+- date: '2017-08-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-140.
+  type: Committee
+  chamber: senate
+- date: '2017-08-01'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson without amendment. With written report No. 115-140.
+  type: Committee
+  chamber: null
+- date: '2017-05-17'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

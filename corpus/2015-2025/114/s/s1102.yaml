@@ -1,0 +1,40 @@
+bill_id: s1102-114
+congress: 114
+bill_type: s
+bill_number: 1102
+display_number: S. 1102
+title: Protect Student Borrowers Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-27'
+status: died_in_committee
+latest_action: "Read twice and referred to the Committee on Health, Education, Labor,\
+  \ and Pensions. (Sponsor introductory remarks on measure:\r\nCR S2433)"
+last_action_date: '2015-04-27'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1102
+  gpo: https://api.congress.gov/v3/bill/114/s/1102/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1102/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Reed, Jack [D-RI]
+  party: D
+  state: RI
+  district: null
+  bioguide_id: R000122
+actions:
+- date: '2015-04-27'
+  text: "Read twice and referred to the Committee on Health, Education, Labor, and\
+    \ Pensions. (Sponsor introductory remarks on measure:\r\nCR S2433)"
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

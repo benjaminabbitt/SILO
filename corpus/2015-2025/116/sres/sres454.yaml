@@ -1,0 +1,73 @@
+bill_id: sres454-116
+congress: 116
+bill_type: sres
+bill_number: 454
+display_number: S.Res. 454
+title: A resolution calling for the immediate release of Cuban democracy activist
+  Jose Daniel Ferrer and commending the efforts of Jose Daniel Ferrer to promote human
+  rights and fundamental freedoms in Cuba.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-12-12'
+status: died_on_floor
+latest_action: 'Resolution agreed to in Senate with an amendment and an amended preamble
+  by Unanimous Consent. (consideration: CR S2921-2922; text of amendment in the nature
+  of a substitute: CR S2922)'
+last_action_date: '2020-06-11'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/454
+  gpo: https://api.congress.gov/v3/bill/116/sres/454/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/454/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2020-06-11'
+  text: 'Resolution agreed to in Senate with an amendment and an amended preamble
+    by Unanimous Consent. (consideration: CR S2921-2922; text of amendment in the
+    nature of a substitute: CR S2922)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate with an amendment
+    and an amended preamble by Unanimous Consent.(consideration: CR S2921-2922; text
+    of amendment in the nature of a substitute: CR S2922)'
+  type: Floor
+  chamber: null
+- date: '2020-06-03'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 467.
+  type: Calendars
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-06-03'
+  text: Committee on Foreign Relations. Reported by Senator Risch with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-05-21'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-12-12'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S7031-7032)'
+  type: IntroReferral
+  chamber: senate
+- date: '2019-12-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

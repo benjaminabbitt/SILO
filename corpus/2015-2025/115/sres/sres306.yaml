@@ -1,0 +1,49 @@
+bill_id: sres306-115
+congress: 115
+bill_type: sres
+bill_number: 306
+display_number: S.Res. 306
+title: A resolution recognizing the month of October 2017 as "National Principals
+  Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-10-25'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6820; text as passed
+  Senate: CR S6819)'
+last_action_date: '2017-10-25'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/306
+  gpo: https://api.congress.gov/v3/bill/115/sres/306/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/306/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Franken, Al [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: F000457
+actions:
+- date: '2017-10-25'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6820; text as passed
+    Senate: CR S6819)'
+  type: Floor
+  chamber: senate
+- date: '2017-10-25'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6820; text as passed Senate: CR S6819)'
+  type: Floor
+  chamber: null
+- date: '2017-10-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

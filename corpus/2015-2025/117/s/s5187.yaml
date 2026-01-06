@@ -1,0 +1,39 @@
+bill_id: s5187-117
+congress: 117
+bill_type: s
+bill_number: 5187
+display_number: S. 5187
+title: A bill to amend the Harmonized Tariff Schedule of the United States to provide
+  a uniform 8-digit subheading number for all whiskies.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-12-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2022-12-05'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/5187
+  gpo: https://api.congress.gov/v3/bill/117/s/5187/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/5187/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2022-12-05'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-12-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres322-119
+congress: 119
+bill_type: sres
+bill_number: 322
+display_number: S.Res. 322
+title: A resolution expressing support for the designation of the month of June 2025
+  as "National Post-Traumatic Stress Awareness Month" and June 27, 2025, as "National
+  Post-Traumatic Stress Awareness Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-07-15'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4373; text: CR S4372)'
+last_action_date: '2025-07-15'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/322
+  gpo: https://api.congress.gov/v3/bill/119/sres/322/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/322/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-07-15'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4373; text: CR S4372)'
+  type: Floor
+  chamber: senate
+- date: '2025-07-15'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-07-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

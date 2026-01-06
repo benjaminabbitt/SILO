@@ -1,0 +1,60 @@
+bill_id: sres446-117
+congress: 117
+bill_type: sres
+bill_number: 446
+display_number: S.Res. 446
+title: A resolution commending the Government of Lithuania for its resolve in increasing
+  ties with Taiwan and supporting its firm stance against coercion by the Chinese
+  Communist Party.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-11-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 341.
+last_action_date: '2022-04-06'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/446
+  gpo: https://api.congress.gov/v3/bill/117/sres/446/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/446/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2022-04-06'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 341.
+  type: Calendars
+  chamber: senate
+- date: '2022-04-06'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2022-04-06'
+  text: Committee on Foreign Relations. Reported by Senator Menendez with an amendment
+    in the nature of a substitute and with an amended preamble. Without written report.
+  type: Committee
+  chamber: null
+- date: '2022-03-23'
+  text: Committee on Foreign Relations. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2021-11-04'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-11-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

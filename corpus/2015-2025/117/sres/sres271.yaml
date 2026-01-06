@@ -1,0 +1,39 @@
+bill_id: sres271-117
+congress: 117
+bill_type: sres
+bill_number: 271
+display_number: S.Res. 271
+title: A resolution affirming that the United States supports the Eastern Mediterranean
+  Gas Forum and the Eastern Mediterranean gas pipeline.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-06-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text: CR S4549)'
+last_action_date: '2021-06-15'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/271
+  gpo: https://api.congress.gov/v3/bill/117/sres/271/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/271/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2021-06-15'
+  text: 'Referred to the Committee on Foreign Relations. (text: CR S4549)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-06-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

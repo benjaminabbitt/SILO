@@ -1,0 +1,64 @@
+bill_id: s1446-115
+congress: 115
+bill_type: s
+bill_number: 1446
+display_number: S. 1446
+title: A bill to reauthorize the Historically Black Colleges and Universities Historic
+  Preservation program.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-27'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 389.
+last_action_date: '2018-04-25'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1446
+  gpo: https://api.congress.gov/v3/bill/115/s/1446/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1446/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Harris, Kamala D. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: H001075
+actions:
+- date: '2018-04-25'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 389.
+  type: Calendars
+  chamber: senate
+- date: '2018-04-25'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-234.
+  type: Committee
+  chamber: senate
+- date: '2018-04-25'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-234.
+  type: Committee
+  chamber: null
+- date: '2018-03-08'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-02-14'
+  text: 'Committee on Energy and Natural Resources Subcommittee on National Parks.
+    Hearings held. With printed Hearing: S.Hrg. 115-504.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-27'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

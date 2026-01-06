@@ -1,0 +1,62 @@
+bill_id: sres221-116
+congress: 116
+bill_type: sres
+bill_number: 221
+display_number: S.Res. 221
+title: A resolution recognizing the 30th anniversary of the Tiananmen Square massacre
+  and condemning the intensifying repression and human rights violations by the Chinese
+  Communist Party and the use of surveillance by Chinese authorities, and for other
+  purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-05-23'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: CR 05/23/2019 S3114-3116)'
+last_action_date: '2019-06-05'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 8
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/221
+  gpo: https://api.congress.gov/v3/bill/116/sres/221/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/221/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Gardner, Cory [R-CO]
+  party: R
+  state: CO
+  district: null
+  bioguide_id: G000562
+actions:
+- date: '2019-06-05'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: CR 05/23/2019 S3114-3116)'
+  type: Floor
+  chamber: senate
+- date: '2019-06-05'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: CR 05/23/2019 S3114-3116)'
+  type: Floor
+  chamber: null
+- date: '2019-06-05'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent. (consideration:
+    CR S3268)'
+  type: Discharge
+  chamber: senate
+- date: '2019-06-05'
+  text: 'Senate Committee on Foreign Relations discharged by Unanimous Consent.(consideration:
+    CR S3268)'
+  type: Committee
+  chamber: null
+- date: '2019-05-23'
+  text: Referred to the Committee on Foreign Relations.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-05-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

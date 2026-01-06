@@ -1,0 +1,39 @@
+bill_id: s1613-115
+congress: 115
+bill_type: s
+bill_number: 1613
+display_number: S. 1613
+title: Modernizing the Pittman-Robertson Fund for Tomorrow's Needs Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-07-20'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2017-07-20'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1613
+  gpo: https://api.congress.gov/v3/bill/115/s/1613/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1613/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2017-07-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-07-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

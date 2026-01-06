@@ -1,0 +1,39 @@
+bill_id: sres528-117
+congress: 117
+bill_type: sres
+bill_number: 528
+display_number: S.Res. 528
+title: A resolution designating February 16 of each year as "International Black Aviation
+  Professionals Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S839)'
+last_action_date: '2022-02-28'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/528
+  gpo: https://api.congress.gov/v3/bill/117/sres/528/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/528/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Ossoff, Jon [D-GA]
+  party: D
+  state: GA
+  district: null
+  bioguide_id: O000174
+actions:
+- date: '2022-02-28'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S839)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

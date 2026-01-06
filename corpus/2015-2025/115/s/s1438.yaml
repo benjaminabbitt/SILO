@@ -1,0 +1,139 @@
+bill_id: s1438-115
+congress: 115
+bill_type: s
+bill_number: 1438
+display_number: S. 1438
+title: Gateway Arch National Park Designation Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-06-26'
+status: became_law
+latest_action: 'Became Public Law No: 115-128.'
+last_action_date: '2018-02-22'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1438
+  gpo: https://api.congress.gov/v3/bill/115/s/1438/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1438/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blunt, Roy [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: B000575
+actions:
+- date: '2018-02-22'
+  text: 'Became Public Law No: 115-128.'
+  type: President
+  chamber: null
+- date: '2018-02-22'
+  text: 'Became Public Law No: 115-128.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-02-22'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-02-22'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-02-12'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-02-12'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-02-07'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-02-07'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR 2/5/2018 H752)'
+  type: Floor
+  chamber: null
+- date: '2018-02-07'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR 2/5/2018 H752)'
+  type: Floor
+  chamber: null
+- date: '2018-02-07'
+  text: 'Considered as unfinished business. (consideration: CR H968)'
+  type: Floor
+  chamber: null
+- date: '2018-02-05'
+  text: At the conclusion of debate, the chair put the question on the motion to suspend
+    the rules. Mr. Gosar objected to the vote on the grounds that a quorum was not
+    present. Further proceedings on the motion were postponed. The point of no quorum
+    was considered as withdrawn.
+  type: Floor
+  chamber: null
+- date: '2018-02-05'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 1438.
+  type: Floor
+  chamber: null
+- date: '2018-02-05'
+  text: 'Considered under suspension of the rules. (consideration: CR H752-753)'
+  type: Floor
+  chamber: null
+- date: '2018-02-05'
+  text: Mr. Gosar moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2018-01-02'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2017-12-22'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-12-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-12-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed Senate without amendment by Voice Vote. (text: CR S8269)'
+  type: Floor
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(text:
+    CR S8269)'
+  type: Floor
+  chamber: null
+- date: '2017-12-21'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent. (consideration: CR S8267-8269)'
+  type: Discharge
+  chamber: senate
+- date: '2017-12-21'
+  text: 'Senate Committee on Energy and Natural Resources discharged by Unanimous
+    Consent.(consideration: CR S8267-8269)'
+  type: Committee
+  chamber: null
+- date: '2017-07-19'
+  text: 'Committee on Energy and Natural Resources Senate Subcommittee on National
+    Parks. Hearings held. With printed Hearing: S.Hrg. 115-417.'
+  type: Committee
+  chamber: senate
+- date: '2017-06-26'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-06-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

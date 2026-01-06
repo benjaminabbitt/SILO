@@ -1,0 +1,40 @@
+bill_id: s1673-119
+congress: 119
+bill_type: s
+bill_number: 1673
+display_number: S. 1673
+title: Mental Health Infrastructure Improvement Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-08'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-05-08'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1673
+  gpo: https://api.congress.gov/v3/bill/119/s/1673/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1673/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-05-08'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,64 @@
+bill_id: sres109-114
+congress: 114
+bill_type: sres
+bill_number: 109
+display_number: S.Res. 109
+title: A resolution acknowledging and honoring brave young men from Hawaii who enabled
+  the United States to establish and maintain jurisdiction in remote equatorial islands
+  as prolonged conflict in the Pacific led to World War II.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-03-24'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and an amended preamble
+  by Unanimous Consent. (text: CR S3250-3251)'
+last_action_date: '2015-05-21'
+summary: null
+policy_area: Social Sciences and History
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/109
+  gpo: https://api.congress.gov/v3/bill/114/sres/109/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/109/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2015-05-21'
+  text: 'Resolution agreed to in Senate without amendment and an amended preamble
+    by Unanimous Consent. (text: CR S3250-3251)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and an amended preamble by Unanimous Consent.(text: CR S3250-3251)'
+  type: Floor
+  chamber: null
+- date: '2015-05-21'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S3250-3251)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-21'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2015-05-21'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2015-03-24'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S1784-1785)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-03-24'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

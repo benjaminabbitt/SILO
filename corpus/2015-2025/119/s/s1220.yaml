@@ -1,0 +1,40 @@
+bill_id: s1220-119
+congress: 119
+bill_type: s
+bill_number: 1220
+display_number: S. 1220
+title: Savings Opportunity and Affordable Repayment Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-01'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Health, Education, Labor,
+  and Pensions.
+last_action_date: '2025-04-01'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 17
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/1220
+  gpo: https://api.congress.gov/v3/bill/119/s/1220/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/1220/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-04-01'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-04-01'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,43 @@
+bill_id: sres561-114
+congress: 114
+bill_type: sres
+bill_number: 561
+display_number: S.Res. 561
+title: A resolution supporting efforts to increase competition and accountability
+  in the health insurance marketplace, and to extend accessible, quality, affordable
+  health care coverage to every American through the choice of a public insurance
+  plan.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-09-15'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S5848)'
+last_action_date: '2016-09-15'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 32
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/561
+  gpo: https://api.congress.gov/v3/bill/114/sres/561/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/561/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2016-09-15'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S5848)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-09-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

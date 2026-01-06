@@ -1,0 +1,59 @@
+bill_id: s1073-114
+congress: 114
+bill_type: s
+bill_number: 1073
+display_number: S. 1073
+title: Stopping Improper Payments to Deceased People Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-04-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 456.
+last_action_date: '2016-05-09'
+summary: null
+policy_area: Social Welfare
+subjects: []
+committees: []
+cosponsors_count: 7
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1073
+  gpo: https://api.congress.gov/v3/bill/114/s/1073/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1073/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2016-05-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 456.
+  type: Calendars
+  chamber: senate
+- date: '2016-05-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 114-249.
+  type: Committee
+  chamber: senate
+- date: '2016-05-09'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Johnson with amendments. With written report No. 114-249.
+  type: Committee
+  chamber: null
+- date: '2015-07-29'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    with amendments favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-04-23'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-04-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

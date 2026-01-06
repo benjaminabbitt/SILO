@@ -1,0 +1,42 @@
+bill_id: sjres36-119
+congress: 119
+bill_type: sjres
+bill_number: 36
+display_number: S.J.Res. 36
+title: A joint resolution providing for congressional disapproval under chapter 8
+  of title 5, United States Code, of the rule submitted by the Bureau of Consumer
+  Financial Protection relating to "Prohibition on Creditors and Consumer Reporting
+  Agencies Concerning Medical Information (Regulation V)".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-11'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2025-03-11'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/36
+  gpo: https://api.congress.gov/v3/bill/119/sjres/36/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sjres/36/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Rounds, Mike [R-SD]
+  party: R
+  state: SD
+  district: null
+  bioguide_id: R000605
+actions:
+- date: '2025-03-11'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

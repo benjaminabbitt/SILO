@@ -1,0 +1,40 @@
+bill_id: s3308-119
+congress: 119
+bill_type: s
+bill_number: 3308
+display_number: S. 3308
+title: A bill to establish protections for individual rights with respect to computational
+  algorithms, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-02'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Commerce, Science, and
+  Transportation.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3308
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2025-12-02'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

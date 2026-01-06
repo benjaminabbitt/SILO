@@ -1,0 +1,68 @@
+bill_id: s4477-118
+congress: 118
+bill_type: s
+bill_number: 4477
+display_number: S. 4477
+title: Second Chance Reauthorization Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-06-05'
+status: passed_senate
+latest_action: Held at the desk.
+last_action_date: '2024-12-05'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4477
+  gpo: https://api.congress.gov/v3/bill/118/s/4477/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4477/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Capito, Shelley Moore [R-WV]
+  party: R
+  state: WV
+  district: null
+  bioguide_id: C001047
+actions:
+- date: '2024-12-05'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-12-05'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-12-05'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-04'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S6822; text: CR S6822)'
+  type: Floor
+  chamber: senate
+- date: '2024-12-04'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-12-04'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Discharge
+  chamber: senate
+- date: '2024-12-04'
+  text: Senate Committee on the Judiciary discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2024-06-05'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-06-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,51 @@
+bill_id: sres583-116
+congress: 116
+bill_type: sres
+bill_number: 583
+display_number: S.Res. 583
+title: A resolution honoring the life and achievements of former United States Senator
+  Thomas Allen Coburn and expressing condolences to the family of Thomas Allen Coburn
+  on his passing.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-19'
+status: died_in_committee
+latest_action: Message on Senate action sent to the House.
+last_action_date: '2020-05-22'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/583
+  gpo: https://api.congress.gov/v3/bill/116/sres/583/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/583/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Inhofe, James M. [R-OK]
+  party: R
+  state: OK
+  district: null
+  bioguide_id: I000024
+actions:
+- date: '2020-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-05-19'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2497-2498; text: CR
+    S2506)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-19'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2020-05-19'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

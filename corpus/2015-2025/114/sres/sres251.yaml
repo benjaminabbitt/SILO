@@ -1,0 +1,49 @@
+bill_id: sres251-114
+congress: 114
+bill_type: sres
+bill_number: 251
+display_number: S.Res. 251
+title: A resolution expressing the sense of the Senate that the congressional review
+  provision of the Iran Nuclear Agreement Review Act of 2015 does not apply to the
+  Joint Comprehensive Plan of Action announced on July 14, 2015, because the President
+  failed to transmit the entire agreement as required by such Act, and that the Joint
+  Comprehensive Plan of Action would only preempt existing Iran sanctions laws as
+  "the supreme Law of the Land" if ratified by the Senate as a treaty with the concurrence
+  of two thirds of the Senators present pursuant to Article II, section 2, clause
+  2, of the Constitution or if Congress were to enact new implementing legislation
+  that supersedes the mandatory statutory sanctions that the Joint Comprehensive Plan
+  of Action announced on July 14, 2015, purports to supersede.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S6608-6609)'
+last_action_date: '2015-09-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/251
+  gpo: https://api.congress.gov/v3/bill/114/sres/251/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/251/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Johnson, Ron [R-WI]
+  party: R
+  state: WI
+  district: null
+  bioguide_id: J000293
+actions:
+- date: '2015-09-10'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S6608-6609)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-09-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

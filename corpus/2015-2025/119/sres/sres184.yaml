@@ -1,0 +1,48 @@
+bill_id: sres184-119
+congress: 119
+bill_type: sres
+bill_number: 184
+display_number: S.Res. 184
+title: A resolution expressing support for the designation of April 2025 as "National
+  Child Abuse Prevention Month", and the goals and ideals of National Child Abuse
+  Prevention Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-04-29'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2643; text: CR S2668-2669)'
+last_action_date: '2025-04-29'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/184
+  gpo: https://api.congress.gov/v3/bill/119/sres/184/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/184/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2025-04-29'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2643; text: CR S2668-2669)'
+  type: Floor
+  chamber: senate
+- date: '2025-04-29'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent. (consideration:
+    CR S2643: 3; text: CR S2668-2669: 2)'
+  type: Floor
+  chamber: null
+- date: '2025-04-29'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

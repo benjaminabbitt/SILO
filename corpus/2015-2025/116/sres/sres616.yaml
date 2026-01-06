@@ -1,0 +1,59 @@
+bill_id: sres616-116
+congress: 116
+bill_type: sres
+bill_number: 616
+display_number: S.Res. 616
+title: A resolution designating June 12, 2020, as "Women Veterans Appreciation Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-06-11'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 6/11/2020 CR S2937)'
+last_action_date: '2020-06-18'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/616
+  gpo: https://api.congress.gov/v3/bill/116/sres/616/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/616/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2020-06-18'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 6/11/2020 CR S2937)'
+  type: Floor
+  chamber: senate
+- date: '2020-06-18'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 6/11/2020 CR S2937)'
+  type: Floor
+  chamber: null
+- date: '2020-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S3110)'
+  type: Discharge
+  chamber: senate
+- date: '2020-06-18'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S3110)'
+  type: Committee
+  chamber: null
+- date: '2020-06-11'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-06-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

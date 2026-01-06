@@ -1,0 +1,40 @@
+bill_id: s1348-114
+congress: 114
+bill_type: s
+bill_number: 1348
+display_number: S. 1348
+title: ROAD Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-14'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Environment and Public
+  Works. (Sponsor introductory remarks on measure: CR S2935)'
+last_action_date: '2015-05-14'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1348
+  gpo: https://api.congress.gov/v3/bill/114/s/1348/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1348/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tillis, Thomas [R-NC]
+  party: R
+  state: NC
+  district: null
+  bioguide_id: T000476
+actions:
+- date: '2015-05-14'
+  text: 'Read twice and referred to the Committee on Environment and Public Works.
+    (Sponsor introductory remarks on measure: CR S2935)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-14'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

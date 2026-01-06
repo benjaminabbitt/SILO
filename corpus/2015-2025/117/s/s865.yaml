@@ -1,0 +1,38 @@
+bill_id: s865-117
+congress: 117
+bill_type: s
+bill_number: 865
+display_number: S. 865
+title: Puerto Rico Self-Determination Act of 2021
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-03-18'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Energy and Natural Resources.
+last_action_date: '2021-03-18'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/865
+  gpo: https://api.congress.gov/v3/bill/117/s/865/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/865/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Menendez, Robert [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: M000639
+actions:
+- date: '2021-03-18'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-03-18'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

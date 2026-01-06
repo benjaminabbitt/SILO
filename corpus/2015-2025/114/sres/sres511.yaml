@@ -1,0 +1,41 @@
+bill_id: sres511-114
+congress: 114
+bill_type: sres
+bill_number: 511
+display_number: S.Res. 511
+title: A resolution expressing support for the designation of June 26, 2016, as "LGBT
+  Equality Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+  CR S4553)'
+last_action_date: '2016-06-23'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 32
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/511
+  gpo: https://api.congress.gov/v3/bill/114/sres/511/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/511/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Baldwin, Tammy [D-WI]
+  party: D
+  state: WI
+  district: null
+  bioguide_id: B001230
+actions:
+- date: '2016-06-23'
+  text: 'Referred to the Committee on the Judiciary. (text of measure as introduced:
+    CR S4553)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

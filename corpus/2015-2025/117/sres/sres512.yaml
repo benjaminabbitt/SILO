@@ -1,0 +1,59 @@
+bill_id: sres512-117
+congress: 117
+bill_type: sres
+bill_number: 512
+display_number: S.Res. 512
+title: A resolution supporting reopening the United States Capitol Building and Senate
+  Office Buildings to the American people.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-15'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 2/15/2022 CR S710)'
+last_action_date: '2022-03-01'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 26
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/512
+  gpo: https://api.congress.gov/v3/bill/117/sres/512/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/512/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hagerty, Bill [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: H000601
+actions:
+- date: '2022-03-01'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 2/15/2022 CR S710)'
+  type: Floor
+  chamber: senate
+- date: '2022-03-01'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 2/15/2022 CR S710)'
+  type: Floor
+  chamber: null
+- date: '2022-03-01'
+  text: 'Senate Committee on Rules and Administration discharged by Unanimous Consent.
+    (consideration: CR S854)'
+  type: Discharge
+  chamber: senate
+- date: '2022-03-01'
+  text: Senate Committee on Rules and Administration discharged by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2022-02-15'
+  text: Referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-15'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

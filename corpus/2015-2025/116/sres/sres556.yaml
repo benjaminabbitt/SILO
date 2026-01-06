@@ -1,0 +1,62 @@
+bill_id: sres556-116
+congress: 116
+bill_type: sres
+bill_number: 556
+display_number: S.Res. 556
+title: A resolution designating May 1, 2020, as the "United States Foreign Service
+  Day" in recognition of the men and women who have served, or are presently serving,
+  in the Foreign Service of the United States, and honoring the members of the Foreign
+  Service who have given their lives in the line of duty.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-05-04'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 05/04/2020 CR S2216-2217)'
+last_action_date: '2020-05-21'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/556
+  gpo: https://api.congress.gov/v3/bill/116/sres/556/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/556/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2020-05-21'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 05/04/2020 CR S2216-2217)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-21'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 05/04/2020 CR S2216-2217)'
+  type: Floor
+  chamber: null
+- date: '2020-05-21'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S2609-2610)'
+  type: Discharge
+  chamber: senate
+- date: '2020-05-21'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S2609-2610)'
+  type: Committee
+  chamber: null
+- date: '2020-05-04'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

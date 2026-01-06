@@ -1,0 +1,40 @@
+bill_id: s2781-119
+congress: 119
+bill_type: s
+bill_number: 2781
+display_number: S. 2781
+title: Protecting Consumers from Unreasonable Credit Rates Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-09-11'
+status: referred_to_committee
+latest_action: 'Read twice and referred to the Committee on Banking, Housing, and
+  Urban Affairs. (text: CR S6577)'
+last_action_date: '2025-09-11'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/2781
+  gpo: https://api.congress.gov/v3/bill/119/s/2781/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/2781/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Durbin, Richard J. [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000563
+actions:
+- date: '2025-09-11'
+  text: 'Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+    (text: CR S6577)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-09-11'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

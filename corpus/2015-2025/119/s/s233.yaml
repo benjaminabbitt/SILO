@@ -1,0 +1,44 @@
+bill_id: s233-119
+congress: 119
+bill_type: s
+bill_number: 233
+display_number: S. 233
+title: Restoring Confidence in the World Anti-Doping Agency Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-23'
+status: reported_by_committee
+latest_action: Committee on Commerce, Science, and Transportation. Ordered to be reported
+  with an amendment in the nature of a substitute favorably.
+last_action_date: '2025-06-25'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/233
+  gpo: https://api.congress.gov/v3/bill/119/s/233/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/233/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blackburn, Marsha [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: B001243
+actions:
+- date: '2025-06-25'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-01-23'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

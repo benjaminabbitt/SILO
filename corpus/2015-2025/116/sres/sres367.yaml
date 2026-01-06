@@ -1,0 +1,60 @@
+bill_id: sres367-116
+congress: 116
+bill_type: sres
+bill_number: 367
+display_number: S.Res. 367
+title: A resolution condemning the horrific attack in Dayton, Ohio, and expressing
+  support and prayers for all those impacted by that tragedy.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-10-21'
+status: died_in_committee
+latest_action: 'Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent. (text: 10/21/2019 CR S5926)'
+last_action_date: '2019-10-29'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/367
+  gpo: https://api.congress.gov/v3/bill/116/sres/367/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2019-10-29'
+  text: 'Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent. (text: 10/21/2019 CR S5926)'
+  type: Floor
+  chamber: senate
+- date: '2019-10-29'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.(text: 10/21/2019 CR S5926)'
+  type: Floor
+  chamber: null
+- date: '2019-10-29'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent. (consideration:
+    CR S6254)'
+  type: Discharge
+  chamber: senate
+- date: '2019-10-29'
+  text: 'Senate Committee on the Judiciary discharged by Unanimous Consent.(consideration:
+    CR S6254)'
+  type: Committee
+  chamber: null
+- date: '2019-10-21'
+  text: Referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

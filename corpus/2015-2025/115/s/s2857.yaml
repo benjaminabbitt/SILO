@@ -1,0 +1,117 @@
+bill_id: s2857-115
+congress: 115
+bill_type: s
+bill_number: 2857
+display_number: S. 2857
+title: National Nordic Museum Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-16'
+status: passed_senate
+latest_action: Placed on the House Calendar, Calendar No. 182.
+last_action_date: '2018-09-10'
+summary: null
+policy_area: Arts, Culture, Religion
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2857
+  gpo: https://api.congress.gov/v3/bill/115/s/2857/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2857/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2018-09-10'
+  text: Placed on the House Calendar, Calendar No. 182.
+  type: Calendars
+  chamber: null
+- date: '2018-09-10'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-931.
+  type: Committee
+  chamber: null
+- date: '2018-09-10'
+  text: Reported by the Committee on Natural Resources. H. Rept. 115-931.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Ordered to be Reported by Unanimous Consent.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Committee Consideration and Mark-up Session Held.
+  type: Committee
+  chamber: null
+- date: '2018-09-05'
+  text: Subcommittee on Federal Lands Discharged.
+  type: Committee
+  chamber: null
+- date: '2018-07-16'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-303.
+  type: Floor
+  chamber: senate
+- date: '2018-07-16'
+  text: By Senator Murkowski from Committee on Energy and Natural Resources filed
+    written report. Report No. 115-303.
+  type: Committee
+  chamber: null
+- date: '2018-06-08'
+  text: Referred to the Subcommittee on Federal Lands.
+  type: Committee
+  chamber: null
+- date: '2018-06-07'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2018-06-07'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-06-07'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-06-06'
+  text: 'Passed Senate without amendment by Voice Vote. (consideration: CR S3264;
+    text: CR S3264)'
+  type: Floor
+  chamber: senate
+- date: '2018-06-06'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote.(consideration:
+    CR S3264; text: CR S3264)'
+  type: Floor
+  chamber: null
+- date: '2018-05-23'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.
+  type: Calendars
+  chamber: senate
+- date: '2018-05-23'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-05-23'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-05-17'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-05-16'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

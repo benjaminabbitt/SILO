@@ -1,0 +1,366 @@
+bill_id: s2012-114
+congress: 114
+bill_type: s
+bill_number: 2012
+display_number: S. 2012
+title: Energy Policy Modernization Act of 2016
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-09'
+status: passed_senate
+latest_action: Conference held.
+last_action_date: '2016-09-08'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2012
+  gpo: https://api.congress.gov/v3/bill/114/s/2012/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2012/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2016-09-08'
+  text: Conference held.
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2016-09-08'
+  text: 'Conference committee actions: Conference held.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-09-07'
+  text: APPOINTMENT OF CONFEREE - The Chair announced the appointment of Mr. Kinzinger
+    of Illinois as a conferee on S. 2012 to fill the vacancy caused by the resignation
+    of Mr. Whitfield of Kentucky.
+  type: Floor
+  chamber: null
+- date: '2016-07-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Senate disagrees to the House amendment to the Senate bill, agrees to request
+    for conference, and the Presiding Officer appoints the following conferees: Murkowski,
+    Barrasso, Risch, Cornyn, Cantwell, Wyden, and Sanders. (consideration: CR S4975)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Motion to disagree to the House amendment to the Senate bill, agree to request
+    for conference, and the Presiding Officer appoints the following conferees: Murkowski,
+    Barrasso, Risch, Cornyn, Cantwell, Wyden, and Sanders agreed to by Voice Vote.
+    (consideration: CR S4975)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Cloture on the motion to disagree to the House amendment to the Senate bill,
+    agree to request for conference, and the Presiding Officer appoints the following
+    conferees: Murkowski, Barrasso, Risch, Cornyn, Cantwell, Wyden, and Sanders invoked
+    in Senate by Yea-Nay Vote. 84 - 3. Record Vote Number: 125. (consideration: CR
+    S4975; text: CR S4975)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Cloture motion on the motion to disagree to the House amendment to the Senate
+    bill, agree to request for conference, and the Presiding Officer appoints the
+    following conferees: Murkowski, Barrasso, Risch, Cornyn, Cantwell, Wyden, and
+    Sanders presented in Senate. (consideration: CR S4962-4963; text: S4962-4963)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Motion to disagree to the House amendment to the Senate bill, agree to request
+    for conference, and the Presiding Officer appoints the following conferees: Murkowski,
+    Barrasso, Risch, Cornyn, Cantwell, Wyden, and Sanders made in Senate. (consideration:
+    CR S4962)'
+  type: Floor
+  chamber: senate
+- date: '2016-07-12'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S4962-4975)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill and House requests a conference.'
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'The Speaker appointed conferees - from the Committee on Transportation and
+    Infrastructure for consideration of secs. 1005, 1006, 1010, 1014, 1016-1019, 1022,
+    3001, 4724, title VII, and sec. 10331 of the Senate bill and secs. 2007, 3116,
+    3117, and 3141 of Division A, and title IX of Division B, subtitle D of title
+    II of Divsion C of the House amendment, and modifications committed to conference:
+    Hardy, Zeldin, and DeFazio.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-26'
+  text: 'The Speaker appointed conferees - from the Committee on Science, Space, and
+    Technology for consideration of secs. 1014, 1201, 1203, 1301-1304, 1306-1308,
+    1310, 1311, 2002, 2301, 2401, part III of subtitle A of title III, secs. 3101,
+    3302, 3307, 3402, 3403, 3501, 3502, 4001, 4002, 4006, 4101, subtitle C of title
+    IV, secs. 4402, 4404, 4406, 4720, 4721, 4727, 4728, and 4737 of the Senate bill,
+    and sec. 1109 and title VII of Division A, and Division D of the House amendment,
+    and modifications committed to conference: Smith (TX), Weber (TX), and Johnson,
+    E. B..'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-26'
+  text: 'The Speaker appointed conferees - from the Committee on Natural Resources
+    for consideration of secs. 2308, 3001, part II of title II, 3017, 3104, 3109,
+    3201, 3301-3306, 3308-3312, 4006, 4401, 4403, 4405, 4407, 4410, 4412-4414, title
+    V, sec. 6001, subtitle A of title VI, sec. 6202, title VIII, title IX, subtitles
+    A, B, and C of title X, parts I, II, III, and IV of subtitle D of title X, and
+    secs. 10341 and 10345 of the Senate bill, and secs. 1115 and 1116 of Division
+    A, Division B, and Division C of the House amendment, and modifications committed
+    to conference: Bishop (UT), Young (AK), Lummis, Denham, Westerman, Grijalva, Huffman,
+    and Dingell.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-26'
+  text: 'The Speaker appointed conferees - from the Committee on Agriculture for consideration
+    of secs. 3017, 3305, 4501, 4502, 5002, part II of subtitle C of title X, and sec.
+    10233 of the Senate bill, and secs. 1116 and 5013 of division A, Division B, and
+    secs. 1031, 1032, 1035-1037, subtitle K of title I, sec. 2013, subtitles F, M,
+    and Q of title II, and title XXV of Division C of the House amendment, and modifications
+    committed to conference: Conaway, Thompson (PA), and Peterson.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-26'
+  text: 'The Speaker appointed conferees - from the Committee on Energy and Commerce
+    for consideration of the Senate bill and the House amendment, and modifications
+    committed to conference: Upton, Barton, Whitfield, Shimkus, Latta, McMorris Rodgers,
+    Olson, McKinley, Pompeo, Griffith, Johnson (OH), Flores, Mullin, Pallone, Rush,
+    Capps, Matsui, Castor (FL), Sarbanes, Welch, Lujan, Ben Ray (NM), Tonko, and Loebsack.'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: 'On motion that the House instruct conferees Failed by the Yeas and Nays:
+    205 - 212 (Roll no. 264). (consideration: CR H3260-3261)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: UNFINISHED BUSINESS - The Chair announced that the unfinished business was
+    the question on adoption of the Grijalva motion to instruct conferees to S. 2012.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: POSTPONED PROCEEDINGS - At the conclusion of debate on the motion to instruct,
+    the Chair put the question on the motion and by voice vote, announced that the
+    nays had prevailed. Mr. Grijalva demanded the yeas and nays and the Chair postponed
+    further proceedings on the question of adoption of the motion to instruct until
+    a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'The previous question was ordered without objection. (consideration: CR H3219)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: DEBATE - The House proceeded with an hour of debate on the motion to instruct
+    conferees. The instructions contained in the motion seek to require the managers
+    on the part of the House at the conference on disagreeing votes of the two Houses
+    on the House amendment to the bill S. 2012 to be instructed to insist on inclusion
+    of section 5002.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'Mr. Grijalva moved that the House instruct conferees. (consideration: CR
+    H3219; text: CR H3219)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: On motion that the House insist upon its amendment, and request a conference
+    Agreed to by voice vote.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: 'The previous question was ordered without objection. (consideration: CR H3219)'
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: Pursuant to the provisions of H.Res. 744, Mr. Barton moved that the House
+    insist upon its amendment, and request a conference.
+  type: ResolvingDifferences
+  chamber: null
+- date: '2016-05-25'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'On passage Passed by recorded vote: 241 - 178 (Roll no. 250).'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'Passed/agreed to in House: On passage Passed by recorded vote: 241 - 178
+    (Roll no. 250).'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'On motion to commit with instructions Failed by the Yeas and Nays: 178 -
+    239 (Roll no. 249). (consideration: CR H3217-3218)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'Considered as unfinished business. (consideration: CR H3217-3218, H3219-3220)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: POSTPONED PROCEEDINGS - Pursuant to clause 8 of rule 20 and a previous order
+    of the House, further proceedings on the Peters (CA) motion to commit were postponed
+    until a time to be announced.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'The previous question on the motion to commit with instructions was ordered
+    without objection. (consideration: CR H3208)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the Peters (CA)
+    motion to commit with instructions, pending a reservation of a point of order.
+    The instructions contained in the motion seek to require the bill to be reported
+    back to the House with an amendment inserting a new section pertaining to consideration
+    of impacts on climate change. Subsequently, the reservation was removed.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'Mr. Peters moved to commit with instructions to the Committee on Energy and
+    Commerce. (consideration: CR H3207; text: CR H3207)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'The previous question was ordered on S. 2012, as amended, pursuant to the
+    rule. (consideration: CR H3207)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: DEBATE - The House proceeded with one hour of debate on S. 2012, as amended.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: The resolution provides for consideration of S. 2012 and H.R. 5233.
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: 'Considered under the provisions of rule H. Res. 744. (consideration: CR H3117-3208;
+    text of amendment in the nature of a substitute: CR H3117-3198)'
+  type: Floor
+  chamber: null
+- date: '2016-05-25'
+  text: ORDER OF PROCEDURE - Mr. Whitfield asked unanimous consent that the question
+    of adoption of a motion to commit on S. 2012 may be subject to postponement as
+    though under clause 8 or rule 20. Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2016-05-24'
+  text: Rules Committee Resolution H. Res. 744 Reported to House. The resolution provides
+    for consideration of S. 2012 and H.R. 5233.
+  type: Floor
+  chamber: null
+- date: '2016-04-21'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2016-04-21'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2016-04-21'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2016-04-20'
+  text: 'Passed Senate with an amendment by Yea-Nay Vote. 85 - 12. Record Vote Number:
+    54. (text: CR S2208-2289)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Yea-Nay Vote.
+    85 - 12. Record Vote Number: 54.(text: CR S2208-2289)'
+  type: Floor
+  chamber: null
+- date: '2016-04-20'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the measure (Record Vote No. 17) rendered moot in Senate.
+  type: Floor
+  chamber: senate
+- date: '2016-04-20'
+  text: Cloture motion on the measure rendered moot in Senate.
+  type: Floor
+  chamber: senate
+- date: '2016-04-20'
+  text: 'Considered by Senate. (consideration: CR S2207-2289)'
+  type: Floor
+  chamber: senate
+- date: '2016-04-19'
+  text: 'Considered by Senate. (consideration: CR S2145-2191)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-04'
+  text: Motion by Senator McConnell to reconsider the vote by which cloture was not
+    invoked on the measure (Roll Call Vote No. 17) entered in Senate.
+  type: Floor
+  chamber: senate
+- date: '2016-02-04'
+  text: 'Cloture on the measure not invoked in Senate by Yea-Nay Vote. 43 - 54. Record
+    Vote Number: 17. (consideration: CR S646; text: CR S646)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-04'
+  text: 'Considered by Senate. (consideration: CR S637-646, S649)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-03'
+  text: 'Considered by Senate. (consideration: CR S539-570)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-02'
+  text: 'Cloture motion on the measure presented in Senate. (consideraton: CR S477;
+    text: S477)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-02'
+  text: 'Considered by Senate. (consideration: CR S460-470, S470-484)'
+  type: Floor
+  chamber: senate
+- date: '2016-02-01'
+  text: 'Considered by Senate. (consideration: CR S405-421)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-28'
+  text: 'Considered by Senate. (consideration: CR S299-326)'
+  type: Floor
+  chamber: senate
+- date: '2016-01-27'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S217-224,
+    S224-240, S243-247)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-09'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 218.
+  type: Calendars
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Original measure reported to Senate
+    by Senator Murkowski. With written report No. 114-138.
+  type: Committee
+  chamber: senate
+- date: '2015-09-09'
+  text: Committee on Energy and Natural Resources. Original measure reported to Senate
+    by Senator Murkowski. With written report No. 114-138.
+  type: Committee
+  chamber: null
+- date: '2015-09-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

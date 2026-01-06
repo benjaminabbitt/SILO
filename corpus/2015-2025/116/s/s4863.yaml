@@ -1,0 +1,38 @@
+bill_id: s4863-116
+congress: 116
+bill_type: s
+bill_number: 4863
+display_number: S. 4863
+title: HEALTH for MOM Act of 2020
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-10-26'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2020-10-26'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/4863
+  gpo: https://api.congress.gov/v3/bill/116/s/4863/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/4863/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Portman, Rob [R-OH]
+  party: R
+  state: OH
+  district: null
+  bioguide_id: P000449
+actions:
+- date: '2020-10-26'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2020-10-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

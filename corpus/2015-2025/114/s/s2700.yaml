@@ -1,0 +1,59 @@
+bill_id: s2700-114
+congress: 114
+bill_type: s
+bill_number: 2700
+display_number: S. 2700
+title: FDA and NIH Workforce Authorities Modernization Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-03-17'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 427.
+last_action_date: '2016-04-18'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2700
+  gpo: https://api.congress.gov/v3/bill/114/s/2700/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2700/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2016-04-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 427.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-18'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2016-04-18'
+  text: Committee on Health, Education, Labor, and Pensions. Reported by Senator Alexander
+    with an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2016-04-06'
+  text: Committee on Health, Education, Labor, and Pensions. Ordered to be reported
+    with an amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2016-03-17'
+  text: Read twice and referred to the Committee on Health, Education, Labor, and
+    Pensions.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-03-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

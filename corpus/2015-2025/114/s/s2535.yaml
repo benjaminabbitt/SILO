@@ -1,0 +1,40 @@
+bill_id: s2535-114
+congress: 114
+bill_type: s
+bill_number: 2535
+display_number: S. 2535
+title: A bill to provide deadlines for corrosion control treatment steps for lead
+  and copper in drinking water, and other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-10'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2016-02-10'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2535
+  gpo: https://api.congress.gov/v3/bill/114/s/2535/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2535/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Brown, Sherrod [D-OH]
+  party: D
+  state: OH
+  district: null
+  bioguide_id: B000944
+actions:
+- date: '2016-02-10'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

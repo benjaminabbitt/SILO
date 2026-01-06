@@ -1,0 +1,136 @@
+bill_id: s496-115
+congress: 115
+bill_type: s
+bill_number: 496
+display_number: S. 496
+title: A bill to repeal the rule issued by the Federal Highway Administration and
+  the Federal Transit Administration entitled "Metropolitan Planning Organization
+  Coordination and Planning Area Reform".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-02'
+status: became_law
+latest_action: 'Became Public Law No: 115-33.'
+last_action_date: '2017-05-12'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/496
+  gpo: https://api.congress.gov/v3/bill/115/s/496/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/496/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Duckworth, Tammy [D-IL]
+  party: D
+  state: IL
+  district: null
+  bioguide_id: D000622
+actions:
+- date: '2017-05-12'
+  text: 'Became Public Law No: 115-33.'
+  type: President
+  chamber: null
+- date: '2017-05-12'
+  text: 'Became Public Law No: 115-33.'
+  type: BecameLaw
+  chamber: null
+- date: '2017-05-12'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2017-05-12'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2017-05-02'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2017-05-02'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2017-04-27'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2017-04-27'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 417 - 3 (Roll no. 231).'
+  type: Floor
+  chamber: null
+- date: '2017-04-27'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 417 - 3 (Roll no. 231).'
+  type: Floor
+  chamber: null
+- date: '2017-04-27'
+  text: 'Considered as unfinished business. (consideration: CR H2919-2920)'
+  type: Floor
+  chamber: null
+- date: '2017-04-25'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2017-04-25'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 496.
+  type: Floor
+  chamber: null
+- date: '2017-04-25'
+  text: 'Considered under suspension of the rules. (consideration: CR H2823-2825)'
+  type: Floor
+  chamber: null
+- date: '2017-04-25'
+  text: Mr. Lewis (MN) moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2017-03-10'
+  text: Referred to the Subcommittee on Highways and Transit.
+  type: Committee
+  chamber: null
+- date: '2017-03-09'
+  text: Referred to the House Committee on Transportation and Infrastructure.
+  type: IntroReferral
+  chamber: null
+- date: '2017-03-09'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-03-09'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-03-08'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S1695; text: CR S1695)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-08'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S1695; text: CR S1695)'
+  type: Floor
+  chamber: null
+- date: '2017-03-08'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2017-03-08'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2017-03-02'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

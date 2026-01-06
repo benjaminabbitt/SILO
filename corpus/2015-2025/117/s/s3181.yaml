@@ -1,0 +1,40 @@
+bill_id: s3181-117
+congress: 117
+bill_type: s
+bill_number: 3181
+display_number: S. 3181
+title: Foreign and Domestic Emoluments Enforcement Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-11-04'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2021-11-04'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3181
+  gpo: https://api.congress.gov/v3/bill/117/s/3181/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3181/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Blumenthal, Richard [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: B001277
+actions:
+- date: '2021-11-04'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-11-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

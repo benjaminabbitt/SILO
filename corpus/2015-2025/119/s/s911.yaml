@@ -1,0 +1,78 @@
+bill_id: s911-119
+congress: 119
+bill_type: s
+bill_number: 911
+display_number: S. 911
+title: Chief Herbert D. Proffitt Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-10'
+status: passed_senate
+latest_action: Received in the House.
+last_action_date: '2025-08-01'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 9
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/911
+  gpo: https://api.congress.gov/v3/bill/119/s/911/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/911/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cortez Masto, Catherine [D-NV]
+  party: D
+  state: NV
+  district: null
+  bioguide_id: C001113
+actions:
+- date: '2025-08-01'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2025-08-01'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2025-07-29'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S4796; text: CR S4797)'
+  type: Floor
+  chamber: senate
+- date: '2025-07-29'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-20'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 81.
+  type: Calendars
+  chamber: senate
+- date: '2025-05-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2025-05-20'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2025-05-15'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-10'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

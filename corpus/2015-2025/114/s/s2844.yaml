@@ -1,0 +1,50 @@
+bill_id: s2844-114
+congress: 114
+bill_type: s
+bill_number: 2844
+display_number: S. 2844
+title: Transportation, Housing and Urban Development, and Related Agencies Appropriations
+  Act, 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-04-21'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 433.
+last_action_date: '2016-04-21'
+summary: null
+policy_area: Economics and Public Finance
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/2844
+  gpo: https://api.congress.gov/v3/bill/114/s/2844/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/2844/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2016-04-21'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 433.
+  type: Calendars
+  chamber: senate
+- date: '2016-04-21'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Collins. With written report No. 114-243.
+  type: Committee
+  chamber: senate
+- date: '2016-04-21'
+  text: Committee on Appropriations. Original measure reported to Senate by Senator
+    Collins. With written report No. 114-243.
+  type: Committee
+  chamber: null
+- date: '2016-04-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sres510-114
+congress: 114
+bill_type: sres
+bill_number: 510
+display_number: S.Res. 510
+title: A resolution affirming the importance of title IX, applauding the increase
+  in educational opportunities available to women and girls, and recognizing the tremendous
+  amount of work left to be done to further increase such opportunities.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-06-23'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text of measure as introduced: CR S4552-4553)'
+last_action_date: '2016-06-23'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 37
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/510
+  gpo: https://api.congress.gov/v3/bill/114/sres/510/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/510/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murray, Patty [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: M001111
+actions:
+- date: '2016-06-23'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S4552-4553)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-06-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,47 @@
+bill_id: sres770-116
+congress: 116
+bill_type: sres
+bill_number: 770
+display_number: S.Res. 770
+title: A resolution honoring the life of Mark Andrews, former United States Senator
+  for the State of North Dakota.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-11-12'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S6679; text: CR S6677)'
+last_action_date: '2020-11-12'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/770
+  gpo: https://api.congress.gov/v3/bill/116/sres/770/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/770/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hoeven, John [R-ND]
+  party: R
+  state: ND
+  district: null
+  bioguide_id: H001061
+actions:
+- date: '2020-11-12'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S6679; text: CR S6677)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-12'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S6679;
+    text: CR S6677)'
+  type: Floor
+  chamber: null
+- date: '2020-11-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,42 @@
+bill_id: sconres47-114
+congress: 114
+bill_type: sconres
+bill_number: 47
+display_number: S.Con.Res. 47
+title: A concurrent resolution expressing support for fostering closer economic and
+  commercial ties between the United States and the United Kingdom following the decision
+  of the people of the United Kingdom to withdraw from the European Union.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-07-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Finance. (text of measure as introduced:
+  CR S5088; Sponsor introductory remarks on measure: CR S5088-5089)'
+last_action_date: '2016-07-13'
+summary: null
+policy_area: Foreign Trade and International Finance
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/47
+  gpo: https://api.congress.gov/v3/bill/114/sconres/47/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/47/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2016-07-13'
+  text: 'Referred to the Committee on Finance. (text of measure as introduced: CR
+    S5088; Sponsor introductory remarks on measure: CR S5088-5089)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-07-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

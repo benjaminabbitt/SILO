@@ -1,0 +1,50 @@
+bill_id: sres198-114
+congress: 114
+bill_type: sres
+bill_number: 198
+display_number: S.Res. 198
+title: A resolution commemorating the 150th anniversaries of the ratification of the
+  13th, 14th, and 15th Amendments to the Constitution of the United States, often
+  referred to as the "Second Founding" of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-10'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S4061; text as passed
+  Senate: CR S4033)'
+last_action_date: '2015-06-10'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/198
+  gpo: https://api.congress.gov/v3/bill/114/sres/198/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/198/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Leahy, Patrick J. [D-VT]
+  party: D
+  state: VT
+  district: null
+  bioguide_id: L000174
+actions:
+- date: '2015-06-10'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S4061; text as passed
+    Senate: CR S4033)'
+  type: Floor
+  chamber: senate
+- date: '2015-06-10'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S4061; text as passed Senate: CR S4033)'
+  type: Floor
+  chamber: null
+- date: '2015-06-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,40 @@
+bill_id: s643-119
+congress: 119
+bill_type: s
+bill_number: 643
+display_number: S. 643
+title: A bill to amend the Grand Ronde Reservation Act to address the hunting, fishing,
+  trapping, and animal gathering rights of the Confederated Tribes of the Grand Ronde
+  Community, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-20'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Indian Affairs.
+last_action_date: '2025-02-20'
+summary: null
+policy_area: Native Americans
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/643
+  gpo: https://api.congress.gov/v3/bill/119/s/643/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/643/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Merkley, Jeff [D-OR]
+  party: D
+  state: OR
+  district: null
+  bioguide_id: M001176
+actions:
+- date: '2025-02-20'
+  text: Read twice and referred to the Committee on Indian Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

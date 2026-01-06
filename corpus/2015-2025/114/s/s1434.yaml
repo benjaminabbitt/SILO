@@ -1,0 +1,48 @@
+bill_id: s1434-114
+congress: 114
+bill_type: s
+bill_number: 1434
+display_number: S. 1434
+title: Energy Storage Promotion and Deployment Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-21'
+status: died_in_committee
+latest_action: 'Committee on Energy and Natural Resources. Hearings held. Hearings
+  printed: S.Hrg. 114-344.'
+last_action_date: '2015-06-09'
+summary: null
+policy_area: Energy
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1434
+  gpo: https://api.congress.gov/v3/bill/114/s/1434/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1434/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2015-06-09'
+  text: 'Committee on Energy and Natural Resources. Hearings held. Hearings printed:
+    S.Hrg. 114-344.'
+  type: Committee
+  chamber: senate
+- date: '2015-05-21'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

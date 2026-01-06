@@ -1,0 +1,39 @@
+bill_id: s1952-114
+congress: 114
+bill_type: s
+bill_number: 1952
+display_number: S. 1952
+title: A bill to amend the National Voter Registration Act of 1993 to modify the procedures
+  for change of address.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-08-05'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Rules and Administration.
+last_action_date: '2015-08-05'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1952
+  gpo: https://api.congress.gov/v3/bill/114/s/1952/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1952/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schumer, Charles E. [D-NY]
+  party: D
+  state: NY
+  district: null
+  bioguide_id: S000148
+actions:
+- date: '2015-08-05'
+  text: Read twice and referred to the Committee on Rules and Administration.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-08-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

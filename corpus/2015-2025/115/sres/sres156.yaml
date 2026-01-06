@@ -1,0 +1,63 @@
+bill_id: sres156-115
+congress: 115
+bill_type: sres
+bill_number: 156
+display_number: S.Res. 156
+title: A resolution recognizing National Foster Care Month as an opportunity to raise
+  awareness about the challenges of children in the foster-care system, and encouraging
+  Congress to implement policy to improve the lives of children in the foster-care
+  system.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-04'
+status: died_in_committee
+latest_action: Resolution agreed to in Senate without amendment and with a preamble
+  by Unanimous Consent.
+last_action_date: '2017-05-22'
+summary: null
+policy_area: Families
+subjects: []
+committees: []
+cosponsors_count: 20
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/156
+  gpo: https://api.congress.gov/v3/bill/115/sres/156/text?format=json
+  text: https://api.congress.gov/v3/bill/115/sres/156/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Grassley, Chuck [R-IA]
+  party: R
+  state: IA
+  district: null
+  bioguide_id: G000386
+actions:
+- date: '2017-05-22'
+  text: Resolution agreed to in Senate without amendment and with a preamble by Unanimous
+    Consent.
+  type: Floor
+  chamber: senate
+- date: '2017-05-22'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2017-05-22'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent. (consideration: CR S3072-3073)'
+  type: Discharge
+  chamber: senate
+- date: '2017-05-22'
+  text: 'Senate Committee on Health, Education, Labor, and Pensions discharged by
+    Unanimous Consent.(consideration: CR S3072-3073)'
+  type: Committee
+  chamber: null
+- date: '2017-05-04'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text
+    of measure as introduced: CR S2777-2778)'
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

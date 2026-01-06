@@ -1,0 +1,50 @@
+bill_id: sres259-114
+congress: 114
+bill_type: sres
+bill_number: 259
+display_number: S.Res. 259
+title: A resolution honoring the bravery and heroism of those who selflessly prevented
+  a deadly terrorist attack and saved countless lives while aboard a passenger train
+  bound from Amsterdam to Paris on August 21, 2015.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-09-17'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6818; text as passed
+  Senate: CR S6817)'
+last_action_date: '2015-09-17'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 99
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/259
+  gpo: https://api.congress.gov/v3/bill/114/sres/259/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/259/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Feinstein, Dianne [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: F000062
+actions:
+- date: '2015-09-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6818; text as passed
+    Senate: CR S6817)'
+  type: Floor
+  chamber: senate
+- date: '2015-09-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6818; text as passed Senate: CR S6817)'
+  type: Floor
+  chamber: null
+- date: '2015-09-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

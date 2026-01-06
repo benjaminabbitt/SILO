@@ -1,0 +1,38 @@
+bill_id: s1235-115
+congress: 115
+bill_type: s
+bill_number: 1235
+display_number: S. 1235
+title: Smarter Approach to Nuclear Expenditures Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-05-25'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Armed Services.
+last_action_date: '2017-05-25'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/1235
+  gpo: https://api.congress.gov/v3/bill/115/s/1235/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/1235/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Markey, Edward J. [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: M000133
+actions:
+- date: '2017-05-25'
+  text: Read twice and referred to the Committee on Armed Services.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-05-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

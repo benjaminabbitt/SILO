@@ -1,0 +1,268 @@
+bill_id: s139-115
+congress: 115
+bill_type: s
+bill_number: 139
+display_number: S. 139
+title: FISA Amendments Reauthorization Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: became_law
+latest_action: 'Became Public Law No: 115-118.'
+last_action_date: '2018-01-19'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/139
+  gpo: https://api.congress.gov/v3/bill/115/s/139/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/139/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hatch, Orrin G. [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: H000338
+actions:
+- date: '2018-01-19'
+  text: 'Became Public Law No: 115-118.'
+  type: President
+  chamber: null
+- date: '2018-01-19'
+  text: 'Became Public Law No: 115-118.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-19'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-01-19'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-01-19'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-01-19'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-01-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-01-18'
+  text: 'Senate agreed to the House amendment to S. 139 by Yea-Nay Vote. 65 - 34.
+    Record Vote Number: 12.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2018-01-18'
+  text: 'Resolving differences -- Senate actions: Senate agreed to the House amendment
+    to S. 139 by Yea-Nay Vote. 65 - 34. Record Vote Number: 12.'
+  type: NotUsed
+  chamber: null
+- date: '2018-01-18'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S268-270)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-17'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S215-247; S256-264)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-16'
+  text: Motion by Senator McConnell to refer to Senate Committee on the Judiciary
+    the House message to accompany S. 139 with instructions to report back forthwith
+    with the following amendment (SA 1872) fell when cloture was invoked on the motion
+    to concur in the House amendment to S. 139 in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-01-16'
+  text: 'Cloture on the motion to concur in the House amendment to S. 139 invoked
+    in Senate by Yea-Nay Vote. 60 - 38. Record Vote Number: 11.'
+  type: Floor
+  chamber: senate
+- date: '2018-01-16'
+  text: 'Considered by Senate (Message from the House considered). (consideration:
+    CR S174-185)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Motion by Senator McConnell to refer to Senate Committee on the Judiciary
+    the House message to accompany S. 139 with instructions to report back forthwith
+    with the following amendment (SA1872) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 139 with
+    an amendment (SA 1870) made in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Cloture motion on the motion to concur in the House amendment to S. 139 presented
+    in Senate. (CR S153)
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Pursuant to the provisions of H. Con. Res. 98, enrollment corrections on S.
+    139 have been made.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: Motion by Senator McConnell to concur in the House amendment to S. 139 made
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: 'Measure laid before Senate by motion. (consideration: CR S153-165)'
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: 'Motion to proceed to consideration of the House message to accompany S. 139
+    agreed to in Senate by Yea-Nay Vote. 68 - 27. Record Vote Number: 10.'
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2018-01-11'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: 'On passage Passed by the Yeas and Nays: 256 - 164 (Roll no. 16). (text: CR
+    H137-142)'
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: 'Passed/agreed to in House: On passage Passed by the Yeas and Nays: 256 -
+    164 (Roll no. 16).(text: CR H137-142)'
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: 'On motion to commit with instructions Failed by recorded vote: 189 - 227
+    (Roll no. 15).'
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: The previous question on the motion to commit with instructions was ordered
+    without objection.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: DEBATE - The House proceeded with 10 minutes of debate on the Himes motion
+    to commit with instructions. The instructions contained in the motion seek to
+    report the bill back to the House with an amendment to strengthen the provisions
+    related to obtaining warrants to query information collected on persons in the
+    United States.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: 'Mr. Himes moved to commit with instructions to the Committee on Intelligence
+    (Permanent Select). (consideration: CR H158-159; text: CR H158)'
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: The previous question was ordered without objection.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: DEBATE - Pursuant to the provisions of H.Res. 682, the House proceeded with
+    20 minutes of debate on the Amash substitute amendment No. 1.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: DEBATE - The House resumed with debate on S. 139.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: DEBATE - The House proceeded with one hour of debate on S. 139.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: Previous question shall be considered as ordered without intervening motions
+    except motion to commit with or without instructions. An amendment in the nature
+    of a substitute consisting of the text of Rules Committee Print 115-53 shall be
+    considered as adopted. The further amendment printed in the report accompanying
+    the rule, if offered by the Member designated in the report shall be debatable
+    for the time printed in the report.
+  type: Floor
+  chamber: null
+- date: '2018-01-11'
+  text: 'Considered under the provisions of rule H. Res. 682. (consideration: CR H139-160)'
+  type: Floor
+  chamber: null
+- date: '2018-01-10'
+  text: Rule H. Res. 682 passed House.
+  type: Floor
+  chamber: null
+- date: '2018-01-09'
+  text: Rules Committee Resolution H. Res. 682 Reported to House. Previous question
+    shall be considered as ordered without intervening motions except motion to recommit
+    with or without instructions. An amendment in the nature of a substitute consisting
+    of the text of Rules Committee Print 115-53 shall be considered as adopted. The
+    further amendment printed in the report accompanying the rule, if offered by the
+    Member designated in the report shall be debatable for the time printed in the
+    report.
+  type: Floor
+  chamber: null
+- date: '2017-05-16'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2017-05-16'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-05-16'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-05-16'
+  text: 'Passed Senate without amendment by Unanimous Consent. (consideration: CR
+    S2954-2955; text as passed Senate: CR S2954-2955)'
+  type: Floor
+  chamber: senate
+- date: '2017-05-16'
+  text: 'Passed/agreed to in Senate: Passed Senate without amendment by Unanimous
+    Consent.(consideration: CR S2954-2955; text as passed Senate: CR S2954-2955)'
+  type: Floor
+  chamber: null
+- date: '2017-05-11'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 74.
+  type: Calendars
+  chamber: senate
+- date: '2017-05-11'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2017-05-11'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2017-05-11'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-05-03'
+  text: Committee on the Judiciary. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

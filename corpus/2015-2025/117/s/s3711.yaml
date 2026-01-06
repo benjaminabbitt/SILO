@@ -1,0 +1,41 @@
+bill_id: s3711-117
+congress: 117
+bill_type: s
+bill_number: 3711
+display_number: S. 3711
+title: A bill to ensure that no cost reduction or cash refund is due under certain
+  transportation cost-reimbursement contracts on the basis of the forgiveness of certain
+  covered loans, and for other purposes.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-02-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Environment and Public
+  Works.
+last_action_date: '2022-02-28'
+summary: null
+policy_area: Transportation and Public Works
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/3711
+  gpo: https://api.congress.gov/v3/bill/117/s/3711/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/3711/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Braun, Mike [R-IN]
+  party: R
+  state: IN
+  district: null
+  bioguide_id: B001310
+actions:
+- date: '2022-02-28'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-02-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

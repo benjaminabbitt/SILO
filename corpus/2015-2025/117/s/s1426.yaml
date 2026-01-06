@@ -1,0 +1,38 @@
+bill_id: s1426-117
+congress: 117
+bill_type: s
+bill_number: 1426
+display_number: S. 1426
+title: Parent Tax Credit Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-04-28'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2021-04-28'
+summary: null
+policy_area: Taxation
+subjects: []
+committees: []
+cosponsors_count: 0
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/1426
+  gpo: https://api.congress.gov/v3/bill/117/s/1426/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/1426/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hawley, Josh [R-MO]
+  party: R
+  state: MO
+  district: null
+  bioguide_id: H001089
+actions:
+- date: '2021-04-28'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2021-04-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

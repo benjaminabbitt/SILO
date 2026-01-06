@@ -1,0 +1,89 @@
+bill_id: s129-115
+congress: 115
+bill_type: s
+bill_number: 129
+display_number: S. 129
+title: National Sea Grant College Program Amendments Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-01-12'
+status: passed_senate
+latest_action: Referred to the Subcommittee on Water, Power and Oceans.
+last_action_date: '2017-09-19'
+summary: null
+policy_area: Public Lands and Natural Resources
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/129
+  gpo: https://api.congress.gov/v3/bill/115/s/129/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/129/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2017-09-19'
+  text: Referred to the Subcommittee on Water, Power and Oceans.
+  type: Committee
+  chamber: null
+- date: '2017-09-18'
+  text: Referred to the House Committee on Natural Resources.
+  type: IntroReferral
+  chamber: null
+- date: '2017-09-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2017-09-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2017-09-14'
+  text: Passed Senate with an amendment by Voice Vote.
+  type: Floor
+  chamber: senate
+- date: '2017-09-14'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote.'
+  type: Floor
+  chamber: null
+- date: '2017-09-14'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5770-5771)'
+  type: Floor
+  chamber: senate
+- date: '2017-03-30'
+  text: An errata sheet on written report No. 115-15 was printed.
+  type: Floor
+  chamber: senate
+- date: '2017-03-30'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 26.
+  type: Calendars
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-15.
+  type: Committee
+  chamber: senate
+- date: '2017-03-30'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 115-15.
+  type: Committee
+  chamber: null
+- date: '2017-01-24'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-01-12'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-01-12'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

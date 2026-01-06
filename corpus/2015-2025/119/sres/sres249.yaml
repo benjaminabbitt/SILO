@@ -1,0 +1,41 @@
+bill_id: sres249-119
+congress: 119
+bill_type: sres
+bill_number: 249
+display_number: S.Res. 249
+title: A resolution expressing support for the designation of May 2025 as "Mental
+  Health Awareness Month".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-22'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Health, Education, Labor, and Pensions.
+  (text: CR S3122)'
+last_action_date: '2025-05-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/249
+  gpo: https://api.congress.gov/v3/bill/119/sres/249/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/249/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lujan, Ben Ray [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: L000570
+actions:
+- date: '2025-05-22'
+  text: 'Referred to the Committee on Health, Education, Labor, and Pensions. (text:
+    CR S3122)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

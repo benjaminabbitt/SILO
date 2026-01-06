@@ -1,0 +1,149 @@
+bill_id: s2216-116
+congress: 116
+bill_type: s
+bill_number: 2216
+display_number: S. 2216
+title: TEAM Veteran Caregivers Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-07-23'
+status: became_law
+latest_action: 'Became Public Law No: 116-278.'
+last_action_date: '2020-12-31'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/2216
+  gpo: https://api.congress.gov/v3/bill/116/s/2216/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/2216/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-278.'
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: 'Became Public Law No: 116-278.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-31'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-21'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-16'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by the Yeas and
+    Nays: (2/3 required): 380 - 0 (Roll no. 244). (text: CR H7211)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by the Yeas and Nays: (2/3 required): 380 - 0 (Roll no. 244).(text:
+    CR H7211)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'Considered as unfinished business. (consideration: CR H7224-7225)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 2216.
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: 'Considered under suspension of the rules. (consideration: CR H7211-7213)'
+  type: Floor
+  chamber: null
+- date: '2020-12-16'
+  text: Mr. Takano moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-11-18'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-11-18'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-11-18'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-11-17'
+  text: 'Passed Senate with an amendment and an amendment to the Title by Unanimous
+    Consent. (text of amendment in the nature of a substitute: CR S7044-7045)'
+  type: Floor
+  chamber: senate
+- date: '2020-11-17'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment and an amendment
+    to the Title by Unanimous Consent.(text of amendment in the nature of a substitute:
+    CR S7044-7045)'
+  type: Floor
+  chamber: null
+- date: '2020-11-17'
+  text: The committee substitute withdrawn by Unanimous Consent. (CR S7044)
+  type: Floor
+  chamber: senate
+- date: '2020-11-17'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S7044-7045)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-15'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 540.
+  type: Calendars
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute and an amendment to the title. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2020-09-15'
+  text: Committee on Veterans' Affairs. Reported by Senator Moran with an amendment
+    in the nature of a substitute and an amendment to the title. Without written report.
+  type: Committee
+  chamber: null
+- date: '2020-08-05'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2019-07-23'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-07-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

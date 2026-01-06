@@ -1,0 +1,46 @@
+bill_id: s2499-115
+congress: 115
+bill_type: s
+bill_number: 2499
+display_number: S. 2499
+title: A bill to require the Financial Industry Regulatory Authority to establish
+  a relief fund to provide investors with the full value of unpaid arbitration awards
+  issued against brokerage firms or brokers regulated by the Authority.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-03-06'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-406.'
+last_action_date: '2018-06-28'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2499
+  gpo: https://api.congress.gov/v3/bill/115/s/2499/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2499/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2018-06-28'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-406.'
+  type: Committee
+  chamber: senate
+- date: '2018-03-06'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-03-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

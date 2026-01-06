@@ -1,0 +1,47 @@
+bill_id: sres741-116
+congress: 116
+bill_type: sres
+bill_number: 741
+display_number: S.Res. 741
+title: A resolution designating October 30, 2020, as a national day of remembrance
+  for the workers of the nuclear weapons program of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-09-30'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Voice Vote. (consideration: CR S5998; text: CR S5987)'
+last_action_date: '2020-09-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 15
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/741
+  gpo: https://api.congress.gov/v3/bill/116/sres/741/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/741/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Alexander, Lamar [R-TN]
+  party: R
+  state: TN
+  district: null
+  bioguide_id: A000360
+actions:
+- date: '2020-09-30'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Voice Vote. (consideration: CR S5998; text: CR S5987)'
+  type: Floor
+  chamber: senate
+- date: '2020-09-30'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Voice Vote.(consideration: CR S5998;
+    text: CR S5987)'
+  type: Floor
+  chamber: null
+- date: '2020-09-30'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,43 @@
+bill_id: sres426-117
+congress: 117
+bill_type: sres
+bill_number: 426
+display_number: S.Res. 426
+title: A resolution expressing the sense of the Senate that the United States Postal
+  Service should issue a commemorative postage stamp honoring Ralph Samuelson, known
+  as the Father of Waterskiing, to commemorate the upcoming 100-year anniversary of
+  the invention of waterskiing.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-21'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+  (text: CR S7159)'
+last_action_date: '2021-10-21'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/426
+  gpo: https://api.congress.gov/v3/bill/117/sres/426/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/426/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2021-10-21'
+  text: 'Referred to the Committee on Homeland Security and Governmental Affairs.
+    (text: CR S7159)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-21'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

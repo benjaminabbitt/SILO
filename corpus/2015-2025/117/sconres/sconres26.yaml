@@ -1,0 +1,76 @@
+bill_id: sconres26-117
+congress: 117
+bill_type: sconres
+bill_number: 26
+display_number: S.Con.Res. 26
+title: A concurrent resolution providing for the use of the catafalque situated in
+  the Exhibition Hall of the Capitol Visitor Center in connection with memorial services
+  to be conducted in the rotunda of the Capitol for the Honorable Harry Mason Reid,
+  Jr., a Senator from the State of Nevada.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-01-05'
+status: died_in_committee
+latest_action: Motion to reconsider laid on the table Agreed to without objection.
+last_action_date: '2022-01-10'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/26
+  gpo: https://api.congress.gov/v3/bill/117/sconres/26/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sconres/26/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Klobuchar, Amy [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: K000367
+actions:
+- date: '2022-01-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2022-01-10'
+  text: 'On agreeing to the resolution Agreed to without objection. (text: CR H7)'
+  type: Floor
+  chamber: null
+- date: '2022-01-10'
+  text: 'Passed/agreed to in House: On agreeing to the resolution Agreed to without
+    objection.(text: CR H7)'
+  type: Floor
+  chamber: null
+- date: '2022-01-10'
+  text: Mr. Amodei asked unanimous consent to take from the Speaker's table and consider.
+  type: Floor
+  chamber: null
+- date: '2022-01-10'
+  text: 'Considered by unanimous consent. (consideration: CR H7)'
+  type: Floor
+  chamber: null
+- date: '2022-01-10'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2022-01-06'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2022-01-05'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment by Unanimous
+    Consent. (consideration: CR S51; text: CR S51)'
+  type: Floor
+  chamber: senate
+- date: '2022-01-05'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment by Unanimous Consent.(consideration: CR S51; text: CR S51)'
+  type: Floor
+  chamber: null
+- date: '2022-01-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

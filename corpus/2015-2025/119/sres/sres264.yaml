@@ -1,0 +1,40 @@
+bill_id: sres264-119
+congress: 119
+bill_type: sres
+bill_number: 264
+display_number: S.Res. 264
+title: A resolution to support the naming of certain United States Navy ships after
+  notable civil rights leaders and to strongly encourage the Department of Defense
+  not to change the names of such ships.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-06-05'
+status: referred_to_committee
+latest_action: 'Referred to the Committee on Armed Services. (text: CR S3256)'
+last_action_date: '2025-06-05'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/264
+  gpo: https://api.congress.gov/v3/bill/119/sres/264/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/264/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schiff, Adam B. [D-CA]
+  party: D
+  state: CA
+  district: null
+  bioguide_id: S001150
+actions:
+- date: '2025-06-05'
+  text: 'Referred to the Committee on Armed Services. (text: CR S3256)'
+  type: IntroReferral
+  chamber: senate
+- date: '2025-06-05'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,188 @@
+bill_id: s4367-118
+congress: 118
+bill_type: s
+bill_number: 4367
+display_number: S. 4367
+title: Thomas R. Carper Water Resources Development Act of 2024
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-05-20'
+status: became_law
+latest_action: 'Became Public Law No: 118-272.'
+last_action_date: '2025-01-04'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/4367
+  gpo: https://api.congress.gov/v3/bill/118/s/4367/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/4367/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Carper, Thomas R. [D-DE]
+  party: D
+  state: DE
+  district: null
+  bioguide_id: C000174
+actions:
+- date: '2025-01-04'
+  text: 'Became Public Law No: 118-272.'
+  type: President
+  chamber: null
+- date: '2025-01-04'
+  text: 'Became Public Law No: 118-272.'
+  type: BecameLaw
+  chamber: null
+- date: '2025-01-04'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2025-01-04'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2024-12-26'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2024-12-26'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2024-12-19'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-12-18'
+  text: 'Senate agreed, under the order of 12/12/2024, having achieved 60 votes in
+    the affirmative, to the House amendment to S. 4367 by Yea-Nay Vote. 97 - 1. Record
+    Vote Number: 327.'
+  type: ResolvingDifferences
+  chamber: senate
+- date: '2024-12-18'
+  text: 'Resolving differences -- Senate actions: Senate agreed, under the order of
+    12/12/2024, having achieved 60 votes in the affirmative, to the House amendment
+    to S. 4367 by Yea-Nay Vote. 97 - 1. Record Vote Number: 327.'
+  type: NotUsed
+  chamber: null
+- date: '2024-12-18'
+  text: Motion by Senator Carper to concur in the House Amendment to S. 4367 made
+    in Senate.
+  type: Floor
+  chamber: senate
+- date: '2024-12-18'
+  text: Measure laid before Senate by unanimous consent.
+  type: Floor
+  chamber: senate
+- date: '2024-12-12'
+  text: 'Message on House action received in Senate and at desk: House amendment to
+    Senate bill.'
+  type: Floor
+  chamber: senate
+- date: '2024-12-10'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2024-12-10'
+  text: 'On motion to suspend the rules and pass the bill, as amended Agreed to by
+    the Yeas and Nays: (2/3 required): 399 - 18 (Roll no. 493). (text: 12/9/2024 CR
+    H6453-6525)'
+  type: Floor
+  chamber: null
+- date: '2024-12-10'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill,
+    as amended Agreed to by the Yeas and Nays: (2/3 required): 399 - 18 (Roll no.
+    493). (text: 12/9/2024 CR H6453-6525)'
+  type: Floor
+  chamber: null
+- date: '2024-12-10'
+  text: 'Considered as unfinished business. (consideration: CR H6555-6556)'
+  type: Floor
+  chamber: null
+- date: '2024-12-09'
+  text: At the conclusion of debate, the Yeas and Nays were demanded and ordered.
+    Pursuant to the provisions of clause 8, rule XX, the Chair announced that further
+    proceedings on the motion would be postponed.
+  type: Floor
+  chamber: null
+- date: '2024-12-09'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 4367.
+  type: Floor
+  chamber: null
+- date: '2024-12-09'
+  text: 'Considered under suspension of the rules. (consideration: CR H6453-6529)'
+  type: Floor
+  chamber: null
+- date: '2024-12-09'
+  text: Mr. Graves (MO) moved to suspend the rules and pass the bill, as amended.
+  type: Floor
+  chamber: null
+- date: '2024-09-23'
+  text: By Senator Carper from Committee on Environment and Public Works filed written
+    report. Report No. 118-227.
+  type: Floor
+  chamber: senate
+- date: '2024-09-23'
+  text: By Senator Carper from Committee on Environment and Public Works filed written
+    report. Report No. 118-227.
+  type: Committee
+  chamber: null
+- date: '2024-08-06'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2024-08-06'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2024-08-02'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2024-08-01'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2024-08-01'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2024-08-01'
+  text: The committee substitute withdrawn by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2024-08-01'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5724-5746)'
+  type: Floor
+  chamber: senate
+- date: '2024-05-22'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 401.
+  type: Calendars
+  chamber: senate
+- date: '2024-05-22'
+  text: Committee on Environment and Public Works. Reported by Senator Carper with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: senate
+- date: '2024-05-22'
+  text: Committee on Environment and Public Works. Reported by Senator Carper with
+    an amendment in the nature of a substitute. Without written report.
+  type: Committee
+  chamber: null
+- date: '2024-05-22'
+  text: Committee on Environment and Public Works. Ordered to be reported with an
+    amendment in the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2024-05-20'
+  text: Read twice and referred to the Committee on Environment and Public Works.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-05-20'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

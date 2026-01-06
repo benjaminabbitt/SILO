@@ -1,0 +1,45 @@
+bill_id: sres211-119
+congress: 119
+bill_type: sres
+bill_number: 211
+display_number: S.Res. 211
+title: A resolution designating May 10, 2025, as "World Migratory Bird Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-05-08'
+status: introduced
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S2831; text: CR S2843)'
+last_action_date: '2025-05-08'
+summary: null
+policy_area: Environmental Protection
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/211
+  gpo: https://api.congress.gov/v3/bill/119/sres/211/text?format=json
+  text: https://api.congress.gov/v3/bill/119/sres/211/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heinrich, Martin [D-NM]
+  party: D
+  state: NM
+  district: null
+  bioguide_id: H001046
+actions:
+- date: '2025-05-08'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S2831; text: CR S2843)'
+  type: Floor
+  chamber: senate
+- date: '2025-05-08'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.'
+  type: Floor
+  chamber: null
+- date: '2025-05-08'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

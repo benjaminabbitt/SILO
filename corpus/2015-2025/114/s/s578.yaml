@@ -1,0 +1,40 @@
+bill_id: s578-114
+congress: 114
+bill_type: s
+bill_number: 578
+display_number: S. 578
+title: Home Health Care Planning Improvement Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: died_in_committee
+latest_action: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+  remarks on measure: CR S1163-1164)'
+last_action_date: '2015-02-26'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 52
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/578
+  gpo: https://api.congress.gov/v3/bill/114/s/578/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/578/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Collins, Susan M. [R-ME]
+  party: R
+  state: ME
+  district: null
+  bioguide_id: C001035
+actions:
+- date: '2015-02-26'
+  text: 'Read twice and referred to the Committee on Finance. (Sponsor introductory
+    remarks on measure: CR S1163-1164)'
+  type: IntroReferral
+  chamber: senate
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

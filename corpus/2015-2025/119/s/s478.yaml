@@ -1,0 +1,42 @@
+bill_id: s478-119
+congress: 119
+bill_type: s
+bill_number: 478
+display_number: S. 478
+title: Veterans 2nd Amendment Protection Act of 2025
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-06'
+status: referred_to_committee
+latest_action: Committee on Veterans' Affairs. Hearings held.
+last_action_date: '2025-03-11'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 30
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/478
+  gpo: https://api.congress.gov/v3/bill/119/s/478/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/478/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2025-03-11'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-02-06'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

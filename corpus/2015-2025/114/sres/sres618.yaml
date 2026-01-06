@@ -1,0 +1,49 @@
+bill_id: sres618-114
+congress: 114
+bill_type: sres
+bill_number: 618
+display_number: S.Res. 618
+title: A resolution commending and congratulating the Chicago Cubs on their 2016 World
+  Series victory.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-11-17'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S6495; text as passed
+  Senate: CR S6489-6490)'
+last_action_date: '2016-11-17'
+summary: null
+policy_area: Sports and Recreation
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/618
+  gpo: https://api.congress.gov/v3/bill/114/sres/618/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/618/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kirk, Mark Steven [R-IL]
+  party: R
+  state: IL
+  district: null
+  bioguide_id: K000360
+actions:
+- date: '2016-11-17'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S6495; text as passed
+    Senate: CR S6489-6490)'
+  type: Floor
+  chamber: senate
+- date: '2016-11-17'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S6495; text as passed Senate: CR S6489-6490)'
+  type: Floor
+  chamber: null
+- date: '2016-11-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

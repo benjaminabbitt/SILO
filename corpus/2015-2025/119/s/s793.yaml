@@ -1,0 +1,40 @@
+bill_id: s793-119
+congress: 119
+bill_type: s
+bill_number: 793
+display_number: S. 793
+title: A bill to amend the Commander John Scott Hannon Veterans Mental Health Care
+  Improvement Act of 2019 to modify and reauthorize the Staff Sergeant Parker Gordon
+  Fox Suicide Prevention Grant Program of the Department of Veterans Affairs.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-02-27'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Veterans' Affairs.
+last_action_date: '2025-02-27'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/793
+  gpo: https://api.congress.gov/v3/bill/119/s/793/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/793/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warner, Mark R. [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: W000805
+actions:
+- date: '2025-02-27'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-02-27'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,46 @@
+bill_id: sres677-116
+congress: 116
+bill_type: sres
+bill_number: 677
+display_number: S.Res. 677
+title: A resolution designating August 16, 2020, as "National Airborne Day".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2020-08-06'
+status: died_in_committee
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S5345; text: CR S5290)'
+last_action_date: '2020-08-06'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 19
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/677
+  gpo: https://api.congress.gov/v3/bill/116/sres/677/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/677/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murkowski, Lisa [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: M001153
+actions:
+- date: '2020-08-06'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S5345; text: CR S5290)'
+  type: Floor
+  chamber: senate
+- date: '2020-08-06'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S5345; text: CR S5290)'
+  type: Floor
+  chamber: null
+- date: '2020-08-06'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

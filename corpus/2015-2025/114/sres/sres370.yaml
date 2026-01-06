@@ -1,0 +1,42 @@
+bill_id: sres370-114
+congress: 114
+bill_type: sres
+bill_number: 370
+display_number: S.Res. 370
+title: A resolution recognizing that for nearly 40 years, the United States and the
+  Association of South East Asian Nations (ASEAN) have worked toward stability, prosperity,
+  and peace in Southeast Asia.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-02-10'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Foreign Relations. (text of measure as
+  introduced: CR S825-827)'
+last_action_date: '2016-02-10'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/370
+  gpo: https://api.congress.gov/v3/bill/114/sres/370/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/370/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cardin, Benjamin L. [D-MD]
+  party: D
+  state: MD
+  district: null
+  bioguide_id: C000141
+actions:
+- date: '2016-02-10'
+  text: 'Referred to the Committee on Foreign Relations. (text of measure as introduced:
+    CR S825-827)'
+  type: IntroReferral
+  chamber: senate
+- date: '2016-02-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

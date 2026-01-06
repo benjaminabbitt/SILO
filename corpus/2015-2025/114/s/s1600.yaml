@@ -1,0 +1,38 @@
+bill_id: s1600-114
+congress: 114
+bill_type: s
+bill_number: 1600
+display_number: S. 1600
+title: Judicial Redress Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-17'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on the Judiciary.
+last_action_date: '2015-06-17'
+summary: null
+policy_area: Law
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1600
+  gpo: https://api.congress.gov/v3/bill/114/s/1600/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1600/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Murphy, Christopher [D-CT]
+  party: D
+  state: CT
+  district: null
+  bioguide_id: M001169
+actions:
+- date: '2015-06-17'
+  text: Read twice and referred to the Committee on the Judiciary.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-17'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

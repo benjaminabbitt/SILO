@@ -1,0 +1,41 @@
+bill_id: s58-119
+congress: 119
+bill_type: s
+bill_number: 58
+display_number: S. 58
+title: A bill to designate the facility of the United States Postal Service located
+  at 107 North Hoyne Avenue in Fritch, Texas, as the "Chief Zeb Smith Post Office".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-01-09'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-01-09'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/58
+  gpo: https://api.congress.gov/v3/bill/119/s/58/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/58/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cruz, Ted [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001098
+actions:
+- date: '2025-01-09'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-01-09'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

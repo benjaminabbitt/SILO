@@ -1,0 +1,48 @@
+bill_id: s831-119
+congress: 119
+bill_type: s
+bill_number: 831
+display_number: S. 831
+title: REP VA Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-03-04'
+status: reported_by_committee
+latest_action: Committee on Veterans' Affairs. Ordered to be reported with an amendment
+  in the nature of a substitute favorably.
+last_action_date: '2025-07-30'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/831
+  gpo: https://api.congress.gov/v3/bill/119/s/831/text?format=json
+  text: https://api.congress.gov/v3/bill/119/s/831/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Sullivan, Dan [R-AK]
+  party: R
+  state: AK
+  district: null
+  bioguide_id: S001198
+actions:
+- date: '2025-07-30'
+  text: Committee on Veterans' Affairs. Ordered to be reported with an amendment in
+    the nature of a substitute favorably.
+  type: Committee
+  chamber: senate
+- date: '2025-03-11'
+  text: Committee on Veterans' Affairs. Hearings held.
+  type: Committee
+  chamber: senate
+- date: '2025-03-04'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-03-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

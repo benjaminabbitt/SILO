@@ -1,0 +1,135 @@
+bill_id: s3170-115
+congress: 115
+bill_type: s
+bill_number: 3170
+display_number: S. 3170
+title: CyberTipline Modernization Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-06-28'
+status: became_law
+latest_action: 'Became Public Law No: 115-395.'
+last_action_date: '2018-12-21'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 12
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/3170
+  gpo: https://api.congress.gov/v3/bill/115/s/3170/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/3170/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cornyn, John [R-TX]
+  party: R
+  state: TX
+  district: null
+  bioguide_id: C001056
+actions:
+- date: '2018-12-21'
+  text: 'Became Public Law No: 115-395.'
+  type: President
+  chamber: null
+- date: '2018-12-21'
+  text: 'Became Public Law No: 115-395.'
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-21'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2018-12-21'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2018-12-20'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2018-12-12'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'On passage Passed without objection. (text: CR H10153-10155)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Passed/agreed to in House: On passage Passed without objection.(text: CR
+    H10153-10155)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: 'Considered by unanimous consent. (consideration: CR H10153-10155)'
+  type: Floor
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on the Judiciary discharged.
+  type: Discharge
+  chamber: null
+- date: '2018-12-12'
+  text: Committee on the Judiciary discharged.
+  type: Committee
+  chamber: null
+- date: '2018-12-12'
+  text: Mr. Goodlatte asked unanimous consent to discharge from committee and consider.
+  type: Floor
+  chamber: null
+- date: '2018-09-28'
+  text: Referred to the House Committee on the Judiciary.
+  type: IntroReferral
+  chamber: null
+- date: '2018-09-28'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2018-09-28'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2018-09-27'
+  text: Passed Senate with an amendment by Unanimous Consent.
+  type: Floor
+  chamber: senate
+- date: '2018-09-27'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.'
+  type: Floor
+  chamber: null
+- date: '2018-09-27'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S6364)'
+  type: Floor
+  chamber: senate
+- date: '2018-09-18'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 582.
+  type: Calendars
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: senate
+- date: '2018-09-18'
+  text: Committee on the Judiciary. Reported by Senator Grassley without amendment.
+    Without written report.
+  type: Committee
+  chamber: null
+- date: '2018-09-13'
+  text: Committee on the Judiciary. Ordered to be reported without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2018-06-28'
+  text: 'Read twice and referred to the Committee on the Judiciary. (text of measure
+    as introduced: CR S4738-4740)'
+  type: IntroReferral
+  chamber: senate
+- date: '2018-06-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

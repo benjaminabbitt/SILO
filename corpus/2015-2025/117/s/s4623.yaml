@@ -1,0 +1,59 @@
+bill_id: s4623-117
+congress: 117
+bill_type: s
+bill_number: 4623
+display_number: S. 4623
+title: AGILE Procurement Act of 2022
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-07-26'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 561.
+last_action_date: '2022-11-17'
+summary: null
+policy_area: Government Operations and Politics
+subjects: []
+committees: []
+cosponsors_count: 2
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/4623
+  gpo: https://api.congress.gov/v3/bill/117/s/4623/text?format=json
+  text: https://api.congress.gov/v3/bill/117/s/4623/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Peters, Gary C. [D-MI]
+  party: D
+  state: MI
+  district: null
+  bioguide_id: P000595
+actions:
+- date: '2022-11-17'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 561.
+  type: Calendars
+  chamber: senate
+- date: '2022-11-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-209.
+  type: Committee
+  chamber: senate
+- date: '2022-11-17'
+  text: Committee on Homeland Security and Governmental Affairs. Reported by Senator
+    Peters without amendment. With written report No. 117-209.
+  type: Committee
+  chamber: null
+- date: '2022-08-03'
+  text: Committee on Homeland Security and Governmental Affairs. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2022-07-26'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2022-07-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,38 @@
+bill_id: s2911-115
+congress: 115
+bill_type: s
+bill_number: 2911
+display_number: S. 2911
+title: Enhancing Patient Access to Non-Opioid Treatment Options
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-05-22'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Finance.
+last_action_date: '2018-05-22'
+summary: null
+policy_area: Health
+subjects: []
+committees: []
+cosponsors_count: 6
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2911
+  gpo: https://api.congress.gov/v3/bill/115/s/2911/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2911/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Heller, Dean [R-NV]
+  party: R
+  state: NV
+  district: null
+  bioguide_id: H001041
+actions:
+- date: '2018-05-22'
+  text: Read twice and referred to the Committee on Finance.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-05-22'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

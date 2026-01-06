@@ -1,0 +1,134 @@
+bill_id: s945-116
+congress: 116
+bill_type: s
+bill_number: 945
+display_number: S. 945
+title: Holding Foreign Companies Accountable Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-03-28'
+status: became_law
+latest_action: 'Became Public Law No: 116-222.'
+last_action_date: '2020-12-18'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/945
+  gpo: https://api.congress.gov/v3/bill/116/s/945/text?format=json
+  text: https://api.congress.gov/v3/bill/116/s/945/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Kennedy, John [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: K000393
+actions:
+- date: '2020-12-18'
+  text: 'Became Public Law No: 116-222.'
+  type: President
+  chamber: null
+- date: '2020-12-18'
+  text: 'Became Public Law No: 116-222.'
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-18'
+  text: Signed by President.
+  type: President
+  chamber: null
+- date: '2020-12-18'
+  text: Signed by President.
+  type: BecameLaw
+  chamber: null
+- date: '2020-12-08'
+  text: Presented to President.
+  type: Floor
+  chamber: null
+- date: '2020-12-08'
+  text: Presented to President.
+  type: President
+  chamber: null
+- date: '2020-12-02'
+  text: Motion to reconsider laid on the table Agreed to without objection.
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: 'On motion to suspend the rules and pass the bill Agreed to by voice vote.
+    (text: CR H6031-6032)'
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: 'Passed/agreed to in House: On motion to suspend the rules and pass the bill
+    Agreed to by voice vote.(text: CR H6031-6032)'
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: DEBATE - The House proceeded with forty minutes of debate on S. 945.
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: 'Considered under suspension of the rules. (consideration: CR H6031-6035)'
+  type: Floor
+  chamber: null
+- date: '2020-12-02'
+  text: Mr. Clay moved to suspend the rules and pass the bill.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Held at the desk.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2020-05-22'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed Senate with an amendment by Unanimous Consent. (text of amendment
+    in the nature of a substitute: CR S2520)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: 'Passed/agreed to in Senate: Passed Senate with an amendment by Unanimous
+    Consent.(text of amendment in the nature of a substitute: CR S2520)'
+  type: Floor
+  chamber: null
+- date: '2020-05-20'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2519-2520)'
+  type: Floor
+  chamber: senate
+- date: '2020-05-20'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Discharge
+  chamber: senate
+- date: '2020-05-20'
+  text: Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous
+    Consent.
+  type: Committee
+  chamber: null
+- date: '2019-12-10'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 116-272.'
+  type: Committee
+  chamber: senate
+- date: '2019-06-04'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 116-41.'
+  type: Committee
+  chamber: senate
+- date: '2019-03-28'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-03-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

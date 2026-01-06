@@ -1,0 +1,42 @@
+bill_id: s3294-119
+congress: 119
+bill_type: s
+bill_number: 3294
+display_number: S. 3294
+title: A bill to designate the facility of the United States Postal Service located
+  at 10660 Page Avenue in Fairfax, Virginia, as the "Congressman Gerald E. Connolly
+  Post Office Building".
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2025-12-02'
+status: referred_to_committee
+latest_action: Read twice and referred to the Committee on Homeland Security and Governmental
+  Affairs.
+last_action_date: '2025-12-02'
+summary: null
+policy_area: null
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/119th-congress/senate-bill/3294
+  gpo: null
+  text: null
+related_bills: []
+sponsor:
+  name: Sen. Kaine, Tim [D-VA]
+  party: D
+  state: VA
+  district: null
+  bioguide_id: K000384
+actions:
+- date: '2025-12-02'
+  text: Read twice and referred to the Committee on Homeland Security and Governmental
+    Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2025-12-02'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

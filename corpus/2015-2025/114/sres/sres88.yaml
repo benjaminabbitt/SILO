@@ -1,0 +1,48 @@
+bill_id: sres88-114
+congress: 114
+bill_type: sres
+bill_number: 88
+display_number: S.Res. 88
+title: A resolution celebrating Black History Month.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-02-26'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S1134-1135; text as
+  passed Senate: CR S1170-1171)'
+last_action_date: '2015-02-26'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 23
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/88
+  gpo: https://api.congress.gov/v3/bill/114/sres/88/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/88/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Booker, Cory A. [D-NJ]
+  party: D
+  state: NJ
+  district: null
+  bioguide_id: B001288
+actions:
+- date: '2015-02-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S1134-1135; text as passed
+    Senate: CR S1170-1171)'
+  type: Floor
+  chamber: senate
+- date: '2015-02-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S1134-1135; text as passed Senate: CR S1170-1171)'
+  type: Floor
+  chamber: null
+- date: '2015-02-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

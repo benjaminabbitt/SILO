@@ -1,0 +1,44 @@
+bill_id: s2289-115
+congress: 115
+bill_type: s
+bill_number: 2289
+display_number: S. 2289
+title: Data Breach Prevention and Compensation Act of 2018
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2018-01-10'
+status: died_in_committee
+latest_action: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+  printed: S.Hrg. 115-361.'
+last_action_date: '2018-07-12'
+summary: null
+policy_area: Finance and Financial Sector
+subjects: []
+committees: []
+cosponsors_count: 3
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/2289
+  gpo: https://api.congress.gov/v3/bill/115/s/2289/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/2289/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Warren, Elizabeth [D-MA]
+  party: D
+  state: MA
+  district: null
+  bioguide_id: W000817
+actions:
+- date: '2018-07-12'
+  text: 'Committee on Banking, Housing, and Urban Affairs. Hearings held. Hearings
+    printed: S.Hrg. 115-361.'
+  type: Committee
+  chamber: senate
+- date: '2018-01-10'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2018-01-10'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

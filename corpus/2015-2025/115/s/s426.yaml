@@ -1,0 +1,45 @@
+bill_id: s426-115
+congress: 115
+bill_type: s
+bill_number: 426
+display_number: S. 426
+title: 'Grow Our Own Directive: Physician Assistant Employment and Education Act of
+  2017'
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-02-16'
+status: died_in_committee
+latest_action: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed:
+  S.Hrg. 115-320.'
+last_action_date: '2017-07-11'
+summary: null
+policy_area: Armed Forces and National Security
+subjects: []
+committees: []
+cosponsors_count: 5
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/426
+  gpo: https://api.congress.gov/v3/bill/115/s/426/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/426/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Tester, Jon [D-MT]
+  party: D
+  state: MT
+  district: null
+  bioguide_id: T000464
+actions:
+- date: '2017-07-11'
+  text: 'Committee on Veterans'' Affairs. Hearings held. Hearings printed: S.Hrg.
+    115-320.'
+  type: Committee
+  chamber: senate
+- date: '2017-02-16'
+  text: Read twice and referred to the Committee on Veterans' Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-02-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

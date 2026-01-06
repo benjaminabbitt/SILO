@@ -1,0 +1,58 @@
+bill_id: s1518-114
+congress: 114
+bill_type: s
+bill_number: 1518
+display_number: S. 1518
+title: Reinforcing American-Made Products Act of 2015
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-06-04'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 381.
+last_action_date: '2016-03-07'
+summary: null
+policy_area: Commerce
+subjects: []
+committees: []
+cosponsors_count: 4
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/1518
+  gpo: https://api.congress.gov/v3/bill/114/s/1518/text?format=json
+  text: https://api.congress.gov/v3/bill/114/s/1518/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Lee, Mike [R-UT]
+  party: R
+  state: UT
+  district: null
+  bioguide_id: L000577
+actions:
+- date: '2016-03-07'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 381.
+  type: Calendars
+  chamber: senate
+- date: '2016-03-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 114-221.
+  type: Committee
+  chamber: senate
+- date: '2016-03-07'
+  text: Committee on Commerce, Science, and Transportation. Reported by Senator Thune
+    without amendment. With written report No. 114-221.
+  type: Committee
+  chamber: null
+- date: '2015-11-18'
+  text: Committee on Commerce, Science, and Transportation. Ordered to be reported
+    without amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2015-06-04'
+  text: Read twice and referred to the Committee on Commerce, Science, and Transportation.
+  type: IntroReferral
+  chamber: senate
+- date: '2015-06-04'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: s5534-118
+congress: 118
+bill_type: s
+bill_number: 5534
+display_number: S. 5534
+title: Mapping Housing Discrimination Act
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2024-12-16'
+status: died_in_committee
+latest_action: Read twice and referred to the Committee on Banking, Housing, and Urban
+  Affairs.
+last_action_date: '2024-12-16'
+summary: null
+policy_area: Housing and Community Development
+subjects: []
+committees: []
+cosponsors_count: 10
+links:
+  congress_gov: https://www.congress.gov/bill/118th-congress/senate-bill/5534
+  gpo: https://api.congress.gov/v3/bill/118/s/5534/text?format=json
+  text: https://api.congress.gov/v3/bill/118/s/5534/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Smith, Tina [D-MN]
+  party: D
+  state: MN
+  district: null
+  bioguide_id: S001203
+actions:
+- date: '2024-12-16'
+  text: Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.
+  type: IntroReferral
+  chamber: senate
+- date: '2024-12-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

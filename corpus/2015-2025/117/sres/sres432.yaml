@@ -1,0 +1,42 @@
+bill_id: sres432-117
+congress: 117
+bill_type: sres
+bill_number: 432
+display_number: S.Res. 432
+title: A resolution recognizing the month of October 2021 as Filipino American History
+  Month and celebrating the history and culture of Filipino Americans and their immense
+  contributions to the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-10-28'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (Sponsor introductory
+  remarks on measure: CR S7464-7465; text: CR S7464)'
+last_action_date: '2021-10-28'
+summary: null
+policy_area: Immigration
+subjects: []
+committees: []
+cosponsors_count: 16
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/432
+  gpo: https://api.congress.gov/v3/bill/117/sres/432/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/432/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2021-10-28'
+  text: 'Referred to the Committee on the Judiciary. (Sponsor introductory remarks
+    on measure: CR S7464-7465; text: CR S7464)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-10-28'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

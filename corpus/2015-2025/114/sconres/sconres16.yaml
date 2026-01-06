@@ -1,0 +1,70 @@
+bill_id: sconres16-114
+congress: 114
+bill_type: sconres
+bill_number: 16
+display_number: S.Con.Res. 16
+title: A concurrent resolution stating the policy of the United States regarding the
+  release of United States citizens in Iran.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2015-05-07'
+status: died_in_committee
+latest_action: Referred to the Subcommittee on Middle East and North Africa.
+last_action_date: '2015-05-20'
+summary: null
+policy_area: International Affairs
+subjects: []
+committees: []
+cosponsors_count: 18
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/16
+  gpo: https://api.congress.gov/v3/bill/114/sconres/16/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sconres/16/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Risch, James E. [R-ID]
+  party: R
+  state: ID
+  district: null
+  bioguide_id: R000584
+actions:
+- date: '2015-05-20'
+  text: Referred to the Subcommittee on Middle East and North Africa.
+  type: Committee
+  chamber: null
+- date: '2015-05-12'
+  text: Referred to the House Committee on Foreign Affairs.
+  type: IntroReferral
+  chamber: null
+- date: '2015-05-12'
+  text: Received in the House.
+  type: Floor
+  chamber: null
+- date: '2015-05-12'
+  text: Message on Senate action sent to the House.
+  type: Floor
+  chamber: senate
+- date: '2015-05-11'
+  text: 'Resolution agreed to in Senate without amendment by Yea-Nay Vote. 90 - 0.
+    Record Vote Number: 175. (text: CR S2751)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-11'
+  text: 'Passed/agreed to in Senate: Resolution agreed to in Senate without amendment
+    by Yea-Nay Vote. 90 - 0. Record Vote Number: 175.(text: CR S2751)'
+  type: Floor
+  chamber: null
+- date: '2015-05-11'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S2749-2751)'
+  type: Floor
+  chamber: senate
+- date: '2015-05-07'
+  text: 'Submitted in the Senate. Ordered Placed on Senate Legislative Calendar under
+    General Orders. Calendar No. 72. (text of measure as introduced: CR S2732)'
+  type: Calendars
+  chamber: senate
+- date: '2015-05-07'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

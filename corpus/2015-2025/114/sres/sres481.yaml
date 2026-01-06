@@ -1,0 +1,50 @@
+bill_id: sres481-114
+congress: 114
+bill_type: sres
+bill_number: 481
+display_number: S.Res. 481
+title: A resolution recognizing the significance of May 2016 as Asian/Pacific American
+  Heritage Month and as an important time to celebrate the significant contributions
+  of Asian Americans and Pacific Islanders to the history of the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2016-05-26'
+status: passed_senate
+latest_action: 'Submitted in the Senate, considered, and agreed to without amendment
+  and with a preamble by Unanimous Consent. (consideration: CR S3381; text as passed
+  Senate: CR S3297-3298)'
+last_action_date: '2016-05-26'
+summary: null
+policy_area: Civil Rights and Liberties, Minority Issues
+subjects: []
+committees: []
+cosponsors_count: 24
+links:
+  congress_gov: https://www.congress.gov/bill/114th-congress/senate-bill/481
+  gpo: https://api.congress.gov/v3/bill/114/sres/481/text?format=json
+  text: https://api.congress.gov/v3/bill/114/sres/481/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Hirono, Mazie K. [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: H001042
+actions:
+- date: '2016-05-26'
+  text: 'Submitted in the Senate, considered, and agreed to without amendment and
+    with a preamble by Unanimous Consent. (consideration: CR S3381; text as passed
+    Senate: CR S3297-3298)'
+  type: Floor
+  chamber: senate
+- date: '2016-05-26'
+  text: 'Passed/agreed to in Senate: Submitted in the Senate, considered, and agreed
+    to without amendment and with a preamble by Unanimous Consent.(consideration:
+    CR S3381; text as passed Senate: CR S3297-3298)'
+  type: Floor
+  chamber: null
+- date: '2016-05-26'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,58 @@
+bill_id: s714-115
+congress: 115
+bill_type: s
+bill_number: 714
+display_number: S. 714
+title: Yakima River Basin Water Enhancement Project Phase III Act of 2017
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2017-03-23'
+status: died_on_floor
+latest_action: Placed on Senate Legislative Calendar under General Orders. Calendar
+  No. 143.
+last_action_date: '2017-06-13'
+summary: null
+policy_area: Water Resources Development
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/115th-congress/senate-bill/714
+  gpo: https://api.congress.gov/v3/bill/115/s/714/text?format=json
+  text: https://api.congress.gov/v3/bill/115/s/714/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cantwell, Maria [D-WA]
+  party: D
+  state: WA
+  district: null
+  bioguide_id: C000127
+actions:
+- date: '2017-06-13'
+  text: Placed on Senate Legislative Calendar under General Orders. Calendar No. 143.
+  type: Calendars
+  chamber: senate
+- date: '2017-06-13'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-107.
+  type: Committee
+  chamber: senate
+- date: '2017-06-13'
+  text: Committee on Energy and Natural Resources. Reported by Senator Murkowski without
+    amendment. With written report No. 115-107.
+  type: Committee
+  chamber: null
+- date: '2017-03-30'
+  text: Committee on Energy and Natural Resources. Ordered to be reported without
+    amendment favorably.
+  type: Committee
+  chamber: senate
+- date: '2017-03-23'
+  text: Read twice and referred to the Committee on Energy and Natural Resources.
+  type: IntroReferral
+  chamber: senate
+- date: '2017-03-23'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

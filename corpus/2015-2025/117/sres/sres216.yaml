@@ -1,0 +1,41 @@
+bill_id: sres216-117
+congress: 117
+bill_type: sres
+bill_number: 216
+display_number: S.Res. 216
+title: A resolution recognizing the 150th anniversary of Alcorn State University,
+  the oldest public historically Black land-grant university in the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2021-05-13'
+status: died_in_committee
+latest_action: 'Referred to the Committee on Agriculture, Nutrition, and Forestry.
+  (text: CR S2529)'
+last_action_date: '2021-05-13'
+summary: null
+policy_area: Education
+subjects: []
+committees: []
+cosponsors_count: 1
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/216
+  gpo: https://api.congress.gov/v3/bill/117/sres/216/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/216/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Wicker, Roger F. [R-MS]
+  party: R
+  state: MS
+  district: null
+  bioguide_id: W000437
+actions:
+- date: '2021-05-13'
+  text: 'Referred to the Committee on Agriculture, Nutrition, and Forestry. (text:
+    CR S2529)'
+  type: IntroReferral
+  chamber: senate
+- date: '2021-05-13'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

@@ -1,0 +1,39 @@
+bill_id: sres636-117
+congress: 117
+bill_type: sres
+bill_number: 636
+display_number: S.Res. 636
+title: A resolution urging the development of a strategy to counter the rise in violent
+  crime across the United States.
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2022-05-16'
+status: died_in_committee
+latest_action: 'Referred to the Committee on the Judiciary. (text: CR S2522-2523)'
+last_action_date: '2022-05-16'
+summary: null
+policy_area: Crime and Law Enforcement
+subjects: []
+committees: []
+cosponsors_count: 36
+links:
+  congress_gov: https://www.congress.gov/bill/117th-congress/senate-bill/636
+  gpo: https://api.congress.gov/v3/bill/117/sres/636/text?format=json
+  text: https://api.congress.gov/v3/bill/117/sres/636/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Cassidy, Bill [R-LA]
+  party: R
+  state: LA
+  district: null
+  bioguide_id: C001075
+actions:
+- date: '2022-05-16'
+  text: 'Referred to the Committee on the Judiciary. (text: CR S2522-2523)'
+  type: IntroReferral
+  chamber: senate
+- date: '2022-05-16'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null

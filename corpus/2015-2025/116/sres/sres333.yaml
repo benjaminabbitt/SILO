@@ -1,0 +1,55 @@
+bill_id: sres333-116
+congress: 116
+bill_type: sres
+bill_number: 333
+display_number: S.Res. 333
+title: A resolution instructing the managers on the part of the Senate on the bill
+  S. 1790 (116th Congress) to insist upon the provisions contained in subtitle B of
+  title XI of the House amendment (relating to paid family leave for Federal personnel).
+short_title: null
+official_title: null
+origin_chamber: senate
+introduced_date: '2019-09-25'
+status: died_in_committee
+latest_action: 'Disagreed to in Senate by Yea-Nay Vote. 47 - 48. Record Vote Number:
+  305.'
+last_action_date: '2019-09-25'
+summary: null
+policy_area: Congress
+subjects: []
+committees: []
+cosponsors_count: 11
+links:
+  congress_gov: https://www.congress.gov/bill/116th-congress/senate-bill/333
+  gpo: https://api.congress.gov/v3/bill/116/sres/333/text?format=json
+  text: https://api.congress.gov/v3/bill/116/sres/333/text?format=json
+related_bills: []
+sponsor:
+  name: Sen. Schatz, Brian [D-HI]
+  party: D
+  state: HI
+  district: null
+  bioguide_id: S001194
+actions:
+- date: '2019-09-25'
+  text: 'Disagreed to in Senate by Yea-Nay Vote. 47 - 48. Record Vote Number: 305.'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: 'Failed of passage/not agreed to in Senate: Disagreed to in Senate by Yea-Nay
+    Vote. 47 - 48. Record Vote Number: 305.'
+  type: Floor
+  chamber: null
+- date: '2019-09-25'
+  text: 'Measure laid before Senate by unanimous consent. (consideration: CR S5681,
+    S5693; text: CR S5709)'
+  type: Floor
+  chamber: senate
+- date: '2019-09-25'
+  text: Submitted in the Senate.
+  type: IntroReferral
+  chamber: senate
+- date: '2019-09-25'
+  text: Introduced in Senate
+  type: IntroReferral
+  chamber: null
